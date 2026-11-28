@@ -2,10 +2,12 @@
 
 Rules: use his **topics and the papers**, never his wording, jokes or insults; never present him as endorsing EARND. A study goes in a video only once it's marked **verified** (checked on PubMed or the abstract, real numbers noted). Skip physique, PED/"natty", diet and medical topics.
 
-Last post logged: 2026-11-27 (DgOZ17WDT9s, Thanksgiving photo, skipped); last study post 2026-11-25 (DgLFNbTBQ1W).
+Last post logged: 2026-11-28 (DgSwStkhTAR, unilateral pulldown, no study); last study post 2026-11-25 (DgLFNbTBQ1W).
 
 | Post date | Post | Views | Claim | Studies cited | Study-race angle (@earndapp) | Status |
 |---|---|---|---|---|---|---|
+| 11-28 | DgSwStkhTAR | 56K (1 day) | Unilateral (one-arm) pulldowns for a lat imbalance | none | n/a (topic for a pick-1 option) | n/a |
+| 11-27 | DgQSo1iNFFE | 156K | His upper session: warm-ups 1×10, 1×5, (1×2), then 2 × 5–6 work sets | none | n/a; topic only (never his list as ours) | n/a |
 | 11-25 | DgLFNbTBQ1W | 136K | Glute "abduction machine" reels are wrong: thrusts/squats/lunges build mostly the LOWER glutes, abduction mostly the UPPER glutes | Plotkin et al. 2023 (Front Physiol 14:1279170, PMID 37877099) · Attarieh et al. 2026 (J Strength Cond Res, PMID 42842490) | **"hip thrust vs squat: which grows your glutes more?"** catch: the same glute growth (MRI); the squat also grew the thighs more. Or **"kickback vs abduction: which glutes grow?"** catch: kickbacks grew more glute overall (~9% vs ~5%), but abduction grew the UPPER glutes (+10%) and barely the lower (+1%) | **verified 11-27** (abstracts + secondary summaries): Plotkin 2023 = 34 untrained, 9 wks, MRI, hip thrust (n=18) vs back squat (n=16): similar glute hypertrophy, greater thigh growth with squats; each group got stronger at its own lift; deadlift transfer similar. Paul's exact % (13.7/21.5 vs 12.8/19.2) not checked against the full text: don't put them on screen. Attarieh 2026 = 17 young untrained adults, 10 wks, 2×/wk, within-subject (one leg cable hip extension/kickback, the other cable hip abduction): GMax ~9% vs ~5%; extension distal-dominant, abduction proximal-dominant (upper +10%, mid +4%, lower +1% n.s.). Small sample. Say "glute growth (MRI)". |
 | 11-21 | DgA5Hz9Bz59 | 229K | "All you need" leg day (clip, no claim) | none | n/a | n/a |
 | 11-18 | Df5NSe9BiTu | 183K | Reps 5–30 grow the same on every muscle; he uses double progression on 4–8 for everything | none cited in the post (rep-range meta-analyses, e.g. Schoenfeld 2017 already verified) | topic only: "heavy on everything? yes, with good form" | already covered by Schoenfeld 2017 (verified 11-20) |

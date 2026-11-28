@@ -318,3 +318,12 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 - **@quiet.reps4 (Sat 28):** "go quiet for 12 weeks" (Watch, self-improvement): gold line figure training alone while the world scrolls, payoff "beat last week. tell no one."
 - **@whatif.overload (Sat 28):** "what if Dale only used the abduction machine?" (joke escalation; real life: hip thrusts or squats AND abduction, 2 hard sets, twice a week).
 - End cards: "Get the EARND app. Search EARND Hypertrophy on the App Store" once EARND shows in App Store search; "Coming soon to iPhone" until then.
+
+## Daily scan 2026-11-28 (trend file: 02-research/trends/2026-11-28.md; ran 19:44 after a worker restart) — ideas for Sun 29 Nov
+- **@earndapp video (comparison day):** @stickmaxx comparison, "2 hard sets vs 5 easy sets" (one side stops ~1 rep short and adds weight; the other does lots of easy sets; the number climbs on the left). Number on screen in the first second; real app screen at the end. Cut-or-keep decision for these videos is at today's review.
+- **@earndapp slideshows (9 slides, brief look):** (1) **"maximize your back with these 4"** (promoted structure; 1.3M / 53K saves confirmation): pulldown, chest-supported row, pullover, shrug from Upper A/B. (2) **New-format test (Watch): "the right order for your upper day"** (skincare "right order" structure): big press/pull first, arms last; calves first on lower days. Pain cover alternative: "you do arms first because they're fun".
+- **@ezyxbt:** **new-format test: "5 gym habits to start before 2027"** (finance structure, his photos). One-liner (≤3 this week). Weekly stickman comparison still due as a slideshow in his look.
+- **Ryo:** pack part 8 at 15:40. Remake "every X, ranked": **"every shoulder exercise, ranked"** was 11-22 → next **"every leg exercise, ranked" with a pain cover** ("legs never sore the next day? every leg exercise, ranked" — check dup vs 11-18 legs-pain) or **"the right order, ranked"**. Weekly stickman comparison still due.
+- **@quiet.reps4:** "go quiet for 12 weeks" (if not used Sat).
+- **@whatif.overload:** "what if Dale only used the abduction machine?" (if not used Sat).
+- Sunday stats pull + weekly review today (separate scheduled task).
