@@ -15,7 +15,7 @@
   {
    "type": "cover",
    "photo": {
-    "file": "b12-03.jpg",
+    "file": "p073.jpg",
     "focus": [
      0.5,
      0.45
@@ -28,7 +28,7 @@
   {
    "type": "list",
    "photo": {
-    "file": "b14-08.jpg",
+    "file": "p042.jpg",
     "focus": [
      0.5,
      0.45
@@ -42,9 +42,23 @@
    ]
   },
   {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the real tip: beat last time",
+   "text": "one more rep or a bit more weight, every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "footer": "i built the app for it. it's called EARND."
+  },
+  {
    "type": "list",
    "photo": {
-    "file": "b12-05.jpg",
+    "file": "p056.jpg",
     "focus": [
      0.5,
      0.45
@@ -55,30 +69,16 @@
    "text": "they're hard. ~1 rep left in the tank. no junk sets."
   },
   {
-   "type": "tip",
-   "photo": {
-    "file": "b14-04.jpg",
-    "focus": [
-     0.5,
-     0.4
-    ]
-   },
-   "label": "the real tip: beat last time",
-   "text": "one more rep or a bit more weight, every set.",
-   "shot": "01-app/assets/demos/one-tap-frame0.png",
-   "footer": "i'm building the app for it. it's called EARND."
-  },
-  {
    "type": "cta",
    "photo": {
-    "file": "b13-04.jpg",
+    "file": "p053.jpg",
     "focus": [
      0.5,
      0.3
     ]
    },
    "text": "2 sets or 5?",
-   "sub": "i'm building EARND. search EARND Hypertrophy on the App Store."
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
   }
  ]
 }
