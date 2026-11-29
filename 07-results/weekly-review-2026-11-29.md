@@ -48,5 +48,5 @@ The content plan's benchmark is **~5 installs per 1,000 views**. I can't see ins
 - **Subscriptions**: new paid subscriptions (annual / monthly) → `07-results/revenue.csv`.
 - **TikTok Studio → Analytics → Viewers → Locations** per account (UK/US share; EU viewers can't install yet).
 
-## Rest-time question (brief vs chat)
-The 29 Nov brief says rest 3 min after compound lifts and 2:30 for single-joint work; on 25 Nov you said "3 min" for everything. Posts currently say 3 min. Which one stands?
+## Rest time
+Founder 29 Nov: **3 min on every exercise** (over the brief's 2:30 for single-joint work).
