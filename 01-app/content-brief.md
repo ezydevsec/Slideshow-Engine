@@ -1,7 +1,7 @@
 # EARND content brief
 
 The single source of truth for anyone (or any AI tool) making EARND content:
-posts, scripts, captions, ads, emails. Updated 24 Nov 2026.
+posts, scripts, captions, ads, emails. Updated 29 Nov 2026 (launch).
 
 ---
 
@@ -11,10 +11,15 @@ posts, scripts, captions, ads, emails. Updated 24 Nov 2026.
 from your Lock Screen, and only adds weight when you've earned it.**
 
 - Platform: **iPhone only**, iOS 18+. No Android, no web, no Apple Watch.
-- Status: **pre-launch**, submitting to the App Store. Don't say "out now"
-  until it's live; use "coming soon" / "join the waitlist".
-- Price: **$29.99/year or $6.99/month** (local prices vary). Hard paywall
-  after onboarding. **No free trial, no lifetime plan, no free version.**
+- Status: **live on the App Store** (released 25 Nov 2026) in the UK, US,
+  Canada, Australia and more. **Not yet in the EU** (pending Apple's trader
+  check): don't target EU audiences until it is.
+- App Store link: `https://apps.apple.com/app/id6838016180`. Tell people to
+  **search "EARND Hypertrophy"**: other unrelated apps called "Earnd" exist.
+- Price: **£29.99 / $29.99 a year**, plus **£6.99 / $6.99 a month** (the
+  monthly plan is still in Apple review; until it's approved the paywall
+  shows annual only). Hard paywall after onboarding. **No free trial, no
+  lifetime plan, no free version.** Don't quote prices in posts.
 
 ## 2. Who it's for
 
@@ -46,7 +51,7 @@ rep, earn the weight, repeat. EARND does that thinking for you.
 - Machine-based exercise list: chest press, wide-grip pulldown, chest-supported
   row, machine shoulder press, preacher curl, Poliquin pushdown, hip thrust,
   pendulum squat, leg extension, seated leg curl, adductor, calf press, RDL,
-  pec deck, Bayesian curl and more. Approved swaps if a machine is taken.
+  pec deck, Bayesian curl and more.
 - **Week 0** practice week to find your starting weights.
 
 ## 5. Features, in priority order for content
@@ -123,8 +128,8 @@ rep, earn the weight, repeat. EARND does that thinking for you.
 - "Logging sets in the Notes app is why you're not growing."
 - "The only number that matters in the gym."
 
-CTA: "Coming soon to iPhone: join the waitlist" (pre-launch) / "EARND on the
-App Store" (after launch). Never "free".
+CTA: "EARND is on the App Store. Link in bio." / "Search EARND Hypertrophy."
+Never "free", never "coming soon" (it's live).
 
 ## 11. Asset library
 

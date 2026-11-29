@@ -1,9 +1,9 @@
 # Posting pack: 2026-11-27-earndapp-video-study-glutes
 
-**Status: draft, waiting for founder approval. Post by hand Fri 27 Nov 15:00 UK.** Format: study race A vs B (@appforthegym format), Higgsfield 3D — result on screen in the first second (review 11-22).
+**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 15:00 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @earndapp
-- **Upload:** `glutes-launch.mp4` if EARND shows up when you search "EARND Hypertrophy" in the App Store (end card: "EARND is on the App Store. Search EARND Hypertrophy"); otherwise `glutes-prelaunch.mp4` (end card: "Coming soon to iPhone. Follow for the launch."). 1080×1920, 21.5 s, sound baked in.
+- **Upload:** `glutes-launch.mp4` (the app is live) (end card: "EARND is on the App Store. Search EARND Hypertrophy"); otherwise `glutes-prelaunch.mp4` (end card: "Coming soon to iPhone. Follow for the launch."). 1080×1920, 21.5 s, sound baked in.
 - **Caption:** hip thrust vs squat for glutes. 9 weeks, MRI scans: same glute growth. one side got a bonus. are you the left or the right? 👇 #glutes #hipthrust #squats #gymtok #gymtips
 - **AI-generated content label:** **ON**
 - **Before posting:** text is baked in: add nothing in TikTok's editor. The app screen is the real demo-pack frame (sample data).

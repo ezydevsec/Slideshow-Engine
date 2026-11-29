@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-ezyxbt-identity-beats-last-week-launch
 
-**Status: draft, waiting for founder approval. Post by hand Fri 27 Nov 19:20 UK.** LAUNCH version: post this one if EARND shows up when you search "EARND Hypertrophy" in the App Store.
+**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 23:20 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @ezyxbt
 - **Format:** native-text tip slideshow

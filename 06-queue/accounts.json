@@ -1,9 +1,9 @@
 {
   "_readme": "Account settings for every posting account. Every set's slides.json names exactly one account by handle. Use that account's voice and visual template, and end with its CTA for the current phase. Readiness is checked per account (scripts/account_status.py): a field in an account's `required` list that is null or contains 'TO CONFIRM' blocks only that account's content. `bio` is advisory: unconfirmed bios produce a warning, not a block.",
-  "phase": "prelaunch",
+  "phase": "launched",
   "launch": {
-    "download_url": null,
-    "note": "Stays null until launch. Download CTAs are only allowed once phase is 'launched' and this is set.",
+    "download_url": "https://apps.apple.com/app/id6838016180",
+    "note": "Live on the App Store since 25 Nov 2026 (content brief 29 Nov): UK, US, Canada, Australia and more; NOT in the EU yet (Apple trader check) — don't target EU audiences. Say 'search EARND Hypertrophy'.",
     "app_store_name": "EARND: Hypertrophy Tracker"
   },
   "palette": {

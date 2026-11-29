@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-ryo-pack-part-7
 
-**Status: draft, waiting for founder approval. Post by hand Fri 27 Nov 15:40 UK.** LAUNCH version: post this one if EARND shows up when you search "EARND Hypertrophy" in the App Store.
+**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 15:40 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @earnie.lifts (Ryo)
 - **Format:** slideshow photos you may be looking for (pack, part 7)
