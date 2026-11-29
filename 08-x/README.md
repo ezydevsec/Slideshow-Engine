@@ -11,7 +11,7 @@ Daily X briefs for Ezy's founder account. Separate from the TikTok/Instagram sli
 
 ## Naming (overrides the TikTok rule in CLAUDE.md)
 
-Since 29 Nov 2026 Ezy has approved naming the app (EARND) on X, now that it's live. Links go in self-replies. Don't reveal private research, identifying mechanics, unreleased screens or sensitive commercial details (no prices on X).
+On X, never name the app in posts or replies (Ezy, 29 Nov 2026, after launch). Refer to it as "my first app", "the app", or by the user problem. Don't reveal private research, identifying mechanics, unreleased screens or sensitive commercial details (no prices on X).
 
 ## The brief
 
@@ -88,7 +88,7 @@ Direct, calm, ambitious, slightly ruthless British English. Avoid: generic motiv
 - Exercise alternatives moved into the exercise list. Workout history suggests the next target.
 - Product rule: every control must shorten the next action or clarify a decision.
 - Demo data is always labelled. Screenshots keep the key action visible after feed cropping.
-- From the app code (commit d26d388, 24 Nov): RevenueCat is wired into a hard paywall after onboarding, and the personalised onboarding and paywall screens exist. Firebase is not integrated yet (data is local). UPDATE 29 Nov 2026: Ezy reports the app is LIVE on the App Store. Firebase and other details are unconfirmed. App Store listing: 'EARND: Hypertrophy Tracker', released 25 Nov 2026, https://apps.apple.com/gb/app/earnd-hypertrophy-tracker/id6838016180. Ezy approved naming it on X (29 Nov). Name it in posts, but put the link in a self-reply, never in the main post. Unreleased features and prices stay private. Don't call anything tested or live without Ezy confirming. See 08-x/content-ideas.md.
+- From the app code (commit d26d388, 24 Nov): RevenueCat is wired into a hard paywall after onboarding, and the personalised onboarding and paywall screens exist. Firebase is not integrated yet (data is local). UPDATE 29 Nov 2026: Ezy reports the app is LIVE on the App Store. Firebase and other details are unconfirmed. App Store listing: 'EARND: Hypertrophy Tracker', released 25 Nov 2026, https://apps.apple.com/gb/app/earnd-hypertrophy-tracker/id6838016180. Ezy decided (29 Nov) to keep the name off X posts. Don't include the link unless Ezy asks, because its preview card shows the name. Unreleased features and prices stay private. Don't call anything tested or live without Ezy confirming. See 08-x/content-ideas.md.
 - No free trial. Monthly or annual plans. Prices are private on X.
 - The app is built in Rork. A move to Claude Code is being considered, not decided.
 - Distribution: TikTok slideshows on two accounts (brand and founder). Account ownership and recovery are unresolved.
