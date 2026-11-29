@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-earndapp-whole-week-9-launch
 
-**Status: draft, waiting for founder approval. Post by hand Fri 27 Nov 19:00 UK.** LAUNCH version: post this one if EARND shows up when you search "EARND Hypertrophy" in the App Store.
+**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 15:00 UK** (replaces the glute study race: comparison videos cut at the 29 Nov review). App on slide 3 (slide-3 test, 29 Nov – 6 Dec).
 
 - **Account:** @earndapp
 - **Format:** 'here's my full split' reveal (gate passed 11-21; 4 more accounts 11-27), pick-1 look, 9 slides, brief look

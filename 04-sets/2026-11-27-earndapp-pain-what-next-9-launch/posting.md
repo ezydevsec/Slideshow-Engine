@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-earndapp-pain-what-next-9-launch
 
-**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 23:00 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 23:00 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @earndapp
 - **Format:** pain-cover slideshow (9 slides, brief look) · pain cover

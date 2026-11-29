@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-ryo-tier-every-chest-pain
 
-**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 19:40 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 19:40 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @earnie.lifts (Ryo)
 - **Format:** bluebro-style tier list (white, gritty anime Ryo) · pain cover

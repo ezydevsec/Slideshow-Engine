@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-26-ezyxbt-i-built-an-app-launch
 
-**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 15:20 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 15:20 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @ezyxbt
 - **Upload:** slide-01.jpg … slide-05.jpg (1080×1920)

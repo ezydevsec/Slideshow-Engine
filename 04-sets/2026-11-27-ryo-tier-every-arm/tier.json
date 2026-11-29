@@ -63,7 +63,8 @@
     "arm locked on the pad.",
     "no swinging possible. 2 × 4–8."
    ],
-   "pose": "preacher-curl"
+   "pose": "preacher-curl",
+   "footer": "get EARND: search EARND Hypertrophy"
   },
   {
    "type": "tier",
@@ -118,8 +119,7 @@
     "the swing does the work.",
     "lighter weight, cleaner reps."
    ],
-   "pose": "cheat-curl",
-   "footer": "get EARND: search EARND Hypertrophy"
+   "pose": "cheat-curl"
   }
  ]
 }
