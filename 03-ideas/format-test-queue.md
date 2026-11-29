@@ -110,7 +110,9 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | Checklist (✓ / ✗ per item) | scan 11-20: harleyalexander.fit "Leg day checklist" 310K | 1 | Ryo test candidate |
 | "STOP guessing what to do after every set" series | scan 11-20: trstnn.lifts 141K / 88K / 393K; 11-27: same account 154K / 92K | 1 | @earndapp pain cover (it is literally the app's job) |
 | "The right order" numbered list (skincare: "who goes first? 1. cleanser 2. serum…") | scan 11-28: dermiyo.skin 537K / 23.6K saves (11-28) | 1 (other niche) | @earndapp / Ryo: "the right order for your upper day" |
-| "N habits to start before 2027" (finance) | scan 11-28: tipsywealth 41K; ecomwithtblake "start before it's too late" 507K / 40K saves | 1 (other niche) | @ezyxbt: "5 gym habits to start before 2027" |
+| "N habits to start before 2027" / numbered method (finance, study) | scan 11-28: tipsywealth 41K; ecomwithtblake 507K / 40K saves · 11-29: studzoo "6-step study method" 454K / 27K saves, wendylikestostudy "6 realistic habits" 54K | 2 (other niches) | @ezyxbt: "5 gym habits to start before 2027" |
+| "X, simplified" (the whole method on one card) | scan 11-29: rajandroh "WORKING OUT simplified" 269K / 7.3K saves (11-26) | 1 | @earndapp: "upper/lower, simplified" |
+| "STOP doing 15–20 reps every time" | scan 11-29: troyjfitness 52.6K (11-26) | 1 | Ryo / @earndapp 4–8 method |
 | **Minimum-dose answer: "2 sets, 2× a week. that's it."** (one muscle, one exercise, the whole prescription) | scan 11-27: jackedbyjordyn 3.0M / 96K saves (11-04, cable crunches) | 1 | @earndapp / Ryo: "2 sets, twice a week, that's it" per muscle (our method exactly) |
 | ~~"Here's my full split"~~ **promoted 11-21** (getfitwfola 1.3M 11-14, rubygrifiths 124K 11-20, misspanacea 97K 11-10) | | 3 | see queue |
 

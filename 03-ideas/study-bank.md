@@ -2,7 +2,7 @@
 
 Rules: use his **topics and the papers**, never his wording, jokes or insults; never present him as endorsing EARND. A study goes in a video only once it's marked **verified** (checked on PubMed or the abstract, real numbers noted). Skip physique, PED/"natty", diet and medical topics.
 
-Last post logged: 2026-11-28 (DgSwStkhTAR, unilateral pulldown, no study); last study post 2026-11-25 (DgLFNbTBQ1W).
+Last post logged: 2026-11-28 (DgSwStkhTAR, unilateral pulldown, no study; checked again 11-29: no newer posts); last study post 2026-11-25 (DgLFNbTBQ1W).
 
 | Post date | Post | Views | Claim | Studies cited | Study-race angle (@earndapp) | Status |
 |---|---|---|---|---|---|---|
