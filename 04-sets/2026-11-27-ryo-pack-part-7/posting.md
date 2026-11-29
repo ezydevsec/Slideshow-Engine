@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-ryo-pack-part-7
 
-**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 15:40 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: cut (founder 29 Nov: no more black-and-white packs on Ryo).** Not posted.
 
 - **Account:** @earnie.lifts (Ryo)
 - **Format:** slideshow photos you may be looking for (pack, part 7)

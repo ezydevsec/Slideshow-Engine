@@ -88,6 +88,7 @@ default_app_slide: 4
   4. **Cull:** Ryo "pull day checklist" dropped; @whatif.overload swaps 1 in 3 what-ifs for the labelled-concept stickman story in Dale's style; @quiet.reps4 tests "go quiet for 12 weeks".
   5. **Launch tracking:** benchmark ~5 installs per 1,000 views; founder sends App Store Connect downloads + paid subs weekly; TikTok Studio location split (EU can't install yet).
   6. Nothing was posted 26–28 Nov: reach comes from posting; never skip days.
+  7. **Ryo's black-and-white "photos you may be looking for" packs are cut** (founder 29 Nov). Ryo posts only the colour tier lists / rankings. Every Ryo pose must show the exercise correctly (founder: the chest press is a forward chest push; no twisted bodies) — check each pose against a reference before use, and redo it in Higgsfield if it's off.
 
 - 2026-11-22 (weekly review, founder-approved):
   1. **@earndapp pick-1 slideshows default to 9 slides** (ends slide-length test 2: views tied at ~670, 9 slides got ~3× the saves). 5 slides only for pain covers if a mix is wanted.
