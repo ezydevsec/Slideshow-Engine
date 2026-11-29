@@ -60,3 +60,11 @@ Don't copy:
 4. Self-reply under any post that gets traction, with one extra example or the next step of the idea.
 5. Repost the best-performing idea 6–8 weeks later, reworded.
 6. Replies to others stay lowercase (Ezy's rule) but follow Dan's standard: high signal, one clear thought, warm and short to people who comment.
+
+## Default for every original (confirmed by Ezy, 29 Nov 2026)
+Every original post is written in this shape unless Ezy asks otherwise:
+1. Open with the problem or the idea, never with "I just…".
+2. Give the useful fact in plain words.
+3. Use one short line of Ezy's real proof.
+4. End on a quotable line that states the idea.
+Sentence case, short lines, no hype, no emojis. Reference post: the Small Business Program post, "Apple takes 30% of every sale by default… The easiest money you'll make this year is the money you stop giving away."
