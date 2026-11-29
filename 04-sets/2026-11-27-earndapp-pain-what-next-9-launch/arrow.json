@@ -49,6 +49,32 @@
    "note": "that's double progression."
   },
   {
+   "type": "app",
+   "title": [
+    [
+     "EARND tells you",
+     false
+    ],
+    [
+     "what to lift",
+     true
+    ],
+    [
+     "on every set",
+     false
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": false,
+   "footer": "Search EARND Hypertrophy on the App Store."
+  },
+  {
    "type": "structure",
    "title": "start here",
    "sub": "a new exercise.",
@@ -113,32 +139,6 @@
     "proof when you've improved"
    ],
    "note": "same plan. better numbers."
-  },
-  {
-   "type": "app",
-   "title": [
-    [
-     "EARND tells you",
-     false
-    ],
-    [
-     "what to lift",
-     true
-    ],
-    [
-     "on every set",
-     false
-    ]
-   ],
-   "shot": "01-app/assets/demos/one-tap-frame0.png",
-   "crop": [
-    0,
-    0.03,
-    1,
-    0.62
-   ],
-   "example": false,
-   "footer": "Search EARND Hypertrophy on the App Store."
   }
  ]
 }

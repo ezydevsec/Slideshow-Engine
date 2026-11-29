@@ -184,3 +184,37 @@ The founder has lost weight since these photos were taken and won't be taking ne
 
 ## Blur rule (founder, 2026-11-03)
 "Stop blurring too much." b15-01/02/03 and b16-03/04/05 were re-processed from the originals with a light background blur (radius 5, person masked out) instead of the heavy portrait blur (radius 14–18). The renderer no longer adds extra blur to list and tip slides (dimming only). Prefer cropping; if blur is needed, keep it light.
+
+## Library v2 — iCloud share, 29 Nov 2026 (133 photos reviewed, 41 kept)
+
+The old b-series files were lost in a container reset (the folder is git-ignored). Kept files are `01-app/founder-photos/pNNN.jpg` (pNNN = position in the iCloud share, oldest first). Skipped: shirtless/physique shots (p001, p019, p022, p031–p033), near-duplicates, shots with other members' faces close by, and photos where a sign is the main thing in frame (p130/p132/p133; p133 also has a blurred face).
+
+| File | What it is | Best for |
+|---|---|---|
+| p021.jpg | White tank, side-on, dark gym, **face fully visible** (screenshot, bars trimmed) | **Strongest cover** |
+| p020.jpg | White tank, side-on, dark gym, phone at chest | Covers |
+| p010.jpg | White tank, close, dark machines | Covers, identity |
+| p023.jpg / p024.jpg | White tank, close, dark gym, seated | Tips with the app screen |
+| p016.jpg | Seated behind a loaded barbell, green-lit floor (small figures far behind) | Wide covers |
+| p012.jpg | White tank, seated, wide green gym | "rest / he just…" slides |
+| p030.jpg | White tee, seated close, wide gym (people far behind) | Covers |
+| p073.jpg / p076.jpg | Navy tee, close, machine floor | Covers, machine topics |
+| p040.jpg / p042.jpg / p081.jpg | Navy tee, machine floor, green neon | Lists, tips |
+| p127.jpg | Navy tee at the lat pulldown, close | Pulldown / back topics |
+| p129.jpg / p126 (not kept) | Navy tee by the cable column | Back topics |
+| p120.jpg / p121.jpg | Navy tee by the dumbbell rack / inside a green rack (crop the sign at the top) | CTAs, free-weight topics |
+| p053.jpg | Black tee framed between green racks, colour plates | **On-brand cover / CTA** |
+| p114.jpg / p116.jpg | Black compression tee, **lime lockers** | CTAs (lime matches the brand) |
+| p111.jpg / p112.jpg | Black compression tee, cable crossover / pulldown area | Cable topics |
+| p015.jpg / p104.jpg | Olive tee, side-on, machine floor | Machine topics |
+| p059.jpg / p062.jpg / p063.jpg | Olive tee, wide pink/green floor (p062 flexing) | Wide context |
+| p048.jpg / p085.jpg | Olive tee flexing | Arm topics (physique-forward: keep away from EARND copy) |
+| p056.jpg | Olive tee, towel, under the stairs | "working sets are hard" / effort |
+| p068.jpg | Olive tee, free-weight area (crop the "do not drop weights" sign) | Free-weight topics |
+| p107.jpg / p109.jpg | Olive tee in the Smith machine | Machine topics |
+| p045.jpg | Grey hoodie, wide pink/green floor | Calm hook / CTA, rest-day |
+| p047.jpg | White tee, machine floor | Covers |
+| p064.jpg / p097.jpg | White tee / navy tee flex, under the stairs | Under-stairs spot (max 2 per set) |
+| p079.jpg / p092.jpg | Black tee with towel / black hoodie, under the stairs | End of session, rest day |
+| p090.jpg | White tee, close, white bathroom | Light theme |
+| p131.jpg | Dark tee, grey shorts, cable station (crop the sign at the top) | New outfit |
