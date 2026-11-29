@@ -40,7 +40,7 @@ default_app_slide: 4
 - Nothing is queued without my approval in chat, and nothing posts without my approval in the Humanpost dashboard.
 - Our accounts never comment on or engage with each other.
 - EARND has no free trial. Weekly reviews track paid subscriptions, not trials (the `trials` column in `07-results/revenue.csv` stays blank). Locate drop-offs with the funnel in `01-app/app-brief.md` → Pricing.
-- Prelaunch: every set ends with its account's prelaunch CTA from `accounts.json` (@earndapp: "EARND launches soon. Follow for the launch."). No download CTA or links until `phase` is "launched" and `launch.download_url` is set. No trial references.
+- Launched (2026-11-29): every set ends with its account's `cta.launched` from `accounts.json`. Download destination: `launch.download_url`; on TikTok, use App Store search ('EARND hypertrophy') until a bio link is available. No trial references. Sets approved before launch still end with the prelaunch CTA and must be re-rendered before posting.
 - Numerical examples (e.g. 100 kg × 7 → 100 kg × 8) are always labelled "example" on the slide.
 - Scheduling: users move the four prescribed sessions to available days. Never say the programme adapts to fewer sessions.
 - Never invent user experiences, testimonials, or independent endorsements.

@@ -1,9 +1,11 @@
 {
   "_readme": "Account settings for every posting account. Every set's slides.json names exactly one account by handle. Use that account's voice and visual template, and end with its CTA for the current phase. Readiness is checked per account (scripts/account_status.py): a field in an account's `required` list that is null or contains 'TO CONFIRM' blocks only that account's content. `bio` is advisory: unconfirmed bios produce a warning, not a block.",
-  "phase": "prelaunch",
+  "phase": "launched",
   "launch": {
-    "download_url": null,
-    "note": "Stays null until launch. Download CTAs are only allowed once phase is 'launched' and this is set."
+    "download_url": "https://apps.apple.com/gb/app/earnd-hypertrophy-tracker/id6838016180",
+    "app_store_name": "EARND: Hypertrophy Tracker",
+    "released": "2026-11-25",
+    "note": "Switched to launched on 2026-11-29 at the founder's request. Launched CTAs confirmed by the founder on 2026-11-29."
   },
   "palette": {
     "black": "#0B0B0B",
@@ -39,7 +41,7 @@
         "platforms",
         "voice",
         "visual_template",
-        "cta.prelaunch",
+        "cta.launched",
         "disclosure"
       ],
       "voice": "Lowercase hooks in the audience's language; the app slide onward in direct EARND product language (\"EARND shows...\", \"EARND puts...\"). No first-person user claims.",
@@ -54,9 +56,9 @@
       },
       "cta": {
         "prelaunch": "EARND launches soon. Follow for the launch.",
-        "launched": "TO CONFIRM at launch",
+        "launched": "EARND is on the App Store. Search 'EARND hypertrophy'.",
         "destination_prelaunch": "follow @earndapp",
-        "destination_launched": "launch.download_url"
+        "destination_launched": "App Store search: 'EARND hypertrophy' (bio link once the account can show one)"
       },
       "disclosure": "The account is EARND itself, so the tie is self-evident.",
       "bio": null,
@@ -80,7 +82,7 @@
         "platforms",
         "voice",
         "visual_template",
-        "cta.prelaunch",
+        "cta.launched",
         "disclosure"
       ],
       "voice": "Direct, casual, first person, as EARND's founder. Only experiences the founder has confirmed as real.",
@@ -94,9 +96,9 @@
       },
       "cta": {
         "prelaunch": "i'm building EARND. follow @earndapp for the launch.",
-        "launched": "TO CONFIRM at launch",
+        "launched": "i built EARND. it's on the App Store now, search 'EARND hypertrophy'.",
         "destination_prelaunch": "follow @earndapp",
-        "destination_launched": "launch.download_url"
+        "destination_launched": "App Store search: 'EARND hypertrophy' (bio link once the account can show one)"
       },
       "disclosure": "The final slide's CTA says the founder is building EARND. Bio should say so too.",
       "bio": null,
