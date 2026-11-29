@@ -327,3 +327,11 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 - **@quiet.reps4:** "go quiet for 12 weeks" (if not used Sat).
 - **@whatif.overload:** "what if Dale only used the abduction machine?" (if not used Sat).
 - Sunday stats pull + weekly review today (separate scheduled task).
+
+## Daily scan 2026-11-29 (trend file: 02-research/trends/2026-11-29.md) — ideas for Sun 29 / Mon 30 Nov
+- Sun 29 ideas from the 11-28 block still stand (nothing new outranks them). Hero week 1 Post 1 goes out Mon 30 Nov on @earndapp and @ezyxbt (zips due tonight 21:00); on hero days the hero post replaces @earndapp's daily video.
+- **@earndapp slideshows:** new-format test (Watch) **"upper/lower, simplified"** (one card: 4 days, 2 hard sets, 4–8 reps, beat last week; slide 2 = the whole method). Pain cover: **"still adding weight every week and wondering why it stopped working?"** → double progression (recurring pain line in the scan).
+- **@ezyxbt:** new-format test **"6 realistic gym habits for 2027"** (numbered habits, 2 qualifying accounts; his photos). Weekly stickman comparison still due.
+- **Ryo:** remake "every X, ranked" → **"every rep range, ranked"** (opinion, no study numbers on screen: 4–8 S-tier for us, 15–20 'every time' C-tier; Watch: troyjfitness). Pain cover on it: "15 reps every set and still weak?". Weekly stickman comparison still due.
+- **@earndapp study race:** next verified topic from the bank: **"kickback vs abduction: which glutes grow?"** (Attarieh 2026, verified 11-27) or "1 min vs 3 min rest" remake (Schoenfeld 2016, verified).
+- @quiet.reps4 / @whatif.overload: "go quiet for 12 weeks" / Dale abduction machine if not used Sat.
