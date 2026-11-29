@@ -1,0 +1,49 @@
+{
+ "video": "explainer.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -10,
+ "duck_db": -9,
+ "music_fade": [
+  45.5,
+  47.0
+ ],
+ "voice": "voice/narration.wav",
+ "voice_db": 0,
+ "sfx": [
+  {
+   "t": 5.5,
+   "type": "whoosh",
+   "db": -15
+  },
+  {
+   "t": 15.9,
+   "type": "whoosh",
+   "db": -15
+  },
+  {
+   "t": 17.7,
+   "type": "tick",
+   "db": -12
+  },
+  {
+   "t": 22.2,
+   "type": "tick",
+   "db": -12
+  },
+  {
+   "t": 26.1,
+   "type": "whoosh",
+   "db": -15
+  },
+  {
+   "t": 29.0,
+   "type": "ding",
+   "db": -12
+  },
+  {
+   "t": 44.0,
+   "type": "whoosh",
+   "db": -14
+  }
+ ]
+}

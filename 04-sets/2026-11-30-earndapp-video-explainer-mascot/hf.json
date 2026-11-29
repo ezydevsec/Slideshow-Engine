@@ -1,0 +1,1534 @@
+{
+ "set_id": "2026-11-30-earndapp-video-explainer-mascot",
+ "account": "@earndapp",
+ "account_type": "brand",
+ "format": "narrated mascot explainer ad (founder link 29 Nov: Cal AI mascot ad, recreated); new original mascot, Knox narrator (founder 29 Nov exceptions)",
+ "status": "draft, waiting for founder approval",
+ "topic_source": "founder link https://www.instagram.com/p/DSYE4gjDFuN/ (structure only); EARND approved claims; real demo pack (one-tap, lock-screen-tap, earned)",
+ "accent": [
+  198,
+  255,
+  61
+ ],
+ "out": "explainer.mp4",
+ "endcard": [],
+ "ai_images": true,
+ "ai_note": "mascot scenes: Higgsfield Nano Banana + Kling 3.0 pro; narrator ElevenLabs v4 (Knox); app scenes are real screen recordings: AI label ON",
+ "caption": "lift more, you grow. lift the same, you don't. the hard part is knowing what to beat. EARND shows you on every set. search EARND Hypertrophy on the App Store 🔒 #gymtok #progressiveoverload #workouttracker #gymtips #upperlower",
+ "segments": [
+  {
+   "dur": 5.6,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  },
+  {
+   "dur": 10.4,
+   "clips": [
+    "hf/c2.mp4"
+   ]
+  },
+  {
+   "dur": 10.0,
+   "clips": [
+    "hf/s3.mp4"
+   ]
+  },
+  {
+   "dur": 6.2,
+   "clips": [
+    "hf/s4.mp4"
+   ]
+  },
+  {
+   "dur": 5.8,
+   "clips": [
+    "hf/c5.mp4"
+   ]
+  },
+  {
+   "dur": 6.0,
+   "clips": [
+    "hf/c6.mp4"
+   ]
+  },
+  {
+   "dur": 3.0,
+   "image": "hf/card.png",
+   "height": 1920,
+   "y": 0
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 0.58,
+   "text": "Lift",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 0.58,
+   "t1": 1.36,
+   "text": "more,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 1.36,
+   "t1": 1.46,
+   "text": "you",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 1.46,
+   "t1": 2.38,
+   "text": "grow,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 2.46,
+   "t1": 2.52,
+   "text": "lift",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 2.52,
+   "t1": 2.7,
+   "text": "the",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 2.7,
+   "t1": 3.44,
+   "text": "same,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 3.44,
+   "t1": 3.58,
+   "text": "you",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 3.58,
+   "t1": 4.739999999999999,
+   "text": "don't.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 6.02,
+   "t1": 6.2,
+   "text": "In",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 6.2,
+   "t1": 7.319999999999999,
+   "text": "theory,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 7.44,
+   "t1": 7.8,
+   "text": "because",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 7.8,
+   "t1": 8.32,
+   "text": "remembering",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 8.32,
+   "t1": 8.92,
+   "text": "every",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 8.92,
+   "t1": 9.78,
+   "text": "weight,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 9.78,
+   "t1": 10.02,
+   "text": "every",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 10.02,
+   "t1": 10.68,
+   "text": "rep,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 10.68,
+   "t1": 10.86,
+   "text": "on",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 10.86,
+   "t1": 11.34,
+   "text": "every",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 11.34,
+   "t1": 12.1,
+   "text": "set,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 12.1,
+   "t1": 12.18,
+   "text": "and",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 12.18,
+   "t1": 12.4,
+   "text": "knowing",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 12.4,
+   "t1": 12.64,
+   "text": "what",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 12.64,
+   "t1": 12.82,
+   "text": "to",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 12.82,
+   "t1": 13.04,
+   "text": "beat",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.04,
+   "t1": 13.44,
+   "text": "today",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.44,
+   "t1": 13.86,
+   "text": "can",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.86,
+   "t1": 14.14,
+   "text": "feel",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 14.14,
+   "t1": 14.34,
+   "text": "like",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 14.34,
+   "t1": 14.86,
+   "text": "maths",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 14.86,
+   "t1": 15.82,
+   "text": "homework.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 16.12,
+   "t1": 16.38,
+   "text": "That's",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 16.38,
+   "t1": 16.86,
+   "text": "exactly",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 16.86,
+   "t1": 17.3,
+   "text": "why",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 17.3,
+   "t1": 17.54,
+   "text": "EARND",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 17.54,
+   "t1": 18.58,
+   "text": "exists.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 18.58,
+   "t1": 18.7,
+   "text": "It",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 18.7,
+   "t1": 18.92,
+   "text": "shows",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 18.92,
+   "t1": 19.26,
+   "text": "last",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 19.26,
+   "t1": 19.6,
+   "text": "time",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 19.6,
+   "t1": 19.98,
+   "text": "and",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 19.98,
+   "t1": 20.42,
+   "text": "today's",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 20.42,
+   "t1": 20.66,
+   "text": "target",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 20.66,
+   "t1": 20.98,
+   "text": "on",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 20.98,
+   "t1": 21.44,
+   "text": "every",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 21.44,
+   "t1": 22.24,
+   "text": "set.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 22.24,
+   "t1": 22.4,
+   "text": "Hit",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 22.4,
+   "t1": 23.0,
+   "text": "it?",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 23.0,
+   "t1": 23.24,
+   "text": "one",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 23.24,
+   "t1": 23.94,
+   "text": "tap,",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 23.94,
+   "t1": 24.12,
+   "text": "even",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 24.12,
+   "t1": 24.38,
+   "text": "from",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 24.38,
+   "t1": 24.54,
+   "text": "your",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 24.54,
+   "t1": 24.72,
+   "text": "Lock",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 24.72,
+   "t1": 25.68,
+   "text": "Screen.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 26.16,
+   "t1": 26.4,
+   "text": "And",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 26.4,
+   "t1": 26.52,
+   "text": "it",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 26.52,
+   "t1": 26.74,
+   "text": "only",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 26.74,
+   "t1": 27.08,
+   "text": "adds",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 27.08,
+   "t1": 27.42,
+   "text": "weight",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 27.42,
+   "t1": 27.7,
+   "text": "when",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 27.7,
+   "t1": 28.14,
+   "text": "every",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 28.14,
+   "t1": 28.46,
+   "text": "set",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 28.46,
+   "t1": 28.76,
+   "text": "hits",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 28.76,
+   "t1": 29.6,
+   "text": "eight.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 29.6,
+   "t1": 29.94,
+   "text": "Double",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 29.94,
+   "t1": 30.84,
+   "text": "progression,",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 30.84,
+   "t1": 31.14,
+   "text": "done",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 31.14,
+   "t1": 31.48,
+   "text": "for",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 31.48,
+   "t1": 32.64,
+   "text": "you.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 33.0,
+   "t1": 33.6,
+   "text": "Remember,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 33.78,
+   "t1": 33.78,
+   "text": "muscle",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 33.78,
+   "t1": 34.18,
+   "text": "is",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 34.18,
+   "t1": 34.44,
+   "text": "built",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 34.44,
+   "t1": 34.7,
+   "text": "in",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 34.7,
+   "t1": 34.84,
+   "text": "the",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 34.84,
+   "t1": 35.62,
+   "text": "gym,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 35.62,
+   "t1": 35.9,
+   "text": "but",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 35.9,
+   "t1": 36.16,
+   "text": "it's",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 36.16,
+   "t1": 36.44,
+   "text": "proven",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 36.44,
+   "t1": 36.88,
+   "text": "in",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 36.88,
+   "t1": 37.02,
+   "text": "the",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 37.02,
+   "t1": 38.02,
+   "text": "numbers.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 38.2,
+   "t1": 38.4,
+   "text": "So",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 38.4,
+   "t1": 38.54,
+   "text": "if",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 38.54,
+   "t1": 38.84,
+   "text": "you're",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 38.84,
+   "t1": 39.16,
+   "text": "serious",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 39.16,
+   "t1": 39.52,
+   "text": "about",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 39.52,
+   "t1": 39.9,
+   "text": "growing",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 39.9,
+   "t1": 40.32,
+   "text": "without",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 40.32,
+   "t1": 41.34,
+   "text": "guessing,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 41.34,
+   "t1": 41.58,
+   "text": "search",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 41.58,
+   "t1": 41.92,
+   "text": "EARND",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 41.92,
+   "t1": 42.62,
+   "text": "Hypertrophy",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 42.62,
+   "t1": 42.82,
+   "text": "on",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 42.82,
+   "t1": 42.96,
+   "text": "the",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 42.96,
+   "t1": 43.14,
+   "text": "App",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 43.14,
+   "t1": 44.04,
+   "text": "Store.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  }
+ ]
+}

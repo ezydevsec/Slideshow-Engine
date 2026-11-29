@@ -89,13 +89,13 @@ def compose(set_dir):
             fi += 1
         for c in clips: c.p.kill()
         T += seg["dur"]
-    for k in range(int(3.0 * FPS)):
+    for k in range(int(3.0 * FPS) if sp.get("endcard") else 0):   # "endcard": [] = the last segment is the end card
         img = Image.new("RGB", (W, H), (6, 6, 8)); d = ImageDraw.Draw(img); a = ease(k / FPS / 0.35)
         for i, ln in enumerate(sp["endcard"]):
             ctext(d, ln.upper(), W / 2, 820 + i * 90, F(50), tuple(int(v * a) for v in (acc if i == 0 else (235, 235, 240))))
         pr.stdin.write(img.tobytes())
         if k == 45: img.resize((540, 960)).save(os.path.join(set_dir, "preview", f"f{fi + k:04d}.jpg"), quality=86)
-    pr.stdin.close(); pr.wait(); print("DONE", out, round(T + 3.0, 1), "s")
+    pr.stdin.close(); pr.wait(); print("DONE", out, round(T + (3.0 if sp.get("endcard") else 0), 1), "s")
 
 
 if __name__ == "__main__":
