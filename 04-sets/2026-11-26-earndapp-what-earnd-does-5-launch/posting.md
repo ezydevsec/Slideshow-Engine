@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-26-earndapp-what-earnd-does-5-launch
 
-**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 19:00 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 19:00 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @earndapp
 - **Upload:** slide-01.jpg … slide-05.jpg (1080×1350)

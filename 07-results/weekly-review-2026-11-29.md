@@ -1,4 +1,4 @@
-# Weekly review — 22–28 Nov 2026 (draft, waiting for founder approval)
+# Weekly review — 22–28 Nov 2026 (approved by founder 2026-11-29)
 
 Source: Apify TikTok scrape of all 5 accounts, Sun 29 Nov 04:52 UTC (107 posts, latest 30 per account; one run, under the $0.50 cap). Views, likes, comments, shares, saves only; profile visits, installs and purchases aren't in the scrape (blank, never 0). EARND went live on the App Store on 25 Nov (content brief 29 Nov).
 

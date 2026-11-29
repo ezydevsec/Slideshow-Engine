@@ -81,6 +81,14 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-11-29 (weekly review, founder-approved):
+  1. **Slide-3 test, 29 Nov – 6 Dec:** on every slideshow account the app / CTA sits on **slide 3** (founder, from @julscales: "nobody swipes to the end"). @earndapp: cover, payoff, app slide, then value; @ezyxbt: the "real tip" app slide moves to slide 3 (replaces the second-to-last exception for this week); Ryo: the CTA footer goes on slide 3. Slide 2 stays the payoff. Never the "i found this app" framing. Re-evaluate at the 6 Dec review (profile visits / installs vs last week).
+  2. **@earndapp comparison / study-race videos are cut** (13 posts at ~600, ~1 save each). The video slot goes to the hero plan (Mon/Wed/Fri) and real demo-pack reels on other days.
+  3. **Remake ×5:** @earndapp "maximize your X with these" (chest 1,027) — lead with the muscles people care about most (arms, shoulders); Ryo "every X, ranked" + pain cover (biceps 1,047, 2nd over 1K).
+  4. **Cull:** Ryo "pull day checklist" dropped; @whatif.overload swaps 1 in 3 what-ifs for the labelled-concept stickman story in Dale's style; @quiet.reps4 tests "go quiet for 12 weeks".
+  5. **Launch tracking:** benchmark ~5 installs per 1,000 views; founder sends App Store Connect downloads + paid subs weekly; TikTok Studio location split (EU can't install yet).
+  6. Nothing was posted 26–28 Nov: reach comes from posting; never skip days.
+
 - 2026-11-22 (weekly review, founder-approved):
   1. **@earndapp pick-1 slideshows default to 9 slides** (ends slide-length test 2: views tied at ~670, 9 slides got ~3× the saves). 5 slides only for pain covers if a mix is wanted.
   2. **Remake the winners ×5 (rule 1):** Ryo "every lat exercise, ranked" (1,082 views, 9 saves) → "every X exercise, ranked" in the same look; @quiet.reps4 study one-liner "same 8 sets…" (988) → gold-line study one-liners (verified studies only).

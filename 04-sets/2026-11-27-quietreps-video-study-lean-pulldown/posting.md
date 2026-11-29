@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-quietreps-video-study-lean-pulldown
 
-**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 18:30 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: approved (founder 29 Nov). Post by hand Sun 29 Nov 18:30 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
 
 - **Account:** @quiet.reps4
 - **Upload:** `lean-pulldown-launch.mp4` (the app is live) (end card: "Get the EARND app. Search EARND Hypertrophy on the App Store"); otherwise `lean-pulldown-prelaunch.mp4` (end card: "Coming soon to iPhone"). 1080×1920, 14 s, sound baked in.

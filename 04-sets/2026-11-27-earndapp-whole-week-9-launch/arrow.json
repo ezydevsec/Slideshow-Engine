@@ -48,6 +48,32 @@
    "note": "2 hard sets. 4–8 reps. rest 3 min."
   },
   {
+   "type": "app",
+   "title": [
+    [
+     "EARND tells you",
+     false
+    ],
+    [
+     "what to lift",
+     true
+    ],
+    [
+     "on every set",
+     false
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": false,
+   "footer": "Search EARND Hypertrophy on the App Store."
+  },
+  {
    "type": "structure",
    "title": "1 · upper A",
    "sub": "6 exercises. 2 sets each.",
@@ -121,32 +147,6 @@
     "back to 4–5, build up again"
    ],
    "note": "train 3 days? the order just rolls on."
-  },
-  {
-   "type": "app",
-   "title": [
-    [
-     "EARND tells you",
-     false
-    ],
-    [
-     "what to lift",
-     true
-    ],
-    [
-     "on every set",
-     false
-    ]
-   ],
-   "shot": "01-app/assets/demos/one-tap-frame0.png",
-   "crop": [
-    0,
-    0.03,
-    1,
-    0.62
-   ],
-   "example": false,
-   "footer": "Search EARND Hypertrophy on the App Store."
   }
  ]
 }

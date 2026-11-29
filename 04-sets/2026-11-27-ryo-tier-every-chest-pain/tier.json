@@ -56,7 +56,8 @@
     "handles at mid-chest, not neck.",
     "shoulder blades back. 2 × 4–8."
    ],
-   "pose": "chest-press"
+   "pose": "chest-press",
+   "footer": "get EARND: search EARND Hypertrophy"
   },
   {
    "type": "tier",
@@ -89,8 +90,7 @@
     "fine anywhere.",
     "hard to load once it gets easy."
    ],
-   "pose": "push-up",
-   "footer": "get EARND: search EARND Hypertrophy"
+   "pose": "push-up"
   }
  ]
 }

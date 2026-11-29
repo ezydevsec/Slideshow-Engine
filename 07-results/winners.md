@@ -12,3 +12,6 @@
 - **"every lat exercise, ranked. argue with me"** — Ryo (@earnie.lifts) tier list, 1,082 views, 9 saves (1.67× median). Remake ×5 as "every X exercise, ranked".
 - **"same 8 sets. the lighter one was still weaker 3 days later" (Bartolomei 2017)** — @quiet.reps4 gold-line study one-liner, 988 views (1.58× median). Remake ×5 with other verified studies.
 - Top savers: @earndapp "the perfect arms & shoulders" (11 saves), "the perfect upper day" (9), "the perfect full-body day" (844 views, 6 saves).
+
+- **"maximize your chest with these 2"** — @earndapp, 25 Nov, 1,027 views (1.6× median), 0 saves. Remake ×5 (rule 1).
+- **"curls never grow your arms? every biceps exercise, ranked"** — Ryo, 24 Nov, 1,047 views (1.67×), 4 saves. Keep "every X, ranked" + pain cover.

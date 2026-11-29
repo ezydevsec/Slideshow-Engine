@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-27-earndapp-video-study-glutes
 
-**Status: draft, waiting for founder approval. Post by hand Sun 29 Nov 15:00 UK** (moved from its first date: not posted yet). EARND is live: this is the launch version.
+**Status: dropped (29 Nov review: @earndapp comparison / study-race videos cut).** Not posted.
 
 - **Account:** @earndapp
 - **Upload:** `glutes-launch.mp4` (the app is live) (end card: "EARND is on the App Store. Search EARND Hypertrophy"); otherwise `glutes-prelaunch.mp4` (end card: "Coming soon to iPhone. Follow for the launch."). 1080×1920, 21.5 s, sound baked in.
