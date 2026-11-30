@@ -343,3 +343,10 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 - **"The one muscle that changes how you look in a t-shirt most: side delts"** — lateral raise + machine shoulder press, 2 × 4–8.
 - **Captions for every long video:** title line + 2-line hook + timestamped chapters + "📋 The plan" block + a comment prompt (black.dude format).
 - Slideshow inspo (weaker on that profile): "every exercise and its correct form" → Ryo ❌/✅ form slides (form-fix format already gate-passed).
+
+## Daily scan 2026-11-30 (trend file: 02-research/trends/2026-11-30.md) — Mon 30 Nov (hero post 1 day)
+- **@earndapp:** hero post 1 at 19:00 (replaces the video). Slideshows: "maximize your arms with these 3" (winner remake ×5, arms first per the review) + new test: "start these 3 before January" (Watch: "start before it's too late", 2 accounts).
+- **Long-form (gate passed today):** Ryo "how to make your arms look big without flexing"; @earndapp "do this every session until Christmas" (this week or never); caption format with chapters + 📋 plan block.
+- **@ezyxbt:** hero post 1 at 19:20 + test "by the end of this you'll know exactly what to lift on Monday" (payoff-promise hook) + identity post #1 this week.
+- **Ryo:** every X ranked + pain cover (shoulders v2: "lateral raises do nothing for you? every shoulder exercise, ranked"); sleeper-build video when approved.
+- **@whatif.overload:** "what if Dale did 3×12 for everything?" (#gymhumor "3x12 ahh").
