@@ -1,0 +1,68 @@
+{
+ "set_id": "2026-11-30-quietreps-video-go-quiet",
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "format": "gold-line one-liner: 'go quiet for N weeks' (self-improvement Watch; cull replacement, review 29 Nov)",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 18:30",
+ "topic_source": "self-improvement structure (nodecash 'go quiet for six months', 536K / 31K saves); EARND method",
+ "accent": [
+  255,
+  196,
+  120
+ ],
+ "out": "go-quiet.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "Minimal Line start frame Higgsfield Nano Banana, motion Kling 3.0 pro: AI label ON",
+ "caption": "go quiet for 12 weeks. no posts, no updates. just beat last week. #gymmotivation #discipline #selfimprovement #gymtok #consistency",
+ "segments": [
+  {
+   "dur": 11,
+   "clips": [
+    "hf/clip.mp4"
+   ]
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.2,
+   "t1": 11,
+   "text": "go quiet for 12 weeks.",
+   "x": 540,
+   "y": 130,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 2.5,
+   "t1": 11,
+   "text": "no posts. no updates.",
+   "x": 540,
+   "y": 230,
+   "size": 40,
+   "color": "grey"
+  },
+  {
+   "t0": 5.5,
+   "t1": 11,
+   "text": "just beat last week.",
+   "x": 540,
+   "y": 300,
+   "size": 44,
+   "color": "acc"
+  },
+  {
+   "t0": 8.5,
+   "t1": 11,
+   "text": "let the numbers talk.",
+   "x": 540,
+   "y": 380,
+   "size": 40,
+   "color": "white"
+  }
+ ]
+}

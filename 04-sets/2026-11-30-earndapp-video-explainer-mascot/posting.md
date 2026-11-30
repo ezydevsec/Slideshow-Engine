@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-30-earndapp-video-explainer-mascot
 
-**Status: draft, waiting for founder approval.** Slot: an @earndapp non-hero day (Tue 1 Dec 15:00 suggested; Mon is hero post 1). New-format test: narrated mascot explainer (founder link 29 Nov, Cal AI ad).
+**Status: approved (founder 30 Nov). Post by hand Tue 1 Dec 15:00 UK.** New-format test: narrated mascot explainer (founder link 29 Nov, Cal AI ad).
 
 - **Account:** @earndapp
 - **Upload:** explainer.mp4 (1080×1920, 47 s, Knox narration + music + SFX baked in, word-by-word captions)

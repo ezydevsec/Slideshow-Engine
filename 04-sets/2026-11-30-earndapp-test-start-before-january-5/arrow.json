@@ -1,0 +1,96 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "no generated art: real app screen (demo pack) only",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 23:00",
+ "set_id": "2026-11-30-earndapp-test-start-before-january-5",
+ "format": "pick-1 / list slideshow, brief look, app on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "new_format_test": "Watch: 'start before it's too late' checklist (finance, 2 accounts: 589K / 46K saves, 496K)",
+ "topic_source": "EARND method (content brief)",
+ "caption": "start these 3 before january, so january isn't day 1 again. save it 💾 #gymtips #newyearnewme #progressiveoverload #upperlower #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "start these 3",
+     false
+    ],
+    [
+     "before January",
+     true
+    ]
+   ],
+   "sub": "(so January isn't day 1 again)",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "the 3",
+   "sub": "start this week, not on the 1st.",
+   "items": [
+    "1 · one plan you don't change",
+    "2 · 2 hard sets, 4–8 reps",
+    "3 · write down every set"
+   ],
+   "note": "that's the whole head start."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "EARND does",
+     false
+    ],
+    [
+     "all 3",
+     true
+    ],
+    [
+     "for you",
+     false
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": false,
+   "footer": "Search EARND Hypertrophy on the App Store."
+  },
+  {
+   "type": "structure",
+   "title": "why now",
+   "sub": "4 weeks before January.",
+   "items": [
+    "4 weeks of numbers to beat",
+    "your starting weights, found",
+    "the habit, already built"
+   ],
+   "note": "January you starts at week 5."
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "beat last week.",
+   "items": [
+    "one more rep",
+    "or a bit more weight",
+    "every set, every week"
+   ],
+   "note": "even in December."
+  }
+ ]
+}
