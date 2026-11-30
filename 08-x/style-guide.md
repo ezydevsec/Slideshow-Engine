@@ -68,3 +68,8 @@ Every original post is written in this shape unless Ezy asks otherwise:
 3. Use one short line of Ezy's real proof.
 4. End on a quotable line that states the idea.
 Sentence case, short lines, no hype, no emojis. Reference post: the Small Business Program post, "Apple takes 30% of every sale by default… The easiest money you'll make this year is the money you stop giving away."
+
+
+## Topic rule (Ezy, 30 Nov 2026)
+
+Originals never talk about Ezy's own X reach, impressions, followers or analytics. Write about useful ideas for app builders (product, onboarding, paywalls, marketing rules, distribution) in the Dan Koe shape, with proof from the app's decisions.
