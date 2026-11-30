@@ -335,3 +335,11 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 - **Ryo:** remake "every X, ranked" → **"every rep range, ranked"** (opinion, no study numbers on screen: 4–8 S-tier for us, 15–20 'every time' C-tier; Watch: troyjfitness). Pain cover on it: "15 reps every set and still weak?". Weekly stickman comparison still due.
 - **@earndapp study race:** next verified topic from the bank: **"kickback vs abduction: which glutes grow?"** (Attarieh 2026, verified 11-27) or "1 min vs 3 min rest" remake (Schoenfeld 2016, verified).
 - @quiet.reps4 / @whatif.overload: "go quiet for 12 weeks" / Dale abduction machine if not used Sat.
+
+## Founder links 30 Nov (black.dude023 profile + "arms look big without flexing") — long-form explainer ideas (gate passed)
+- **Ryo video #2: "how to make your arms look big without flexing"** (naughty_gamer02 1.9M / 94K saves): triceps are most of the arm → overhead extension + pushdown; brachialis → hammer curl (already in sleeper build, so lead with triceps); 2 × 4–8, Upper A/B placement; "your numbers will tell you" beat.
+- **@earndapp (mascot) or Ryo: "do this every session until Christmas"** (black.dude 447K / 30K saves, deadline hook): ~4 weeks left → beat last week on every exercise, 2 hard sets, the EARNED moment as the payoff. Must post this week to make sense.
+- **"2 hard sets, twice a week, for 12 weeks — here's what really happens"** (black.dude "plank 30 days" 432K / 23K saves): week-by-week (week 0 practice, week 1–2 reps climb, first weight jump, week 12 target) — the method pillar, honest ("a target, not a promise").
+- **"The one muscle that changes how you look in a t-shirt most: side delts"** — lateral raise + machine shoulder press, 2 × 4–8.
+- **Captions for every long video:** title line + 2-line hook + timestamped chapters + "📋 The plan" block + a comment prompt (black.dude format).
+- Slideshow inspo (weaker on that profile): "every exercise and its correct form" → Ryo ❌/✅ form slides (form-fix format already gate-passed).

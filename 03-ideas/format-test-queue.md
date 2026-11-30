@@ -87,6 +87,7 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 
 | Labelled-concept stickman story (figures labelled TALENT / LUCK / EGO / MOTIVATION) | founder link 11-20: @x.user184 3.2M / 48.6K saves; @focus.habits 4.2M; @neuronvisuals | **passed the gate 11-20** (3 accounts) | @quiet.reps4, Minimal Line |
 
+| **Long-form narrated muscle explainer (3–9 min)** — one problem → the muscles → 2–4 exercises → the plan; chaptered caption with a plan block | founder links 30 Nov: shadowgrind11 1.9M / 137K saves, naughty_gamer02 1.9M / 94K saves, black.dude023 447K / 432K / 238K | **passed the gate 30 Nov** (3 accounts) | Ryo videos (sleeper build = #1), @earndapp (mascot), @whatif.overload (Dale) |
 | **Form fix, ❌ vs ✅ per exercise** (lat pulldown first) | scan 11-21: albertdorner 909K / 19K saves, wiilliamli 722K / 14.9K saves, trstnn.lifts 397K | **passed the gate 11-21** (3 accounts) | Ryo ("pulldown fixes, ranked" style) or @earndapp pick-1 slideshow; NOT the 11-08 wrong-vs-right mascot video (failure log) |
 | **"Here's my full split"** (split reveal, one day per slide) | scan 11-21: getfitwfola 1.3M, rubygrifiths 124K, misspanacea 97K | **passed the gate 11-21** (3 accounts) | Ryo "ryo's exact week" / @ezyxbt countdown (already running) |
 
