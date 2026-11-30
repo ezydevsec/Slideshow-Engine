@@ -1,0 +1,84 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen (demo pack), nothing generated",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 23:20",
+ "format": "native-text tip slideshow, app on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "set_id": "2026-11-30-ezyxbt-identity-trains-through-december",
+ "new_format_test": "identity format (rule 5), #1 this week",
+ "topic_source": "identity format; EARND method",
+ "caption": "be the guy who trains through december. january starts now. #gymmotivation #gymtok #discipline #progressiveoverload #december",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p020.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "be the guy who trains through december",
+   "sub": "",
+   "hook_y": 0.14
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "he doesn't",
+   "lines": [
+    "wait for january",
+    "skip for every party",
+    "start over every month"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p112.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the real tip: know the number",
+   "text": "last time and today's target, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "footer": "i built it. it's called EARND."
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p064.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "he just",
+   "lines": [],
+   "text": "beats last week. even in december."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p116.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "be that guy.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

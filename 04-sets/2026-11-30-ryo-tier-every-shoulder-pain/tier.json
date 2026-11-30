@@ -1,0 +1,96 @@
+{
+ "account": "@earnie.lifts",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 15:40",
+ "format": "bluebro-style tier list (white, colour Ryo), CTA on slide 3 (slide-3 test)",
+ "pain_cover": true,
+ "winner_remake": "'every X, ranked' + pain cover (biceps 1,047; review 29 Nov)",
+ "set_id": "2026-11-30-ryo-tier-every-shoulder-pain",
+ "topic_source": "EARND Upper A/B shoulder picks (machine shoulder press, lateral raise); ranking is our opinion",
+ "caption": "lateral raises do nothing for you? every shoulder exercise, ranked 👇 #shoulderworkout #delts #gymtok #tierlist #gymtips",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "lateral raises",
+    "do nothing for you?"
+   ],
+   "sub": "every shoulder exercise, ranked.",
+   "pose": "lateral-raise"
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "side delts make the width.",
+   "rows": [
+    [
+     "S",
+     [
+      "lateral raise",
+      "machine shoulder press"
+     ]
+    ],
+    [
+     "A",
+     [
+      "rear delt fly"
+     ]
+    ],
+    [
+     "C",
+     [
+      "front raise"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "lateral raise",
+   "works": "side delts",
+   "lines": [
+    "light, strict, no swinging.",
+    "lead with the elbows. 2 × 4–8."
+   ],
+   "pose": "lateral-raise",
+   "footer": "get EARND: search EARND Hypertrophy"
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "machine shoulder press",
+   "works": "front + side delts",
+   "lines": [
+    "the heavy one.",
+    "easy to add weight every week."
+   ],
+   "pose": "shoulder-press"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "rear delt fly",
+   "works": "rear delts",
+   "lines": [
+    "the back of the shoulder.",
+    "squeeze, don't yank."
+   ],
+   "pose": "reverse-fly"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "front raise",
+   "works": "front delts",
+   "lines": [
+    "presses already cover it.",
+    "skip it."
+   ],
+   "pose": "front-raise"
+  }
+ ]
+}

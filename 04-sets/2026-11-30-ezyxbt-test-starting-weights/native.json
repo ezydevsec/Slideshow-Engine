@@ -1,0 +1,84 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen (demo pack), nothing generated",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 15:20",
+ "format": "native-text tip slideshow, app on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "set_id": "2026-11-30-ezyxbt-test-starting-weights",
+ "new_format_test": "Watch: 'by the end of this you'll know exactly…' payoff-promise hook (finance, 474K)",
+ "topic_source": "EARND Week 0 (content brief)",
+ "caption": "by the end of this you'll know your starting weights. no guessing on monday. #gymtips #gymbeginner #upperlower #progressiveoverload #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p047.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "by the end of this you'll know your starting weights",
+   "sub": "(no guessing on monday)",
+   "hook_y": 0.14
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the week 0 rule",
+   "lines": [
+    "a weight you could do ~10 times",
+    "2 sets of 4–8, clean",
+    "8 on both? that's your start"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p042.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the real tip: week 0",
+   "text": "EARND runs a practice week to find them for you.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "footer": "i built it. it's called EARND."
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p015.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "then",
+   "lines": [],
+   "text": "beat it by one rep next week. at 8 on every set, add weight."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p045.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "what's your first working weight?",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

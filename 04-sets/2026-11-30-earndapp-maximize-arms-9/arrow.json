@@ -1,0 +1,143 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "no generated art: real app screen (demo pack) only",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 15:00",
+ "set_id": "2026-11-30-earndapp-maximize-arms-9",
+ "format": "pick-1 / list slideshow, brief look, app on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "new_format_test": "winner remake ×5 #1: 'maximize your X with these' (chest 1,027), arms first (review 29 Nov)",
+ "topic_source": "EARND Upper A/B arm picks (preacher curl, Poliquin pushdown, bayesian/hammer curl, triceps extension); 2 × 4–8, rest 3 min",
+ "caption": "maximize your arms with these 3. two hard sets each, twice a week. save it for upper day 💾 #armday #bicepsworkout #tricepsworkout #gymtips #upperlower",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "maximize",
+     false
+    ],
+    [
+     "your arms",
+     true
+    ],
+    [
+     "with these 3",
+     false
+    ]
+   ],
+   "sub": "(no 20-set arm day)",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "the whole arm",
+   "sub": "3 exercises. 2 hard sets each.",
+   "items": [
+    "biceps: preacher curl",
+    "triceps: pushdown",
+    "thickness: hammer curl"
+   ],
+   "note": "4–8 reps. twice a week."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "EARND tells you",
+     false
+    ],
+    [
+     "what to lift",
+     true
+    ],
+    [
+     "on every set",
+     false
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": false,
+   "footer": "Search EARND Hypertrophy on the App Store."
+  },
+  {
+   "type": "structure",
+   "title": "1 · preacher curl",
+   "sub": "the biceps one.",
+   "items": [
+    "arm flat on the pad",
+    "no swinging possible",
+    "slow on the way down"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "2 · pushdown",
+   "sub": "the triceps: most of your arm.",
+   "items": [
+    "sit down for it",
+    "elbows pinned",
+    "full lockout"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "3 · hammer curl",
+   "sub": "the one that adds thickness.",
+   "items": [
+    "palms facing each other",
+    "elbows at your sides",
+    "squeeze at the top"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "where they go",
+   "sub": "across your two upper days.",
+   "items": [
+    "upper A: preacher + pushdown",
+    "upper B: hammer + overhead extension"
+   ],
+   "note": "arms twice a week."
+  },
+  {
+   "type": "structure",
+   "title": "how hard",
+   "sub": "the part people skip.",
+   "items": [
+    "2 working sets",
+    "4–8 reps",
+    "stop ~1 rep short of failure"
+   ],
+   "note": "no junk volume."
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on every set",
+    "→ add weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "set_id": "2026-11-30-whatif-video-dale-3x12",
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "format": "what-if escalation video (Explainer 3D, Higgsfield, narrated)",
+ "status": "approved (founder 30 Nov); post Mon 30 Nov 19:30",
+ "topic_source": "#gymhumor '3x12 ahh' (scan 30 Nov); real life = 4–8 reps, beat last week (content brief)",
+ "accent": [
+  255,
+  90,
+  80
+ ],
+ "out": "dale-3x12.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "start frames Nano Banana, motion Kling 3.0 pro, narrator ElevenLabs v4 (Knox): AI label ON",
+ "caption": "dale does 3×12. for everything. even the warm-up 🫡 #gymhumor #gymtok #whatif #gymmemes #3x12",
+ "segments": [
+  {
+   "dur": 5,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  },
+  {
+   "dur": 5,
+   "clips": [
+    "hf/c2.mp4"
+   ]
+  },
+  {
+   "dur": 5,
+   "clips": [
+    "hf/c3.mp4"
+   ]
+  },
+  {
+   "dur": 5,
+   "clips": [
+    "hf/c4.mp4"
+   ]
+  },
+  {
+   "dur": 5,
+   "image": "hf/card.png",
+   "height": 1920,
+   "y": 0
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.2,
+   "t1": 5,
+   "text": "WHAT IF DALE DID",
+   "x": 540,
+   "y": 90,
+   "size": 54,
+   "color": "white",
+   "box": true
+  },
+  {
+   "t0": 0.2,
+   "t1": 5,
+   "text": "3×12 FOR EVERYTHING?",
+   "x": 540,
+   "y": 190,
+   "size": 54,
+   "color": "acc",
+   "box": true
+  },
+  {
+   "t0": 5,
+   "t1": 10,
+   "text": "BENCH: 3×12",
+   "x": 540,
+   "y": 150,
+   "size": 50,
+   "color": "white",
+   "box": true
+  },
+  {
+   "t0": 5.6,
+   "t1": 10,
+   "text": "SQUATS: 3×12",
+   "x": 540,
+   "y": 255,
+   "size": 42,
+   "color": "acc",
+   "box": true
+  },
+  {
+   "t0": 10,
+   "t1": 15,
+   "text": "WARM-UP: 3×12",
+   "x": 540,
+   "y": 150,
+   "size": 50,
+   "color": "white",
+   "box": true
+  },
+  {
+   "t0": 15,
+   "t1": 20,
+   "text": "6 MONTHS LATER",
+   "x": 540,
+   "y": 150,
+   "size": 50,
+   "color": "white",
+   "box": true
+  },
+  {
+   "t0": 15.4,
+   "t1": 20,
+   "text": "same weights. 3×12.",
+   "x": 540,
+   "y": 255,
+   "size": 42,
+   "color": "acc",
+   "box": true
+  },
+  {
+   "t0": 20.1,
+   "t1": 25,
+   "text": "REAL LIFE:",
+   "x": 540,
+   "y": 720,
+   "size": 64,
+   "color": "acc"
+  },
+  {
+   "t0": 20.5,
+   "t1": 25,
+   "text": "4–8 reps.",
+   "x": 540,
+   "y": 830,
+   "size": 50,
+   "color": "white"
+  },
+  {
+   "t0": 21.0,
+   "t1": 25,
+   "text": "beat last week.",
+   "x": 540,
+   "y": 910,
+   "size": 50,
+   "color": "white"
+  }
+ ]
+}
