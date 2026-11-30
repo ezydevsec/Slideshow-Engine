@@ -73,3 +73,72 @@ Sentence case, short lines, no hype, no emojis. Reference post: the Small Busine
 ## Topic rule (Ezy, 30 Nov 2026)
 
 Originals never talk about Ezy's own X reach, impressions, followers or analytics. Write about useful ideas for app builders (product, onboarding, paywalls, marketing rules, distribution) in the Dan Koe shape, with proof from the app's decisions.
+
+
+## Dan Koe playbook for the whole profile (Ezy, 30 Nov 2026; overrides earlier sections where they conflict)
+
+Source: 182 posts from @thedankoe (1.1M followers), Jan–Nov 2026, scraped 30 Nov.
+
+### What drives his account
+- **Ideas about life, not updates.** His top short posts are one-idea aphorisms and short lists with 300k–2.2M views each. Examples: "If you feel lost, build something.", "You don't need experience to start, you gain experience by starting."
+- **Articles are the engine.** His 11 recent Articles each got 5k–45k bookmarks. Titles promise a transformation, for example "How to become disgustingly self-disciplined" and "Full Course: How To Turn Your Interests Into a Profitable Lifestyle Business".
+- **One idea per post,** median about 260 characters, in sentence case. Common shapes:
+  1. An "If you..., ..." opener.
+  2. A bold line, then the reason why.
+  3. A list of 3–6 dashes, then a closing line.
+  4. A contrast pair, for example "You don't have ideas because you don't read. You can't articulate ideas because you don't write."
+- **Recurring themes:** build something, write to think, focus and time, 6–12 months of obsession, taste and proof of work, marketing being 80% of success.
+- **He repeats winners.** "If you feel lost, build something" ran in Apr and again in Nov. "You only need 1 hour" ran twice.
+- **He reads his audience directly.** "Nobody follows you because you're talking about something new. They follow you because they want to read your point of view."
+- **The pinned post is his best long-form piece.** The bio is minimal, but only because he's already known.
+
+### Applied to @ezyxbt
+- **Positioning ("you are the niche"):** someone who builds apps, lifts, and does both with very little time. Three pillars:
+  1. Building apps: product, onboarding, paywalls and distribution decisions.
+  2. Lifting: training principles from the app's own rules. Never physique promises.
+  3. Building with limited time: two jobs, focus, shipping anyway.
+- **Mix:** about two-thirds idea posts (pillar lessons, lived but universal) and one-third proof posts (a real decision from the app).
+- **Every post is written for the person Ezy was a year ago,** someone who wants to build but has a job.
+- **Formats:** use the four shapes above. One idea, under 280 characters, sentence case, no hype, no emojis.
+- **Article every Wednesday,** with a transformation title. Cut 3–5 short posts from each one over the following week.
+- **Repeats:** reword and repost any post that does clearly better than average 6–8 weeks later.
+- **Pin:** the launch post now. Swap to the first post-launch Article once it's live.
+- **Self-replies:** under any post that gets traction, add one example or the next step of the idea.
+- **Replies to others:** keep them (a small account needs them), but fewer and better, on fresh posts only, lowercase.
+- **Guardrails stay:**
+  - Never name the app.
+  - No reach, follower or analytics talk in posts.
+  - No invented experiences.
+  - No physique promises.
+  - Avoid "delusional" and guru framing. Ezy's version is calm, direct, and backed by something he actually did.
+
+### Bio
+Current: "Building my first mobile app for lifters. Two jobs, clearing debt, shipping anyway. Real numbers, decisions and mistakes every week."
+
+Proposed (122 characters): "Shipped my first app while working two jobs. Writing about building apps, lifting, and doing hard things with little time."
+
+### Idea bank
+> How to build your first app with a full-time job:
+> 
+> - Pick a problem you already understand
+> - Cut every feature that doesn't solve it
+> - Charge from day one
+> - Write about what you learn while you build
+> 
+> The job pays the bills. The app is how you buy your time back.
+
+> Your first app doesn't need to be impressive.
+> 
+> It needs to exist.
+> 
+> You can't learn from users you don't have, and you can't get users with an app that's still in your head.
+> 
+> Ship the embarrassing version.
+
+> Most people treat a free trial as generosity.
+> 
+> It's often a way to avoid finding out if anyone will pay.
+> 
+> My first app has no trial. Onboarding has to do the selling.
+> 
+> A hard question answered early is cheaper than a soft one answered late.
