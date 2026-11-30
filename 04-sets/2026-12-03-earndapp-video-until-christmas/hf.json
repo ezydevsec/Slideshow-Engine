@@ -1,0 +1,1845 @@
+{
+ "set_id": "2026-12-03-earndapp-video-until-christmas",
+ "account": "@earndapp",
+ "account_type": "brand",
+ "format": "narrated mascot explainer (long-form explainer, gate passed 30 Nov; black.dude023 'do this every night until Christmas' 447K / 30K saves)",
+ "status": "draft, waiting for founder approval; suggested Thu 3 Dec 15:00",
+ "topic_source": "black.dude023 deadline structure; EARND method (content brief); real demo pack",
+ "accent": [
+  198,
+  255,
+  61
+ ],
+ "out": "until-christmas.mp4",
+ "endcard": [],
+ "ai_images": true,
+ "ai_note": "mascot scenes Nano Banana + Kling 3.0 pro, narrator ElevenLabs v4 Knox; app scenes real recordings: AI label ON",
+ "segments": [
+  {
+   "dur": 5.83,
+   "clips": [
+    "hf/c0.mp4"
+   ]
+  },
+  {
+   "dur": 7.11,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  },
+  {
+   "dur": 6.14,
+   "clips": [
+    "hf/c2.mp4"
+   ]
+  },
+  {
+   "dur": 8.47,
+   "clips": [
+    "hf/c3.mp4"
+   ]
+  },
+  {
+   "dur": 7.5,
+   "clips": [
+    "hf/d4.mp4"
+   ]
+  },
+  {
+   "dur": 5.75,
+   "clips": [
+    "hf/d5.mp4"
+   ]
+  },
+  {
+   "dur": 6.53,
+   "clips": [
+    "hf/d6.mp4"
+   ]
+  },
+  {
+   "dur": 6.61,
+   "clips": [
+    "hf/c4.mp4"
+   ]
+  },
+  {
+   "dur": 5.65,
+   "image": "hf/card.png",
+   "height": 1920,
+   "y": 0
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 0.56,
+   "text": "Christmas",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 0.56,
+   "t1": 0.88,
+   "text": "is",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 0.88,
+   "t1": 1.26,
+   "text": "four",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 1.26,
+   "t1": 1.52,
+   "text": "weeks",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 1.52,
+   "t1": 2.52,
+   "text": "away.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 2.52,
+   "t1": 2.72,
+   "text": "That's",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 2.72,
+   "t1": 2.96,
+   "text": "eight",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 2.96,
+   "t1": 3.3,
+   "text": "upper",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 3.3,
+   "t1": 3.58,
+   "text": "days",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 3.58,
+   "t1": 4.04,
+   "text": "and",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 4.04,
+   "t1": 4.3,
+   "text": "eight",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 4.3,
+   "t1": 4.6,
+   "text": "lower",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 5.699999999999999,
+   "text": "days.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 6.08,
+   "t1": 6.26,
+   "text": "Most",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 6.26,
+   "t1": 6.6,
+   "text": "people",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 6.6,
+   "t1": 6.98,
+   "text": "coast",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 6.98,
+   "t1": 7.32,
+   "text": "through",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 7.32,
+   "t1": 7.68,
+   "text": "December",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 7.68,
+   "t1": 8.32,
+   "text": "and",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 8.32,
+   "t1": 8.64,
+   "text": "start",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 8.64,
+   "t1": 8.92,
+   "text": "again",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 8.92,
+   "t1": 9.1,
+   "text": "in",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 9.1,
+   "t1": 9.94,
+   "text": "January,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 9.94,
+   "t1": 10.3,
+   "text": "with",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 10.3,
+   "t1": 10.52,
+   "text": "the",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 10.52,
+   "t1": 10.78,
+   "text": "same",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 10.78,
+   "t1": 11.04,
+   "text": "weights",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 11.04,
+   "t1": 11.3,
+   "text": "they",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 11.3,
+   "t1": 11.54,
+   "text": "had",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 11.54,
+   "t1": 11.72,
+   "text": "in",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 11.72,
+   "t1": 12.74,
+   "text": "October.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.16,
+   "t1": 13.46,
+   "text": "Here's",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.46,
+   "t1": 13.6,
+   "text": "what",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 13.76,
+   "text": "to",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.76,
+   "t1": 13.96,
+   "text": "do",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 13.96,
+   "t1": 14.959999999999999,
+   "text": "instead.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 15.12,
+   "t1": 15.44,
+   "text": "Every",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 15.44,
+   "t1": 15.84,
+   "text": "session",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 15.84,
+   "t1": 16.52,
+   "text": "until",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 16.52,
+   "t1": 17.68,
+   "text": "Christmas.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 17.74,
+   "t1": 17.92,
+   "text": "Four",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 17.92,
+   "t1": 18.98,
+   "text": "things.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 19.42,
+   "t1": 20.18,
+   "text": "One.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 20.18,
+   "t1": 20.54,
+   "text": "Every",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 20.54,
+   "t1": 21.720000000000002,
+   "text": "exercise.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 21.78,
+   "t1": 22.06,
+   "text": "Two",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 22.06,
+   "t1": 22.34,
+   "text": "hard",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 22.34,
+   "t1": 23.18,
+   "text": "sets,",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 23.18,
+   "t1": 23.36,
+   "text": "four",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 23.36,
+   "t1": 23.48,
+   "text": "to",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 23.48,
+   "t1": 23.7,
+   "text": "eight",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 23.7,
+   "t1": 24.62,
+   "text": "reps.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 24.82,
+   "t1": 24.98,
+   "text": "Stop",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 24.98,
+   "t1": 25.28,
+   "text": "about",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 25.28,
+   "t1": 25.68,
+   "text": "one",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 25.68,
+   "t1": 25.94,
+   "text": "rep",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 25.94,
+   "t1": 26.26,
+   "text": "short",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 26.26,
+   "t1": 26.44,
+   "text": "of",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 26.44,
+   "t1": 27.42,
+   "text": "failure.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 27.66,
+   "t1": 28.6,
+   "text": "Two.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 29.02,
+   "t1": 29.02,
+   "text": "Before",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 29.02,
+   "t1": 29.38,
+   "text": "each",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 29.38,
+   "t1": 30.14,
+   "text": "set,",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 30.14,
+   "t1": 30.38,
+   "text": "know",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 30.38,
+   "t1": 30.64,
+   "text": "the",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 30.64,
+   "t1": 30.88,
+   "text": "number",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 30.88,
+   "t1": 31.18,
+   "text": "to",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 31.18,
+   "t1": 32.06,
+   "text": "beat.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 32.06,
+   "t1": 32.38,
+   "text": "Last",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 32.38,
+   "t1": 32.72,
+   "text": "week's",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 32.72,
+   "t1": 32.96,
+   "text": "weight",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 32.96,
+   "t1": 33.4,
+   "text": "and",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 33.4,
+   "t1": 33.68,
+   "text": "last",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 33.68,
+   "t1": 34.12,
+   "text": "week's",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 34.12,
+   "t1": 34.92,
+   "text": "reps.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 35.22,
+   "t1": 36.2,
+   "text": "Three.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 36.34,
+   "t1": 36.46,
+   "text": "Beat",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 36.46,
+   "t1": 37.2,
+   "text": "it.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 37.2,
+   "t1": 37.48,
+   "text": "One",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 37.48,
+   "t1": 37.74,
+   "text": "more",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 37.74,
+   "t1": 38.02,
+   "text": "rep",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 38.02,
+   "t1": 38.52,
+   "text": "on",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 38.52,
+   "t1": 38.88,
+   "text": "one",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 38.88,
+   "t1": 39.26,
+   "text": "set",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 39.26,
+   "t1": 39.64,
+   "text": "is",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 39.64,
+   "t1": 40.620000000000005,
+   "text": "enough.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 40.94,
+   "t1": 41.940000000000005,
+   "text": "Four.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 42.02,
+   "t1": 42.14,
+   "text": "When",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 42.14,
+   "t1": 42.54,
+   "text": "every",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 42.54,
+   "t1": 42.84,
+   "text": "set",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 42.84,
+   "t1": 43.1,
+   "text": "hits",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 43.1,
+   "t1": 43.42,
+   "text": "eight",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 43.42,
+   "t1": 43.68,
+   "text": "with",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 43.68,
+   "t1": 43.96,
+   "text": "clean",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 43.96,
+   "t1": 44.7,
+   "text": "reps,",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 44.7,
+   "t1": 44.94,
+   "text": "add",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 44.94,
+   "t1": 45.08,
+   "text": "a",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 45.08,
+   "t1": 45.22,
+   "text": "little",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 45.22,
+   "t1": 46.02,
+   "text": "weight.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 46.02,
+   "t1": 46.32,
+   "text": "You've",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 46.32,
+   "t1": 46.44,
+   "text": "EARND",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 46.44,
+   "t1": 47.440000000000005,
+   "text": "it.",
+   "x": 540,
+   "y": 260,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 47.48,
+   "t1": 47.72,
+   "text": "Do",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 47.72,
+   "t1": 47.92,
+   "text": "that",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 47.92,
+   "t1": 48.1,
+   "text": "for",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 48.1,
+   "t1": 48.64,
+   "text": "16",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 48.64,
+   "t1": 49.1,
+   "text": "sessions",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 49.1,
+   "t1": 49.6,
+   "text": "and",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 49.6,
+   "t1": 50.1,
+   "text": "January",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    198,
+    255,
+    61
+   ]
+  },
+  {
+   "t0": 50.1,
+   "t1": 50.54,
+   "text": "starts",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 50.54,
+   "t1": 50.8,
+   "text": "with",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 50.8,
+   "t1": 51.18,
+   "text": "numbers",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 51.18,
+   "t1": 51.46,
+   "text": "to",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 51.46,
+   "t1": 52.22,
+   "text": "beat.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 52.22,
+   "t1": 52.44,
+   "text": "Not",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 52.44,
+   "t1": 52.6,
+   "text": "a",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 52.6,
+   "t1": 52.82,
+   "text": "fresh",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  },
+  {
+   "t0": 52.82,
+   "t1": 53.88,
+   "text": "start.",
+   "x": 540,
+   "y": 1330,
+   "size": 92,
+   "font": "inter",
+   "outline": 7,
+   "color": [
+    245,
+    244,
+    240
+   ]
+  }
+ ]
+}
