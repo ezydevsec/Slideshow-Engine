@@ -141,13 +141,15 @@ def render(s):
             x0, y0, x1, y1 = s["crop"]; w, h = shot.size
             shot = shot.crop((int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h)))
         top = int(y + (110 if s.get("example") else 50))
-        maxh = H - top - (300 if s.get("footer") else 140)
+        maxh = H - top - (640 if s.get("store_card") else 300 if s.get("footer") else 140)
         shot.thumbnail((760, maxh), Image.LANCZOS)
         m = Image.new("L", shot.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0) + shot.size, radius=40, fill=255)
         sx = (W - shot.width) // 2
         if s.get("example"): example_tag(img, W // 2, top - 80)
         img.paste(shot, (sx, top), m)
-        if s.get("footer"): native_text(img, s["footer"], 40, top + shot.height + 120, maxw=880, font=SEMI)
+        if s.get("footer"): native_text(img, s["footer"], 40, top + shot.height + (60 if s.get("store_card") else 120), maxw=880, font=SEMI)
+        if s.get("store_card"):   # App Store recognition card (founder 2026-12-01), under the footer line
+            from store_card import paste_card; paste_card(img, H - 340, "dark", 900)   # clear of the TikTok caption strip
         return img
     if t == "image":  # a pre-rendered image (e.g. a tweet card) centred on a dark background
         img = Image.new("RGB", (W, H), tuple(s.get("bg", (10, 10, 12))))

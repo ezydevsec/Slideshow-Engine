@@ -81,6 +81,10 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-01 (founder, from the George Lampropoulos slideshow article):
+  1. **"What app is this?" comments are the conversion signal.** The Sunday stats pull also scrapes comments on every post with 3+ comments (`clockworks/tiktok-comments-scraper`, cap $0.25) and fills `performance.csv` → `app_questions`; the review ranks formats by app questions per 1,000 views alongside views and saves (`references/review.md` step 2).
+  2. **App Store card on the app slide (slide 3).** Every slideshow's app/CTA slide sets `"store_card": true`: the real EARND icon + listing name "EARND: Hypertrophy Tracker" + subtitle + "Search EARND Hypertrophy · App Store" (`store_card.py`, wired into `arrow_render.py`, `native_render.py` and `tier_render.py`), so viewers recognise the icon on their second post. Never a screenshot of the listing header: it says "Free · In-App Purchases".
+
 - 2026-11-29 (weekly review, founder-approved):
   1. **Slide-3 test, 29 Nov – 6 Dec:** on every slideshow account the app / CTA sits on **slide 3** (founder, from @julscales: "nobody swipes to the end"). @earndapp: cover, payoff, app slide, then value; @ezyxbt: the "real tip" app slide moves to slide 3 (replaces the second-to-last exception for this week); Ryo: the CTA footer goes on slide 3. Slide 2 stays the payoff. Never the "i found this app" framing. Re-evaluate at the 6 Dec review (profile visits / installs vs last week).
   2. **@earndapp comparison / study-race videos are cut** (13 posts at ~600, ~1 save each). The video slot goes to the hero plan (Mon/Wed/Fri) and real demo-pack reels on other days.
