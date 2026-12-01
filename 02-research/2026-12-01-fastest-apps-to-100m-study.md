@@ -25,20 +25,20 @@ The AI apps on the left sell $100–$1,000+/year to prosumers and businesses (Hi
 Every Higgsfield clip shows a camera move; every Midjourney image was made in public; every Gamma deck is a Gamma ad.
 - **EARND's version: the EARNED share card** ("+2.5 kg EARNED", feature 5). Every card a user posts to their story is a free demo.
 - **Content:** the EARNED reveal goes into more posts (pillar 3), always the real `earned-card.png` / `earned.mp4`.
-- **Product (founder):** make sure the share card carries "EARND" and "Search EARND Hypertrophy" in a corner, and that the share button sits on the EARNED screen itself. That's the in-app version of our slide-3 App Store card.
+- **Checked 1 Dec (demo pack):** the card already carries the EARND logo, and "Share to your story" sits on the EARNED screen itself. Missing: a "Search EARND Hypertrophy" line. The card's footer is the tagline "Every set. Every rep. Numbers that move.". Swapping it is an app change (repo `rork-earnd`), waiting on the founder. That's the in-app version of our slide-3 App Store card.
 
 ### 2. Launch every release (Higgsfield: one launch every ~4 days; Lovable and Base44: build in public)
 Most releases miss, and that's the point: many chances at a big one, and the audience learns to expect something new.
-- **New @ezyxbt test, "shipped this week":** every app update becomes one founder post ("i shipped X this week because 40 of you asked"; real update only, real screen). This fits his "i'm building EARND" voice, and it's the format that took Base44 and Lovable from 0. Add to `format-test-queue.md` (Watch list until the gate confirms).
+- **New @ezyxbt test, "shipped this week":** every app update becomes one founder post ("i shipped X this week because 40 of you asked"; real update only, real screen). This fits his "i'm building EARND" voice, and it's the format that took Base44 and Lovable from 0. Added to `format-test-queue.md` → Watch (1 Dec).
 - If the founder posts on X, the same updates go there too (that's where Base44 and Lovable grew).
 
 ### 3. Micro-creators (Gamma: ~1,000 small creators drove 50%+ of signups; Higgsfield: creator program in 35+ countries)
 Gamma's rule: small creators, many of them, with their own words.
-- **Founder decision (new channel, not built):** seed 10–20 small UK/US gym creators (1K–30K followers) with a free year via Apple offer codes, asking them to post honestly with **#ad / paid-partnership disclosure**. This is not a fake user: they're real people, clearly labelled, saying what they actually think. Higgsfield's backlash (Forbes, Feb 2026: $200 posts, pre-made logo templates) shows the line: no scripts, no templates, real use only.
+- **Plan drafted 1 Dec: `03-ideas/creator-seeding-plan-2026-12-01.md`** (shortlist of 13, offer-code steps, DM, facts sheet). Seed 10–20 small UK/US gym creators (1K–30K followers) with a free year via Apple offer codes, asking them to post honestly with **#ad / paid-partnership disclosure**. This is not a fake user: they're real people, clearly labelled, saying what they actually think. Higgsfield's backlash (Forbes, Feb 2026: $200 posts, pre-made logo templates) shows the line: no scripts, no templates, real use only.
 
 ### 4. One character with one consistent voice (Duolingo)
 Duo the owl works because the persona never changes: one running trait, posted daily for years.
-- **Ryo, Dale and the gold figure are our Duos.** Write a one-line persona trait for each and keep every post on it, e.g. Ryo = "quietly obsessed with doing it right", Dale = "confidently wrong, every time". Add to `accounts.json` → `voice`.
+- **Ryo, Dale and the gold figure are our Duos.** Write a one-line persona trait for each and keep every post on it, e.g. Ryo = "quietly obsessed with doing it right", Dale = "confidently wrong, every time". Done 1 Dec: `accounts.json` → `persona` on all 5 accounts.
 - @earndapp stays mascot-free (brief), apart from the founder-approved ivory explainer mascot.
 
 ### 5. The first 30 seconds (Gamma bet the company on it)
