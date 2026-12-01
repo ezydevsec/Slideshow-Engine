@@ -21,7 +21,7 @@ The stack (Grok Bot + Postiz scheduling) doesn't apply: we already run the trend
 
 | Leak | His fix | For us |
 |---|---|---|
-| 1. Nobody can find the app | Auto first comment with the link on every post | **Take it.** TikTok comment links don't click, but a pinned first comment "Search EARND Hypertrophy on the App Store" answers "what app is this?" before anyone asks. Founder posts + pins it by hand right after posting. Text per account in each post's `caption.txt`. |
+| 1. Nobody can find the app | Auto first comment with the link on every post | **Changed 1 Dec (option B):** reply to every "what app is this?" in the first hour, pin a reply only after ~1 h, because the asking is engagement. Reply text per account in each post's `caption.txt`. |
 | 2. Winner only on one platform | Adapt it to every platform within 24 h | Partly ours: Instagram gets the same content as TikTok (per account). Cross-account copies stay banned. |
 | 3. Winners posted once | Repost evergreen winners every 30 days | Ours already: rule 1 remakes ×5 in new wording (a straight repost risks TikTok's duplicate filter). |
 | 4. Founder + brand account idle | One reposts the other's best | **Skip:** our accounts never engage with each other. |
