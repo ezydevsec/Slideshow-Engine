@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-whatif-video-dale-plate-gag
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 18:50 UK.** Format: one-beat Dale gag, 5–10 s (promoted 1 Dec: 5 accounts 1.7–2.9M in #gymhumor).
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 18:50 UK.** Format: one-beat Dale gag, 5–10 s (promoted 1 Dec: 5 accounts 1.7–2.9M in #gymhumor).
 
 - **Account:** @whatif.overload
 - **Upload:** `dale-plate-gag.mp4`

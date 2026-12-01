@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-earndapp-test-stuck-lift-fix
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 19:00 UK.** Format: 'every X has its Y' problem → fix map (skincare structure, dermiyo 5.8M / 375K saves; Watch), 5 slides, app + App Store card on slide 3.
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 19:00 UK.** Format: 'every X has its Y' problem → fix map (skincare structure, dermiyo 5.8M / 375K saves; Watch), 5 slides, app + App Store card on slide 3.
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

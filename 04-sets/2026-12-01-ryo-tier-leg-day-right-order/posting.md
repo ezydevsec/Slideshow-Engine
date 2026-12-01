@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-ryo-tier-leg-day-right-order
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 19:40 UK.** Format: bluebro-style tier list (white, colour Ryo), App Store card on slide 3 (slide-3 test).
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 19:40 UK.** Format: bluebro-style tier list (white, colour Ryo), App Store card on slide 3 (slide-3 test).
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

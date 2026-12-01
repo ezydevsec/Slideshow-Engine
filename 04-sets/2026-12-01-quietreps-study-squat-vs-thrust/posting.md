@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-quietreps-study-squat-vs-thrust
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 14:30 UK.** Format: gold-line slideshow (founder 1 Dec: 2 slideshows a day), app + App Store card on slide 3.
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 14:30 UK.** Format: gold-line slideshow (founder 1 Dec: 2 slideshows a day), app + App Store card on slide 3.
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

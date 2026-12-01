@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-earndapp-maximize-shoulders-9
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 23:00 UK.** Format: pick-1 / list slideshow, brief look, app + App Store card on slide 3 (slide-3 test).
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 23:00 UK.** Format: pick-1 / list slideshow, brief look, app + App Store card on slide 3 (slide-3 test).
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

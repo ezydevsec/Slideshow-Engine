@@ -1,6 +1,6 @@
 # Posting pack: 2026-11-30-earndapp-video-explainer-mascot
 
-**Status: approved (founder 30 Nov). Post by hand Tue 1 Dec 15:00 UK.** New-format test: narrated mascot explainer (founder link 29 Nov, Cal AI ad).
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 15:00 UK.** New-format test: narrated mascot explainer (founder link 29 Nov, Cal AI ad).
 
 - **Account:** @earndapp
 - **Upload:** explainer.mp4 (1080×1920, 47 s, Knox narration + music + SFX baked in, word-by-word captions)

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-ezyxbt-tweetcard-so-i-built-this
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 15:20 UK.** Format: tweet-card cover + native tip slides, app + App Store card on slide 3.
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 15:20 UK.** Format: tweet-card cover + native tip slides, app + App Store card on slide 3.
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`
