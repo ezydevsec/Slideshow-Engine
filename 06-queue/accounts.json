@@ -117,18 +117,17 @@
         "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
       },
       "disclosure": "Founder account: first person, he says he's building EARND.",
-      "bio": null,
+      "bio": "Building EARND\nThe app that plans every set\n🔎 Search EARND Hypertrophy",
       "bio_proposed": "Training + building EARND (@earndapp). The splits and rules I actually use.",
       "personas": "Not set. Founder content follows the founder's real training, not a persona.",
       "bio_note": "Founder confirmed 2026-11-04 that the @EARND bio link is correct.",
       "content_mix": "Photo posts only (founder, 2026-11-04). Daily (founder, 2026-11-06): 3–5 posts: 2–4 native-tip slideshows (half of them 5-slide length tests) + 1 one-liner photo (single image, one line, no app slide, no CTA, no caption; founder, 2026-11-05; 02-research/formats/oneliner-photo.md).",
       "caption_style": "Slideshows: first-person caption line (the hook in his words) + 3–5 hashtags. Never hashtags only (founder, 2026-11-04). One-liner photos: no caption at all (founder, 2026-11-05).",
       "volume": "3 photo posts a day, at least 1 a new-format test every day (founder, 2026-11-14)",
-      "bio_proposal": "building EARND. 4 days a week. every set written down.",
       "persona": "Persona (founder 2026-12-01): the lifter who got tired of guessing and built the fix. Honest, a bit self-deprecating about his own old mistakes, always building in public (\"shipped this week\")."
     },
     {
-      "handle": "@earnie.lifts",
+      "handle": "@ryo.lifts0",
       "type": "theme",
       "status": "active",
       "platforms": [
@@ -167,8 +166,8 @@
       "bio_proposal": "Ryo · every exercise, ranked. argue with me 👊",
       "avatar": "01-app/brand/avatars/ryo.png",
       "character": "Ryo (renamed from Earnie, founder 2026-11-15): original gritty anime lifter, spiky black hair, white sleeveless shirt, black shorts, black wrist wraps; full colour, no muscle glow. Poses: 01-app/brand/earnie-v3/.",
-      "handle_new": "@ryo.lifts at the end of November (TikTok handle lock; founder 2026-11-15). Until then: handle @earnie.lifts, display name 'Ryo', Ryo bio.",
-      "persona": "Persona (founder 2026-12-01): Ryo is quietly obsessed with doing it right. Calm, precise, slightly intense; ranks everything, never shouts, judges an exercise by whether you can add weight to it."
+      "persona": "Persona (founder 2026-12-01): Ryo is quietly obsessed with doing it right. Calm, precise, slightly intense; ranks everything, never shouts, judges an exercise by whether you can add weight to it.",
+      "handle_old": "@earnie.lifts (renamed by the founder 1 Dec 2026)"
     },
     {
       "type": "theme",

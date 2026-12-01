@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-earndapp-video-until-christmas
 
-**Status: draft, waiting for founder approval. Suggested slot Thu 3 Dec 15:00 UK** (Wed 2 Dec is hero post 2). Format: narrated mascot explainer (long-form explainer, gate passed 30 Nov) on black.dude023's "do this every night until Christmas" deadline structure.
+**Status: approved (founder 1 Dec). Post by hand Thu 3 Dec 15:00 UK.** (Wed 2 Dec is hero post 2). Format: narrated mascot explainer (long-form explainer, gate passed 30 Nov) on black.dude023's "do this every night until Christmas" deadline structure.
 
 - **Account:** @earndapp
 - **Upload:** until-christmas.mp4 (1080×1920, 59.6 s, Knox narration + music + SFX baked in, word-by-word captions)
