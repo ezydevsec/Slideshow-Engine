@@ -1,0 +1,46 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D): AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "what-if escalation slideshow (Dale), app + App Store card on slide 3 (slide-3 test)",
+ "set_id": "2026-12-01-whatif-dale-20-sets-biceps",
+ "topic_source": "weekly volume: past ~5–7 direct sets per muscle a week, more adds little (Pelland et al. 2024 / Marques et al. 2025, in the study bank); EARND = 2 hard sets, twice a week",
+ "caption": "dale does 20 sets of biceps. every day. the biceps did not sign up for this #gymhumor #whatif #armday #gymtok #junkvolume",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d1.png",
+   "text": "what if Dale did 20 sets of biceps a day?",
+   "counter": "day 1"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d2.png",
+   "text": "day 3: Dale and the preacher bench are now one.",
+   "counter": "day 3"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d1.png",
+   "text": "real life: 2 hard sets. twice a week. done.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d1.png",
+   "text": "day 7: the tally wall needs a second wall.",
+   "counter": "day 7"
+  },
+  {
+   "image": "04-sets/2026-11-30-whatif-video-dale-3x12/hf/s4.png",
+   "text": "don't be Dale. 2 sets of 4–8. beat last week.",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ]
+}

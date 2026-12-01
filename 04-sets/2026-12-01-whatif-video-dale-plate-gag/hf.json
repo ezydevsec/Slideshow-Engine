@@ -1,0 +1,62 @@
+{
+ "set_id": "2026-12-01-whatif-video-dale-plate-gag",
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "format": "one-beat Dale gag, 5–10 s (promoted 1 Dec: 5 accounts 1.7–2.9M in #gymhumor)",
+ "status": "draft for founder approval; post Tue 1 Dec 18:50",
+ "topic_source": "progressive overload taken literally (Dale persona: confidently wrong, every time)",
+ "accent": [
+  255,
+  90,
+  80
+ ],
+ "out": "dale-plate-gag.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "Dale still Nano Banana, motion Kling 3.0 pro, narrator ElevenLabs v4 (Knox): AI label ON",
+ "caption": "dale heard \"progressive overload\" once. he's been adding plates ever since #gymhumor #progressiveoverload #gymtok #gymmemes #whatif",
+ "segments": [
+  {
+   "dur": 5,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 5,
+   "text": "DALE HEARD",
+   "x": 540,
+   "y": 90,
+   "size": 54,
+   "color": "white",
+   "box": true
+  },
+  {
+   "t0": 0.0,
+   "t1": 5,
+   "text": "\"PROGRESSIVE OVERLOAD\"",
+   "x": 540,
+   "y": 190,
+   "size": 54,
+   "color": "acc",
+   "box": true
+  },
+  {
+   "t0": 2.6,
+   "t1": 5,
+   "text": "ONCE.",
+   "x": 540,
+   "y": 290,
+   "size": 54,
+   "color": "white",
+   "box": true
+  }
+ ]
+}

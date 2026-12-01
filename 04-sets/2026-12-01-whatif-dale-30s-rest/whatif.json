@@ -1,0 +1,46 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D): AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "what-if escalation slideshow (Dale), app + App Store card on slide 3 (slide-3 test)",
+ "set_id": "2026-12-01-whatif-dale-30s-rest",
+ "topic_source": "rest between sets: 3 min beats short rest for strength (Schoenfeld et al. 2016, verified 11-18); EARND rests 3 min",
+ "caption": "dale rests 30 seconds between sets. efficiency 🫡 #gymhumor #whatif #gymtok #resttimer #gymmemes",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-30s-rest/d1.png",
+   "text": "what if Dale only rested 30 seconds between sets?",
+   "counter": "set 1"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-30s-rest/d2.png",
+   "text": "set 2: same weight. fewer reps. very dizzy.",
+   "counter": "set 2"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-30s-rest/d1.png",
+   "text": "real life: rest 3 min. lift more.",
+   "shot": "01-app/assets/demos/lock-screen-frame0.png",
+   "crop": [
+    0,
+    0.66,
+    1,
+    0.99
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-30s-rest/d2.png",
+   "text": "set 5: Dale lifts the pink dumbbells. proudly.",
+   "counter": "set 5"
+  },
+  {
+   "image": "04-sets/2026-11-30-whatif-video-dale-3x12/hf/s4.png",
+   "text": "don't be Dale. rest 3 min, then beat last week.",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "gold-line slideshow (founder 1 Dec: 2 slideshows a day), app + App Store card on slide 3",
+ "set_id": "2026-12-01-quietreps-quiet-rules",
+ "new_format_test": "'N rules' one-liner list (finance, Watch) in the quiet persona",
+ "topic_source": "@quiet.reps4 persona (never talks about it, keeps going); EARND method",
+ "caption": "the quiet rules. no announcements, just numbers. #discipline #gymmotivation #gymtok #selfimprovement #consistency",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "the quiet rules.",
+     "white",
+     80
+    ],
+    [
+     "for the next 12 weeks.",
+     "grey",
+     42
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-11-30-quietreps-video-go-quiet/hf/start.png",
+   "lines": [
+    [
+     "1. no announcements.",
+     "white",
+     64
+    ],
+    [
+     "2. no rest-day posts.",
+     "white",
+     64
+    ],
+    [
+     "3. beat last week.",
+     "gold",
+     64
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/lock-screen-frame0.png",
+   "crop": [
+    0,
+    0.66,
+    1,
+    0.99
+   ],
+   "example": true,
+   "lines": [
+    [
+     "log it. lock the phone.",
+     "white",
+     60
+    ],
+    [
+     "back to the bar.",
+     "gold",
+     48
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-video-rest-3-min/hf/start.png",
+   "lines": [
+    [
+     "4. let the timer finish.",
+     "white",
+     62
+    ],
+    [
+     "3 minutes. every set.",
+     "grey",
+     40
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "5. let the numbers talk.",
+     "gold",
+     64
+    ],
+    [
+     "Get the EARND app. Search EARND Hypertrophy.",
+     "grey",
+     34
+    ]
+   ]
+  }
+ ]
+}

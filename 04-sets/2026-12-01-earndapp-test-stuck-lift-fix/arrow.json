@@ -1,0 +1,98 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "no generated art: real app screens (demo pack) + real App Store header",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "set_id": "2026-12-01-earndapp-test-stuck-lift-fix",
+ "format": "'every X has its Y' problem → fix map (skincare structure, dermiyo 5.8M / 375K saves; Watch), 5 slides, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "'every X has its Y' problem → fix map (scan 1 Dec)",
+ "topic_source": "EARND method (content brief): double progression 4–8, 2 hard sets, ~1 RIR, rest 3 min, same exercises",
+ "caption": "every stuck lift has its fix. find yours, save it for your next session #progressiveoverload #gymtips #plateau #gymtok #upperlower",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "same weight",
+     false
+    ],
+    [
+     "for months?",
+     true
+    ]
+   ],
+   "sub": "every stuck lift has its fix.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "find yours",
+   "sub": "the problem → the fix.",
+   "items": [
+    "same weight for months → track last week",
+    "reps crash on set 2 → rest 3 min",
+    "stuck at 6 → build to 8, then add weight",
+    "new exercises weekly → keep them",
+    "5 sets of 12 → 2 hard sets of 4–8"
+   ],
+   "note": "save it for your next session."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "EARND tells you",
+     false
+    ],
+    [
+     "what to beat",
+     true
+    ],
+    [
+     "on every set",
+     false
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "the rule behind all of it",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on every set",
+    "→ add a little weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  },
+  {
+   "type": "structure",
+   "title": "start this week",
+   "sub": "3 things.",
+   "items": [
+    "write down last week's numbers",
+    "beat one rep on one set",
+    "rest 3 min between sets"
+   ],
+   "note": "that's how a stuck lift moves."
+  }
+ ]
+}

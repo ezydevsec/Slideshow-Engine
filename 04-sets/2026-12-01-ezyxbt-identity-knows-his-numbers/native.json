@@ -1,0 +1,92 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "native-text tip slideshow, app + App Store card on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "set_id": "2026-12-01-ezyxbt-identity-knows-his-numbers",
+ "new_format_test": "identity format (rule 5), #2 this week",
+ "topic_source": "identity format; EARND method",
+ "caption": "be the guy who knows his numbers. not the guy guessing again. #gymmotivation #gymtok #discipline #progressiveoverload #gymtips",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "be the guy who knows his numbers",
+   "sub": "",
+   "hook_y": 0.14
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p073.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "he doesn't",
+   "lines": [
+    "guess his weights",
+    "train random",
+    "start over every january"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p112.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the real tip: write it down",
+   "text": "last time and today's target, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built it. it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p012.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "he just",
+   "lines": [],
+   "text": "walks in, checks the number, beats it."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "be that guy.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

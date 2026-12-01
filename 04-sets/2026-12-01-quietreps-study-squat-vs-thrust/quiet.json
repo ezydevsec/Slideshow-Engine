@@ -1,0 +1,104 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "gold-line slideshow (founder 1 Dec: 2 slideshows a day), app + App Store card on slide 3",
+ "set_id": "2026-12-01-quietreps-study-squat-vs-thrust",
+ "new_format_test": "gold-line study slideshow (study one-liner winner, 988)",
+ "topic_source": "Plotkin et al. 2023, Front Physiol 14:1279170 (PMID 37877099), verified 11-27: 34 untrained, 9 weeks, MRI; similar glute growth from hip thrusts and squats; squats also grew the thighs more",
+ "caption": "hip thrust or squat for glutes? one study measured it. #glutes #squats #hipthrust #gymtok #study",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-01-quietreps-study-squat-vs-thrust/squat.png",
+   "lines": [
+    [
+     "hip thrust or squat?",
+     "white",
+     72
+    ],
+    [
+     "which grows your glutes more.",
+     "grey",
+     40
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-study-squat-vs-thrust/thrust.png",
+   "lines": [
+    [
+     "about the same.",
+     "gold",
+     76
+    ],
+    [
+     "9 weeks. MRI scans. the glutes grew similarly with both.",
+     "white",
+     40
+    ]
+   ],
+   "cite": "Plotkin et al. 2023, Front Physiol"
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "lines": [
+    [
+     "pick one. then beat it.",
+     "white",
+     60
+    ],
+    [
+     "EARND shows the number to beat.",
+     "grey",
+     38
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-study-squat-vs-thrust/squat.png",
+   "lines": [
+    [
+     "the squat did one more thing.",
+     "white",
+     58
+    ],
+    [
+     "it also grew the thighs more.",
+     "gold",
+     44
+    ]
+   ],
+   "cite": "Plotkin et al. 2023, Front Physiol"
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "the best one is the one",
+     "white",
+     56
+    ],
+    [
+     "you add weight to.",
+     "gold",
+     56
+    ],
+    [
+     "Get the EARND app. Search EARND Hypertrophy.",
+     "grey",
+     34
+    ]
+   ]
+  }
+ ]
+}

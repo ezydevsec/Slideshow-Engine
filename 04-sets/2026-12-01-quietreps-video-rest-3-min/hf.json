@@ -1,0 +1,77 @@
+{
+ "set_id": "2026-12-01-quietreps-video-rest-3-min",
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "format": "gold-line study one-liner video (winner remake: 'same 8 sets…' 988, review 22 Nov)",
+ "status": "draft for founder approval; post Tue 1 Dec 18:30",
+ "topic_source": "Schoenfeld et al. 2016 (J Strength Cond Res, PMID 26605807), verified 11-18: trained men, 3 min rest → greater 1RM squat and bench than 1 min; EARND rests 3 min",
+ "accent": [
+  255,
+  196,
+  120
+ ],
+ "out": "rest-3-min.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "Minimal Line start frame Higgsfield Nano Banana, motion Kling 3.0 pro: AI label ON",
+ "caption": "rest 3 minutes. the timer is part of the set. #gymtok #resttime #strengthtraining #progressiveoverload #gymtips",
+ "segments": [
+  {
+   "dur": 11,
+   "clips": [
+    "hf/clip.mp4"
+   ]
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.2,
+   "t1": 11,
+   "text": "rest 3 minutes.",
+   "x": 540,
+   "y": 130,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 2.5,
+   "t1": 11,
+   "text": "in one study, trained men who rested 3 min",
+   "x": 540,
+   "y": 230,
+   "size": 36,
+   "color": "grey"
+  },
+  {
+   "t0": 2.5,
+   "t1": 11,
+   "text": "got stronger than the 1-min group.",
+   "x": 540,
+   "y": 280,
+   "size": 36,
+   "color": "grey"
+  },
+  {
+   "t0": 5.5,
+   "t1": 11,
+   "text": "the timer is part of the set.",
+   "x": 540,
+   "y": 360,
+   "size": 44,
+   "color": "acc"
+  },
+  {
+   "t0": 8.5,
+   "t1": 11,
+   "text": "Schoenfeld et al. 2016",
+   "x": 540,
+   "y": 430,
+   "size": 28,
+   "color": "grey"
+  }
+ ]
+}
