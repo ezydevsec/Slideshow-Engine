@@ -80,7 +80,7 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | Date | Account | Format | Result (Sunday review) |
 |---|---|---|---|
 | 11-09 | @earnie.lifts | one-line meme clip | killed by founder 11-10 |
-| 11-09 | @earndapp | tweet-card cover | |
+| 11-09 | @earndapp | tweet-card cover | 686 views, 1 save (2 of 5 posts so far; founder 1 Dec: 3 more organic tries, current screens, @earndapp / @ezyxbt in their own words, never an invented expert) |
 | 11-09 | @ezyxbt | "from zero" build + exact-day list | |
 | 11-10 | @earndapp | machine-taken swaps | |
 | 11-10 | @ezyxbt | exact-number card | |

@@ -1,8 +1,8 @@
 # Posting pack: 2026-12-04-ryo-video-big-arms
 
-**Status: draft, waiting for founder approval. Suggested slot: Ryo 19:40 UK on the next free day** (long-form explainer, 2nd Ryo video after the sleeper build). Recreation of the founder link 30 Nov (vm.tiktok.com/ZN8HcodXP, black.dude023-style "how to make your arms look big without flexing"), in the sleeper-build layout.
+**Status: approved (founder 1 Dec). Post by hand Fri 4 Dec 19:40 UK.** (long-form explainer, 2nd Ryo video after the sleeper build). Recreation of the founder link 30 Nov (vm.tiktok.com/ZN8HcodXP, black.dude023-style "how to make your arms look big without flexing"), in the sleeper-build layout.
 
-- **Account:** @earnie.lifts (Ryo), video exception as for the sleeper build (founder 30 Nov).
+- **Account:** @ryo.lifts0 (Ryo), video exception as for the sleeper build (founder 30 Nov).
 - **Upload:** big-arms.mp4 (1080×1920, 2 min 17 s, Knox narration + music baked in, word-by-word captions)
 - **Caption (chaptered format):**
 
