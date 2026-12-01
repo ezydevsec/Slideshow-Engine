@@ -141,7 +141,9 @@ def render(s):
             x0, y0, x1, y1 = s["crop"]; w, h = shot.size
             shot = shot.crop((int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h)))
         top = int(y + (110 if s.get("example") else 50))
-        maxh = H - top - (640 if s.get("store_card") else 300 if s.get("footer") else 140)
+        _ch = 0
+        if s.get("store_card"): from store_card import card as _sc; _ch = _sc("dark", 900).height
+        maxh = H - top - (340 + _ch + (110 if s.get("footer") else 30) if s.get("store_card") else 300 if s.get("footer") else 140)
         shot.thumbnail((760, maxh), Image.LANCZOS)
         m = Image.new("L", shot.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0) + shot.size, radius=40, fill=255)
         sx = (W - shot.width) // 2
