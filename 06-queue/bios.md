@@ -36,3 +36,26 @@ Train like Dale? Don't.
 Get a real plan.
 🔎 Search EARND Hypertrophy
 ```
+
+## New accounts (1 Dec, planned — handles to confirm once created)
+
+### Women's strength — @heavy.and.soft (display name: Heavy & Soft)
+```
+Lift heavy. Stay soft.
+Know what to lift, every set.
+🔎 Search EARND Hypertrophy
+```
+
+### Science — @lift.studies (display name: Lift Studies)
+```
+One study. One number.
+What it means for your sets.
+🔎 Search EARND Hypertrophy
+```
+
+### Beginners — @first12weeks (display name: First 12 Weeks)
+```
+Your first 12 weeks, sorted.
+No jargon. No guessing.
+🔎 Search EARND Hypertrophy
+```
