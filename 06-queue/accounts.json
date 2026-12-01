@@ -207,7 +207,7 @@
       "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts). | 2026-11-11: founder chose a line-art account instead of 3D skits; launching weekend 14-15 Nov.",
       "avatar": "01-app/brand/avatars/quiet-reps.png",
       "name": "Quiet Reps",
-      "volume": "3 videos a day (founder, 2026-11-14)",
+      "volume": "3 posts a day (founder 2026-12-01): 1 video + 2 slideshows in the account's own look",
       "persona": "Persona (founder 2026-12-01): the gold figure is the one who never talks about it and just keeps going. Slow, minimal, every line a quiet dare to the viewer."
     },
     {
@@ -247,8 +247,119 @@
       "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts).",
       "avatar": "01-app/brand/avatars/whatif-overload.png",
       "name": "What If Overload",
-      "volume": "3 videos a day (founder, 2026-11-14)",
+      "volume": "3 posts a day (founder 2026-12-01): 1 video + 2 slideshows in the account's own look",
       "persona": "Persona (founder 2026-12-01): Dale is confidently wrong, every time. Fully committed to the rule, never notices the absurdity, never learns; the narrator stays deadpan."
+    },
+    {
+      "handle": "TO CONFIRM",
+      "handle_ideas": [
+        "@strongsoftclub",
+        "@heavy.and.soft",
+        "@she.earns.it"
+      ],
+      "name": "women's strength",
+      "type": "theme",
+      "status": "planned (founder 2026-12-01; warm-up first)",
+      "platforms": [
+        "tiktok"
+      ],
+      "posting_tool_ids": {},
+      "required": [
+        "handle",
+        "platforms",
+        "voice",
+        "visual_template",
+        "cta.prelaunch",
+        "disclosure"
+      ],
+      "format": "'swap this for this' cards (\"swap 45 min of cardio for these 4 lifts\"), 'your first leg day' lists, pilates-girl-to-lifting story carousels. Never tier lists (Ryo's format).",
+      "character": "an original illustrated woman lifter (name TBD), drawn in Higgsfield in one locked soft-illustration style; no real person, no photoreal 'normal girl' who could pass as real",
+      "voice": "warm, direct, a bit funny, second person; hates the word 'toning'; no body-shaming, no weight-loss or physique promises",
+      "persona": "the friend who got you into lifting and won't let you go back to 2 kg dumbbells",
+      "visual_template": "cream #F6F1EA background, terracotta/rose accent #C8614A, ink #2A2522; Inter; illustrated character on cover and app slide; App Store card light theme on slide 3",
+      "cta": {
+        "prelaunch": "n/a (app is live)",
+        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+        "destination_prelaunch": "n/a",
+        "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
+      },
+      "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
+      "bio": "lift heavy. stay soft. track it.",
+      "volume": "3 slideshows a day after warm-up"
+    },
+    {
+      "handle": "TO CONFIRM",
+      "handle_ideas": [
+        "@lift.studies",
+        "@the.rep.paper",
+        "@studiesforlifters"
+      ],
+      "name": "science / studies",
+      "type": "theme",
+      "status": "planned (founder 2026-12-01; warm-up first)",
+      "platforms": [
+        "tiktok"
+      ],
+      "posting_tool_ids": {},
+      "required": [
+        "handle",
+        "platforms",
+        "voice",
+        "visual_template",
+        "cta.prelaunch",
+        "disclosure"
+      ],
+      "format": "one verified study per post: cover question → the answer as one big number (slide 2) → app slide 3 → method → what it means. Studies re-verified from the paper (author, journal, year on the slide). Paul Carter topics allowed in our words, never his name.",
+      "character": null,
+      "voice": "dry, exact, cites everything, never overclaims ('in this study', 'on average'); no medical claims",
+      "persona": "the lab notebook: reads the paper so you don't have to",
+      "visual_template": "white paper cards #FFFFFF, black serif-style headline (Inter Bold is fine), one highlighted number in blue #2F5BEA, citation line in grey at the bottom; App Store card light theme on slide 3",
+      "cta": {
+        "prelaunch": "n/a (app is live)",
+        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+        "destination_prelaunch": "n/a",
+        "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
+      },
+      "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
+      "bio": "one study. one number. what it means for your sets.",
+      "volume": "3 slideshows a day after warm-up"
+    },
+    {
+      "handle": "TO CONFIRM",
+      "handle_ideas": [
+        "@first12weeks",
+        "@gym.rookie.notes",
+        "@week0club"
+      ],
+      "name": "beginners",
+      "type": "theme",
+      "status": "planned (founder 2026-12-01; warm-up first)",
+      "platforms": [
+        "tiktok"
+      ],
+      "posting_tool_ids": {},
+      "required": [
+        "handle",
+        "platforms",
+        "voice",
+        "visual_template",
+        "cta.prelaunch",
+        "disclosure"
+      ],
+      "format": "numbered checklists on lined notebook paper: 'day 1 in the gym: do this', 'gym words nobody explains', 'what to do when your machine's taken', 'your first 12 weeks'. Week 0 and starting weights are the app bridge. January rush from late December.",
+      "character": "a hand-drawn doodle beginner in the notebook margins (original)",
+      "voice": "kind, plain, zero jargon (or jargon explained), second person; makes the gym feel less scary",
+      "persona": "the older gym friend who remembers being scared",
+      "visual_template": "lined notebook paper #FBF8F0 with a red margin line, blue ballpoint-style headings, doodles in the margin; App Store card light theme on slide 3",
+      "cta": {
+        "prelaunch": "n/a (app is live)",
+        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+        "destination_prelaunch": "n/a",
+        "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
+      },
+      "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
+      "bio": "your first 12 weeks, sorted. no jargon.",
+      "volume": "3 slideshows a day after warm-up"
     }
   ],
   "planned_accounts": {
