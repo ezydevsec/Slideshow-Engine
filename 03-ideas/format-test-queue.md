@@ -94,6 +94,7 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 ## Watch (single-account outliers, not yet validated)
 | Format | Source | Accounts seen | Next check |
 |---|---|---|---|
+| **"Shipped this week" build-in-public** (founder shows a real app update, why he built it, real screen) for @ezyxbt | founder link 12-01: fastest-to-$100M study (Lovable, Base44 grew by building in public on X) | apps, not TikTok accounts yet | find 3 TikTok founder accounts at 50K+ in the last 30 days before promoting |
 | "Who lets go last?" contest | @focus.habits 3.6M | 3 | **promoted 11-15** as part of the 3D stickman comparison format |
 | Two-panel dissolve meme | @gamblersdaily (IG) | 1 | dropped (memes stopped 11-11) |
 | **Animated study race** (wireframe gym, 3 groups side by side, week counter, bars grow to the paper's result) | founder link 11-15: @dialed.lift 536K / 6.3K likes in 1 day | 1 (+ cousins: workitapp, our A vs B) | strongest candidate; one more account confirms it |
