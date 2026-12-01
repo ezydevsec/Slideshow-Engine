@@ -115,14 +115,16 @@ def render(set_dir):
             for text, hl in s["title"]: y = hl_line(d, 0, y, text, 76, hl, center=True)
             sh = Image.open(os.path.join(ROOT, s["shot"])).convert("RGB"); c = s.get("crop", [0, 0, 1, 1])
             sh = sh.crop((int(c[0] * sh.width), int(c[1] * sh.height), int(c[2] * sh.width), int(c[3] * sh.height)))
-            sh.thumbnail((W - 2 * M, H - y - 240), Image.LANCZOS)
+            sh.thumbnail((W - 2 * M, H - y - (420 if s.get("store_card") else 240)), Image.LANCZOS)
             m = Image.new("L", sh.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0) + sh.size, 36, fill=255)
             px = (W - sh.width) // 2; py = int(y + 60); img.paste(sh, (px, py), m)
             d.rounded_rectangle([px - 10, py - 10, px + sh.width + 10, py + sh.height + 10], 44, outline=(42, 45, 48), width=8)   # stroked phone frame (brief)
             if s.get("example"):
                 f = F(BLACK, 28); tw = d.textlength("example", font=f)
                 d.rounded_rectangle([px + sh.width - tw - 40, py - 54, px + sh.width, py - 10], 10, fill=LIME); d.text((px + sh.width - tw - 20, py - 50), "example", font=f, fill=DARK)
-            if s.get("footer"):
+            if s.get("store_card"):   # App Store recognition card (founder 2026-12-01): real icon + listing name, replaces the footer
+                from store_card import paste_card; paste_card(img, H - 50, "dark", 900)
+            elif s.get("footer"):
                 f = F(BOLD, 40); tw = d.textlength(s["footer"], font=f); d.text(((W - tw) / 2, H - 110), s["footer"], font=f, fill=LIME)
         p = os.path.join(out, f"slide-{n:02d}.jpg"); img.save(p, quality=93); pages.append(img)
     tw_ = 300; sheet = Image.new("RGB", (tw_ * len(pages) + 8 * (len(pages) - 1), int(tw_ * H / W)), "white")

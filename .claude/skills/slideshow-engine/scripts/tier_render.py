@@ -56,14 +56,15 @@ def render(set_dir):
             img = Image.new("RGB", (W, H), (250, 248, 244)); d = ImageDraw.Draw(img)
             d.text((70, 80), s["title"], font=F(BL, 70), fill=INK)
             if s.get("sub"): d.text((70, 170), s["sub"], font=F(BO, 34), fill=(110, 110, 115))
-            rows = s["rows"]; rh = min(200, (H - 300) // len(rows) - 25); y = 250
+            rows = s["rows"]; rh = min(200, (H - (510 if s.get("store_card") else 300)) // len(rows) - 25); y = 250
             for tr, items in rows:
                 d.rounded_rectangle([70, y, 210, y + rh], 18, fill=TC.get(tr, AMB)); fl = F(BL, int(rh * (0.55 if len(tr) == 1 else 0.26))); d.text((140 - d.textlength(tr, font=fl) / 2, y + rh * (0.15 if len(tr) == 1 else 0.33)), tr, font=fl, fill=INK)
                 d.rounded_rectangle([230, y, W - 70, y + rh], 18, fill="white", outline=(225, 222, 215), width=3)
                 fi = F(BO, 44); gap = 58; y0 = y + (rh - gap * len(items)) / 2 + 4
                 for k, it in enumerate(items): d.text((262, y0 + k * gap), it, font=fi, fill=INK)
                 y += rh + 25
-            if s.get("footer"): foot(img, d, s["footer"])
+            if s.get("store_card"): from store_card import paste_card; paste_card(img, H - 40, "light", 880)
+            elif s.get("footer"): foot(img, d, s["footer"])
         elif t == "tier":
             im = pose(s["pose"]); img = Image.new("RGB", (W, H), bgcol(im)); d = ImageDraw.Draw(img); y = 80
             d.rounded_rectangle([70, y, 190, y + 120], 18, fill=TC.get(s["tier"], AMB)); f = F(BL, 90 if len(s["tier"]) == 1 else 40); d.text((130 - d.textlength(s["tier"], font=f) / 2, y + (5 if len(s["tier"]) == 1 else 36)), s["tier"], font=f, fill=INK)
@@ -74,8 +75,9 @@ def render(set_dir):
                 tag = s.get("tag") or ("works: " + s["works"]); ft = F(BL, 32); tw = d.textlength(tag, font=ft)
                 d.rounded_rectangle([70, y, 70 + tw + 36, y + 52], 26, fill=AMB); d.text((88, y + 7), tag, font=ft, fill=INK); y += 75
             for ln in s.get("lines", []): d.text((70, y), ln, font=F(BO, 40), fill=(90, 90, 95)); y += 56
-            bot = H - (110 if s.get("footer") else 30); place(img, im, y + 20, bot)
-            if s.get("footer"): foot(img, d, s["footer"])
+            bot = H - (240 if s.get("store_card") else 110 if s.get("footer") else 30); place(img, im, y + 20, bot)
+            if s.get("store_card"): from store_card import paste_card; paste_card(img, H - 40, "light", 880)   # App Store card (founder 2026-12-01)
+            elif s.get("footer"): foot(img, d, s["footer"])
         img.save(os.path.join(out, f"slide-{n:02d}.jpg"), quality=93); pages.append(img)
     sh = Image.new("RGB", (len(pages) * 310, 400), (230, 230, 230))
     for i, p in enumerate(pages): sh.paste(p.resize((300, 375)), (5 + i * 310, 12))

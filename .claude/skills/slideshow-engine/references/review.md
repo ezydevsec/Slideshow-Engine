@@ -5,7 +5,7 @@ Decides what to kill, what to fix, and what to milk. Ends at GATE 4.
 ## Step 1: Pull the numbers
 
 1. From Humanpost or each platform's analytics: every post in the last 7 days, **per account**. Append to `07-results/performance.csv` (`date,account,platform,post_id,post_url,set_id,messaging_angle,views,profile_visits,likes,comments,shares,saves,app_questions,attributable_purchases`). Leave any metric the source doesn't provide blank, never 0. Fill `attributable_purchases` only where a store or link actually measures it.
-2. Count "what app is this" style comments per post if the analytics expose comment text. Otherwise leave `app_questions` blank.
+2. Count "what app is this" style comments per post (founder 2026-12-01: this is the conversion signal). Pull comment text with Apify `clockworks/tiktok-comments-scraper` for every post with 3+ comments (max 60 posts, 100 comments each, cap $0.25), then count comments asking for the app: "what app", "which app", "app name", "name of the app", "what's the app", "link?", "where do i get", "is it on android", "how do i download", "earnd", and an app-store / tracker question about the screen shown. Don't count our own accounts' comments. Fill `app_questions` with the count; leave it blank for posts whose comments weren't pulled (never 0 unless the comments were read and none asked). In the review, rank formats by **app questions per 1,000 views** next to views and saves, quote the best 3 comments, and flag any format with app questions but low views as a remake candidate.
 3. Revenue: daily installs, trials, and revenue into `07-results/revenue.csv`, from a RevenueCat export or API, App Store Connect, or the user pasting numbers.
 
 ## Step 2: Join
