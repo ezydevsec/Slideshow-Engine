@@ -1,0 +1,14 @@
+{"set_id":"2026-12-05-earndapp-video-flatmates-drama","account":"@earndapp","format":"AI animated mini-drama, app as the turn (founder link 1 Dec: Imprint ad; Watch list)","characters":{"jay":"stuck lifter, navy hoodie (voice Dylan)","marcus":"calm flatmate, grey tank (voice Brooks)","tom":"bald ginger-bearded powerlifter (voice Fraser)"},
+"scenes":[
+ {"id":"s0","hook":"He's benched the same weight since March. His flatmate fixed it in one sentence.","clip":"c0","kind":"kling"},
+ {"id":"s1","line":"d1","who":"jay","text":"Wait... what did I do last week?","clip":"c1"},
+ {"id":"s2","line":"d2","who":"tom","text":"You moving that bar faster every week or what?","clip":"c2"},
+ {"id":"s3","line":"d3","who":"marcus","text":"Only when I've earned it.","clip":"c3"},
+ {"id":"s4","line":"d4","who":"jay","text":"Eight months. Same weights. I do everything you do.","clip":"c4"},
+ {"id":"s5","line":"d5","who":"marcus","text":"You train hard, man. You just don't know what to beat. Here.","clip":"c5"},
+ {"id":"s6","line":"d6","who":"marcus (VO)","text":"It tells me what to lift on every set. That's it.","cutaway":"real app: target on every set (one-tap-frame0 / screenshot 01)"},
+ {"id":"s7","caption":"3 weeks later","clip":"c7","then":"real Lock Screen tap clip, then real EARNED clip"},
+ {"id":"s8","line":"d7","who":"tom","text":"Since when do you actually know what you're lifting?","clip":"c8"},
+ {"id":"s9","line":"d8","who":"jay","text":"So, every set hits eight? The weight goes up. That's the whole rule.","clip":"c9"},
+ {"id":"s10","line":"d9","who":"marcus","text":"I should never have shown him that app.","clip":"c10"},
+ {"id":"end","card":"EARND end card + App Store card"}]}
