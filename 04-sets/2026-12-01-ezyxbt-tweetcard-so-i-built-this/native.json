@@ -1,0 +1,88 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "tweet-card cover + native tip slides, app + App Store card on slide 3",
+ "pain_cover": false,
+ "set_id": "2026-12-01-ezyxbt-tweetcard-so-i-built-this",
+ "new_format_test": "tweet-card cover, organic retest 3 of 5 (founder 1 Dec)",
+ "topic_source": "founder voice (his own reason for building EARND); no stats claimed",
+ "caption": "i got tired of guessing, so i built it. search EARND Hypertrophy #buildinpublic #gymtok #workouttracker #progressiveoverload #gymtips",
+ "slides": [
+  {
+   "type": "image",
+   "src": "04-sets/2026-12-01-ezyxbt-tweetcard-so-i-built-this/final/preview/card-01.jpg",
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p047.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what guessing looks like",
+   "lines": [
+    "same weight for months",
+    "numbers lost in the notes app",
+    "no idea if you're stronger"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i built",
+   "text": "it shows last time and today's target. tap once, done.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p015.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the rule inside",
+   "lines": [],
+   "text": "every set hits 8? the weight goes up. that's it."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p116.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "stop guessing.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

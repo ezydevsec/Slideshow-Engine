@@ -1,0 +1,96 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3 (slide-3 test)",
+ "pain_cover": true,
+ "winner_remake": "'every X, ranked' + pain cover (biceps 1,047; review 29 Nov)",
+ "topic_source": "EARND Upper A/B chest picks (machine chest press, pec deck); ranking is our opinion",
+ "caption": "chest press feels like all shoulders? every chest exercise, ranked #chestday #chestworkout #gymtok #tierlist #gymtips",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "chest press feels",
+    "like all shoulders?"
+   ],
+   "sub": "every chest exercise, ranked.",
+   "pose": "chest-press"
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "shoulders down, chest up.",
+   "rows": [
+    [
+     "S",
+     [
+      "machine chest press",
+      "pec deck"
+     ]
+    ],
+    [
+     "A",
+     [
+      "machine dip"
+     ]
+    ],
+    [
+     "B",
+     [
+      "push-up"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "machine chest press",
+   "works": "chest",
+   "lines": [
+    "shoulder blades back and down.",
+    "push forward, not up. 2 × 4–8."
+   ],
+   "pose": "chest-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "pec deck",
+   "works": "chest",
+   "lines": [
+    "big stretch, no shoulder roll.",
+    "squeeze in front of you."
+   ],
+   "pose": "pec-deck"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "machine dip",
+   "works": "lower chest + triceps",
+   "lines": [
+    "lean forward a little.",
+    "easy to add weight to."
+   ],
+   "pose": "machine-dip"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "push-up",
+   "works": "chest",
+   "lines": [
+    "great anywhere.",
+    "hard to add weight to."
+   ],
+   "pose": "push-up"
+  }
+ ],
+ "set_id": "2026-12-01-ryo-tier-every-chest-pain"
+}

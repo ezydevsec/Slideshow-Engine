@@ -1,0 +1,92 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "native-text tip slideshow, app + App Store card on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "set_id": "2026-12-01-ezyxbt-test-much-more-consistent",
+ "new_format_test": "'this has made X MUCH more Y' (studytok, dallasstudydiaries 3.7M; Watch)",
+ "topic_source": "EARND method; founder voice, no personal stats claimed",
+ "caption": "3 things that make training MUCH more consistent. none of them is motivation. #gymtips #consistency #gymtok #progressiveoverload #upperlower",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "hook": "this makes training MUCH more consistent",
+   "sub": "(3 things. none of them is motivation.)",
+   "hook_y": 0.14
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the 3 things",
+   "lines": [
+    "a fixed plan, no picking each day",
+    "a number to beat on every set",
+    "logging that takes one tap"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the real tip",
+   "text": "i built EARND to do all three.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built it. it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why it works",
+   "lines": [],
+   "text": "you never walk in wondering what to do. you walk in to beat a number."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "which one are you missing?",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

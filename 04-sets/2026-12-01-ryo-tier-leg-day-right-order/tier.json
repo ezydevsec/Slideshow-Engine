@@ -1,0 +1,101 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3 (slide-3 test)",
+ "pain_cover": false,
+ "new_format_test": "'the right order' (skincare structure, dermiyo 1.1M; Watch) as a Ryo ranking",
+ "topic_source": "EARND lower day: calves first (3–5 s stretch), then the big lift, then curls and extensions",
+ "caption": "your leg day, in the right order. calves first is not a typo #legday #gymtok #gymtips #lowerbody #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "your leg day,",
+    "in the right order."
+   ],
+   "sub": "calves first is not a typo.",
+   "pose": "calf-raise"
+  },
+  {
+   "type": "list",
+   "title": "the order",
+   "sub": "same order, every lower day.",
+   "rows": [
+    [
+     "1st",
+     [
+      "calf raise"
+     ]
+    ],
+    [
+     "2nd",
+     [
+      "hack squat"
+     ]
+    ],
+    [
+     "3rd",
+     [
+      "seated leg curl"
+     ]
+    ],
+    [
+     "4th",
+     [
+      "leg extension"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "1st",
+   "name": "calf raise",
+   "tag": "why first: they're fresh",
+   "lines": [
+    "3–5 s stretch at the bottom.",
+    "nobody skips them this way."
+   ],
+   "pose": "calf-raise",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "2nd",
+   "name": "hack squat",
+   "tag": "why second: the heavy one",
+   "lines": [
+    "most energy, most weight.",
+    "2 × 4–8, rest 3 min."
+   ],
+   "pose": "hack-squat"
+  },
+  {
+   "type": "tier",
+   "tier": "3rd",
+   "name": "seated leg curl",
+   "tag": "why third: hamstrings",
+   "lines": [
+    "seated beats lying for stretch.",
+    "slow on the way back."
+   ],
+   "pose": "seated-leg-curl"
+  },
+  {
+   "type": "tier",
+   "tier": "4th",
+   "name": "leg extension",
+   "tag": "why last: finish the quads",
+   "lines": [
+    "full lockout, slow down.",
+    "then you're done."
+   ],
+   "pose": "leg-extension"
+  }
+ ],
+ "set_id": "2026-12-01-ryo-tier-leg-day-right-order"
+}

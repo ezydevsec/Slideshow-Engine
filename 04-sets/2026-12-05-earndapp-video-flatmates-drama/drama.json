@@ -1,18 +1,90 @@
-{"out": "flatmates.mp4", "music": "audio/music.mp3", "music_db": -19,
- "status": "draft, waiting for founder approval; suggested Sat 5 Dec 19:00 (@earndapp video slot, non-hero day)",
+{
+ "out": "flatmates.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -19,
+ "status": "approved (founder 1 Dec); post Sat 5 Dec 19:00",
  "segments": [
-  {"clip": "hf/c0.mp4", "dur": 3.6, "hook": ["Same weight since March.", "His flatmate fixed it in one sentence."]},
-  {"clip": "hf/c1.mp4", "dur": 3.4, "audio": "clip", "caption": true},
-  {"clip": "hf/c2.mp4", "dur": 3.6, "audio": "clip", "caption": true},
-  {"clip": "hf/c3.mp4", "dur": 4.0, "audio": "clip", "caption": true},
-  {"clip": "hf/c4.mp4", "dur": 5.6, "audio": "clip", "caption": true},
-  {"clip": "hf/c5.mp4", "dur": 5.6, "audio": "clip", "caption": true},
-  {"app": "01-app/assets/demos/one-tap.mp4", "start": 0.0, "dur": 4.2, "voice": "voice/d6.mp3", "caption": true},
-  {"clip": "hf/c7.mp4", "dur": 3.0, "title": "3 weeks later"},
-  {"app": "01-app/assets/demos/lock-screen-tap.mp4", "start": 0.0, "dur": 2.6},
-  {"app": "01-app/assets/demos/earned.mp4", "start": 3.0, "dur": 3.2},
-  {"clip": "hf/c8.mp4", "dur": 3.6, "audio": "clip", "caption": true},
-  {"clip": "hf/c9.mp4", "dur": 5.6, "audio": "clip", "caption": true},
-  {"clip": "hf/c10.mp4", "dur": 4.0, "audio": "clip", "caption": true},
-  {"image": "hf/card.png", "dur": 3.0}
- ]}
+  {
+   "clip": "hf/c0.mp4",
+   "dur": 3.6,
+   "hook": [
+    "Same weight since March.",
+    "His flatmate fixed it in one sentence."
+   ]
+  },
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 3.4,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "clip": "hf/c2.mp4",
+   "dur": 3.6,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "clip": "hf/c3.mp4",
+   "dur": 4.0,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "clip": "hf/c4.mp4",
+   "dur": 5.6,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "clip": "hf/c5.mp4",
+   "dur": 5.6,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "app": "01-app/assets/demos/one-tap.mp4",
+   "start": 0.0,
+   "dur": 4.2,
+   "voice": "voice/d6.mp3",
+   "caption": true
+  },
+  {
+   "clip": "hf/c7.mp4",
+   "dur": 3.0,
+   "title": "3 weeks later"
+  },
+  {
+   "app": "01-app/assets/demos/lock-screen-tap.mp4",
+   "start": 0.0,
+   "dur": 2.6
+  },
+  {
+   "app": "01-app/assets/demos/earned.mp4",
+   "start": 3.0,
+   "dur": 3.2
+  },
+  {
+   "clip": "hf/c8.mp4",
+   "dur": 3.6,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "clip": "hf/c9.mp4",
+   "dur": 5.6,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "clip": "hf/c10.mp4",
+   "dur": 4.0,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ]
+}

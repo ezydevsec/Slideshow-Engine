@@ -1,0 +1,113 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "status": "draft for founder approval; post Tue 1 Dec 23:40",
+ "format": "bluebro-style tier list (white, colour Ryo), myths ranked, App Store card on slide 3 (slide-3 test)",
+ "pain_cover": true,
+ "set_id": "2026-12-01-ryo-tier-gym-myths-ranked",
+ "new_format_test": "myths ranked (Ryo format list, first run)",
+ "topic_source": "EARND method (content brief): 2 hard sets of 4–8, ~1 rep short of failure, rest 3 min, same exercises, double progression; Schoenfeld 2016/2017 (verified)",
+ "caption": "5 gym myths, ranked from worst to actually true #gymmyths #gymtok #tierlist #gymtips #progressiveoverload",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "5 gym myths,",
+    "ranked."
+   ],
+   "sub": "one of them is actually true.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "list",
+   "title": "the verdicts",
+   "sub": "worst to true.",
+   "rows": [
+    [
+     "✗",
+     [
+      "muscle confusion",
+      "light weights 'tone'"
+     ]
+    ],
+    [
+     "C",
+     [
+      "20 sets per muscle"
+     ]
+    ],
+    [
+     "B",
+     [
+      "failure on every set"
+     ]
+    ],
+    [
+     "S",
+     [
+      "rest 3 min"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "muscle confusion",
+   "tag": "verdict: wrong",
+   "lines": [
+    "new exercises every week = nothing to beat.",
+    "keep them. add weight."
+   ],
+   "pose": "chest-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "light weights 'tone'",
+   "tag": "verdict: wrong",
+   "lines": [
+    "toning = muscle + less fat.",
+    "4–8 reps builds the muscle part."
+   ],
+   "pose": "lateral-raise"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "20 sets per muscle",
+   "tag": "verdict: mostly junk",
+   "lines": [
+    "2 hard sets, twice a week",
+    "covers most of it."
+   ],
+   "pose": "preacher-curl"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "failure on every set",
+   "tag": "verdict: not needed",
+   "lines": [
+    "stop ~1 rep short.",
+    "recover, then beat it next week."
+   ],
+   "pose": "hack-squat"
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "rest 3 min",
+   "tag": "verdict: true",
+   "lines": [
+    "longer rest, more reps next set.",
+    "the timer is part of the set."
+   ],
+   "pose": "static-stretch"
+  }
+ ]
+}
