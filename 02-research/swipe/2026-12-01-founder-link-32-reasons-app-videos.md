@@ -21,8 +21,8 @@
 | 19–21 | Formats that carry an app without looking like an ad: **input → output**; **hide the result to the end** (Cal Scan "guess the plate", 18M); **the same task with and without the app** (17M). | New tests for @earndapp's demo reels: (a) "last week's set → tap → today's target" input→output; (b) "guess the weight it tells him to lift next" with the reveal held to the end (the EARNED +2.5 kg moment); (c) the same 4 weeks logged in Notes vs EARND, side by side. |
 | 31 | **Keep the same sound when remaking a winner** (1.7M with the track, 8K without). | Rule 1 remakes of a video reuse its music bed (`audio/music.mp3`). |
 | 5 | Millions of views with almost no likes = bought or disliked; don't copy it. | Validation gate: also check likes ÷ views (skip anything under ~1%). |
-| 30 | Post a format **10 times** before judging it. | Our cull drops a format after 3+ posts under the median. **Founder decision.** |
-| 12 | Leave the name out and **answer the people who ask**: the asking is engagement. | Tension with the new pinned comment. **Founder decision.** |
+| 30 | Post a format **10 times** before judging it. | Founder 1 Dec: cull threshold raised from 3 to **5 posts**. |
+| 12 | Leave the name out and **answer the people who ask**: the asking is engagement. | Founder 1 Dec (option B): reply to every app question in the first hour, pin a reply only after ~1 h. |
 | 13 | In videos, ask for the download only at the end. | Videos already end on the CTA. Slideshows run the slide-3 test until the 6 Dec review. |
 
 ## Founder shoot list (one gym session, ~10 min, phone on a bench or held by a friend)
