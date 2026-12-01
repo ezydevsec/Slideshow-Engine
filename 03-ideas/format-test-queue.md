@@ -71,6 +71,11 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | + | GTA 6 week story slideshow: "the week GTA 6 came out" (empty gym, Earnie trains 4×, plays every night after) | founder 11-12 | to build for release week |
 | + | Two-panel dissolve meme ("Are you free friday?" / "For lower A."), sample built; needs founder OK as a non-story exception | founder screenshot 11-12: @gamblersdaily 208K shares | sample ready |
 
+## @whatif.overload (founder 2026-12-01: 3 posts a day = 1 Dale video + 2 slideshows)
+| Format | Evidence | Status |
+|---|---|---|
+| **One-beat Dale gag, 5–10 s** (one joke, one movement, text on frame 1, no narration needed) | scan 12-01 #gymhumor: nasfits7 2.9M (11-10), kool_kavin 2.7M / 38K saves (11-05), itsbashi11 2.5M (11-05), ramiftn 1.9M (11-06), byoyo_g 1.7M (11-21): 5 accounts, all 5–13 s | **promoted 12-01** (gate passed). Dale's persona: confidently wrong, every time. AI label ON |
+
 ## Tested
 | Date | Account | Format | Result (Sunday review) |
 |---|---|---|---|
@@ -94,6 +99,8 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 ## Watch (single-account outliers, not yet validated)
 | Format | Source | Accounts seen | Next check |
 |---|---|---|---|
+| **"Every X has its Y" problem → fix map** (skincare: "blackheads = salicylic acid, red pimples = benzoyl peroxide…") → gym: "every stuck lift has its fix" / women's: "every glute goal has its lift" | scan 12-01: dermiyo.skin 5.8M / **375K saves** (11-27, 6.5% save rate, highest of the day) | 1 (other niche) | @earndapp test 12-01 (pain cover, the whole map on slide 2); 2 more accounts to promote |
+| **One-beat gym gag, 5–10 s** | scan 12-01: 5 accounts 1.7–2.9M | 5 | **promoted 12-01** → @whatif.overload queue |
 | **"Shipped this week" build-in-public** (founder shows a real app update, why he built it, real screen) for @ezyxbt | founder link 12-01: fastest-to-$100M study (Lovable, Base44 grew by building in public on X) | apps, not TikTok accounts yet | find 3 TikTok founder accounts at 50K+ in the last 30 days before promoting |
 | "Who lets go last?" contest | @focus.habits 3.6M | 3 | **promoted 11-15** as part of the 3D stickman comparison format |
 | Two-panel dissolve meme | @gamblersdaily (IG) | 1 | dropped (memes stopped 11-11) |
@@ -111,7 +118,7 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | Countdown series ("turning 40 in 3 months, part 2: my exact routine") → @ezyxbt "EARND launches in 10 days, part 1: my exact week" | scan 11-20: yurileeeee 624K (skincare) | 1 (other niche) | @ezyxbt test 11-20 |
 | Checklist (✓ / ✗ per item) | scan 11-20: harleyalexander.fit "Leg day checklist" 310K | 1 | Ryo test candidate |
 | "STOP guessing what to do after every set" series | scan 11-20: trstnn.lifts 141K / 88K / 393K; 11-27: same account 154K / 92K | 1 | @earndapp pain cover (it is literally the app's job) |
-| "The right order" numbered list (skincare: "who goes first? 1. cleanser 2. serum…") | scan 11-28: dermiyo.skin 537K / 23.6K saves (11-28) | 1 (other niche) | @earndapp / Ryo: "the right order for your upper day" |
+| "The right order" numbered list (skincare: "who goes first? 1. cleanser 2. serum…") | scan 11-28: dermiyo.skin 537K / 23.6K saves (11-28); 12-01: same post 1.1M / 49.6K saves | 1 (other niche) | @earndapp / Ryo: "the right order for your upper day" |
 | "N habits to start before 2027" / numbered method (finance, study) | scan 11-28: tipsywealth 41K; ecomwithtblake 507K / 40K saves · 11-29: studzoo "6-step study method" 454K / 27K saves, wendylikestostudy "6 realistic habits" 54K | 2 (other niches) | @ezyxbt: "5 gym habits to start before 2027" |
 | "X, simplified" (the whole method on one card) | scan 11-29: rajandroh "WORKING OUT simplified" 269K / 7.3K saves (11-26) | 1 | @earndapp: "upper/lower, simplified" |
 | "STOP doing 15–20 reps every time" | scan 11-29: troyjfitness 52.6K (11-26) | 1 | Ryo / @earndapp 4–8 method |
@@ -122,8 +129,8 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | Reply to a comment ("Replying to @…", answer the question) | scan 11-23: imadrianag 291K (11-09); older giants 6.4M / 4.3M / 2.0M | 1 | @earndapp test 11-24 |
 | "N rules / laws" list (finance → "6 gym rules for your first year") | scan 11-23: moneyideas30 1.3M (11-13), investips_ 323K (11-03) | 2 (other niche) | 1 more account; @ezyxbt manifesto |
 | "Split it in 4" (finance → "split your week in 4") | scan 11-23: gagwithgeech 1.5M (11-16) | 1 (other niche) | 2 more accounts |
-| "X I wish I started sooner" ("3 things i wish i started sooner in the gym") | scan 11-24: harleyalexander.fit 166K (11-22); aleynabarrera 20K (under 50K) | 1 | @ezyxbt test candidate |
-| "This has made X MUCH more Y" (study → "this made my training MUCH more consistent") | scan 11-24: dallasstudydiaries 3.2M (11-01) | 1 (other niche) | @ezyxbt test candidate (app as the reveal, said as ours) |
+| "X I wish I started sooner" ("3 things i wish i started sooner in the gym") | scan 11-24: harleyalexander.fit 166K (11-22); aleynabarrera 20K (under 50K); 12-01: harley 226K, aleynabarrera "things I wish I could've told myself before I started lifting" 22.6K | 1 | @ezyxbt test candidate |
+| "This has made X MUCH more Y" (study → "this made my training MUCH more consistent") | scan 11-24: dallasstudydiaries 3.2M (11-01); 12-01: 3.7M / 26.8K saves | 1 (other niche) | @ezyxbt test candidate (app as the reveal, said as ours) |
 | "The most important rule" (dating → "the most important gym rule") | scan 11-24: jimmyonrelationships 98K (11-15) | 1 (other niche) | pairs with "N rules" |
 | "Go quiet for N months" (self-improvement) | scan 11-23: nodecash 413K / 25K saves (11-18); 11-27: same post 536K / 31.5K saves | 1 (other niche) | @quiet.reps4 "go quiet for 12 weeks" |
 | "N things I stopped doing" list (skincare → "5 things I stopped doing in the gym") | scan 11-22: clearskinerika 343K (11-08) | 1 (other niche) | @ezyxbt test candidate |
