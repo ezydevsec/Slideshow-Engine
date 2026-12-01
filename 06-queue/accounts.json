@@ -285,7 +285,11 @@
       },
       "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
       "bio": "lift heavy. stay soft. track it.",
-      "volume": "3 slideshows a day after warm-up"
+      "volume": "3 slideshows a day after warm-up",
+      "handle_pick": "@heavy.and.soft (free on TikTok 1 Dec; becomes `handle` once the founder creates it)",
+      "display_name": "Heavy & Soft",
+      "avatar": "01-app/brand/new-accounts/women-pfp.png",
+      "character_ref": "01-app/brand/new-accounts/women-character-sheet.png (hip-thrust pose on the sheet is wrong: she sits with the bar on her lap; redraw that pose before using it)"
     },
     {
       "handle": "TO CONFIRM",
@@ -322,7 +326,10 @@
       },
       "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
       "bio": "one study. one number. what it means for your sets.",
-      "volume": "3 slideshows a day after warm-up"
+      "volume": "3 slideshows a day after warm-up",
+      "handle_pick": "@lift.studies (free on TikTok 1 Dec; becomes `handle` once the founder creates it)",
+      "display_name": "Lift Studies",
+      "avatar": "01-app/brand/new-accounts/science-pfp.png"
     },
     {
       "handle": "TO CONFIRM",
@@ -359,7 +366,10 @@
       },
       "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
       "bio": "your first 12 weeks, sorted. no jargon.",
-      "volume": "3 slideshows a day after warm-up"
+      "volume": "3 slideshows a day after warm-up",
+      "handle_pick": "@first12weeks (free on TikTok 1 Dec; becomes `handle` once the founder creates it)",
+      "display_name": "First 12 Weeks",
+      "avatar": "01-app/brand/new-accounts/beginners-pfp.png"
     }
   ],
   "planned_accounts": {
