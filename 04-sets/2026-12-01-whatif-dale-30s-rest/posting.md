@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-whatif-dale-30s-rest
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 14:50 UK.** Format: what-if escalation slideshow (Dale), app + App Store card on slide 3 (slide-3 test).
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 14:50 UK.** Format: what-if escalation slideshow (Dale), app + App Store card on slide 3 (slide-3 test).
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

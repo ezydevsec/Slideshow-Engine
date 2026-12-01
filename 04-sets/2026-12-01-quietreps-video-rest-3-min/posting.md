@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-01-quietreps-video-rest-3-min
 
-**Status: draft for founder approval. Post by hand Tue 1 Dec 18:30 UK.** Format: gold-line study one-liner video (winner remake: 'same 8 sets…' 988, review 22 Nov).
+**Status: approved (founder 1 Dec). Post by hand Tue 1 Dec 18:30 UK.** Format: gold-line study one-liner video (winner remake: 'same 8 sets…' 988, review 22 Nov).
 
 - **Account:** @quiet.reps4
 - **Upload:** `rest-3-min.mp4`
