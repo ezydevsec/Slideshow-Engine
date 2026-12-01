@@ -115,7 +115,8 @@ def render(set_dir):
             for text, hl in s["title"]: y = hl_line(d, 0, y, text, 76, hl, center=True)
             sh = Image.open(os.path.join(ROOT, s["shot"])).convert("RGB"); c = s.get("crop", [0, 0, 1, 1])
             sh = sh.crop((int(c[0] * sh.width), int(c[1] * sh.height), int(c[2] * sh.width), int(c[3] * sh.height)))
-            sh.thumbnail((W - 2 * M, H - y - (420 if s.get("store_card") else 240)), Image.LANCZOS)
+            if s.get("store_card"): from store_card import card as _sc; _ch = _sc("dark", 900).height
+            sh.thumbnail((W - 2 * M, H - y - (_ch + 150 if s.get("store_card") else 240)), Image.LANCZOS)
             m = Image.new("L", sh.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0) + sh.size, 36, fill=255)
             px = (W - sh.width) // 2; py = int(y + 60); img.paste(sh, (px, py), m)
             d.rounded_rectangle([px - 10, py - 10, px + sh.width + 10, py + sh.height + 10], 44, outline=(42, 45, 48), width=8)   # stroked phone frame (brief)

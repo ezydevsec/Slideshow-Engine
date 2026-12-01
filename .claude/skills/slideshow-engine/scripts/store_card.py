@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """App Store recognition card for slide 3 (founder 2026-12-01, from the George Lampropoulos slideshow article):
 the real EARND icon + the real listing name and subtitle + "Search EARND Hypertrophy", so a viewer who sees a
-second post recognises the icon. Built from the real listing data, not a screenshot: the listing header says
-"Free · In-App Purchases" and "free" is a banned word in posts.
+second post recognises the icon. Dark theme = the founder's real App Store screenshot (iPhone, dark mode, 1 Dec;
+the "Open" button blanked out). Light theme (Ryo) = rebuilt from the listing data. Never the web listing header:
+it says "Free · In-App Purchases" and "free" is a banned word in posts.
 
   from store_card import card, paste_card
   paste_card(img, bottom_y, theme="dark"|"light", width=900)   # draws the card with its bottom edge at bottom_y; returns its top y
@@ -24,7 +25,26 @@ THEMES = {  # card, stroke, name, sub, cta
 }
 
 
+HEADER = os.path.join(ROOT, "01-app/assets/app-store-header.png")   # founder's real App Store screenshot (1 Dec), dark mode, "Open" button blanked
+
+
+def real_card(width=900):
+    """Dark theme: the real App Store header (icon, name, subtitle) + our search line where the button was."""
+    h0 = Image.open(HEADER).convert("RGB"); k = (width - 40) / h0.width
+    hd = h0.resize((width - 40, int(h0.height * k)), Image.LANCZOS)
+    H = hd.height + 40; im = Image.new("RGBA", (width, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, width - 1, H - 1], 34, fill=(0, 0, 0), outline=(42, 45, 48), width=3)
+    im.paste(hd, (20, 20))
+    x, y = 20 + int(420 * k), 20 + int(282 * k); f = ImageFont.truetype(BOLD, int(46 * k)); cc = (198, 255, 61)
+    r = int(14 * k); cx, cy = x + r, y + int(26 * k)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=cc, width=max(2, int(5 * k)))
+    d.line([cx + int(r * 0.7), cy + int(r * 0.7), cx + int(r * 1.6), cy + int(r * 1.6)], fill=cc, width=max(2, int(5 * k)))
+    d.text((x + int(46 * k), y), "Search EARND Hypertrophy", font=f, fill=cc)
+    return im
+
+
 def card(theme="dark", width=900):
+    if theme == "dark" and os.path.exists(HEADER): return real_card(width)
     bg, st, cn, cs, cc = THEMES[theme]
     s = width / 900; h = int(190 * s)
     im = Image.new("RGBA", (width, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
