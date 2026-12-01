@@ -99,6 +99,7 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 ## Watch (single-account outliers, not yet validated)
 | Format | Source | Accounts seen | Next check |
 |---|---|---|---|
+| **AI Pixar-style mini-drama, app as the turn** (roommates; one stuck, one effortless; the app is the "something better"; payoff shown after a time skip; wink ending) | founder link 12-01: @get_imprint ad, 4:24, 1.5K likes (paid, fails the gate) | 1 (ad) | @earndapp 60–75 s test once the founder says go; draft script in `02-research/swipe/2026-12-01-founder-link-imprint-pixar-drama.md` |
 | **"Every X has its Y" problem → fix map** (skincare: "blackheads = salicylic acid, red pimples = benzoyl peroxide…") → gym: "every stuck lift has its fix" / women's: "every glute goal has its lift" | scan 12-01: dermiyo.skin 5.8M / **375K saves** (11-27, 6.5% save rate, highest of the day) | 1 (other niche) | @earndapp test 12-01 (pain cover, the whole map on slide 2); 2 more accounts to promote |
 | **One-beat gym gag, 5–10 s** | scan 12-01: 5 accounts 1.7–2.9M | 5 | **promoted 12-01** → @whatif.overload queue |
 | **"Shipped this week" build-in-public** (founder shows a real app update, why he built it, real screen) for @ezyxbt | founder link 12-01: fastest-to-$100M study (Lovable, Base44 grew by building in public on X) | apps, not TikTok accounts yet | find 3 TikTok founder accounts at 50K+ in the last 30 days before promoting |
