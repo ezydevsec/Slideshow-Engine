@@ -1,0 +1,146 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "no generated art: real app screens + real App Store header",
+ "format": "pick-1 / list slideshow, brief look, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "winner remake ×5 #3: 'maximize your X with these' (chest 1,027), arms (review 29 Nov: lead with arms, shoulders)",
+ "topic_source": "EARND method: 2 hard sets of 4–8, each muscle twice a week, rest 3 min, double progression",
+ "caption": "maximize your arms with these 4. two hard sets each, twice a week. save it for upper day #armworkout #biceps #triceps #gymtips #gymtok",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "maximize",
+     false
+    ],
+    [
+     "your arms",
+     true
+    ],
+    [
+     "with these 4",
+     false
+    ]
+   ],
+   "sub": "(not a 10-exercise arm day)",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "the whole arm",
+   "sub": "4 exercises. 2 hard sets each.",
+   "items": [
+    "biceps: preacher curl",
+    "biceps (stretch): incline curl",
+    "triceps (long head): overhead extension",
+    "triceps: pushdown"
+   ],
+   "note": "4–8 reps. twice a week."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "2 sets each.",
+     false
+    ],
+    [
+     "the number to beat",
+     false
+    ],
+    [
+     "is already there",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "1 · preacher curl",
+   "sub": "the heavy biceps one.",
+   "items": [
+    "armpit tight to the pad",
+    "all the way down",
+    "no swing"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "2 · incline curl",
+   "sub": "biceps at full stretch.",
+   "items": [
+    "bench at 45°",
+    "arms hang behind you",
+    "slow on the way down"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "3 · overhead extension",
+   "sub": "the long head. the biggest part.",
+   "items": [
+    "elbows point up",
+    "deep stretch at the bottom",
+    "cable or dumbbell"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "4 · pushdown",
+   "sub": "the finisher.",
+   "items": [
+    "elbows pinned",
+    "lock out every rep",
+    "no leaning over"
+   ],
+   "note": "rest 3 min after it."
+  },
+  {
+   "type": "structure",
+   "title": "where they go",
+   "sub": "across your two upper days.",
+   "items": [
+    "upper A: preacher curl + pushdown",
+    "upper B: incline curl + overhead extension"
+   ],
+   "note": "each arm muscle twice a week."
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on every set",
+    "→ add weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ],
+ "set_id": "2026-12-02-earndapp-maximize-arms-9",
+ "status": "draft, for approval",
+ "post_at": "17:00"
+}

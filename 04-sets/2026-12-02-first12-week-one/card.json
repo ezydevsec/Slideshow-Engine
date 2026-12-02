@@ -1,0 +1,132 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "theme": "notebook",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: notebook cards + real app screen",
+ "format": "beginner plan, the whole week on slide 2 (bluebro 'save this, it's the whole program'; getfitwfola split 1.8M)",
+ "new_format_test": "'your first week, day by day'",
+ "pain_cover": true,
+ "topic_source": "EARND method: Upper/Lower sequence, Week 0 practice week, sequence rolls on (no rescheduling)",
+ "caption": "your first week at the gym, day by day. screenshot it #gymtipsforbeginners #beginnergym #gymtok #upperlower #firstdayatthegym",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "no idea what",
+     false
+    ],
+    [
+     "to do in the gym?",
+     false
+    ],
+    [
+     "here's your",
+     false
+    ],
+    [
+     "first week",
+     true
+    ]
+   ],
+   "sub": "(day by day. screenshot it.)",
+   "size": 110
+  },
+  {
+   "type": "list",
+   "title": "week 1:",
+   "rows": [
+    [
+     "mon: upper A",
+     ""
+    ],
+    [
+     "tue: lower A",
+     ""
+    ],
+    [
+     "wed: rest",
+     ""
+    ],
+    [
+     "thu: upper B",
+     ""
+    ],
+    [
+     "fri: lower B",
+     ""
+    ],
+    [
+     "sat + sun: rest",
+     ""
+    ]
+   ],
+   "note": "2 hard sets per exercise. 4–8 reps."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "can only go",
+     false
+    ],
+    [
+     "3 days?",
+     true
+    ]
+   ],
+   "lines": [
+    "the order just rolls on. you never 'miss' a day, you do the next one."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "week 1 =",
+     false
+    ],
+    [
+     "practice week",
+     true
+    ]
+   ],
+   "body": [
+    "find weights you can lift 6–8 times with clean form.",
+    "write them down. next week you beat them."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "save this.",
+     false
+    ],
+    [
+     "see you monday.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for the next 12 weeks."
+   ],
+   "body_size": 52
+  }
+ ],
+ "set_id": "2026-12-02-first12-week-one",
+ "status": "draft, for approval",
+ "post_at": "17:50"
+}

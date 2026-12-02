@@ -1,0 +1,38 @@
+{
+ "video": "wrote-it-down.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -3,
+ "music_curve": [
+  [
+   0,
+   -8
+  ],
+  [
+   3.5,
+   -5
+  ],
+  [
+   6,
+   -1
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   14,
+   0
+  ]
+ ],
+ "music_fade": [
+  11.6,
+  13.0
+ ],
+ "sfx": [
+  {
+   "t": 3.7,
+   "type": "boom",
+   "db": -11
+  }
+ ]
+}

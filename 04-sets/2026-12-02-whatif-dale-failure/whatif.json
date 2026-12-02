@@ -1,0 +1,50 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D): AI label ON",
+ "format": "what-if escalation slideshow (Dale), app + App Store card on slide 3",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "EARND method: stop ~1 rep short of failure; recover; beat it next week",
+ "caption": "what if dale took every single set to failure? #gymhumor #whatif #gymtok #failure #gymmemes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/curl.png",
+   "text": "what if Dale took every single set to failure?",
+   "counter": "set 1"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/floor.png",
+   "text": "set 3: failure. set 4: failure. set 5: Dale is the floor now.",
+   "counter": "set 5"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/curl.png",
+   "text": "real life: stop 1 rep short. the target tells you where.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/stairs.png",
+   "text": "next day: Dale can't lift his arms. or his legs. somehow both.",
+   "counter": "day 2"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/curl.png",
+   "text": "don't be Dale. 1 rep in the tank. beat it next week.",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ],
+ "set_id": "2026-12-02-whatif-dale-failure",
+ "status": "draft, for approval",
+ "post_at": "22:50"
+}

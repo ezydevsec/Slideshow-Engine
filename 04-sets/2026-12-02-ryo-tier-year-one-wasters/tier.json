@@ -1,0 +1,115 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "pain cover on a ranking (rule 4, review 22 Nov)",
+ "topic_source": "EARND method: same exercises, double progression, written down; failure not needed (~1 RIR)",
+ "caption": "1 year in and still lifting the same weights? the habits behind it, ranked #gymtok #tierlist #progressiveoverload #gymtips #beginnergym",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "1 year in.",
+    "same weights."
+   ],
+   "sub": "the habits behind it, ranked.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "list",
+   "title": "worst to fine",
+   "sub": "what keeps you stuck.",
+   "rows": [
+    [
+     "✗",
+     [
+      "new exercises weekly",
+      "no notes"
+     ]
+    ],
+    [
+     "C",
+     [
+      "failure every set"
+     ]
+    ],
+    [
+     "B",
+     [
+      "too many sets"
+     ]
+    ],
+    [
+     "S",
+     [
+      "same plan, + weight"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "no notes",
+   "works": "you guess",
+   "lines": [
+    "guess = same weight again.",
+    "last week's numbers decide this week's."
+   ],
+   "pose": "chest-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "new exercises weekly",
+   "works": "nothing to beat",
+   "lines": [
+    "you can't add weight",
+    "to something you did once."
+   ],
+   "pose": "pulldown"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "failure every set",
+   "works": "tired, not more",
+   "lines": [
+    "stop ~1 rep short.",
+    "recover. beat it next week."
+   ],
+   "pose": "hack-squat"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "too many sets",
+   "works": "junk volume",
+   "lines": [
+    "2 hard sets, twice a week,",
+    "covers most of it."
+   ],
+   "pose": "preacher-curl"
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "same plan, + weight",
+   "works": "everything",
+   "lines": [
+    "all 8 reps? add weight.",
+    "that's the whole trick."
+   ],
+   "pose": "shoulder-press"
+  }
+ ],
+ "set_id": "2026-12-02-ryo-tier-year-one-wasters",
+ "status": "draft, for approval",
+ "post_at": "23:40"
+}

@@ -1,0 +1,119 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "theme": "women",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
+ "format": "'swap this for this' cards (account's core format; gymbratzzzz/aaliyahwellness 'if all your glute exercises feel similar' 117K)",
+ "new_format_test": "warm-up post 2; swap cards",
+ "pain_cover": true,
+ "topic_source": "EARND method: load you can add to, 2 hard sets of 4–8, same plan + double progression",
+ "caption": "3 swaps for a glute day that actually changes. swap 3 is the one nobody makes #glutes #gluteworkout #girlswholift #gymtok #legday",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "doing glutes",
+     false
+    ],
+    [
+     "3x a week and",
+     false
+    ],
+    [
+     "nothing changes?",
+     true
+    ]
+   ],
+   "sub": "3 swaps. swap #3 is the one nobody makes.",
+   "image": "04-sets/2026-12-02-heavysoft-swaps/legpress.png"
+  },
+  {
+   "type": "list",
+   "title": "the 3 swaps",
+   "rows": [
+    [
+     "donkey kicks → hip thrust",
+     ""
+    ],
+    [
+     "50 light reps → 2 hard sets",
+     ""
+    ],
+    [
+     "new plan daily → same plan",
+     ""
+    ]
+   ],
+   "note": "all three are about one thing: adding weight."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "swap #3:",
+     false
+    ],
+    [
+     "same plan,",
+     false
+    ],
+    [
+     "a little heavier",
+     true
+    ]
+   ],
+   "lines": [
+    "that's what it looks like when it moves."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "swap",
+   "n": "1",
+   "from": "donkey kicks",
+   "to": "hip thrust",
+   "body": [
+    "you can't load a donkey kick.",
+    "you can load a hip thrust for years."
+   ],
+   "img_from": "04-sets/2026-12-02-heavysoft-swaps/donkey.png",
+   "img_to": "04-sets/2026-12-02-heavysoft-glutes-ranked/hipthrust.png"
+  },
+  {
+   "type": "swap",
+   "n": "2",
+   "from": "50 light reps",
+   "to": "2 hard sets of 4–8",
+   "body": [
+    "stop 1 rep before you can't.",
+    "rest 3 min. that's the set."
+   ],
+   "img_to": "04-sets/2026-12-02-heavysoft-swaps/legpress.png"
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "heavy",
+     false
+    ],
+    [
+     "and soft.",
+     true
+    ]
+   ],
+   "body": [
+    "lift heavy. keep it simple.",
+    "follow for one swap at a time."
+   ]
+  }
+ ],
+ "set_id": "2026-12-02-heavysoft-swaps",
+ "status": "draft, for approval",
+ "post_at": "17:10"
+}

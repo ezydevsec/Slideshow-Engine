@@ -1,0 +1,62 @@
+{
+ "set_id": "2026-12-02-quietreps-video-wrote-it-down",
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "format": "side-by-side contrast parable, 10–15 s (neuronvisuals 16.2M 'procrastinator vs planner', stickmaxx 3.1M 'same exercise, only one added weight')",
+ "status": "draft, for approval",
+ "topic_source": "@quiet.reps4 persona; EARND double progression",
+ "accent": [
+  255,
+  196,
+  120
+ ],
+ "out": "wrote-it-down.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "Minimal Line start frame Higgsfield Nano Banana, motion Kling 3.0 pro: AI label ON",
+ "caption": "same curls. same 12 weeks. one of them wrote it down. #discipline #gymmotivation #gymtok #progressiveoverload #consistency",
+ "segments": [
+  {
+   "dur": 10,
+   "clips": [
+    "hf/clip.mp4"
+   ]
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 10,
+   "text": "same curls. same 12 weeks.",
+   "x": 540,
+   "y": 150,
+   "size": 58,
+   "color": "white"
+  },
+  {
+   "t0": 3.8,
+   "t1": 10,
+   "text": "one of them wrote it down.",
+   "x": 540,
+   "y": 250,
+   "size": 50,
+   "color": "acc"
+  },
+  {
+   "t0": 7.0,
+   "t1": 10,
+   "text": "guess which one.",
+   "x": 540,
+   "y": 340,
+   "size": 40,
+   "color": "grey"
+  }
+ ],
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "new_format_test": "contrast parable video (neuronvisuals / stickmaxx)",
+ "post_at": "18:30"
+}

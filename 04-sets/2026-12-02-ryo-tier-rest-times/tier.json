@@ -1,0 +1,104 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "'ranked by what the studies show' (dialed.lift 248K; 2 Dec scan)",
+ "topic_source": "Schoenfeld et al. 2016 (J Strength Cond Res, verified 11-18): 3 min rest > 1 min for strength and muscle thickness in trained men; EARND rests 3 min",
+ "caption": "every rest time between sets, ranked. 30 seconds is not a flex #gymtok #tierlist #resttime #gymtips #hypertrophy",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "phone out,",
+    "30 s rest?"
+   ],
+   "sub": "every rest time, ranked.",
+   "pose": "couch-controller"
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "between hard sets.",
+   "rows": [
+    [
+     "S",
+     [
+      "3 min"
+     ]
+    ],
+    [
+     "A",
+     [
+      "2 min"
+     ]
+    ],
+    [
+     "C",
+     [
+      "1 min"
+     ]
+    ],
+    [
+     "✗",
+     [
+      "30 s",
+      " 'whenever'"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "3 min",
+   "works": "more reps next set",
+   "lines": [
+    "3 min beat 1 min in trained men.",
+    "the timer is part of the set."
+   ],
+   "pose": "static-stretch",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "2 min",
+   "works": "fine for small muscles",
+   "lines": [
+    "ok on curls and raises.",
+    "big lifts want more."
+   ],
+   "pose": "preacher-curl"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "1 min",
+   "works": "less",
+   "lines": [
+    "set 2 drops a lot of reps.",
+    "less work done, less to grow from."
+   ],
+   "pose": "chest-press"
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "30 s / 'whenever'",
+   "works": "your cardio",
+   "lines": [
+    "it's a circuit now.",
+    "or you scrolled for 9 minutes."
+   ],
+   "pose": "walking-sore"
+  }
+ ],
+ "set_id": "2026-12-02-ryo-tier-rest-times",
+ "status": "draft, for approval",
+ "post_at": "19:40"
+}
