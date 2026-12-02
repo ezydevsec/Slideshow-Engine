@@ -154,3 +154,13 @@ Applies to every original, thread and Article.
 
 ## Article covers (Dan Koe style, 2 Dec 2026)
 Dan's covers are detailed black-and-white ink illustrations (cross-hatching, stippling, deep blacks) with no text: one metaphorical scene, often a lone figure seen from behind. Ezy's covers use the same style but scenes from Ezy's own life (late-night building around two jobs, the gym, the commute). Never copy Dan's scenes. No text, no logos, no app screens, never Ezy's face. 5:2, 3000×1200. Generated with Higgsfield gpt_image_2_6 at 16:9, then centre-cropped.
+
+## Promoting Articles with quote posts (Ezy, 2 Dec 2026)
+Quote-post your own Article again and again, as @ads4apps does: name the reader's situation in one or two short lines, end with a colon, and let the Article card do the rest. Once on launch day, then every 3–5 days for 2–3 weeks, each time with a new hook. Never promise income ("$10k a month"), never use bait, never name the app. Pin the Article. Under any original that does well, add a self-reply that quotes the Article.
+
+Hooks for "How to ship your first app around a full-time job":
+1. Want to build an app but only have your evenings? / This is how I shipped mine around two jobs:
+2. Working full time and sitting on an app idea? / Start here:
+3. Most first apps don't die in the code. / They die in the boring part nobody demos:
+4. No team. No funding. Two jobs. / Everything I'd tell myself before building my first app:
+5. If you only have a few hours a week, read this before you build anything:
