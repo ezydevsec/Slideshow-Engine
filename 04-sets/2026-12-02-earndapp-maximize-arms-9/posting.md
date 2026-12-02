@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-earndapp-maximize-arms-9
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 17:00 UK.** Format: pick-1 / list slideshow, brief look, app + App Store card on slide 3.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 17:00 UK.** Format: pick-1 / list slideshow, brief look, app + App Store card on slide 3.
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

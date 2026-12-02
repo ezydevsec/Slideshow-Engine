@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-quietreps-video-wrote-it-down
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 18:30 UK.** Format: side-by-side contrast parable, 10–15 s (neuronvisuals 16.2M 'procrastinator vs planner', stickmaxx 3.1M 'same exercise, only one added weight').
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 18:30 UK.** Format: side-by-side contrast parable, 10–15 s (neuronvisuals 16.2M 'procrastinator vs planner', stickmaxx 3.1M 'same exercise, only one added weight').
 
 - **Account:** @quiet.reps4
 - **Upload:** `wrote-it-down.mp4`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-quietreps-two-vs-twenty
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 16:30 UK.** Format: micro-parable with one contrast line (neuronvisuals 3.5M–16M, smarterchoicevs 190K) as a gold-line slideshow.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 16:30 UK.** Format: micro-parable with one contrast line (neuronvisuals 3.5M–16M, smarterchoicevs 190K) as a gold-line slideshow.
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-liftstudies-light-vs-heavy
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 23:30 UK.** Format: counter-intuitive question + answer on slide 2 (deadliftdividends 390K, appforthegym 5.5M on this topic).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 23:30 UK.** Format: counter-intuitive question + answer on slide 2 (deadliftdividends 390K, appforthegym 5.5M on this topic).
 
 - **Account:** @lift.studies
 - **Upload:** `final/preview/slide-*.jpg`

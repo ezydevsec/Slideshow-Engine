@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-whatif-dale-failure
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 22:50 UK.** Format: what-if escalation slideshow (Dale), app + App Store card on slide 3.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 22:50 UK.** Format: what-if escalation slideshow (Dale), app + App Store card on slide 3.
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

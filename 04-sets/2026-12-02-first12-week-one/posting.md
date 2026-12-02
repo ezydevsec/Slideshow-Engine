@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-first12-week-one
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 17:50 UK.** Format: beginner plan, the whole week on slide 2 (bluebro 'save this, it's the whole program'; getfitwfola split 1.8M).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 17:50 UK.** Format: beginner plan, the whole week on slide 2 (bluebro 'save this, it's the whole program'; getfitwfola split 1.8M).
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

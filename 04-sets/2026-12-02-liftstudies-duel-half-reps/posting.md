@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-liftstudies-duel-half-reps
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 17:30 UK.** Format: study duel, result as the hook (appforthegym 4.7M on this study).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 17:30 UK.** Format: study duel, result as the hook (appforthegym 4.7M on this study).
 
 - **Account:** @lift.studies
 - **Upload:** `final/preview/slide-*.jpg`

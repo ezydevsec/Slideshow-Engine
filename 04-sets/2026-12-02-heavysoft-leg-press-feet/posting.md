@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-heavysoft-leg-press-feet
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 23:10 UK.** Format: 'same exercise, 3 muscles: it's all in the X' (fitprotocolhq 52–193K, workitapp 'one cable machine, multiple muscles' 918K).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 23:10 UK.** Format: 'same exercise, 3 muscles: it's all in the X' (fitprotocolhq 52–193K, workitapp 'one cable machine, multiple muscles' 918K).
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`

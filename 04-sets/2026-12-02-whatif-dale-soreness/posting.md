@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-whatif-dale-soreness
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 16:50 UK.** Format: myth-bust 'X doesn't mean Y' (neuronvisuals 8.9M, purple.faction 4.6M) in Dale's confidently-wrong persona, app + App Store card on slide 3.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 16:50 UK.** Format: myth-bust 'X doesn't mean Y' (neuronvisuals 8.9M, purple.faction 4.6M) in Dale's confidently-wrong persona, app + App Store card on slide 3.
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

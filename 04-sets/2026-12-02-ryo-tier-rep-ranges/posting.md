@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-ryo-tier-rep-ranges
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 17:40 UK.** Format: bluebro-style tier list (white, colour Ryo), App Store card on slide 3.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 17:40 UK.** Format: bluebro-style tier list (white, colour Ryo), App Store card on slide 3.
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`
