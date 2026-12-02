@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-whatif-video-dale-drop-set
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 18:50 UK.** Format: one-beat Dale gag, gym word taken literally (stickmaxx 'drop set makes him fly'; promoted gag format 1 Dec).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 18:50 UK.** Format: one-beat Dale gag, gym word taken literally (stickmaxx 'drop set makes him fly'; promoted gag format 1 Dec).
 
 - **Account:** @whatif.overload
 - **Upload:** `dale-drop-set.mp4`

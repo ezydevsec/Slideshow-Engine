@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-ezyxbt-identity-no-january
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 23:20 UK.** Format: identity format (rule 5), app + App Store card on slide 3.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 23:20 UK.** Format: identity format (rule 5), app + App Store card on slide 3.
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

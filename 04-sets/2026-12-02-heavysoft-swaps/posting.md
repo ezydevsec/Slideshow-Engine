@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-heavysoft-swaps
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 17:10 UK.** Format: 'swap this for this' cards (account's core format; gymbratzzzz/aaliyahwellness 'if all your glute exercises feel similar' 117K).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 17:10 UK.** Format: 'swap this for this' cards (account's core format; gymbratzzzz/aaliyahwellness 'if all your glute exercises feel similar' 117K).
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`

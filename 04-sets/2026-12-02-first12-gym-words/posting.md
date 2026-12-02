@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-first12-gym-words
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 23:50 UK.** Format: 'words nobody explains' glossary checklist (beginner niche; aaliyahwellness 'girlies don't go until you know' 90K).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 23:50 UK.** Format: 'words nobody explains' glossary checklist (beginner niche; aaliyahwellness 'girlies don't go until you know' 90K).
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

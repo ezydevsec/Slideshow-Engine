@@ -86,6 +86,7 @@ default_app_slide: 4
   2. **Copy what already went viral, keep the structure, swap in EARND** (jul). The daily scan also pulls the latest 25–30 posts of the niche accounts in our swipe files, **last 60 days only**, and ranks posts by views ÷ that account's median (outlier ≥5×). New tests come from those outliers first.
   3. **Even 200–300K-follower accounts sit at a 2–5K median** (bluebro 5.2K, arrow 1.8K): reach comes from one outlier a week. Volume of distinct shots beats polishing the median.
   4. **Study race is not dead, our version was:** @appforthegym got 1.1–5.5M with it in November (glass anatomy, glowing muscle that visibly grows, result as the hook, 13–16 s). Retest on @lift.studies in that look; don't restart it on @earndapp.
+  5. **New accounts go to 3 posts a day from Wed 2 Dec** (founder approved; ends the 1–2 a day warm-up early). On a day the 3 pm slots are missed, the first post of each account moves to ~16:30–17:50.
 
 - 2026-12-01 (founder; from the George Lampropoulos, Jake Castillo and @ChadAppDev links):
   1. **"What app is this?" comments are the conversion signal.** The Sunday stats pull also scrapes comments on every post with 3+ comments (`clockworks/tiktok-comments-scraper`, cap $0.25) and fills `performance.csv` → `app_questions`; the review ranks formats by app questions per 1,000 views alongside views and saves (`references/review.md` step 2).
