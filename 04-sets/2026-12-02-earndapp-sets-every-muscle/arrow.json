@@ -1,0 +1,98 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "no generated art: real app screen + real App Store header",
+ "status": "draft, for approval",
+ "set_id": "2026-12-02-earndapp-sets-every-muscle",
+ "format": "'you're probably doing too many. the number for every muscle' (bluebro 290K / 3.8% saves this week; its 2025 version 3.8M; arrow 91K 'a weak back is…'); app on slide 3 as the next step",
+ "pain_cover": true,
+ "new_format_test": "weekly-sets-per-muscle hook (cross-account, 2 Dec scrape)",
+ "topic_source": "EARND method (content brief 24 Nov): 2 hard sets per exercise, each muscle twice a week, ~5–6 hard sets per muscle per week; Pelland et al. 2024 dose-response (diminishing returns), verified 20 Nov",
+ "caption": "you're probably doing too many sets. the weekly number for every muscle, and why more stops paying off. save it #gymtips #hypertrophy #upperlower #gymtok #junkvolume",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "you're probably",
+     false
+    ],
+    [
+     "doing too many sets",
+     true
+    ]
+   ],
+   "sub": "(the weekly number for every muscle)",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "hard sets per week",
+   "sub": "per muscle. warm-ups don't count.",
+   "items": [
+    "chest · back · shoulders: 4–6",
+    "biceps · triceps: 4–6",
+    "quads · hamstrings · glutes: 4–6",
+    "calves: 4–6"
+   ],
+   "note": "2 hard sets per exercise, twice a week."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "2 hard sets.",
+     false
+    ],
+    [
+     "a target",
+     false
+    ],
+    [
+     "on each one",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "why not 20?",
+   "sub": "more sets, smaller returns.",
+   "items": [
+    "each extra set adds less",
+    "set 15 adds far less than set 2",
+    "and you recover worse for next week"
+   ],
+   "note": "Pelland et al. 2024, meta-analysis."
+  },
+  {
+   "type": "structure",
+   "title": "the catch",
+   "sub": "they have to be hard.",
+   "items": [
+    "4–8 reps",
+    "stop ~1 rep short of failure",
+    "rest 3 min"
+   ],
+   "note": "warm-ups and easy sets don't count."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "theme": "notebook",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: notebook cards + real app screen",
+ "status": "draft, for approval",
+ "set_id": "2026-12-02-first12-know-these-5",
+ "format": "'don't go to the gym until you know these' checklist (aaliyahwellness 90K, higherupwellness 229K / 6% saves, bluebro 'I wasted years before I found these'; trend scan 1 Dec beginners)",
+ "new_format_test": "warm-up post 1; beginner checklist",
+ "pain_cover": true,
+ "topic_source": "EARND method: 2 hard sets, 4–8 reps, 3 min rest, double progression, Week 0",
+ "caption": "don't go to the gym until you know these 5. number 5 is the one everyone skips. save it for day 1 #gymtipsforbeginners #beginnergym #gymtok #firstdayatthegym #progressiveoverload",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "don't go to",
+     false
+    ],
+    [
+     "the gym until",
+     false
+    ],
+    [
+     "you know",
+     false
+    ],
+    [
+     "these 5 things",
+     true
+    ]
+   ],
+   "sub": "(most people waste their first 3 months)",
+   "size": 110
+  },
+  {
+   "type": "list",
+   "title": "the 5:",
+   "rows": [
+    [
+     "1. 2 hard sets per exercise",
+     ""
+    ],
+    [
+     "2. 4–8 reps, stop 1 short of failure",
+     ""
+    ],
+    [
+     "3. rest 3 min between sets",
+     ""
+    ],
+    [
+     "4. all 8 reps? add weight",
+     ""
+    ],
+    [
+     "5. write it down",
+     ""
+    ]
+   ],
+   "note": "that's it. everything else is detail."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "#5 is the one",
+     false
+    ],
+    [
+     "everyone skips",
+     true
+    ]
+   ],
+   "lines": [
+    "no notes = you guess next week. this is what it looks like when your last numbers are already there."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "week 1 isn't",
+     false
+    ],
+    [
+     "for heavy.",
+     true
+    ]
+   ],
+   "body": [
+    "treat it as practice.",
+    "find a weight you can lift 6–8 times with clean form. that's your start. nothing to prove yet."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "save this",
+     false
+    ],
+    [
+     "for day 1.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for the next 12 weeks. one simple thing at a time."
+   ],
+   "body_size": 52
+  }
+ ]
+}
