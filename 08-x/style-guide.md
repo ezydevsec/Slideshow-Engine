@@ -142,3 +142,12 @@ Proposed (122 characters): "Shipped my first app while working two jobs. Writing
 > My first app has no trial. Onboarding has to do the selling.
 > 
 > A hard question answered early is cheaper than a soft one answered late.
+
+## Standing rule (Ezy, 2 Dec 2026): always write like Dan Koe, original to Ezy
+
+Applies to every original, thread and Article.
+- **Borrow his craft, never his content:** one idea per post, short lines, sentence case, bold opening line, contrast pairs, dash lists, and a quotable final line.
+- **Never reuse his lines or near-copies.** "If you feel lost, build something" can't become "If you feel stuck, build an app".
+- **Every idea comes from Ezy's own life:** building an app around two jobs, clearing debt, lifting, and the app's real decisions (no trial, cut controls, execution-first progression, no invented reviews, plan before the paywall).
+- **Voice:** calm, direct, British. No guru words ("delusional", "top 1%", "wage slavery"), no hype, no emojis.
+- **Test before delivering:** could only Ezy have written this? If anyone could have, rewrite it with a specific from his life.

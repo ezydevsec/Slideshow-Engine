@@ -31,6 +31,8 @@ Drafts only. Never publish or send anything.
 
 ## Style
 
+Always write originals like Dan Koe, but original to Ezy (standing rule, 2 Dec 2026). See the last section of `08-x/style-guide.md`.
+
 Follow `08-x/style-guide.md`: short lines, mostly lowercase, a public experiment series, one free saveable resource a week, and cold replies of 1–2 short lines.
 
 ## Hooks (most of the work)
