@@ -151,3 +151,12 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 |---|---|---|---|---|
 | Ranking every gym split, worst to best | @earndapp | 1,864 | 0 (remake #1 in backlog 11-14) | 5+ |
 | "you didn't stop improving. the wins just got smaller." (data chart video) | @earndapp | 1,370 | 1 (novice cliff) | 5+ |
+
+## 2 Dec viral scan (22 accounts, last 60 days): gate passed, queued
+- **Scored ranking /10** (gymbratzzzz 981K, aaliyahwellness 477K, bluebro/arrow tier lists) → @heavy.and.soft (built 2 Dec: glutes), Ryo next ("every X, scored /10").
+- **Study duel, result as the hook** (appforthegym 1.1–5.5M ×5, dialed.lift, arrow, bluebro) → @lift.studies (slideshow built 2 Dec; glass-anatomy video next).
+- **"You're probably doing too many" + number per muscle** (bluebro 290K this week, 3.8M original) → @earndapp (built 2 Dec).
+- **"Don't go to the gym until you know these"** (aaliyahwellness 90K, higherupwellness 229K) → @first12weeks (built 2 Dec).
+- **Personified traits "who is ???"** (sticktoit16 706K/637K/316K, 800+ comments; neuronvisuals, smarterchoicevs) → @quiet.reps4 (slideshow built 2 Dec; 15 s video next), Dale version after.
+- **3D mannequin exercise demo, 16–20 s** (workitapp 2.4M/1.2M/918K, appforthegym, fitprotocolhq) → @earndapp video slot.
+- Watch: 5–9 min voiced explainers (black.dude023 674K, leanxpress 2.7M).

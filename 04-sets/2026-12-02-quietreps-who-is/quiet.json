@@ -1,0 +1,17 @@
+{
+ "account": "@quiet.reps4", "account_type": "theme", "canvas": "1080x1920",
+ "ai_images": true, "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "status": "draft, for approval", "set_id": "2026-12-02-quietreps-who-is",
+ "format": "personified traits challenge 'Fear. Ego. Anger. ???' + 'who is ???' comment bait (sticktoit16 706K/637K/316K this week, 800+ comments each; neuronvisuals/smarterchoicevs contrast parables) as a gold-line slideshow",
+ "new_format_test": "'who is ???' trait parable", "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona (never talks about it, keeps going); EARND double progression",
+ "caption": "4 guys. same bench. 12 weeks. who is ??? 👇 #discipline #gymmotivation #gymtok #consistency #selfimprovement",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {"image": "04-sets/2026-12-02-quietreps-who-is/four.png", "lines": [["ego. fear. rush. ???", "white", 78], ["same bench. 12 weeks.", "grey", 44]]},
+  {"image": "04-sets/2026-12-02-quietreps-who-is/four.png", "lines": [["ego maxed out in week 1.", "white", 52], ["fear never added a plate.", "white", 52], ["rush quit in week 4.", "white", 52], ["??? added 2.5 kg", "gold", 60], ["every time he earned it.", "gold", 60]]},
+  {"app": "01-app/assets/demos/earned-card.png", "lines": [["??? never posted his PRs.", "white", 56], ["he just wrote them down.", "grey", 44]], "example": true},
+  {"image": "04-sets/2026-12-02-quietreps-who-is/alone.png", "lines": [["week 12.", "white", 80], ["one bench still in use.", "grey", 44]]},
+  {"image": "04-sets/2026-12-02-quietreps-who-is/alone.png", "lines": [["who is ???", "gold", 96], ["comment your guess.", "grey", 44]]}
+ ]
+}
