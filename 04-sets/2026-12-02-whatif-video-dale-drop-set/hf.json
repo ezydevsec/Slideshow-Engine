@@ -1,0 +1,65 @@
+{
+ "set_id": "2026-12-02-whatif-video-dale-drop-set",
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "format": "one-beat Dale gag, gym word taken literally (stickmaxx 'drop set makes him fly'; promoted gag format 1 Dec)",
+ "status": "draft, for approval",
+ "topic_source": "'drop set' taken literally (Dale persona: confidently wrong, every time)",
+ "accent": [
+  255,
+  90,
+  80
+ ],
+ "out": "dale-drop-set.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "Dale still Nano Banana, motion Kling 3.0 pro, narrator ElevenLabs v4 (Knox): AI label ON",
+ "caption": "dale was told to do drop sets. he's very good at them #gymhumor #dropset #gymtok #gymmemes #whatif",
+ "segments": [
+  {
+   "dur": 5,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 5,
+   "text": "DALE WAS TOLD",
+   "x": 540,
+   "y": 90,
+   "size": 54,
+   "color": "white",
+   "box": true
+  },
+  {
+   "t0": 0.0,
+   "t1": 5,
+   "text": "\"DO DROP SETS\"",
+   "x": 540,
+   "y": 190,
+   "size": 54,
+   "color": "acc",
+   "box": true
+  },
+  {
+   "t0": 2.4,
+   "t1": 5,
+   "text": "SO HE DOES.",
+   "x": 540,
+   "y": 290,
+   "size": 54,
+   "color": "white",
+   "box": true
+  }
+ ],
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "new_format_test": "literal gym-word gag (stickmaxx), Dale",
+ "post_at": "18:50"
+}

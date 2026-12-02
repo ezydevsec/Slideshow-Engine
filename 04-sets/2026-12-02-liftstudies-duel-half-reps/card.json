@@ -1,0 +1,130 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "theme": "science",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: drawn cards + real app screen",
+ "format": "study duel, result as the hook (appforthegym 4.7M on this study)",
+ "new_format_test": "study duel #2",
+ "pain_cover": false,
+ "topic_source": "Kassiano et al. 2023, J Strength Cond Res (verified 18 Nov): 42 young women, 8 weeks calf raises; bottom-half partials grew the inner calf (medial gastrocnemius) +15.2% vs +6.7% full ROM; outer calf not clearly different",
+ "caption": "half reps grew more than double the calf of full reps. but only one half. #calves #exercisescience #legday #gymtok #sciencebasedlifting",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "half reps grew",
+     false
+    ],
+    [
+     "twice the calf",
+     true
+    ],
+    [
+     "of full reps.",
+     false
+    ]
+   ],
+   "sub": "but only one half. 42 people, 8 weeks.",
+   "size": 120,
+   "sub_size": 56
+  },
+  {
+   "type": "study",
+   "q": "the bottom half won.",
+   "size": 96,
+   "meta": [
+    "42 young women · 8 weeks",
+    "calf raises: bottom half vs full range",
+    "inner calf thickness, ultrasound"
+   ],
+   "bars": [
+    [
+     "bottom half (stretched)",
+     15.2
+    ],
+    [
+     "full range",
+     6.7
+    ]
+   ],
+   "label": "inner calf growth after 8 weeks",
+   "cite": "Kassiano et al. 2023, J Strength Cond Res"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "they counted",
+     false
+    ],
+    [
+     "every rep",
+     false
+    ],
+    [
+     "of every set",
+     true
+    ]
+   ],
+   "lines": [
+    "same weight, logged each session. the comparison only works because nothing was guessed."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the catch",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "only the inner calf grew more.",
+    "outer calf: no clear difference.",
+    "one study, young women, calves only."
+   ],
+   "body_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "so on calves:",
+     false
+    ],
+    [
+     "sink deep,",
+     false
+    ],
+    [
+     "pause 3–5 s",
+     false
+    ],
+    [
+     "at the bottom.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for one study a day."
+   ],
+   "body_size": 56
+  }
+ ],
+ "set_id": "2026-12-02-liftstudies-duel-half-reps",
+ "status": "draft, for approval",
+ "post_at": "17:30"
+}

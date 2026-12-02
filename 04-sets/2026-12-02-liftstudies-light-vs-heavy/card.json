@@ -1,0 +1,124 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "theme": "science",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: drawn cards + real app screen",
+ "format": "counter-intuitive question + answer on slide 2 (deadliftdividends 390K, appforthegym 5.5M on this topic)",
+ "new_format_test": "question + number format",
+ "pain_cover": false,
+ "topic_source": "Schoenfeld et al. 2017, J Strength Cond Res (PMID 28834797), meta-analysis of 21 studies (verified 17 Nov): similar growth with light and heavy loads when sets go hard; strength greater with heavy",
+ "caption": "light weights or heavy weights: which builds more muscle? 21 studies say it's closer than your gym thinks #exercisescience #hypertrophy #gymtok #sciencebasedlifting #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "light weights or",
+     false
+    ],
+    [
+     "heavy weights:",
+     false
+    ],
+    [
+     "which builds",
+     false
+    ],
+    [
+     "more muscle?",
+     true
+    ]
+   ],
+   "sub": "21 studies. the answer annoys both camps.",
+   "size": 100,
+   "sub_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "about the same.",
+     true
+    ]
+   ],
+   "size": 130,
+   "body": [
+    "when the sets are taken close to failure, light and heavy loads grew muscle about equally.",
+    "but heavy built more strength.",
+    "Schoenfeld et al. 2017, meta-analysis of 21 studies"
+   ],
+   "body_size": 54
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the part that",
+     false
+    ],
+    [
+     "actually matters:",
+     false
+    ],
+    [
+     "close to failure",
+     true
+    ]
+   ],
+   "lines": [
+    "light or heavy, the set has to be hard. a target on every set keeps it honest."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "so why",
+     false
+    ],
+    [
+     "4–8 reps?",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "you get both: the growth and the strength.",
+    "and fewer reps hurt less than 30."
+   ],
+   "body_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "light is fine.",
+     false
+    ],
+    [
+     "easy isn't.",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "follow for one study a day."
+   ],
+   "body_size": 56
+  }
+ ],
+ "set_id": "2026-12-02-liftstudies-light-vs-heavy",
+ "status": "draft, for approval",
+ "post_at": "23:30"
+}

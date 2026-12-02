@@ -1,0 +1,44 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D): AI label ON",
+ "format": "myth-bust 'X doesn't mean Y' (neuronvisuals 8.9M, purple.faction 4.6M) in Dale's confidently-wrong persona, app + App Store card on slide 3",
+ "new_format_test": "Dale myth-bust",
+ "pain_cover": false,
+ "topic_source": "soreness is a poor sign of growth (it fades with repeated exposure); EARND: progress = the numbers",
+ "caption": "dale can't walk down the stairs. so it worked. right? #gymhumor #legday #doms #gymtok #gymmemes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-soreness/stairs.png",
+   "text": "Dale can't walk down the stairs. so leg day worked.",
+   "counter": "day 1"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-soreness/floor.png",
+   "text": "Dale's rule: sore = growing. not sore = wasted day.",
+   "counter": "day 2"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-soreness/stairs.png",
+   "text": "real life: sore means it was new. growing means the weight went up.",
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-soreness/floor.png",
+   "text": "week 3: same workout. not sore anymore. Dale panics and adds 9 new exercises.",
+   "counter": "week 3"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-soreness/stairs.png",
+   "text": "don't be Dale. beat last week's numbers instead.",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ],
+ "set_id": "2026-12-02-whatif-dale-soreness",
+ "status": "draft, for approval",
+ "post_at": "16:50"
+}

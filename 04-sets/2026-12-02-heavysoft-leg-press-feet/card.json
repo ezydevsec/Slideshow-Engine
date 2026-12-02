@@ -1,0 +1,131 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "theme": "women",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
+ "format": "'same exercise, 3 muscles: it's all in the X' (fitprotocolhq 52–193K, workitapp 'one cable machine, multiple muscles' 918K)",
+ "new_format_test": "same machine, 3 muscles",
+ "pain_cover": false,
+ "topic_source": "leg press foot position shifts emphasis modestly (general biomechanics; no study numbers claimed)",
+ "caption": "same leg press, 3 different leg days. it's all in your feet #legpress #legday #glutes #girlswholift #gymtok",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "same leg press.",
+     false
+    ],
+    [
+     "3 different",
+     false
+    ],
+    [
+     "leg days.",
+     true
+    ]
+   ],
+   "sub": "it's all in your feet.",
+   "image": "04-sets/2026-12-02-heavysoft-leg-press-feet/legpress.png"
+  },
+  {
+   "type": "list",
+   "title": "where your feet go",
+   "rows": [
+    [
+     "high on the plate",
+     "glutes"
+    ],
+    [
+     "low on the plate",
+     "quads"
+    ],
+    [
+     "wide, toes out",
+     "inner thigh"
+    ]
+   ],
+   "note": "a shift in emphasis, not a new exercise."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "pick one spot.",
+     false
+    ],
+    [
+     "keep it",
+     true
+    ],
+    [
+     "every week",
+     false
+    ]
+   ],
+   "lines": [
+    "move your feet every session and the weight stops meaning anything. same spot = a number you can beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "feet high",
+   "score": "glutes",
+   "body": [
+    "hips sink deeper.",
+    "push through your heels.",
+    "2 hard sets of 4–8. rest 3 min."
+   ]
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "feet low",
+   "score": "quads",
+   "body": [
+    "knees travel further forward.",
+    "only as deep as your heels stay down.",
+    "2 hard sets of 4–8. rest 3 min."
+   ]
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "2 hard sets.",
+     false
+    ],
+    [
+     "same spot.",
+     false
+    ],
+    [
+     "a little heavier",
+     true
+    ],
+    [
+     "each time.",
+     false
+    ]
+   ],
+   "body": [
+    "follow for more."
+   ]
+  }
+ ],
+ "set_id": "2026-12-02-heavysoft-leg-press-feet",
+ "status": "draft, for approval",
+ "post_at": "23:10"
+}

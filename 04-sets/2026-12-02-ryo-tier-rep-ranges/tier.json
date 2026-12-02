@@ -1,0 +1,120 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "'ranked by what the studies show' (dialed.lift 248K; 2 Dec scan)",
+ "topic_source": "Schoenfeld et al. 2017 meta-analysis (verified 11-17): growth similar across loads when sets are hard, strength better with heavy; EARND 4–8",
+ "caption": "every rep range, ranked by what the studies show. one of them is a trap #gymtok #tierlist #hypertrophy #gymtips #sciencebasedlifting",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "every rep range,",
+    "ranked."
+   ],
+   "sub": "by what the studies show.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "for muscle.",
+   "rows": [
+    [
+     "S",
+     [
+      "4–8"
+     ]
+    ],
+    [
+     "A",
+     [
+      "8–15"
+     ]
+    ],
+    [
+     "B",
+     [
+      "15–30"
+     ]
+    ],
+    [
+     "C",
+     [
+      "1–3"
+     ]
+    ],
+    [
+     "✗",
+     [
+      "50 'toning' reps"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "4–8 reps",
+   "works": "size + strength",
+   "lines": [
+    "heavy enough to get stronger,",
+    "enough reps to grow. 2 hard sets."
+   ],
+   "pose": "hack-squat",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "8–15 reps",
+   "works": "size",
+   "lines": [
+    "grows the same if the set is hard.",
+    "less strength."
+   ],
+   "pose": "leg-press"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "15–30 reps",
+   "works": "size, slowly",
+   "lines": [
+    "still grows, studies say.",
+    "but the last reps hurt more than they help."
+   ],
+   "pose": "leg-extension"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "1–3 reps",
+   "works": "strength",
+   "lines": [
+    "great for a max.",
+    "too few reps to grow much."
+   ],
+   "pose": "deadlift"
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "50 'toning' reps",
+   "works": "nothing extra",
+   "lines": [
+    "toning = muscle + less fat.",
+    "light and endless does neither well."
+   ],
+   "pose": "lateral-raise"
+  }
+ ],
+ "set_id": "2026-12-02-ryo-tier-rep-ranges",
+ "status": "draft, for approval",
+ "post_at": "17:40"
+}

@@ -1,0 +1,123 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "theme": "notebook",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: notebook cards + real app screen",
+ "format": "'words nobody explains' glossary checklist (beginner niche; aaliyahwellness 'girlies don't go until you know' 90K)",
+ "new_format_test": "beginner gym dictionary",
+ "pain_cover": true,
+ "topic_source": "EARND method glossary: set, rep, working set, RIR, double progression",
+ "caption": "gym words nobody explains to beginners. number 5 is the one that actually makes you stronger #gymtipsforbeginners #beginnergym #gymtok #progressiveoverload #gymterms",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "gym words",
+     false
+    ],
+    [
+     "nobody explains",
+     true
+    ],
+    [
+     "to beginners",
+     false
+    ]
+   ],
+   "sub": "(you'll hear all 5 this week)",
+   "size": 120
+  },
+  {
+   "type": "list",
+   "title": "the 5:",
+   "rows": [
+    [
+     "rep = one lift",
+     ""
+    ],
+    [
+     "set = a group of reps",
+     ""
+    ],
+    [
+     "working set = the hard one",
+     ""
+    ],
+    [
+     "RIR = reps left in the tank",
+     ""
+    ],
+    [
+     "double progression",
+     ""
+    ]
+   ],
+   "note": "#5 explained on the next slide."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "double progression:",
+     false
+    ],
+    [
+     "hit 8 reps on every set,",
+     false
+    ],
+    [
+     "then add weight",
+     true
+    ]
+   ],
+   "lines": [
+    "that's the moment it looks like this."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "RIR 1 =",
+     false
+    ],
+    [
+     "1 rep left",
+     true
+    ]
+   ],
+   "body": [
+    "stop when you could do one more.",
+    "not zero. not five."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "warm-ups",
+     false
+    ],
+    [
+     "don't count",
+     true
+    ]
+   ],
+   "body": [
+    "only the 2 hard sets count.",
+    "save this for day 1."
+   ],
+   "body_size": 52
+  }
+ ],
+ "set_id": "2026-12-02-first12-gym-words",
+ "status": "draft, for approval",
+ "post_at": "23:50"
+}

@@ -158,6 +158,23 @@ def render(set_dir):
                 f = font("inter", 30, "Bold"); tw = d.textlength("example", font=f)
                 d.rounded_rectangle([x + sh.width - tw - 40, top - 64, x + sh.width, top - 16], 12, fill=p.t["ink"]); d.text((x + sh.width - tw - 20, top - 60), "example", font=f, fill=p.t["bg"])
             paste_card(p.img, H - 330, "light", 900)
+        elif t == "swap":   # {"type": "swap", "n": "1", "from": "donkey kicks", "to": "hip thrust", "img_from": path, "img_to": path, "body": [...]}
+            fn = font("inter", 40, "Bold"); d.text((p.x0, 150), f"swap #{s['n']}", font=fn, fill=p.t["soft"])
+            fh = font(p.t["head"], 72)
+            d.text((p.x0, 210), s["from"], font=fh, fill=p.t["soft"]); tw = d.textlength(s["from"], font=fh)
+            d.line([(p.x0, 258), (p.x0 + tw, 258)], fill=p.t["soft"], width=5)
+            y = p.head([[s["to"], True]], 300, 84)
+            y = p.body(s.get("body", []), y + 10, 44)
+            top = max(y + 30, 760); hh = H - 330 - top
+            if s.get("img_from") and s.get("img_to"):
+                for i, (k, mark) in enumerate((("img_from", "✗"), ("img_to", "✓"))):
+                    im = Image.open(os.path.join(ROOT, s[k])).convert("RGB"); im.thumbnail((450, hh), Image.LANCZOS)
+                    x = 80 + i * 480 + (450 - im.width) // 2
+                    if i == 0: im = Image.blend(im, Image.new("RGB", im.size, p.t["bg"]), 0.45)
+                    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0) + im.size, 30, fill=255); p.img.paste(im, (x, top), m)
+                    d.ellipse([x + 16, top + 16, x + 96, top + 96], fill=p.t["soft"] if i == 0 else p.t["acc"])
+                    fm = font("inter", 52, "Bold"); d.text((x + 56 - d.textlength(mark, font=fm) / 2, top + 22), mark, font=fm, fill=(255, 255, 255))
+            elif s.get("img_to"): p.picture(s["img_to"], top, hh)
         elif t == "text":
             y = p.head(s["title"], 200, s.get("size", 96))
             p.body(s.get("body", []), y + 30, s.get("body_size", 46))

@@ -1,0 +1,90 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "tweet-card cover + native tip slides, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "tweet-card cover, organic retest 4 of 5 (founder 1 Dec)",
+ "topic_source": "founder voice (why he built EARND); no stats claimed",
+ "caption": "4 years of training and i still couldn't tell you what i benched last week. so i fixed it. #buildinpublic #gymtok #progressiveoverload #gymtips #workouttracker",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "image",
+   "src": "04-sets/2026-12-02-ezyxbt-tweetcard-no-plan/final/preview/card-01.jpg",
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what it looked like",
+   "lines": [
+    "same weights for months",
+    "the notes app, 400 lines deep",
+    "no idea if i was stronger"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p111.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i built instead",
+   "text": "last week's numbers and today's target, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the only rule in it",
+   "lines": [],
+   "text": "hit 8 on every set → the weight goes up. that's it."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "no more guessing.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-02-ezyxbt-tweetcard-no-plan",
+ "status": "draft, for approval",
+ "post_at": "17:20"
+}
