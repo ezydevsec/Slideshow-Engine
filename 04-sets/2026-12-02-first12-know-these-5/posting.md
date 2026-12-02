@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-first12-know-these-5
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 19:50 UK.** Format: 'don't go to the gym until you know these' checklist (aaliyahwellness 90K, higherupwellness 229K / 6% saves, bluebro 'I wasted years before I found these'; trend scan 1 Dec beginners).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 19:50 UK.** Format: 'don't go to the gym until you know these' checklist (aaliyahwellness 90K, higherupwellness 229K / 6% saves, bluebro 'I wasted years before I found these'; trend scan 1 Dec beginners).
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

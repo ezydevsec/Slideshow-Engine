@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-heavysoft-glutes-ranked
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 19:10 UK.** Format: 'ranking the best exercises for X, scored /10' (gymbratzzzz 981K, aaliyahwellness 477K, bluebro/arrow tier lists; gate passed 2 Dec).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 19:10 UK.** Format: 'ranking the best exercises for X, scored /10' (gymbratzzzz 981K, aaliyahwellness 477K, bluebro/arrow tier lists; gate passed 2 Dec).
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`
