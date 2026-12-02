@@ -1,20 +1,159 @@
 {
- "account": "@heavy.and.soft", "account_type": "theme", "theme": "women", "canvas": "1080x1920",
- "ai_images": true, "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
- "status": "draft, for approval", "set_id": "2026-12-02-heavysoft-glutes-ranked",
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "theme": "women",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
+ "status": "approved (founder 2 Dec); post Wed 2 Dec 19:10",
+ "set_id": "2026-12-02-heavysoft-glutes-ranked",
  "format": "'ranking the best exercises for X, scored /10' (gymbratzzzz 981K, aaliyahwellness 477K, bluebro/arrow tier lists; gate passed 2 Dec)",
- "new_format_test": "warm-up post 1; scored-ranking format", "pain_cover": false,
+ "new_format_test": "warm-up post 1; scored-ranking format",
+ "pain_cover": false,
  "topic_source": "glute exercise selection, Plotkin et al. 2023 (hip thrust vs squat similar glute growth); EARND double progression",
  "caption": "every glute exercise, ranked. the 10/10 is whichever one you keep adding weight to. save for leg day #glutes #gluteworkout #girlswholift #legday #gymtok",
  "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
  "slides": [
-  {"type": "cover", "title": [["ranking the best", false], ["glute exercises", true], ["out of 10", false]], "sub": "(the one everyone loves is a 2)", "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/cover.png"},
-  {"type": "list", "title": "the whole ranking", "rows": [["hip thrust", "9/10"], ["romanian deadlift", "9/10"], ["bulgarian split squat", "8/10"], ["cable kickback", "6/10"], ["bodyweight glute bridge", "3/10"], ["donkey kicks", "2/10"]], "note": "what makes a 10: you can keep adding weight to it."},
-  {"type": "app", "title": [["a 9/10 exercise", false], ["at the same weight", false], ["for 3 months is a 2", true]], "lines": ["hit 8 reps on every set → add weight. that's the whole trick."], "shot": "01-app/assets/demos/earned-card.png", "example": true},
-  {"type": "item", "n": "1", "title": "hip thrust", "score": "9/10", "body": ["hardest at the top, where your glutes are shortest.", "easy to load heavy."], "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/hipthrust.png"},
-  {"type": "item", "n": "2", "title": "romanian deadlift", "score": "9/10", "body": ["hardest at the bottom, glutes fully stretched.", "hips back, soft knees."], "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/rdl.png"},
-  {"type": "item", "n": "3", "title": "bulgarian split squat", "score": "8/10", "body": ["one leg at a time.", "lean forward a little for more glute."], "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/bulgarian.png"},
-  {"type": "item", "n": "4", "title": "cable kickback", "score": "6/10", "body": ["fine as a finisher.", "hard to add weight to week after week."], "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/kickback.png"},
-  {"type": "text", "title": [["the 2/10s", false], ["aren't useless.", false], ["they just stop working", true], ["in week 2.", false]], "body": ["donkey kicks and bodyweight bridges get too easy fast. you can't add weight, so your glutes stop being pushed.", "2 hard sets of the top 3, twice a week. that's the plan."]}
+  {
+   "type": "cover",
+   "title": [
+    [
+     "ranking the best",
+     false
+    ],
+    [
+     "glute exercises",
+     true
+    ],
+    [
+     "out of 10",
+     false
+    ]
+   ],
+   "sub": "(the one everyone loves is a 2)",
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/cover.png"
+  },
+  {
+   "type": "list",
+   "title": "the whole ranking",
+   "rows": [
+    [
+     "hip thrust",
+     "9/10"
+    ],
+    [
+     "romanian deadlift",
+     "9/10"
+    ],
+    [
+     "bulgarian split squat",
+     "8/10"
+    ],
+    [
+     "cable kickback",
+     "6/10"
+    ],
+    [
+     "bodyweight glute bridge",
+     "3/10"
+    ],
+    [
+     "donkey kicks",
+     "2/10"
+    ]
+   ],
+   "note": "what makes a 10: you can keep adding weight to it."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "a 9/10 exercise",
+     false
+    ],
+    [
+     "at the same weight",
+     false
+    ],
+    [
+     "for 3 months is a 2",
+     true
+    ]
+   ],
+   "lines": [
+    "hit 8 reps on every set → add weight. that's the whole trick."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "hip thrust",
+   "score": "9/10",
+   "body": [
+    "hardest at the top, where your glutes are shortest.",
+    "easy to load heavy."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/hipthrust.png"
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "romanian deadlift",
+   "score": "9/10",
+   "body": [
+    "hardest at the bottom, glutes fully stretched.",
+    "hips back, soft knees."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/rdl.png"
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "bulgarian split squat",
+   "score": "8/10",
+   "body": [
+    "one leg at a time.",
+    "lean forward a little for more glute."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/bulgarian.png"
+  },
+  {
+   "type": "item",
+   "n": "4",
+   "title": "cable kickback",
+   "score": "6/10",
+   "body": [
+    "fine as a finisher.",
+    "hard to add weight to week after week."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/kickback.png"
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the 2/10s",
+     false
+    ],
+    [
+     "aren't useless.",
+     false
+    ],
+    [
+     "they just stop working",
+     true
+    ],
+    [
+     "in week 2.",
+     false
+    ]
+   ],
+   "body": [
+    "donkey kicks and bodyweight bridges get too easy fast. you can't add weight, so your glutes stop being pushed.",
+    "2 hard sets of the top 3, twice a week. that's the plan."
+   ]
+  }
  ]
 }

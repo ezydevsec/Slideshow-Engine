@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-liftstudies-duel-squeeze
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 19:30 UK.** Format: study duel 'X or Y? one grew almost twice as much' (appforthegym 2.8M on this study, dialed.lift 1.35M, deadliftdividends 390K, arrow/bluebro remakes; gate passed).
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 19:30 UK.** Format: study duel 'X or Y? one grew almost twice as much' (appforthegym 2.8M on this study, dialed.lift 1.35M, deadliftdividends 390K, arrow/bluebro remakes; gate passed).
 
 - **Account:** @lift.studies
 - **Upload:** `final/preview/slide-*.jpg`

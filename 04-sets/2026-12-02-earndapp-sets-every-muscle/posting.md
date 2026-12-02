@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-02-earndapp-sets-every-muscle
 
-**Status: draft, for approval. Post by hand Wed 2 Dec 23:00 UK.** Format: 'you're probably doing too many. the number for every muscle' (bluebro 290K / 3.8% saves this week; its 2025 version 3.8M; arrow 91K 'a weak back is…'); app on slide 3 as the next step.
+**Status: approved (founder 2 Dec). Post by hand Wed 2 Dec 23:00 UK.** Format: 'you're probably doing too many. the number for every muscle' (bluebro 290K / 3.8% saves this week; its 2025 version 3.8M; arrow 91K 'a weak back is…'); app on slide 3 as the next step.
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`
