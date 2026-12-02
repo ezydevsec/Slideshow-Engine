@@ -151,3 +151,6 @@ Applies to every original, thread and Article.
 - **Every idea comes from Ezy's own life:** building an app around two jobs, clearing debt, lifting, and the app's real decisions (no trial, cut controls, execution-first progression, no invented reviews, plan before the paywall).
 - **Voice:** calm, direct, British. No guru words ("delusional", "top 1%", "wage slavery"), no hype, no emojis.
 - **Test before delivering:** could only Ezy have written this? If anyone could have, rewrite it with a specific from his life.
+
+## Article covers (Dan Koe style, 2 Dec 2026)
+Dan's covers are detailed black-and-white ink illustrations (cross-hatching, stippling, deep blacks) with no text: one metaphorical scene, often a lone figure seen from behind. Ezy's covers use the same style but scenes from Ezy's own life (late-night building around two jobs, the gym, the commute). Never copy Dan's scenes. No text, no logos, no app screens, never Ezy's face. 5:2, 3000×1200. Generated with Higgsfield gpt_image_2_6 at 16:9, then centre-cropped.
