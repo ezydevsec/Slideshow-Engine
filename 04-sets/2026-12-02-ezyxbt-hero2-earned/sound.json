@@ -1,0 +1,1 @@
+{"video": "hero2.mp4", "music": "audio/music.mp3", "music_db": -6, "music_fade": [10.3, 11.4], "sfx": [{"t": 1.2, "type": "tick", "db": -8}, {"t": 1.8, "type": "riser", "db": -14, "dur": 0.6}, {"t": 2.35, "type": "ding", "db": -9}, {"t": 6.3, "type": "whoosh", "db": -14}]}
