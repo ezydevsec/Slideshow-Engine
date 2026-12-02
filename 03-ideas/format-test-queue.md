@@ -76,6 +76,16 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 |---|---|---|
 | **One-beat Dale gag, 5–10 s** (one joke, one movement, text on frame 1, no narration needed) | scan 12-01 #gymhumor: nasfits7 2.9M (11-10), kool_kavin 2.7M / 38K saves (11-05), itsbashi11 2.5M (11-05), ramiftn 1.9M (11-06), byoyo_g 1.7M (11-21): 5 accounts, all 5–13 s | **promoted 12-01** (gate passed). Dale's persona: confidently wrong, every time. AI label ON |
 
+## Founder IG accounts, 2 Dec (`02-research/swipe/2026-12-02-founder-ig-8-accounts.md`): one test per account per day
+| Account | Format test (source) | Status |
+|---|---|---|
+| @lift.studies | **Study duel "X or Y? one grew twice as much"** (@dialed.lift 1.35M, @deadliftdividends 390K, founder study-race links): promoted (gate passed) | first post Wed 2 Dec |
+| @lift.studies / @earndapp | Counter-intuitive question + number on slide 2 (@deadliftdividends) | queued |
+| Ryo | "Every X, ranked by what the studies show" (@dialed.lift 248K) | queued |
+| @heavy.and.soft / @first12weeks | "Same exercise, 3 muscles: it's all in the angle" (@fitprotocolhq) | queued (no pain/injury hooks) |
+| @quiet.reps4 | Micro-parable with a contrast line, 10–15 s (@neuronvisuals 3.5M) | queued |
+| @whatif.overload | Myth-bust "X doesn't do Y. It hides it." with Dale (@neuronvisuals 8.9M) · literal-metaphor gag (@stickmaxx) · weekly 60–90 s "what if" explainer (@speedy_devv 1.8M) | queued |
+
 ## Tested
 | Date | Account | Format | Result (Sunday review) |
 |---|---|---|---|
