@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-liftstudies-video-squeeze-duel
 
-**Status: draft, for approval.** Format: narrated study duel, recreated from @dialed.lift (1.8M / 1.4M; founder link 3 Dec).
+**Status: approved (founder 3 Dec).** Format: narrated study duel, recreated from @dialed.lift (1.8M / 1.4M; founder link 3 Dec).
 
 - **Account:** @lift.studies
 - **Upload:** `squeeze-duel.mp4` (1080×1920, 36 s, narrated)
