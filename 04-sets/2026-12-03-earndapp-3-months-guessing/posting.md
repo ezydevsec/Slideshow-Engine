@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-earndapp-3-months-guessing
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 23:00 UK.** Format: pain cover, 5 slides, mascot, app + App Store card on slide 3.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 23:00 UK.** Format: pain cover, 5 slides, mascot, app + App Store card on slide 3.
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

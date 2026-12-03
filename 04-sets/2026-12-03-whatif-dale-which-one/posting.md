@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-whatif-dale-which-one
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 16:50 UK.** Format: 'which one are you?' personified traits (sticktoit16 710K / 383K, 740–890 comments; rolled out from @quiet.reps4 2 Dec) in Dale's confidently-wrong persona.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 16:50 UK.** Format: 'which one are you?' personified traits (sticktoit16 710K / 383K, 740–890 comments; rolled out from @quiet.reps4 2 Dec) in Dale's confidently-wrong persona.
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

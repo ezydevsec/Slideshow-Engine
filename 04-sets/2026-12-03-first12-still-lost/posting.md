@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-first12-still-lost
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 23:50 UK.** Format: pain cover checklist (rule 4).
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 23:50 UK.** Format: pain cover checklist (rule 4).
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

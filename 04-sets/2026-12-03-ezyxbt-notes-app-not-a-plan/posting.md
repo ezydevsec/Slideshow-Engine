@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-ezyxbt-notes-app-not-a-plan
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 23:20 UK.** Format: native tip slideshow (proven), app + App Store card on slide 3.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 23:20 UK.** Format: native tip slideshow (proven), app + App Store card on slide 3.
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

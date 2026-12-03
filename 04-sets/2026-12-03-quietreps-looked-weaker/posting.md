@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-quietreps-looked-weaker
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 22:30 UK.** Format: contrast-line micro-parable (neuronvisuals 645K 'finish early and you get their work', smarterchoicevs 248K).
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 22:30 UK.** Format: contrast-line micro-parable (neuronvisuals 645K 'finish early and you get their work', smarterchoicevs 248K).
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`
