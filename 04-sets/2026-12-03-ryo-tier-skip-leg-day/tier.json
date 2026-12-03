@@ -1,0 +1,103 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "'find yourself' ranking (Astra-style, Jake Castillo article 3 Dec)",
+ "topic_source": "gym personalities (our words); EARND: fixed Upper/Lower sequence",
+ "caption": "every gym personality, ranked by how likely they are to skip leg day. which one are you? #gymhumor #tierlist #legday #gymtok #gymmemes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "who skips leg day?",
+    "ranked."
+   ],
+   "sub": "find yourself.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "list",
+   "title": "most to least likely",
+   "sub": "be honest.",
+   "rows": [
+    [
+     "S",
+     [
+      "the mirror flexer"
+     ]
+    ],
+    [
+     "A",
+     [
+      "the phone scroller"
+     ]
+    ],
+    [
+     "B",
+     [
+      "'my knees' guy"
+     ]
+    ],
+    [
+     "F",
+     [
+      "the guy with a plan"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "F",
+   "name": "the guy with a plan",
+   "works": "never skips",
+   "lines": [
+    "lower A comes after upper A.",
+    "there's nothing to decide."
+   ],
+   "pose": "leg-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "the mirror flexer",
+   "works": "chest and arms only",
+   "lines": [
+    "legs are 'genetic'.",
+    "so is the mirror."
+   ],
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "the phone scroller",
+   "works": "the couch",
+   "lines": [
+    "leg day starts in 5 min.",
+    "it's been 40."
+   ],
+   "pose": "couch-controller"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "'my knees' guy",
+   "works": "excuses",
+   "lines": [
+    "skips squats.",
+    "also skips the leg press."
+   ],
+   "pose": "walking-sore"
+  }
+ ],
+ "set_id": "2026-12-03-ryo-tier-skip-leg-day",
+ "status": "draft, for approval",
+ "post_at": "23:40"
+}

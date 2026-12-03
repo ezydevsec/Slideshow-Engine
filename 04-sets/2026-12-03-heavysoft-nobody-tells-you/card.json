@@ -1,0 +1,118 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "theme": "women",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
+ "format": "'what nobody tells you / I wish I knew' (elizabethgracefit 1.3M, Watch) in page voice",
+ "new_format_test": "'what nobody tells women about lifting heavy'",
+ "pain_cover": true,
+ "topic_source": "EARND method; no physique promises",
+ "caption": "what nobody tells you about lifting heavy. number 2 surprises everyone #girlswholift #liftheavy #gymtok #strengthtraining #womenwholift",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "what nobody tells you",
+     false
+    ],
+    [
+     "about lifting",
+     false
+    ],
+    [
+     "heavy",
+     true
+    ]
+   ],
+   "sub": "5 things. #2 surprises everyone.",
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/cover.png"
+  },
+  {
+   "type": "list",
+   "title": "the 5",
+   "rows": [
+    [
+     "1. heavy = 4–8 reps",
+     ""
+    ],
+    [
+     "2. you won't get bulky by accident",
+     ""
+    ],
+    [
+     "3. 2 hard sets beat 4 easy ones",
+     ""
+    ],
+    [
+     "4. rest 3 min, really",
+     ""
+    ],
+    [
+     "5. the weight should go up",
+     ""
+    ]
+   ],
+   "note": "#5 is the one that matters."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "#5: is the weight",
+     false
+    ],
+    [
+     "actually",
+     false
+    ],
+    [
+     "going up?",
+     true
+    ]
+   ],
+   "lines": [
+    "most people can't answer that. this is what it looks like when it does."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "'bulky' takes years",
+   "score": "on purpose",
+   "body": [
+    "muscle is slow to build.",
+    "you won't wake up bulky after a heavy month."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/rdl.png"
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "lift heavy.",
+     false
+    ],
+    [
+     "stay",
+     false
+    ],
+    [
+     "soft.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for one heavy thing at a time."
+   ]
+  }
+ ],
+ "set_id": "2026-12-03-heavysoft-nobody-tells-you",
+ "status": "draft, for approval",
+ "post_at": "17:10"
+}

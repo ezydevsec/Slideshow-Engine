@@ -1,0 +1,97 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "native tip slideshow (proven), app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": false,
+ "topic_source": "founder voice; content pillar 4 (Notes-app logging)",
+ "caption": "your notes app is not a workout plan. here's what it can't do. #gymtips #gymtok #progressiveoverload #workoutlog #buildinpublic",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p081.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "your notes app is not a workout plan",
+   "sub": "",
+   "hook_y": 0.14
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p042.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what it can't do",
+   "lines": [
+    "tell you what to beat today",
+    "know when to add weight",
+    "show you if you're stronger"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i built instead",
+   "text": "it does all three. one tap per set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p109.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "a plan is",
+   "lines": [
+    "the same exercises",
+    "a number to beat",
+    "a rule for adding weight"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "delete the note.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-03-ezyxbt-notes-app-not-a-plan",
+ "status": "draft, for approval",
+ "post_at": "23:20"
+}

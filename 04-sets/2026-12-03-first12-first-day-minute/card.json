@@ -1,0 +1,128 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "theme": "notebook",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: notebook cards + real app screen",
+ "format": "'your first gym day, minute by minute' (beginner plan structure; higherupwellness 229K / 6% saves)",
+ "new_format_test": "minute-by-minute first day",
+ "pain_cover": true,
+ "topic_source": "EARND method: warm-ups, 2 hard sets, 3 min rest, Week 0",
+ "caption": "your first day at the gym, minute by minute. screenshot it #firstdayatthegym #gymtipsforbeginners #beginnergym #gymtok #gymanxiety",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "scared of your",
+     false
+    ],
+    [
+     "first gym day?",
+     false
+    ],
+    [
+     "here it is,",
+     false
+    ],
+    [
+     "minute by minute",
+     true
+    ]
+   ],
+   "sub": "(screenshot it)",
+   "size": 104
+  },
+  {
+   "type": "list",
+   "title": "day 1:",
+   "rows": [
+    [
+     "0:00 · 5 min easy warm-up",
+     ""
+    ],
+    [
+     "0:05 · 1–2 light warm-up sets",
+     ""
+    ],
+    [
+     "0:10 · 2 hard sets, 3 min rest",
+     ""
+    ],
+    [
+     "0:20 · next exercise, same",
+     ""
+    ],
+    [
+     "0:55 · done. write it down",
+     ""
+    ]
+   ],
+   "note": "4–5 exercises. that's a full session."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the last line",
+     false
+    ],
+    [
+     "matters most",
+     true
+    ]
+   ],
+   "lines": [
+    "next time, these numbers are what you beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "day 1 =",
+     false
+    ],
+    [
+     "practice",
+     true
+    ]
+   ],
+   "body": [
+    "light enough for clean form.",
+    "nobody is watching. everyone started here."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "save this",
+     false
+    ],
+    [
+     "for day 1.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for the next 12 weeks."
+   ],
+   "body_size": 52
+  }
+ ],
+ "set_id": "2026-12-03-first12-first-day-minute",
+ "status": "draft, for approval",
+ "post_at": "19:50"
+}

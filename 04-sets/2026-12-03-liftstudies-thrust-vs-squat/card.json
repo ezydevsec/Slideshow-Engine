@@ -1,0 +1,124 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "theme": "science",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: drawn cards + real app screen",
+ "format": "study question + answer on slide 2 (dialed.lift / deadliftdividends structure)",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "Plotkin et al. 2023, Front Physiol (PMID 37877099), verified 27 Nov: 34 untrained, 9 weeks, MRI; hip thrust vs back squat similar glute growth; squats grew the thighs more. No % on screen",
+ "caption": "hip thrust or squat: which grows your glutes more? 34 people, 9 weeks, MRI. the answer annoys glute influencers. source: Plotkin et al. 2023 (Front Physiol) #glutes #hipthrust #squats #exercisescience #gymtok",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "hip thrust or squat:",
+     false
+    ],
+    [
+     "which grows",
+     false
+    ],
+    [
+     "your glutes",
+     true
+    ],
+    [
+     "more?",
+     false
+    ]
+   ],
+   "sub": "34 people. 9 weeks. MRI scans.",
+   "size": 116,
+   "sub_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the same.",
+     true
+    ]
+   ],
+   "size": 130,
+   "body": [
+    "glute growth was about the same in both groups.",
+    "the squat group also grew their thighs more.",
+    "Plotkin et al. 2023, Front Physiol"
+   ],
+   "body_size": 54
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "both groups did",
+     false
+    ],
+    [
+     "the same sets,",
+     false
+    ],
+    [
+     "every week",
+     true
+    ]
+   ],
+   "lines": [
+    "same plan, written down, a bit heavier when earned. that's what made it fair."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the catch",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "beginners, one study.",
+    "each group got strongest at its own lift.",
+    "it's about which one you'll keep adding weight to."
+   ],
+   "body_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "pick one.",
+     false
+    ],
+    [
+     "load it.",
+     false
+    ],
+    [
+     "for months.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for one study a day."
+   ],
+   "body_size": 56
+  }
+ ],
+ "set_id": "2026-12-03-liftstudies-thrust-vs-squat",
+ "status": "draft, for approval",
+ "post_at": "17:30"
+}

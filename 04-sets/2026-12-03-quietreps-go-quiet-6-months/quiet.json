@@ -1,0 +1,105 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "format": "'go quiet for N months' one-liners (nodecash 632K / 5.6% saves, Watch) as a gold-line slideshow",
+ "new_format_test": "go quiet for 6 months",
+ "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona",
+ "caption": "go quiet for 6 months. one plan. tell no one. #discipline #gymmotivation #gymtok #selfimprovement #consistency",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "go quiet for 6 months.",
+     "white",
+     76
+    ],
+    [
+     "one plan. 4 days a week. tell no one.",
+     "grey",
+     42
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-11-30-quietreps-video-go-quiet/hf/start.png",
+   "lines": [
+    [
+     "no posting PRs.",
+     "white",
+     54
+    ],
+    [
+     "no new program every monday.",
+     "white",
+     54
+    ],
+    [
+     "no announcing it.",
+     "white",
+     54
+    ],
+    [
+     "just the numbers.",
+     "gold",
+     62
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "lines": [
+    [
+     "every set, written down.",
+     "white",
+     54
+    ],
+    [
+     "nobody sees it but him.",
+     "grey",
+     42
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-11-21-quietreps-video-line-showed-up/hf/start.png",
+   "lines": [
+    [
+     "month 6.",
+     "white",
+     80
+    ],
+    [
+     "they'll ask what changed.",
+     "grey",
+     44
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/alone.png",
+   "lines": [
+    [
+     "go quiet.",
+     "gold",
+     96
+    ]
+   ]
+  }
+ ],
+ "set_id": "2026-12-03-quietreps-go-quiet-6-months",
+ "status": "draft, for approval",
+ "post_at": "16:30"
+}
