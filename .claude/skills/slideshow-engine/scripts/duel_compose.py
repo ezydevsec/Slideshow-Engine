@@ -95,7 +95,7 @@ def render(set_dir):
                 d.rectangle([x - bw, base - h, x + bw, base], fill=COL[c])
                 boxed(d, f"+{v * p:.1f}{bars.get('unit', '%')}", x, base - h - 90, 50 if len(bars["x"]) > 2 else 56, c, filled=(c != "grey"))
             if bars.get("badge") and t >= bars["t"][-1] + 1.2:
-                boxed(d, bars["badge"], bars["x"][-1] + 150, bars["base"] - bars["h"] - 40, 60, "yellow", filled=True)
+                boxed(d, bars["badge"], min(bars["x"][-1] + 150, W - 70), bars["base"] - bars["h"] - 40, 60, "yellow", filled=True)
         for a, b, txt in caps:
             if a <= t < b: caption(d, txt, sp.get("highlight", {}))
         if sp.get("cite"):
