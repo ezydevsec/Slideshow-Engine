@@ -1,0 +1,43 @@
+# Daily hook + cover tests (founder, 3 Dec 2026)
+
+> "I need better hooks and covers for the slideshows, test new hooks and covers every day, don't keep the same cover for our accounts until one proves itself."
+
+## The rule
+- **Every slideshow account tests a different hook type AND a different cover style every day** (each of its 3 posts uses a different combination). No cover style repeats on an account until one **proves itself**: beats that account's median views by **1.5×** (or 10K+), or has the best saves ÷ views that week.
+- A proven combination becomes that account's default for 1 of its 3 daily posts (remake ×5, rule 1); the other 2 keep testing.
+- Every set logs `"hook_type"` and `"cover_style"` in its spec and in `posting.md` → **Cover test**. The Sunday review ranks combos per account (views, saves ÷ views, 2nd-slide swipe-through when TikTok Studio shows it) and lists the winner + the next 2 to try.
+- Before showing a day's sets: check no account repeats yesterday's cover style, and every cover passes jul's slide-1 test (would it stop *your* scroll?).
+
+## Hook types (rotate; write 10+ per post, keep the best 1)
+| # | Hook type | Example (gym) | Seen working |
+|---|---|---|---|
+| H1 | **Pain, specific** | "1 year in and still lifting the same weights?" | rule 4; bluebro "if your pull days are random…" 1.8M |
+| H2 | **Result first / number** | "half reps grew twice the calf." | appforthegym 4.7M, dialed 1.8M |
+| H3 | **X or Y? question** | "flat bench or incline?" | dialed, deadliftdividends 390K |
+| H4 | **"You're probably doing X wrong / too many"** | "you're probably doing too many sets" | bluebro 373K |
+| H5 | **Ranking / scored** | "every back exercise, scored /10" | gymbratzzzz 981K, aaliyahwellness 477K |
+| H6 | **Find yourself / which one are you** | "who skips leg day? ranked" · "which one are you?" | sticktoit16 710K, Astra rankings |
+| H7 | **Don't do X until you know Y** | "don't go to the gym until you know these 5" | aaliyahwellness 90K |
+| H8 | **I wish I knew / nobody tells you** | "what nobody tells you about lifting heavy" | elizabethgracefit 1.3M |
+| H9 | **Deadline / calendar** | "do this every session until Christmas" | black.dude023 550K, workitapp |
+| H10 | **Contrarian myth** | "soreness doesn't mean it worked" | neuronvisuals 8.9M, purple.faction 4.6M |
+| H11 | **Comment reply** | reply bubble: "how many sets per muscle??" → answer | Arrow/bluebro reply covers |
+| H12 | **Identity / before-after of habits** | "3 months of guessing vs 3 months with a plan" | bluebro "3 months vs 3 years" 63K |
+| H13 | **News / trend bridge** | "your 2026 gym wrapped" (#SpotifyWrapped) | Jake: trend bridge |
+| H14 | **Dare / story** | "bro said I can't bench 100 by summer." "bet." | Plug AI dare |
+
+## Cover styles per account (rotate; one per post)
+| Account | Styles to rotate |
+|---|---|
+| @earndapp (mascot, dark) | C1 mascot + 3-line hook (current) · C2 **giant number** cover ("2" huge in lime + "sets is enough") · C3 **comment-reply bubble** over the mascot · C4 **split cover** (left ✗ / right ✓, two mascot poses) · C5 **text-only bold statement** on black, no art · C6 **checklist cover** (3 ticked items visible on slide 1) |
+| @ezyxbt (photos) | C1 big hook top over a photo (current) · C2 **tweet card** · C3 **photo + small native caption** in the middle (TikTok text look) · C4 **before/after split** of two of his photos with labels · C5 **notes-app screenshot** cover (our own, sample data) · C6 **question sticker** look |
+| Ryo (white tier lists) | C1 pose + 2-line pain hook (current) · C2 **the full tier grid on slide 1** (S/A/B/C rows visible) · C3 **comment reply** cover · C4 **giant letter grade** ("F" next to a famous exercise) · C5 **versus** cover (two poses, "which is S tier?") |
+| @quiet.reps4 (gold line) | C1 one line + art (current) · C2 **counter** cover ("day 1 / 180") · C3 **single word** huge in gold · C4 **two-figure contrast** with two short lines · C5 **question** ("who is ???") |
+| Dale (3D) | C1 caption box + Dale (current) · C2 **"what if" huge title** with Dale small · C3 **text-message cover** (Dale's chat) · C4 **meme top/bottom text** · C5 **counter/scoreboard** ("Dale vs gravity: 0–3") |
+| @heavy.and.soft (cream) | C1 title + illustration (current) · C2 **swap split** (✗ left / ✓ right on slide 1) · C3 **scored list visible on slide 1** · C4 **big serif quote** cover · C5 **"POV:" cover** |
+| @lift.studies (paper) | C1 question card (current) · C2 **result-first giant number** ("+15%") · C3 **bar chart on slide 1** · C4 **"this study surprised me" headline + citation strip** · C5 **myth stamp** ("MYTH" / "TRUE") |
+| @first12weeks (notebook) | C1 handwritten hook (current) · C2 **ticked checklist on slide 1** · C3 **sticky-note** cover · C4 **day counter** ("day 1 of 84") · C5 **"week 1 vs week 12"** split page |
+
+## Log
+| Date | Account | Post | Hook | Cover | Views | Saves | Verdict |
+|---|---|---|---|---|---|---|---|
