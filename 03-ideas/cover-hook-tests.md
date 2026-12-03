@@ -25,6 +25,11 @@
 | H12 | **Identity / before-after of habits** | "3 months of guessing vs 3 months with a plan" | bluebro "3 months vs 3 years" 63K |
 | H13 | **News / trend bridge** | "your 2026 gym wrapped" (#SpotifyWrapped) | Jake: trend bridge |
 | H14 | **Dare / story** | "bro said I can't bench 100 by summer." "bet." | Plug AI dare |
+| H15 | **"N apps every [niche] needs"** (@julscales, 3 Dec) | "4 apps every lifter needs (#4 is ours)" — real, named apps + EARND, **always disclosed as ours** | julscales hook list |
+| H16 | **"I wish I knew this sooner"** | "i wish i knew double progression in year 1" (the *rule* is the find) | julscales; elizabethgracefit 1.3M |
+| H17 | **"POV: you found…"** | "POV: you finally have a number to beat on every set" (never "POV: you found this app" on a theme page) | julscales |
+| H18 | **"I'll never stop / never uninstall…"** | "3 exercises i'll never drop from upper day" · founder: "the one app i'll never delete (i built it)" | julscales |
+| H19 | **"You NEED these N…"** | "you NEED these 4 machines on lower day" | julscales |
 
 ## Cover styles per account (rotate; one per post)
 | Account | Styles to rotate |
@@ -41,3 +46,17 @@
 ## Log
 | Date | Account | Post | Hook | Cover | Views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
+
+## @julscales "5 hooks i wish i knew sooner" (founder 3 Dec: "test these hooks") — how each one runs without breaking our rules
+The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @ezyxbt ("i built it"); theme pages never present EARND as an independent pick (CLAUDE.md: no "the app I use / the tracker I recommend"). On theme pages the same hook shapes run on exercises / rules instead of apps.
+
+| Fri 4 Dec | Account | Hook (H15–H19) | Cover |
+|---|---|---|---|
+| 1 | @earndapp | H15 "4 apps every lifter needs (#4 is ours)" — a playlist app, a timer-free Lock Screen (iOS Focus mode), a notes-free logger… slide 2 = the list, slide 3 = EARND's real screen + App Store card | C6 checklist cover |
+| 2 | @ezyxbt | H16 "i wish i knew this sooner: you only need 2 sets" | C3 photo + small native caption |
+| 3 | @ezyxbt | H18 "the one app i'll never delete. i built it." | C2 tweet card |
+| 4 | Ryo | H19 "you NEED these 4 back exercises" (ranked) | C2 full tier grid on slide 1 |
+| 5 | @heavy.and.soft | H17 "POV: you stopped doing 50 reps with pink dumbbells" | C5 POV cover |
+| 6 | @first12weeks | H16 "5 things i wish i knew in week 1" (page voice: "nobody told me…") | C2 ticked checklist |
+| 7 | @lift.studies | H19 "you NEED to see this calf study" | C2 giant result number "+15%" |
+| 8 | @quiet.reps4 | H18 "he never skipped these 2 sets." | C3 single huge word |
