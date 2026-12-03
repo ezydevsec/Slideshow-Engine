@@ -1,0 +1,74 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro, narration ElevenLabs v4 (Brooks): AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "voice": "voice/vo.mp3",
+ "voice_start": 0.2,
+ "music": "audio/music.mp3",
+ "music_db": -16,
+ "tail": 2.8,
+ "new_format_test": false,
+ "out": "overhead-vs-pushdown.mp4",
+ "format": "narrated study duel, recreated from @dialedlift 'pushdowns or overhead extensions?' (476K, founder link 3 Dec)",
+ "topic_source": "Maeo et al. 2023, Eur J Sport Sci (PMID 35819335, verified 3 Dec): 21 untrained adults, 12 weeks, one arm each, MRI; whole triceps +19.9% overhead vs +13.9% pushdown",
+ "caption": "pushdowns or overhead extensions? 21 people, 12 weeks, one arm each, MRI. one grew the triceps about 40% more, with less weight. source: Maeo et al. 2023 (Eur J Sport Sci). pushdowns or overhead, which one do you do? 👇 #triceps #armday #exercisescience #gymtok #hypertrophy",
+ "highlight": {
+  "overhead": "acc",
+  "40": "yellow",
+  "push": "white",
+  "less weight": "yellow",
+  "catch": "yellow",
+  "stretch": "acc",
+  "equally": "blue"
+ },
+ "labels": [
+  [
+   "PUSHDOWN",
+   280,
+   560,
+   "white"
+  ],
+  [
+   "OVERHEAD",
+   780,
+   560,
+   "acc"
+  ]
+ ],
+ "week": [
+  6.9,
+  12.5,
+  12
+ ],
+ "scan": [
+  13.5,
+  15.2
+ ],
+ "bars": {
+  "t": [
+   16.0,
+   18.6
+  ],
+  "x": [
+   280,
+   780
+  ],
+  "base": 1500,
+  "h": 260,
+  "values": [
+   13.9,
+   19.9
+  ],
+  "cols": [
+   "grey",
+   "acc"
+  ],
+  "badge": "×1.4"
+ },
+ "cite": "Maeo et al. 2023, Eur J Sport Sci · 21 adults · 12 weeks · MRI",
+ "set_id": "2026-12-07-liftstudies-video-overhead-vs-pushdown"
+}

@@ -70,6 +70,18 @@ def render(set_dir):
                 d.polygon([(bx + 60, 248), (bx + 96, 248), (bx + 66, 282)], fill=(255, 255, 255))
                 d.text((bx + 36, 128), lab, font=fl, fill=(120, 120, 125)); d.text((bx + 36, 170), s["comment"], font=fc, fill=DARK)
                 y = 320
+            if s.get("bignum"):   # cover style C2: one giant lime number, then the hook (cover tests, founder 3 Dec)
+                fb = F(BLACK, s.get("bignum_size", 420)); tw = d.textlength(s["bignum"], font=fb)
+                d.text(((W - tw) / 2, y - 60), s["bignum"], font=fb, fill=LIME); y += int(s.get("bignum_size", 420) * 0.95)
+            if s.get("split"):    # cover style C4: ✗ left pose / ✓ right pose under the hook
+                for text, hl in s["title"]: y = hl_line(d, 0, y, text, 84, hl, center=True)
+                (lp, ll), (rp, rl) = s["split"]; top = y + 60; bot = H - 120
+                fit_in(img, pose(lp), (M, top, W // 2 - 20, bot)); fit_in(img, pose(rp), (W // 2 + 20, top, W - M, bot)); d = ImageDraw.Draw(img)
+                d.line([(W // 2, top + 40), (W // 2, bot)], fill=LIME, width=5)
+                for i, (lab, col, mark) in enumerate(((ll, SOFT, "✗"), (rl, LIME, "✓"))):
+                    f2 = F(BLACK, 44); x0 = M if i == 0 else W // 2 + 20; x1 = W // 2 - 20 if i == 0 else W - M
+                    t2 = f"{mark} {lab}"; d.text(((x0 + x1 - d.textlength(t2, font=f2)) / 2, bot + 20), t2, font=f2, fill=col)
+                s = dict(s, title=[], pose=None)
             for text, hl in s["title"]: y = hl_line(d, 0, y, text, 92, hl, center=True)
             if s.get("sub"):
                 f = F(ITAL, 34); tw = d.textlength(s["sub"], font=f); d.text(((W - tw) / 2, y + 20), s["sub"], font=f, fill=SOFT); y += 80
