@@ -39,14 +39,16 @@
  "sub": "Which grows more hamstring?",
  "labels": [
   [
-   "Lying",
-   300,
-   "blue"
+   "Lying curls",
+   260,
+   "blue",
+   440
   ],
   [
-   "Seated",
-   780,
-   "acc"
+   "Seated curls",
+   260,
+   "acc",
+   930
   ]
  ],
  "label_y": 1300,
@@ -59,8 +61,8 @@
  },
  "bars": {
   "x": [
-   300,
-   780
+   380,
+   700
   ],
   "values": [
    9,
@@ -70,8 +72,8 @@
    "blue",
    "acc"
   ],
-  "base": 1640,
-  "h": 190,
+  "base": 1780,
+  "h": 130,
   "label": "",
   "fmt": "+{:.0f}%",
   "show": 9.6
@@ -115,5 +117,6 @@
  "cite": "Maeo et al. 2021 · 20 adults · one leg each · 12 weeks",
  "out": "race-leg-curls.mp4",
  "set_id": "2026-12-07-liftstudies-race-leg-curls",
- "new_format_test": "@appforthegym study race (founder links 3 Dec), first run on @lift.studies"
+ "new_format_test": "@appforthegym study race (founder links 3 Dec), first run on @lift.studies",
+ "cite_y": 1830
 }
