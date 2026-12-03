@@ -1,0 +1,156 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "accent": [
+  255,
+  196,
+  120
+ ],
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro: AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-05-quietreps-video-same-bench",
+ "out": "same-bench.mp4",
+ "format": "'same bench. only one progressively loaded.' (recreated from @stickmaxx 2.8M, founder link 3 Dec), our ending: the real EARNED screen",
+ "new_format_test": "stickmaxx recreation #2 (bench)",
+ "topic_source": "@quiet.reps4 persona; EARND double progression (+2.5 kg only when earned, labelled example)",
+ "caption": "same bench. same days. only one of them progressively loaded. #benchpress #progressiveoverload #gymtok #discipline #consistency",
+ "segments": [
+  {
+   "dur": 13,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  },
+  {
+   "dur": 2.6,
+   "image": "../../01-app/assets/demos/earned-card.png",
+   "height": 1250,
+   "y": 460
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 10,
+   "text": "WEEK {n}  >>",
+   "n0": 1,
+   "step": 1,
+   "rate": 1.15,
+   "max": 11,
+   "x": 540,
+   "y": 110,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 0.0,
+   "t1": 10,
+   "text": "SAME BENCH. SAME DAYS.",
+   "x": 540,
+   "y": 190,
+   "size": 30,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 13,
+   "text": "SAME WEIGHT",
+   "x": 290,
+   "y": 300,
+   "size": 38,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 13,
+   "text": "BENCH: 60 KG",
+   "x": 290,
+   "y": 350,
+   "size": 32,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 13,
+   "text": "+2.5 KG WHEN EARNED",
+   "x": 790,
+   "y": 300,
+   "size": 38,
+   "color": "acc"
+  },
+  {
+   "t0": 0.0,
+   "t1": 10,
+   "text": "BENCH: {n} KG",
+   "n0": 60,
+   "step": 2.5,
+   "rate": 1.05,
+   "max": 10,
+   "x": 790,
+   "y": 350,
+   "size": 32,
+   "color": "acc"
+  },
+  {
+   "t0": 10.0,
+   "t1": 13,
+   "text": "BENCH: 85 KG",
+   "x": 790,
+   "y": 350,
+   "size": 32,
+   "color": "acc"
+  },
+  {
+   "t0": 0.0,
+   "t1": 13,
+   "text": "example",
+   "x": 790,
+   "y": 395,
+   "size": 24,
+   "color": "grey"
+  },
+  {
+   "t0": 10.0,
+   "t1": 13,
+   "text": "SAME BENCH.",
+   "x": 540,
+   "y": 110,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 10.8,
+   "t1": 13,
+   "text": "ONLY ONE PROGRESSIVELY LOADED.",
+   "x": 540,
+   "y": 190,
+   "size": 44,
+   "color": "acc"
+  },
+  {
+   "t0": 13.0,
+   "t1": 15.6,
+   "text": "HE ADDED IT WHEN HE EARNED IT.",
+   "x": 540,
+   "y": 150,
+   "size": 44,
+   "color": "white"
+  },
+  {
+   "t0": 13.0,
+   "t1": 15.6,
+   "text": "example",
+   "x": 540,
+   "y": 1740,
+   "size": 28,
+   "color": "grey"
+  }
+ ]
+}

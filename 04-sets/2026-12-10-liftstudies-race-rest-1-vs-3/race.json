@@ -1,0 +1,117 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "chrome limbs Higgsfield Nano Banana Pro + Kling 3.0 pro, music ElevenLabs: AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -5,
+ "dur": 15.5,
+ "loop_t": 14.2,
+ "cite_t": 9.6,
+ "new_format_test": "ORIGINAL in the @appforthegym race format (founder 3 Dec)",
+ "set_id": "2026-12-10-liftstudies-race-rest-1-vs-3",
+ "out": "race-rest.mp4",
+ "format": "short study race (@appforthegym layout), original topic",
+ "topic_source": "Schoenfeld et al. 2016, J Strength Cond Res (PMID 26605807, verified 18 Nov): trained men, 8 weeks; 3 min rest gave greater squat and bench 1RM and favoured muscle thickness vs 1 min. No numbers on screen (sample size differs between sources)",
+ "caption": "1 minute or 3 minutes between sets? trained men, 8 weeks. the longer rest won. source: Schoenfeld et al. 2016 (J Strength Cond Res) #resttime #hypertrophy #gymtok #exercisescience #gymtips",
+ "title": [
+  [
+   [
+    "1 min",
+    "blue"
+   ],
+   [
+    " vs ",
+    "white"
+   ],
+   [
+    "3 min rest.",
+    "acc"
+   ]
+  ]
+ ],
+ "sub": "Which builds more?",
+ "labels": [
+  [
+   "1 min rest",
+   300,
+   "blue"
+  ],
+  [
+   "3 min rest",
+   780,
+   "acc"
+  ]
+ ],
+ "label_y": 330,
+ "weeks": {
+  "t": [
+   2.6,
+   9.4
+  ],
+  "n": 8
+ },
+ "metrics": {
+  "y": 1330,
+  "rows": [
+   [
+    "Strength",
+    [
+     0.55,
+     1.0
+    ]
+   ],
+   [
+    "Muscle",
+    [
+     0.75,
+     1.0
+    ]
+   ]
+  ],
+  "cols": [
+   "blue",
+   "acc"
+  ]
+ },
+ "beats": [
+  {
+   "t": [
+    9.6,
+    12.2
+   ],
+   "lines": [
+    [
+     [
+      "3 minutes won.",
+      "acc"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": [
+    12.2,
+    14.2
+   ],
+   "lines": [
+    [
+     [
+      "More rest.",
+      "white"
+     ]
+    ],
+    [
+     [
+      "More reps. More growth.",
+      "acc"
+     ]
+    ]
+   ]
+  }
+ ],
+ "cite": "Schoenfeld et al. 2016 · trained men · 8 weeks"
+}

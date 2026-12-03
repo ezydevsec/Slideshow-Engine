@@ -107,7 +107,11 @@ def render(set_dir):
     for n, s in enumerate(sp["slides"], 1):
         p = Page(th); t = s["type"]; d = p.d
         if t == "cover":
-            y = p.head(s["title"], 170, s.get("size", 104))
+            y = 170
+            if s.get("bignum"):   # cover style: giant number first (cover tests, founder 3 Dec)
+                fb = font(p.t["head"] if th != "science" else "inter", s.get("bignum_size", 380)); tw = d.textlength(s["bignum"], font=fb)
+                d.text(((W - tw) / 2, 120), s["bignum"], font=fb, fill=p.t["acc"] if th != "notebook" else p.t["ink"]); y = 120 + int(s.get("bignum_size", 380) * 1.05)
+            y = p.head(s["title"], y, s.get("size", 104))
             if s.get("sub"): y = p.body([s["sub"]], y + 20, s.get("sub_size", 44), p.t["soft"])
             if s.get("image"): p.picture(s["image"], max(y + 40, 820), H - 330 - max(y + 40, 820))
         elif t == "list":

@@ -1,0 +1,75 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro, narration ElevenLabs v4 (Brooks): AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "voice": "voice/vo.mp3",
+ "voice_start": 0.2,
+ "music": "audio/music.mp3",
+ "music_db": -16,
+ "tail": 2.8,
+ "new_format_test": false,
+ "out": "deep-squat.mp4",
+ "format": "narrated study duel, recreated from @dialedlift 'deep squats or half squats?' (184K) / @appforthegym 'full vs half squats' (676K)",
+ "topic_source": "Kubo et al. 2019, Eur J Appl Physiol 119:1933–1942 (PMID 31230110, verified 3 Dec): 17 men, 10 weeks, MRI; glutes +6.7% full vs +2.2% half; knee extensors +4.9% vs +4.6%",
+ "caption": "deep squats or half squats? your quads grew the same. your glutes didn't. 17 guys, 10 weeks, MRI. source: Kubo et al. 2019 (Eur J Appl Physiol). deep or half, how low do you go? 👇 #squats #glutes #legday #exercisescience #gymtok",
+ "highlight": {
+  "deep": "acc",
+  "half": "white",
+  "glutes": "acc",
+  "quads": "blue",
+  "three times": "yellow",
+  "catch": "yellow",
+  "seven": "acc",
+  "identical": "blue"
+ },
+ "labels": [
+  [
+   "HALF SQUAT",
+   280,
+   560,
+   "white"
+  ],
+  [
+   "DEEP SQUAT",
+   790,
+   560,
+   "acc"
+  ]
+ ],
+ "week": [
+  6.5,
+  12.5,
+  10
+ ],
+ "scan": [
+  13.2,
+  15.0
+ ],
+ "bars": {
+  "t": [
+   19.0,
+   21.8
+  ],
+  "x": [
+   280,
+   790
+  ],
+  "base": 1500,
+  "h": 260,
+  "values": [
+   2.2,
+   6.7
+  ],
+  "cols": [
+   "grey",
+   "acc"
+  ],
+  "badge": "×3"
+ },
+ "cite": "Kubo et al. 2019, Eur J Appl Physiol · 17 men · 10 weeks · MRI",
+ "set_id": "2026-12-08-liftstudies-video-deep-squat"
+}
