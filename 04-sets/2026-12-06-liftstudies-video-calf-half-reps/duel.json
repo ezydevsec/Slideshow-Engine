@@ -1,0 +1,74 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro, narration ElevenLabs v4 (Brooks): AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "voice": "voice/vo.mp3",
+ "voice_start": 0.2,
+ "music": "audio/music.mp3",
+ "music_db": -16,
+ "tail": 2.8,
+ "new_format_test": false,
+ "out": "calf-half-reps.mp4",
+ "format": "narrated study duel (@dialed.lift layout; appforthegym 4.7M on this study)",
+ "topic_source": "Kassiano et al. 2023, J Strength Cond Res 37(9):1746–1753 (PMID 37015016, verified 3 Dec): 42 young women, 8 weeks, medial gastrocnemius +15.2% (bottom half) vs +6.7% (full) vs +3.4% (top half)",
+ "caption": "half reps or full reps for calves? one half grew the inner calf more than twice as much. source: Kassiano et al. 2023 (J Strength Cond Res), 42 young women, 8 weeks #calves #legday #exercisescience #gymtok #calfraises",
+ "highlight": {
+  "half": "acc",
+  "twice": "yellow",
+  "inner calf": "acc",
+  "bottom": "acc",
+  "stretch": "yellow",
+  "catch": "yellow",
+  "outer": "blue"
+ },
+ "labels": [
+  [
+   "FULL REPS",
+   300,
+   560,
+   "white"
+  ],
+  [
+   "BOTTOM HALF",
+   790,
+   560,
+   "acc"
+  ]
+ ],
+ "week": [
+  7.0,
+  9.0,
+  8
+ ],
+ "scan": [
+  15.0,
+  17.0
+ ],
+ "bars": {
+  "t": [
+   17.6,
+   20.4
+  ],
+  "x": [
+   300,
+   790
+  ],
+  "base": 1500,
+  "h": 260,
+  "values": [
+   6.7,
+   15.2
+  ],
+  "cols": [
+   "grey",
+   "acc"
+  ],
+  "badge": "×2"
+ },
+ "cite": "Kassiano et al. 2023, J Strength Cond Res · 42 young women · 8 weeks · inner calf",
+ "set_id": "2026-12-06-liftstudies-video-calf-half-reps"
+}
