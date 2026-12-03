@@ -164,3 +164,19 @@ Hooks for "How to ship your first app around a full-time job":
 3. Most first apps don't die in the code. / They die in the boring part nobody demos:
 4. No team. No funding. Two jobs. / Everything I'd tell myself before building my first app:
 5. If you only have a few hours a week, read this before you build anything:
+
+## Document, don't front (Ezy, 3 Dec 2026, from a @garyvee TikTok posted 2 Dec)
+Gary Vee's points:
+- Getting good at something is the easiest pillar to post about.
+- Over-communicate why you're doing it.
+- Over-document yourself doing new things.
+- Don't front: the biggest mistake is overselling yourself to look like an expert.
+- Talk about your process, not the advice you think you should give.
+- Storytelling is the foundation.
+
+How Ezy applies it, keeping the Dan Koe form (short lines, one idea, a quotable close):
+- **The pillar:** Ezy getting good at building and selling his first app around two jobs, while lifting.
+- **The mix:** most originals document something that actually happened: what Ezy did, tried, broke, decided or learned that day or week. Each is told as a tiny story (situation, what happened, what it taught him), then ends on the lesson line.
+- **No expert posing.** Use "here's what I'm doing" and "here's what I got wrong", not "here's how you should". Use "How to" only for things Ezy has actually done.
+- **Repeat the why:** clearing debt, buying time back, building something of his own.
+- **Daily input:** every brief asks Ezy for one real thing from his day (a screenshot, a decision, a bug, a message from a user, a gym session). Never invent it. With no input, fall back to a decision Ezy has already made.
