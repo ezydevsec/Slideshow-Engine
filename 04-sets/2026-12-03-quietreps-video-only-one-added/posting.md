@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-quietreps-video-only-one-added
 
-**Status: draft, for approval.** Format: 'same exercise, only one added weight', recreated from @stickmaxx (3.1M / 2.8M / 2.1M; founder link 3 Dec), with our ending (the real EARNED screen).
+**Status: approved (founder 3 Dec).** Format: 'same exercise, only one added weight', recreated from @stickmaxx (3.1M / 2.8M / 2.1M; founder link 3 Dec), with our ending (the real EARNED screen).
 
 - **Account:** @quiet.reps4
 - **Upload:** `only-one-added.mp4` (1080×1920, 19.6 s, music + a hit on every rep, boom at the reveal)
