@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-heavysoft-swaps-2
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 23:10 UK.** Format: 'swap this for this' cards #2 (account's core format).
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 23:10 UK.** Format: 'swap this for this' cards #2 (account's core format).
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-earndapp-maximize-back-9
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 19:00 UK.** Format: pick-1 / list slideshow with the graphite mascot (back on @earndapp 3 Dec, subtle), app + App Store card on slide 3.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 19:00 UK.** Format: pick-1 / list slideshow with the graphite mascot (back on @earndapp 3 Dec, subtle), app + App Store card on slide 3.
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

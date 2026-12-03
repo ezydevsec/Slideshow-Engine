@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-liftstudies-kickback-vs-abduction
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 23:30 UK.** Format: study duel, result as the hook.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 23:30 UK.** Format: study duel, result as the hook.
 
 - **Account:** @lift.studies
 - **Upload:** `final/preview/slide-*.jpg`

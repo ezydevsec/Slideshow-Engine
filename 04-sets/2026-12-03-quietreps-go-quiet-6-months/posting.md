@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-quietreps-go-quiet-6-months
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 16:30 UK.** Format: 'go quiet for N months' one-liners (nodecash 632K / 5.6% saves, Watch) as a gold-line slideshow.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 16:30 UK.** Format: 'go quiet for N months' one-liners (nodecash 632K / 5.6% saves, Watch) as a gold-line slideshow.
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

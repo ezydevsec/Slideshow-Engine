@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-ezyxbt-tweetcard-every-monday
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 17:20 UK.** Format: tweet-card cover + native tip slides, app + App Store card on slide 3.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 17:20 UK.** Format: tweet-card cover + native tip slides, app + App Store card on slide 3.
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

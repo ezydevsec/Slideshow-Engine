@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-first12-first-day-minute
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 19:50 UK.** Format: 'your first gym day, minute by minute' (beginner plan structure; higherupwellness 229K / 6% saves).
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 19:50 UK.** Format: 'your first gym day, minute by minute' (beginner plan structure; higherupwellness 229K / 6% saves).
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-whatif-dale-sweat
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 22:50 UK.** Format: Dale myth-bust (neuronvisuals 8.9M, purple.faction 4.6M structure), app + App Store card on slide 3.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 22:50 UK.** Format: Dale myth-bust (neuronvisuals 8.9M, purple.faction 4.6M structure), app + App Store card on slide 3.
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

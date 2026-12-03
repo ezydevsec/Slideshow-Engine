@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-heavysoft-nobody-tells-you
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 17:10 UK.** Format: 'what nobody tells you / I wish I knew' (elizabethgracefit 1.3M, Watch) in page voice.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 17:10 UK.** Format: 'what nobody tells you / I wish I knew' (elizabethgracefit 1.3M, Watch) in page voice.
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`

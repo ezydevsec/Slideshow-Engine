@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-ezyxbt-wish-i-knew
 
-**Status: draft, for approval. Post by hand Thu 3 Dec 19:20 UK.** Format: 'things i wish i knew' native tips, app + App Store card on slide 3.
+**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 19:20 UK.** Format: 'things i wish i knew' native tips, app + App Store card on slide 3.
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`
