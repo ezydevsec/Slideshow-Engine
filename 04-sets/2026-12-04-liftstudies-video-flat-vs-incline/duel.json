@@ -1,0 +1,85 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro, narration ElevenLabs v4 (Brooks): AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "voice": "voice/vo.mp3",
+ "voice_start": 0.2,
+ "music": "audio/music.mp3",
+ "music_db": -16,
+ "tail": 2.8,
+ "new_format_test": false,
+ "out": "flat-vs-incline.mp4",
+ "format": "narrated study duel (@dialed.lift layout; founder link 3 Dec: their 'flat vs incline' 428K TikTok / 1.8M IG), recreated with the study re-verified",
+ "topic_source": "Chaves et al. 2020, Int J Exerc Sci 13(6):859–872 (verified 3 Dec from the full text): 47 untrained men, 8 weeks, upper chest +3.8 / +4.5 / +9.4 mm",
+ "caption": "flat bench or incline? one of them grew the upper chest more than twice as much. source: Chaves et al. 2020 (Int J Exerc Sci), 47 untrained men, 8 weeks. small study, and the incline group started a bit thicker #chestday #inclinebench #upperchest #exercisescience #gymtok",
+ "highlight": {
+  "flat": "white",
+  "incline": "acc",
+  "top": "yellow",
+  "upper chest": "acc",
+  "double": "yellow",
+  "catch": "yellow",
+  "half and half": "blue"
+ },
+ "labels": [
+  [
+   "FLAT",
+   200,
+   560,
+   "white"
+  ],
+  [
+   "HALF & HALF",
+   540,
+   560,
+   "blue"
+  ],
+  [
+   "INCLINE",
+   880,
+   560,
+   "acc"
+  ]
+ ],
+ "week": [
+  6.6,
+  10.0,
+  8
+ ],
+ "scan": [
+  16.8,
+  18.9
+ ],
+ "bars": {
+  "t": [
+   20.2,
+   22.6,
+   25.3
+  ],
+  "x": [
+   200,
+   540,
+   880
+  ],
+  "base": 1500,
+  "h": 260,
+  "values": [
+   3.8,
+   4.5,
+   9.4
+  ],
+  "cols": [
+   "grey",
+   "grey",
+   "acc"
+  ],
+  "badge": "×2",
+  "unit": " mm"
+ },
+ "cite": "Chaves et al. 2020, Int J Exerc Sci · 47 untrained men · 8 weeks · upper chest, ultrasound",
+ "set_id": "2026-12-04-liftstudies-video-flat-vs-incline"
+}

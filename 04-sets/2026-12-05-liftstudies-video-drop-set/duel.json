@@ -1,0 +1,73 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro, narration ElevenLabs v4 (Brooks): AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "voice": "voice/vo.mp3",
+ "voice_start": 0.2,
+ "music": "audio/music.mp3",
+ "music_db": -16,
+ "tail": 2.8,
+ "new_format_test": false,
+ "out": "drop-set.mp4",
+ "format": "narrated study duel (@dialed.lift layout; their 'one drop set or three full sets' 1.4M IG), recreated with the study re-verified",
+ "topic_source": "Fink et al. 2018, J Sports Med Phys Fitness 58(5):597–605 (PMID 28474868, verified 3 Dec): 16 young men, 6 weeks, triceps CSA +10.0% vs +5.1%",
+ "caption": "one drop set or three normal sets for triceps? 16 guys, 6 weeks, MRI. one group grew about twice as much in half the time. source: Fink et al. 2018. one small study: bigger reviews find them about equal, the win is time #triceps #dropset #armday #exercisescience #gymtok",
+ "highlight": {
+  "drop set": "acc",
+  "twice": "yellow",
+  "triceps": "blue",
+  "half the time": "yellow",
+  "catch": "yellow",
+  "time": "yellow"
+ },
+ "labels": [
+  [
+   "3 SETS",
+   300,
+   560,
+   "white"
+  ],
+  [
+   "1 DROP SET",
+   790,
+   560,
+   "acc"
+  ]
+ ],
+ "week": [
+  6.5,
+  9.0,
+  6
+ ],
+ "scan": [
+  20.2,
+  21.8
+ ],
+ "bars": {
+  "t": [
+   22.4,
+   25.5
+  ],
+  "x": [
+   300,
+   790
+  ],
+  "base": 1500,
+  "h": 260,
+  "values": [
+   5.1,
+   10.0
+  ],
+  "cols": [
+   "grey",
+   "acc"
+  ],
+  "badge": "×2"
+ },
+ "cite": "Fink et al. 2018, J Sports Med Phys Fitness · 16 young men · 6 weeks · MRI",
+ "set_id": "2026-12-05-liftstudies-video-drop-set"
+}

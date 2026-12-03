@@ -160,3 +160,6 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 - **Personified traits "who is ???"** (sticktoit16 706K/637K/316K, 800+ comments; neuronvisuals, smarterchoicevs) → @quiet.reps4 (slideshow built 2 Dec; 15 s video next), Dale version after.
 - **3D mannequin exercise demo, 16–20 s** (workitapp 2.4M/1.2M/918K, appforthegym, fitprotocolhq) → @earndapp video slot.
 - Watch: 5–9 min voiced explainers (black.dude023 674K, leanxpress 2.7M).
+
+## 3 Dec: promoted (founder) — @lift.studies daily study-duel video (dialed.lift layout)
+Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat vs incline, Fri 4), Fink 2018 (drop set, Sat 5), Kassiano 2023 (calf half reps, Sun 6). Next to verify: Larsen 2024 (leaning back on leg extensions), Sato 2022 (lifting vs lowering), Pedrosa 2023 (preacher bottom half), Halonen 2024 (detraining), Taboada-Iglesias 2024 (row grip).

@@ -90,9 +90,10 @@ def render(set_dir):
                 t0 = bars["t"][i]; p = max(0.0, min(1.0, (t - t0) / 1.0))
                 if t < t0: continue
                 h = int(bars["h"] * v / mx * p); base = bars["base"]
-                d.rectangle([x - 70, base - bars["h"], x + 70, base], outline=(70, 74, 80), width=2)
-                d.rectangle([x - 70, base - h, x + 70, base], fill=COL[c])
-                boxed(d, f"+{v * p:.1f}%", x, base - h - 90, 56, c, filled=(c != "grey"))
+                bw = 60 if len(bars["x"]) > 2 else 70
+                d.rectangle([x - bw, base - bars["h"], x + bw, base], outline=(70, 74, 80), width=2)
+                d.rectangle([x - bw, base - h, x + bw, base], fill=COL[c])
+                boxed(d, f"+{v * p:.1f}{bars.get('unit', '%')}", x, base - h - 90, 50 if len(bars["x"]) > 2 else 56, c, filled=(c != "grey"))
             if bars.get("badge") and t >= bars["t"][-1] + 1.2:
                 boxed(d, bars["badge"], bars["x"][-1] + 150, bars["base"] - bars["h"] - 40, 60, "yellow", filled=True)
         for a, b, txt in caps:
