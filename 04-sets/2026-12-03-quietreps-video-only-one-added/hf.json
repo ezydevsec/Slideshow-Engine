@@ -1,0 +1,153 @@
+{
+ "set_id": "2026-12-03-quietreps-video-only-one-added",
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "format": "'same exercise, only one added weight' (recreated from @stickmaxx 3.1M / 2.8M / 2.1M, founder link 3 Dec): two white 3D stick figures on glowing platforms, week counter, side labels with the numbers climbing on one side only, 'same effort. only one added weight.' reveal; our ending: the real EARNED screen",
+ "new_format_test": "weekly stickman comparison (stickmaxx recreation)",
+ "topic_source": "@quiet.reps4 persona; EARND double progression (+2.5 kg only when every set hits 8)",
+ "accent": [
+  255,
+  196,
+  120
+ ],
+ "out": "only-one-added.mp4",
+ "endcard": [
+  "Get the EARND app.",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": true,
+ "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro: AI label ON",
+ "caption": "same gym. same days. same effort. only one added weight. #progressiveoverload #gymtok #discipline #deadlift #consistency",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "segments": [
+  {
+   "dur": 10,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  },
+  {
+   "dur": 4,
+   "clips": [
+    "hf/c2.mp4"
+   ]
+  },
+  {
+   "dur": 2.6,
+   "image": "../../01-app/assets/demos/earned-card.png",
+   "height": 1250,
+   "y": 460
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 10,
+   "text": "WEEK {n}  >>",
+   "n0": 1,
+   "step": 1,
+   "rate": 1.15,
+   "max": 11,
+   "x": 540,
+   "y": 110,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 0.0,
+   "t1": 14,
+   "text": "SAME GYM. SAME DAYS.",
+   "x": 540,
+   "y": 190,
+   "size": 30,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 14,
+   "text": "SAME WEIGHT",
+   "x": 290,
+   "y": 300,
+   "size": 38,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 14,
+   "text": "DEADLIFT: 60 KG",
+   "x": 290,
+   "y": 350,
+   "size": 32,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 14,
+   "text": "+2.5 KG WHEN EARNED",
+   "x": 790,
+   "y": 300,
+   "size": 38,
+   "color": "acc"
+  },
+  {
+   "t0": 0.0,
+   "t1": 10,
+   "text": "DEADLIFT: {n} KG",
+   "n0": 60,
+   "step": 2.5,
+   "rate": 1.05,
+   "max": 10,
+   "x": 790,
+   "y": 350,
+   "size": 32,
+   "color": "acc"
+  },
+  {
+   "t0": 10.0,
+   "t1": 14,
+   "text": "DEADLIFT: 85 KG",
+   "x": 790,
+   "y": 350,
+   "size": 32,
+   "color": "acc"
+  },
+  {
+   "t0": 0.0,
+   "t1": 14,
+   "text": "example",
+   "x": 790,
+   "y": 395,
+   "size": 24,
+   "color": "grey"
+  },
+  {
+   "t0": 10.0,
+   "t1": 14,
+   "text": "SAME EFFORT.",
+   "x": 540,
+   "y": 110,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 11.0,
+   "t1": 14,
+   "text": "ONLY ONE ADDED WEIGHT.",
+   "x": 540,
+   "y": 190,
+   "size": 52,
+   "color": "acc"
+  },
+  {
+   "t0": 14.0,
+   "t1": 16.6,
+   "text": "HE ADDED IT WHEN HE EARNED IT.",
+   "x": 540,
+   "y": 150,
+   "size": 44,
+   "color": "white"
+  }
+ ]
+}

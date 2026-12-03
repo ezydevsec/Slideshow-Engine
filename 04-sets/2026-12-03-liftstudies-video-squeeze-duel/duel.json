@@ -1,0 +1,17 @@
+{
+ "account": "@lift.studies", "account_type": "theme", "set_id": "2026-12-03-liftstudies-video-squeeze-duel",
+ "status": "draft, for approval",
+ "format": "narrated study duel, recreated from @dialed.lift (1.8M 'flat vs incline', 1.4M 'drop set vs 3 sets'; founder link 3 Dec): glass X-ray figures side by side, week counter, scan sweep, growing result bars, word-by-word caps captions, cite line, 'send this to…' ending",
+ "new_format_test": "study-duel video (dialed.lift recreation), first video on @lift.studies",
+ "topic_source": "Schoenfeld et al. 2018, Eur J Sport Sci (verified 18 Nov): 30 untrained men, 8 weeks, elbow flexor thickness +12.4% internal focus vs +6.9% external; quads no clear difference",
+ "ai_images": true, "ai_note": "figures Higgsfield Nano Banana Pro + Kling 3.0 pro, narration ElevenLabs v4: AI label ON",
+ "caption": "lift the weight or squeeze the muscle? 30 guys, 8 weeks, same curls. one group grew almost twice the biceps. the catch is at the end. source: Schoenfeld et al. 2018 (Eur J Sport Sci). one small study, people new to lifting. #exercisescience #biceps #hypertrophy #gymtok #sciencebasedlifting",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "out": "squeeze-duel.mp4", "clip": "hf/clip.mp4", "voice": "voice/vo.mp3", "voice_start": 0.2, "music": "audio/music.mp3", "music_db": -16, "tail": 2.8,
+ "highlight": {"squeez": "acc", "twice": "yellow", "double": "yellow", "eight weeks": "yellow", "twelve": "acc", "seven": "grey", "catch": "yellow", "quads": "blue"},
+ "labels": [["JUST LIFT", 300, 560, "white"], ["SQUEEZE", 790, 560, "acc"]],
+ "week": [5.6, 10.0, 8],
+ "scan": [16.8, 18.7],
+ "bars": {"t": [19.6, 22.0], "x": [300, 790], "base": 1500, "h": 260, "values": [6.9, 12.4], "cols": ["grey", "acc"], "badge": "×2"},
+ "cite": "Schoenfeld et al. 2018, Eur J Sport Sci · 30 men new to lifting · 8 weeks"
+}
