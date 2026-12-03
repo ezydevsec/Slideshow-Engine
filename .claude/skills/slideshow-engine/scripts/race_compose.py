@@ -74,10 +74,12 @@ def render(set_dir):
                 d.rectangle([x0 + 3, 236, x0 + seg - 3, 242], fill=c)
         elif beat:
             runs(d, beat["lines"], 120, 76)
-            if sp.get("cite") and t >= sp.get("cite_t", 99): f = F(IM, 24); d.text(((W - d.textlength(sp["cite"], font=f)) / 2, 120 + 86 * len(beat["lines"]) + 14), sp["cite"], font=f, fill=COL["grey"])
+            if sp.get("cite") and t >= sp.get("cite_t", 99): f = F(IM, 26); d.text(((W - d.textlength(sp["cite"], font=f)) / 2, sp.get("cite_y", 1690)), sp["cite"], font=f, fill=COL["grey"])
         if t >= 0.0 and t < lt:
             f = F(IS, 34)
-            for txt, x, c in sp.get("labels", []): d.text((x - d.textlength(txt, font=f) / 2, sp.get("label_y", 300)), txt, font=f, fill=COL[c])
+            for lab in sp.get("labels", []):
+                txt, x, c = lab[:3]; ly = lab[3] if len(lab) > 3 else sp.get("label_y", 300)
+                d.text((x - d.textlength(txt, font=f) / 2, ly), txt, font=f, fill=COL[c])
         # vertical bars
         if bars and wk and t >= wk["t"][0] and t < lt:
             mx = max(bars["values"]); p = ease(prog) if t < bars.get("show", 99) else 1.0
