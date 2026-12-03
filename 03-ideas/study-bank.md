@@ -2,10 +2,11 @@
 
 Rules: use his **topics and the papers**, never his wording, jokes or insults; never present him as endorsing EARND. A study goes in a video only once it's marked **verified** (checked on PubMed or the abstract, real numbers noted). Skip physique, PED/"natty", diet and medical topics.
 
-Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); last study post 2026-11-25 (DgLFNbTBQ1W).
+Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 2026-12-03 found no newer posts; last study post 2026-11-25 (DgLFNbTBQ1W).
 
 | Post date | Post | Views | Claim | Studies cited | Study-race angle (@earndapp) | Status |
 |---|---|---|---|---|---|---|
+| 11-29 | DgVv3FAt7-N | 127K | Clip with no caption (no claim) | none | n/a | n/a |
 | 11-30 | DgYBrdch7JD | 88K (1 day) | Cable RDL with the thigh internally rotated + adducted and a lean to the working side for a deeper glute-max stretch | none | n/a; topic for a women's-strength "swap this for this" (our words, and our method: 2 hard sets, not his "10 sets") | n/a |
 | 11-27 | DgOZ17WDT9s | n/a (photos) | Thanksgiving photos | none | skip (personal) | n/a |
 | 11-28 | DgSwStkhTAR | 56K (1 day) | Unilateral (one-arm) pulldowns for a lat imbalance | none | n/a (topic for a pick-1 option) | n/a |
