@@ -60,6 +60,8 @@ Use the X variant for text posts where given.
 **Hashtags:** #gymtok #liftingapp #workouttracker #progressiveoverload #iphonetips
 **X variant:** "Just launched EARND: a gym tracker where you log sets from the Lock Screen. Tap ✓, the rest timer starts in the Dynamic Island. Never unlock your phone mid-workout. On the App Store now 👇" + the clip, App Store link in the first reply.
 
+**Founder 3 Dec: posts 3–6 go on @ezyxbt only** (the @earndapp versions are dropped; @earndapp stays on subtle mascot content).
+
 **Build status (2 Dec):** Post 2 built as `04-sets/2026-12-02-*-hero2-earned`; method moved to `2026-12-04-*-hero3-method` (Fri 4 Dec); problem to `2026-12-07-*-hero4-problem` (Mon 7 Dec, both still need the launch CTA check before sending).
 
 ### Post 2 · Wed 2 Dec · THE EARNED MOMENT (launch announcement, pin this)

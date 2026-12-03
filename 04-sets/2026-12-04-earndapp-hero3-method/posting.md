@@ -8,3 +8,5 @@
 - **AI-generated content label:** OFF (real app footage and real photos; music is generated but nothing visual is AI)
 - **Before posting:** no download link (pre-launch). Text is baked in: add nothing in TikTok's editor.
 - **Note:** THE METHOD. Reel on TikTok + Reels; the 5-slide carousel on Instagram.
+
+**DROPPED (founder 3 Dec): hero posts 3–6 go on @ezyxbt only.**
