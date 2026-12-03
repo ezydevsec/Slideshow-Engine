@@ -1,0 +1,113 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "chrome limbs Higgsfield Nano Banana Pro + Kling 3.0 pro, music ElevenLabs: AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -5,
+ "dur": 15.5,
+ "loop_t": 14.2,
+ "cite_t": 9.6,
+ "format": "short study race, recreated from @appforthegym 'Lift the weight vs squeeze the muscle' (2.8M, founder link 3 Dec)",
+ "topic_source": "Schoenfeld et al. 2018, Eur J Sport Sci (verified 18 Nov): 30 untrained men, 8 weeks, biceps +6.9% vs +12.4%",
+ "caption": "30 guys, same curls, 8 weeks. the only difference was what they focused on. source: Schoenfeld et al. 2018 (Eur J Sport Sci) #biceps #armday #gymtok #exercisescience #mindmuscleconnection",
+ "title": [
+  [
+   [
+    "Lift",
+    "blue"
+   ],
+   [
+    " vs ",
+    "white"
+   ],
+   [
+    "squeeze.",
+    "acc"
+   ]
+  ]
+ ],
+ "sub": "Which grows more biceps?",
+ "labels": [
+  [
+   "Lift the weight",
+   290,
+   "blue"
+  ],
+  [
+   "Squeeze the muscle",
+   790,
+   "acc"
+  ]
+ ],
+ "label_y": 330,
+ "weeks": {
+  "t": [
+   2.6,
+   9.4
+  ],
+  "n": 8
+ },
+ "bars": {
+  "x": [
+   290,
+   790
+  ],
+  "values": [
+   6.9,
+   12.4
+  ],
+  "cols": [
+   "blue",
+   "acc"
+  ],
+  "base": 1600,
+  "h": 230,
+  "label": "BICEPS GROWTH",
+  "fmt": "+{:.1f}%",
+  "show": 9.6
+ },
+ "beats": [
+  {
+   "t": [
+    9.6,
+    12.2
+   ],
+   "lines": [
+    [
+     [
+      "Squeezing won.",
+      "acc"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": [
+    12.2,
+    14.2
+   ],
+   "lines": [
+    [
+     [
+      "Same workout.",
+      "white"
+     ]
+    ],
+    [
+     [
+      "Different focus.",
+      "acc"
+     ]
+    ]
+   ]
+  }
+ ],
+ "cite": "Schoenfeld et al. 2018 · 30 men new to lifting · 8 weeks",
+ "out": "race-squeeze.mp4",
+ "set_id": "2026-12-06-liftstudies-race-squeeze",
+ "new_format_test": "@appforthegym study race (founder links 3 Dec), first run on @lift.studies"
+}
