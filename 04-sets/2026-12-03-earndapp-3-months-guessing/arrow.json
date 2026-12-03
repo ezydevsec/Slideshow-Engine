@@ -1,0 +1,97 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose (generated art): AI label ON",
+ "format": "pain cover, 5 slides, mascot, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "'3 months vs 3 years' comparison cover (bluebro 63K, 11× median)",
+ "topic_source": "EARND method; content pillar 4 (the problem)",
+ "caption": "3 months of guessing vs 3 months with a plan. same gym, same effort. #progressiveoverload #gymtips #gymtok #upperlower #workoutplan",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "3 months of guessing",
+     false
+    ],
+    [
+     "vs 3 months",
+     false
+    ],
+    [
+     "with a plan",
+     true
+    ]
+   ],
+   "sub": "(same gym. same effort.)",
+   "pose": "thinking"
+  },
+  {
+   "type": "structure",
+   "title": "the difference",
+   "sub": "it's not effort.",
+   "items": [
+    "guessing: same weights every week",
+    "guessing: new exercises every monday",
+    "plan: same exercises, a number to beat",
+    "plan: weight up when you earn it"
+   ],
+   "note": "same 3 months. different result."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the number to beat,",
+     false
+    ],
+    [
+     "on every",
+     false
+    ],
+    [
+     "set",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "month 1 with a plan",
+   "sub": "boring on purpose.",
+   "items": [
+    "week 0: find your weights",
+    "2 hard sets, 4–8 reps",
+    "hit 8 on every set → add weight"
+   ],
+   "note": "rest 3 min between sets."
+  },
+  {
+   "type": "structure",
+   "title": "month 3",
+   "sub": "what changes.",
+   "items": [
+    "you know your numbers",
+    "you can see if you're stronger",
+    "no fresh start in january"
+   ],
+   "note": "beat last week. every week."
+  }
+ ],
+ "set_id": "2026-12-03-earndapp-3-months-guessing",
+ "status": "draft, for approval",
+ "post_at": "23:00"
+}

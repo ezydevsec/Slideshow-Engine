@@ -1,0 +1,103 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "'ranked by what the studies show' (dialed.lift 254K, 190K)",
+ "topic_source": "Krieger 2010 (verified 11-17): multiple sets ~40% more hypertrophy than 1; 2–3 vs 4–6 not significantly different",
+ "caption": "how many sets per exercise? ranked by what the studies show #gymtok #tierlist #hypertrophy #sciencebasedlifting #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "how many sets",
+    "per exercise?"
+   ],
+   "sub": "ranked by what the studies show.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "per exercise, per session.",
+   "rows": [
+    [
+     "S",
+     [
+      "2–3 hard sets"
+     ]
+    ],
+    [
+     "A",
+     [
+      "4–6 sets"
+     ]
+    ],
+    [
+     "C",
+     [
+      "1 set"
+     ]
+    ],
+    [
+     "✗",
+     [
+      "10 sets"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "2–3 hard sets",
+   "works": "most of the growth",
+   "lines": [
+    "multiple sets grew more than one.",
+    "2–3 got most of it."
+   ],
+   "pose": "preacher-curl",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "4–6 sets",
+   "works": "a little more, maybe",
+   "lines": [
+    "not clearly better than 2–3.",
+    "twice the time."
+   ],
+   "pose": "chest-press"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "1 set",
+   "works": "less",
+   "lines": [
+    "still works.",
+    "multiple sets grew about 40% more."
+   ],
+   "pose": "leg-press"
+  },
+  {
+   "type": "tier",
+   "tier": "✗",
+   "name": "10 sets",
+   "works": "your patience",
+   "lines": [
+    "junk volume.",
+    "the last 7 do almost nothing."
+   ],
+   "pose": "walking-sore"
+  }
+ ],
+ "set_id": "2026-12-03-ryo-tier-sets-per-exercise",
+ "status": "draft, for approval",
+ "post_at": "19:40"
+}

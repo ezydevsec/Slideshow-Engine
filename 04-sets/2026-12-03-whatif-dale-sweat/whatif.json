@@ -1,0 +1,50 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D): AI label ON",
+ "format": "Dale myth-bust (neuronvisuals 8.9M, purple.faction 4.6M structure), app + App Store card on slide 3",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "sweat is mostly water (not fat or muscle); progress = beating last week's numbers",
+ "caption": "dale lost 3 kg of sweat. gains. #gymhumor #gymtok #gymmyths #whatif #gymmemes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-03-whatif-dale-sweat/sweat.png",
+   "text": "Dale's rule: more sweat = more muscle.",
+   "counter": "set 1"
+  },
+  {
+   "image": "04-sets/2026-12-03-whatif-dale-sweat/sweat.png",
+   "text": "so he lifts in a sauna suit. 3 kg of sweat gone!",
+   "counter": "set 9"
+  },
+  {
+   "image": "04-sets/2026-12-03-whatif-dale-sweat/sweat.png",
+   "text": "real life: sweat is water. muscle comes from beating last week's numbers.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-soreness/stairs.png",
+   "text": "next morning: Dale drinks a glass of water. the 3 kg are back.",
+   "counter": "day 2"
+  },
+  {
+   "image": "04-sets/2026-12-03-whatif-dale-sweat/sweat.png",
+   "text": "don't be Dale. count reps, not puddles.",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ],
+ "set_id": "2026-12-03-whatif-dale-sweat",
+ "status": "draft, for approval",
+ "post_at": "22:50"
+}

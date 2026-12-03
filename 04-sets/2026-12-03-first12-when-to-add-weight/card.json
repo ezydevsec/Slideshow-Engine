@@ -1,0 +1,118 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "theme": "notebook",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: notebook cards + real app screen",
+ "format": "beginner checklist (notebook)",
+ "new_format_test": "'how to know when to add weight'",
+ "pain_cover": false,
+ "topic_source": "EARND double progression",
+ "caption": "how to know when to add weight. no guessing, one rule #gymtipsforbeginners #progressiveoverload #beginnergym #gymtok #howtolift",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "how to know",
+     false
+    ],
+    [
+     "when to add",
+     false
+    ],
+    [
+     "weight",
+     true
+    ]
+   ],
+   "sub": "(one rule. no guessing.)",
+   "size": 120
+  },
+  {
+   "type": "list",
+   "title": "the rule:",
+   "rows": [
+    [
+     "1. pick a weight for 4–8 reps",
+     ""
+    ],
+    [
+     "2. do 2 hard sets",
+     ""
+    ],
+    [
+     "3. every set hits 8? add 2.5 kg",
+     ""
+    ],
+    [
+     "4. back to 4–5 reps",
+     ""
+    ],
+    [
+     "5. build to 8 again",
+     ""
+    ]
+   ],
+   "note": "that's double progression."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "step 3 is",
+     false
+    ],
+    [
+     "this moment",
+     true
+    ]
+   ],
+   "lines": [
+    "every set hit 8. the weight goes up."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "not every set",
+     false
+    ],
+    [
+     "hit 8?",
+     true
+    ]
+   ],
+   "body": [
+    "same weight next time.",
+    "that's not failing. that's the plan working."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "save this.",
+     false
+    ],
+    [
+     "use it monday.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for the next 12 weeks."
+   ],
+   "body_size": 52
+  }
+ ],
+ "set_id": "2026-12-03-first12-when-to-add-weight",
+ "status": "draft, for approval",
+ "post_at": "17:50"
+}

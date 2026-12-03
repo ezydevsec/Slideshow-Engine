@@ -1,0 +1,90 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "tweet-card cover + native tip slides, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "tweet-card cover, organic retest 5 of 5 (founder 1 Dec)",
+ "topic_source": "founder voice; no stats claimed",
+ "caption": "i used to change my program every monday. now the only thing that changes is the weight. #buildinpublic #gymtok #progressiveoverload #gymtips #workoutplan",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "image",
+   "src": "04-sets/2026-12-03-ezyxbt-tweetcard-every-monday/final/preview/card-01.jpg",
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p062.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "every monday was a new plan",
+   "lines": [
+    "new split",
+    "new exercises",
+    "same weights"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i use now",
+   "text": "same plan. last week's numbers on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built it. it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p107.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the only thing that changes",
+   "lines": [],
+   "text": "the weight. when every set hits 8."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "stop restarting.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-03-ezyxbt-tweetcard-every-monday",
+ "status": "draft, for approval",
+ "post_at": "17:20"
+}

@@ -1,0 +1,94 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "format": "contrast-line micro-parable (neuronvisuals 645K 'finish early and you get their work', smarterchoicevs 248K)",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona; double progression (reps drop after a weight jump, then build back)",
+ "caption": "he looked weaker for a week. #progressiveoverload #discipline #gymtok #gymmotivation #consistency",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "the one who added 2.5 kg",
+     "white",
+     62
+    ],
+    [
+     "looked weaker for a week.",
+     "gold",
+     62
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "fewer reps. same effort.",
+     "white",
+     54
+    ],
+    [
+     "everyone saw him struggle.",
+     "grey",
+     44
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/earned-card.png",
+   "lines": [
+    [
+     "he only added it",
+     "white",
+     56
+    ],
+    [
+     "when he'd earned it.",
+     "grey",
+     44
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/alone.png",
+   "lines": [
+    [
+     "week 12.",
+     "white",
+     80
+    ],
+    [
+     "the only one who got stronger.",
+     "grey",
+     44
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-11-22-quietreps-video-study-recovery/hf/start.png",
+   "lines": [
+    [
+     "look weak for a week.",
+     "white",
+     62
+    ],
+    [
+     "get strong for a year.",
+     "gold",
+     62
+    ]
+   ]
+  }
+ ],
+ "set_id": "2026-12-03-quietreps-looked-weaker",
+ "status": "draft, for approval",
+ "post_at": "22:30"
+}

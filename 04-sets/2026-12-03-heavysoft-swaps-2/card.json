@@ -1,0 +1,123 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "theme": "women",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
+ "format": "'swap this for this' cards #2 (account's core format)",
+ "new_format_test": false,
+ "pain_cover": true,
+ "topic_source": "EARND method",
+ "caption": "3 more swaps that make your gym time count. swap 1 changes everything #girlswholift #gymtok #gymtips #liftheavy #womenwholift",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "an hour at the gym",
+     false
+    ],
+    [
+     "and nothing",
+     false
+    ],
+    [
+     "changes?",
+     true
+    ]
+   ],
+   "sub": "3 swaps. swap #1 changes everything.",
+   "image": "04-sets/2026-12-02-heavysoft-leg-press-feet/legpress.png"
+  },
+  {
+   "type": "list",
+   "title": "the 3 swaps",
+   "rows": [
+    [
+     "cardio first → weights first",
+     ""
+    ],
+    [
+     "a new class daily → one plan",
+     ""
+    ],
+    [
+     "5 sets of 20 → 2 hard sets",
+     ""
+    ]
+   ],
+   "note": "same hour. more of it counts."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "swap #2:",
+     false
+    ],
+    [
+     "one plan,",
+     false
+    ],
+    [
+     "a number to beat",
+     true
+    ]
+   ],
+   "lines": [
+    "that's what one plan looks like."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "swap",
+   "n": "1",
+   "from": "cardio first",
+   "to": "weights first",
+   "body": [
+    "lift while you're fresh.",
+    "walk after if you want to."
+   ],
+   "img_to": "04-sets/2026-12-02-heavysoft-glutes-ranked/rdl.png"
+  },
+  {
+   "type": "swap",
+   "n": "3",
+   "from": "5 sets of 20",
+   "to": "2 hard sets of 4–8",
+   "body": [
+    "stop 1 rep before you can't.",
+    "rest 3 min."
+   ],
+   "img_to": "04-sets/2026-12-02-heavysoft-leg-press-feet/legpress.png"
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "heavy",
+     false
+    ],
+    [
+     "and soft.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for one swap at a time."
+   ]
+  }
+ ],
+ "set_id": "2026-12-03-heavysoft-swaps-2",
+ "status": "draft, for approval",
+ "post_at": "23:10"
+}

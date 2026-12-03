@@ -1,0 +1,96 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "'things i wish i knew' native tips, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "'I wish I knew…' (elizabethgracefit 1.3M, Watch) in founder voice",
+ "topic_source": "founder voice; EARND method",
+ "caption": "things i wish i knew in my first year of lifting. number 3 is why i built an app #gymtips #beginnergym #gymtok #progressiveoverload #lifting",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "things i wish i knew in my first year of lifting",
+   "sub": "",
+   "hook_y": 0.14
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p073.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "1–3",
+   "lines": [
+    "2 hard sets beat 5 easy ones",
+    "same exercises for months is fine",
+    "write every set down"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p112.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "number 3 is why i built this",
+   "text": "last time and today's target, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p015.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "4–5",
+   "lines": [
+    "rest 3 min, not 60 s",
+    "add weight when every set hits 8"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p116.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "save it for year 1.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-03-ezyxbt-wish-i-knew",
+ "status": "draft, for approval",
+ "post_at": "19:20"
+}

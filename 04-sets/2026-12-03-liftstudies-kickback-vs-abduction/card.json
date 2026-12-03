@@ -1,0 +1,130 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "theme": "science",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: drawn cards + real app screen",
+ "format": "study duel, result as the hook",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "Attarieh et al. 2026, J Strength Cond Res (PMID 42842490), verified 27 Nov: 17 untrained adults, 10 weeks, 2×/week, one leg each; glute max ~9% (kickback) vs ~5% (abduction); abduction upper glutes +10%, lower +1%",
+ "caption": "kickback or abduction machine: which grows your glutes? one leg did each for 10 weeks. source: Attarieh et al. 2026 (J Strength Cond Res), small study #glutes #gluteworkout #exercisescience #gymtok #girlswholift",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "kickback or",
+     false
+    ],
+    [
+     "abduction machine:",
+     false
+    ],
+    [
+     "which grows",
+     false
+    ],
+    [
+     "your glutes?",
+     true
+    ]
+   ],
+   "sub": "one leg did each. 10 weeks. MRI.",
+   "size": 110,
+   "sub_size": 56
+  },
+  {
+   "type": "study",
+   "q": "kickbacks grew more.",
+   "size": 96,
+   "meta": [
+    "17 young adults · 10 weeks",
+    "one leg kickbacks, one leg abduction",
+    "total glute growth, MRI"
+   ],
+   "bars": [
+    [
+     "cable kickback",
+     9
+    ],
+    [
+     "cable abduction",
+     5
+    ]
+   ],
+   "label": "total glute growth, about",
+   "cite": "Attarieh et al. 2026, J Strength Cond Res"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "one leg each,",
+     false
+    ],
+    [
+     "every set",
+     false
+    ],
+    [
+     "logged",
+     true
+    ]
+   ],
+   "lines": [
+    "same weeks, same effort, numbers written down. that's how you compare."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the catch",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "abduction grew the UPPER glutes most (about +10%).",
+    "kickbacks grew the lower glutes.",
+    "17 people. one study."
+   ],
+   "body_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "so do both.",
+     false
+    ],
+    [
+     "kickbacks",
+     false
+    ],
+    [
+     "first.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for one study a day."
+   ],
+   "body_size": 56
+  }
+ ],
+ "set_id": "2026-12-03-liftstudies-kickback-vs-abduction",
+ "status": "draft, for approval",
+ "post_at": "23:30"
+}

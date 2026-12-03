@@ -1,0 +1,129 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "theme": "women",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro): AI label ON",
+ "format": "scored ranking /10 #2 (gymbratzzzz 981K, aaliyahwellness 477K)",
+ "new_format_test": "scored ranking #2",
+ "pain_cover": false,
+ "topic_source": "shoulder exercise selection (opinion, our words)",
+ "caption": "every shoulder exercise, scored out of 10. the one everyone does first is a 4 #shoulderworkout #girlswholift #gymtok #upperbody #delts",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "ranking the best",
+     false
+    ],
+    [
+     "shoulder exercises",
+     true
+    ],
+    [
+     "out of 10",
+     false
+    ]
+   ],
+   "sub": "(the one everyone does first is a 4)",
+   "image": "04-sets/2026-12-03-heavysoft-shoulders-scored/lateral.png"
+  },
+  {
+   "type": "list",
+   "title": "the whole ranking",
+   "rows": [
+    [
+     "lateral raise",
+     "9/10"
+    ],
+    [
+     "machine shoulder press",
+     "8/10"
+    ],
+    [
+     "rear delt fly",
+     "8/10"
+    ],
+    [
+     "front raise",
+     "4/10"
+    ]
+   ],
+   "note": "the 9 is the one that makes shoulders look round."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "a 9/10",
+     false
+    ],
+    [
+     "only works if",
+     false
+    ],
+    [
+     "the weight moves",
+     true
+    ]
+   ],
+   "lines": [
+    "same dumbbells for months? it stops being a 9."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "lateral raise",
+   "score": "9/10",
+   "body": [
+    "the side of the shoulder.",
+    "light, strict, elbows lead."
+   ],
+   "image": "04-sets/2026-12-03-heavysoft-shoulders-scored/lateral.png"
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "rear delt fly",
+   "score": "8/10",
+   "body": [
+    "the back of the shoulder.",
+    "everyone skips it.",
+    "chest on the pad, arms wide, pull back.",
+    "2 hard sets of 4–8."
+   ]
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "front raise:",
+     false
+    ],
+    [
+     "4/10",
+     true
+    ]
+   ],
+   "body": [
+    "the front of your shoulder already works on every press.",
+    "skip it, do another lateral raise set."
+   ]
+  }
+ ],
+ "set_id": "2026-12-03-heavysoft-shoulders-scored",
+ "status": "draft, for approval",
+ "post_at": "19:10"
+}

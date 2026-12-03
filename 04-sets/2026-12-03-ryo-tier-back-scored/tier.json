@@ -1,0 +1,115 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "scored ranking /10 on Ryo (gymbratzzzz 981K, aaliyahwellness 477K, dialed.lift back ranking 109K)",
+ "topic_source": "opinion ranking (our words); dialed.lift: deadlift C for the back",
+ "caption": "pulldowns every week and still no back? every back exercise, scored out of 10 #backworkout #tierlist #gymtok #lats #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "pulldowns every week",
+    "and still no back?"
+   ],
+   "sub": "every back exercise, scored /10.",
+   "pose": "pulldown"
+  },
+  {
+   "type": "list",
+   "title": "the scores",
+   "sub": "for growing your back.",
+   "rows": [
+    [
+     "S",
+     [
+      "lat pulldown 9",
+      "dumbbell row 9"
+     ]
+    ],
+    [
+     "A",
+     [
+      "pull-up 8"
+     ]
+    ],
+    [
+     "B",
+     [
+      "straight-arm pulldown 7"
+     ]
+    ],
+    [
+     "C",
+     [
+      "deadlift 5"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "lat pulldown",
+   "works": "lats · 9/10",
+   "lines": [
+    "easy to load, easy to add weight.",
+    "elbows to your back pockets."
+   ],
+   "pose": "pulldown",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "dumbbell row",
+   "works": "mid back · 9/10",
+   "lines": [
+    "one arm, braced on the bench.",
+    "pull to your hip, not your chest."
+   ],
+   "pose": "single-arm-row"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "pull-up",
+   "works": "lats · 8/10",
+   "lines": [
+    "great, until you can't add weight.",
+    "then it's a pulldown with extra steps."
+   ],
+   "pose": "pull-up"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "straight-arm pulldown",
+   "works": "lats · 7/10",
+   "lines": [
+    "good stretch, no biceps.",
+    "a finisher, not the main lift."
+   ],
+   "pose": "straight-arm-pulldown"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "deadlift",
+   "works": "everything · 5/10 for back",
+   "lines": [
+    "a great lift.",
+    "just not the best one for your back."
+   ],
+   "pose": "deadlift"
+  }
+ ],
+ "set_id": "2026-12-03-ryo-tier-back-scored",
+ "status": "draft, for approval",
+ "post_at": "17:40"
+}
