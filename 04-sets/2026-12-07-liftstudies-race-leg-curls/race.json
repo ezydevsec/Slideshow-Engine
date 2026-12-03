@@ -1,0 +1,119 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "chrome limbs Higgsfield Nano Banana Pro + Kling 3.0 pro, music ElevenLabs: AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -5,
+ "dur": 15.5,
+ "loop_t": 14.2,
+ "cite_t": 9.6,
+ "format": "short study race, recreated from @appforthegym 'Seated vs lying leg curls' (1.9M, founder link 3 Dec)",
+ "topic_source": "Maeo et al. 2021, Med Sci Sports Exerc 53(4):825–837 (PMID 33009197, verified 3 Dec): 20 adults, one leg each, 12 weeks, MRI; whole hamstrings +14% seated vs +9% prone",
+ "caption": "same weight, same reps. one leg sat, one lay down. 12 weeks, MRI. source: Maeo et al. 2021 (Med Sci Sports Exerc) #hamstrings #legday #gymtok #exercisescience #legcurl",
+ "title": [
+  [
+   [
+    "Seated",
+    "acc"
+   ],
+   [
+    " vs ",
+    "white"
+   ],
+   [
+    "lying",
+    "blue"
+   ]
+  ],
+  [
+   [
+    "leg curls.",
+    "white"
+   ]
+  ]
+ ],
+ "sub": "Which grows more hamstring?",
+ "labels": [
+  [
+   "Lying",
+   300,
+   "blue"
+  ],
+  [
+   "Seated",
+   780,
+   "acc"
+  ]
+ ],
+ "label_y": 1300,
+ "weeks": {
+  "t": [
+   2.6,
+   9.4
+  ],
+  "n": 12
+ },
+ "bars": {
+  "x": [
+   300,
+   780
+  ],
+  "values": [
+   9,
+   14
+  ],
+  "cols": [
+   "blue",
+   "acc"
+  ],
+  "base": 1640,
+  "h": 190,
+  "label": "",
+  "fmt": "+{:.0f}%",
+  "show": 9.6
+ },
+ "beats": [
+  {
+   "t": [
+    9.6,
+    12.2
+   ],
+   "lines": [
+    [
+     [
+      "Seated won.",
+      "acc"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": [
+    12.2,
+    14.2
+   ],
+   "lines": [
+    [
+     [
+      "Same curl.",
+      "white"
+     ]
+    ],
+    [
+     [
+      "Longer stretch.",
+      "acc"
+     ]
+    ]
+   ]
+  }
+ ],
+ "cite": "Maeo et al. 2021 · 20 adults · one leg each · 12 weeks",
+ "out": "race-leg-curls.mp4",
+ "set_id": "2026-12-07-liftstudies-race-leg-curls",
+ "new_format_test": "@appforthegym study race (founder links 3 Dec), first run on @lift.studies"
+}

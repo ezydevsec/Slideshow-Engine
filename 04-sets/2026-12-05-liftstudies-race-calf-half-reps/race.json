@@ -1,0 +1,119 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "chrome limbs Higgsfield Nano Banana Pro + Kling 3.0 pro, music ElevenLabs: AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -5,
+ "dur": 15.5,
+ "loop_t": 14.2,
+ "cite_t": 9.6,
+ "format": "short study race, recreated from @appforthegym 'Half reps vs full reps' (4.7M / 68K saves, founder link 3 Dec)",
+ "topic_source": "Kassiano et al. 2023, J Strength Cond Res 37(9):1746–1753 (verified 3 Dec): 42 young women, 8 weeks; inner calf +3.4 / +6.7 / +15.2%",
+ "caption": "half reps grew more than twice the calf of full reps. but only one half. source: Kassiano et al. 2023 (J Strength Cond Res), 42 young women, 8 weeks #calves #legday #gymtok #exercisescience #calfraises",
+ "title": [
+  [
+   [
+    "Half reps",
+    "white"
+   ]
+  ],
+  [
+   [
+    "vs full reps.",
+    "white"
+   ]
+  ]
+ ],
+ "sub": "Which grows more calf?",
+ "labels": [
+  [
+   "Top half",
+   220,
+   "blue"
+  ],
+  [
+   "Full reps",
+   540,
+   "white"
+  ],
+  [
+   "Bottom half",
+   850,
+   "acc"
+  ]
+ ],
+ "label_y": 330,
+ "weeks": {
+  "t": [
+   2.6,
+   9.4
+  ],
+  "n": 8
+ },
+ "bars": {
+  "x": [
+   220,
+   540,
+   850
+  ],
+  "values": [
+   3.4,
+   6.7,
+   15.2
+  ],
+  "cols": [
+   "blue",
+   "white",
+   "acc"
+  ],
+  "base": 1600,
+  "h": 230,
+  "label": "INNER CALF GROWTH",
+  "fmt": "+{:.0f}%",
+  "show": 9.6
+ },
+ "beats": [
+  {
+   "t": [
+    9.6,
+    12.2
+   ],
+   "lines": [
+    [
+     [
+      "Half reps won.",
+      "white"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": [
+    12.2,
+    14.2
+   ],
+   "lines": [
+    [
+     [
+      "But only the",
+      "white"
+     ]
+    ],
+    [
+     [
+      "bottom half.",
+      "acc"
+     ]
+    ]
+   ]
+  }
+ ],
+ "cite": "Kassiano et al. 2023 · 42 young women · 8 weeks",
+ "out": "race-calf.mp4",
+ "set_id": "2026-12-05-liftstudies-race-calf-half-reps",
+ "new_format_test": "@appforthegym study race (founder links 3 Dec), first run on @lift.studies"
+}

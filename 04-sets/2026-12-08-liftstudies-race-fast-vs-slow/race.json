@@ -1,0 +1,131 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "chrome limbs Higgsfield Nano Banana Pro + Kling 3.0 pro, music ElevenLabs: AI label ON",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "clip": "hf/clip.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -5,
+ "dur": 15.5,
+ "loop_t": 14.2,
+ "cite_t": 9.6,
+ "format": "short study race, recreated from @appforthegym 'Fast vs slow' (1.2M, founder link 3 Dec)",
+ "topic_source": "Kojić et al. 2021, Biology of Sport (verified 3 Dec): 20 untrained, 7 weeks, curls with 1 s vs 4 s lowering; muscle thickness increased equally; strength +6.0 kg slow vs +3.3 kg fast",
+ "caption": "fast curls vs slow curls for 7 weeks. same muscle. not the same strength. source: Kojić et al. 2021 (Biology of Sport), 20 beginners #biceps #armday #gymtok #exercisescience #tempo",
+ "title": [
+  [
+   [
+    "Fast",
+    "blue"
+   ],
+   [
+    " vs ",
+    "white"
+   ],
+   [
+    "slow.",
+    "acc"
+   ]
+  ]
+ ],
+ "sub": "Which builds bigger biceps?",
+ "labels": [
+  [
+   "Fast · 1 s down",
+   290,
+   "blue"
+  ],
+  [
+   "Slow · 4 s down",
+   790,
+   "acc"
+  ]
+ ],
+ "label_y": 330,
+ "weeks": {
+  "t": [
+   2.6,
+   9.4
+  ],
+  "n": 7
+ },
+ "metrics": {
+  "y": 1360,
+  "rows": [
+   [
+    "Muscle",
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Strength",
+    [
+     0.55,
+     1.0
+    ]
+   ]
+  ],
+  "cols": [
+   "blue",
+   "acc"
+  ]
+ },
+ "beats": [
+  {
+   "t": [
+    9.6,
+    12.2
+   ],
+   "lines": [
+    [
+     [
+      "Same growth.",
+      "white"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": [
+    12.2,
+    14.2
+   ],
+   "lines": [
+    [
+     [
+      "But slow lowering",
+      "white"
+     ]
+    ],
+    [
+     [
+      "almost doubled strength.",
+      "acc"
+     ]
+    ],
+    [
+     [
+      "+3.3 kg",
+      "blue"
+     ],
+     [
+      "  vs  ",
+      "grey"
+     ],
+     [
+      "+6.0 kg",
+      "acc"
+     ]
+    ]
+   ]
+  }
+ ],
+ "cite": "Kojić et al. 2021 · 20 beginners · 7 weeks",
+ "out": "race-fast-slow.mp4",
+ "set_id": "2026-12-08-liftstudies-race-fast-vs-slow",
+ "new_format_test": "@appforthegym study race (founder links 3 Dec), first run on @lift.studies"
+}
