@@ -1,0 +1,117 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "format": "whatif-escalation-slideshow (pixel art; back from 3D, founder 4 Dec)",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "Dale persona; one exercise per muscle part (gate passed 4 Dec)",
+ "caption": "what if Dale only did curls for 12 weeks? 👇 #gymhumor #gymtok #whatif #gymmemes #legday",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-whatif-dale-curls-only",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "14:50",
+ "hook_type": "H what-if",
+ "cover_style": "pixel level cover",
+ "slides": [
+  {
+   "type": "level",
+   "title": [
+    "WHAT IF DALE",
+    "ONLY DID CURLS",
+    "FOR 12 WEEKS?"
+   ],
+   "hl": 1,
+   "week": "WEEK 1",
+   "kg": "0 SQUATS",
+   "bar": 0.02,
+   "lv": "LV 1",
+   "load": "plates"
+  },
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S 12 WEEKS,",
+    "CURLS ONLY"
+   ],
+   "hl": 1,
+   "hl_last": true,
+   "rows": [
+    [
+     "WEEK 1",
+     "50 CURLS",
+     "arms: pumped"
+    ],
+    [
+     "WEEK 4",
+     "1,000 CURLS",
+     "squats: still 0"
+    ],
+    [
+     "WEEK 8",
+     "2,000 CURLS",
+     "the stairs won"
+    ],
+    [
+     "WEEK 12",
+     "3,000 CURLS",
+     "legs filed a complaint"
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "REAL LIFE:",
+    "ONE EXERCISE PER",
+    "MUSCLE. LEGS TOO."
+   ],
+   "hl": 2,
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "type": "level",
+   "title": [
+    "WEEK 12:",
+    "DALE TAKES",
+    "THE LIFT."
+   ],
+   "hl": 2,
+   "week": "WEEK 12",
+   "kg": "0 SQUATS",
+   "bar": 1.0,
+   "lv": "LV 12 (ARMS)",
+   "load": "plates",
+   "sweat": true,
+   "caption": "one floor. every time."
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "2 HARD SETS",
+    "PER MUSCLE"
+   ],
+   "hl": 2,
+   "body": [
+    "twice a week.",
+    "upper / lower.",
+    "legs too, dale."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "set_id": "2026-12-04-whatif-video-half-kg-a-day",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "18:50",
+ "format": "what-if escalation video (pixel art; remake of the +1 rep / +1 kg winners, 903 / 899)",
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "new_format_test": false,
+ "topic_source": "remake ×5 of the pixel winners (rule 1); EARND rule: weight goes up only when every set hits 8",
+ "out": "half-kg-a-day.mp4",
+ "caption": "dale adds weight every single day. here's how that ends. #gymtok #progressiveoverload #gymhumor #whatif #overheadpress",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "title": [
+  "WHAT IF DALE ADDED",
+  "+0.5 KG EVERY DAY?"
+ ],
+ "start": 60,
+ "per_week": 0.5,
+ "unit": "KG",
+ "counter": "DAY",
+ "stages": [
+  {
+   "until_week": 120,
+   "load": "plates",
+   "caption": ""
+  },
+  {
+   "until_week": 520,
+   "load": "vending",
+   "caption": "about a vending machine"
+  },
+  {
+   "until_week": 1300,
+   "load": "cow",
+   "caption": "about a dairy cow"
+  },
+  {
+   "until_week": 2600,
+   "load": "car",
+   "caption": "about a small car"
+  }
+ ],
+ "end_title": [
+  "REAL LIFE:",
+  "YOU CAN'T ADD",
+  "WEIGHT EVERY DAY"
+ ],
+ "end_body": [
+  "hit 8 on every set first.",
+  "then the weight goes up.",
+  "dale skipped that part."
+ ],
+ "disclose": [
+  "Get the EARND app",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code; music bed generated (instrumental)"
+}

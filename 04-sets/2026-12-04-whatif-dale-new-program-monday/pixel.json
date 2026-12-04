@@ -1,0 +1,116 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "format": "whatif-escalation-slideshow (pixel art; back from 3D, founder 4 Dec)",
+ "new_format_test": false,
+ "pain_cover": true,
+ "topic_source": "Dale persona; pillar 4 (random workouts)",
+ "caption": "what if Dale started a new program every monday? 👇 #gymhumor #gymtok #whatif #gymmemes #workoutplan",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-whatif-dale-new-program-monday",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "22:50",
+ "hook_type": "H1 pain (as a joke)",
+ "cover_style": "pixel level cover",
+ "slides": [
+  {
+   "type": "level",
+   "title": [
+    "WHAT IF DALE STARTED",
+    "A NEW PROGRAM",
+    "EVERY MONDAY?"
+   ],
+   "hl": 1,
+   "week": "MONDAY 1",
+   "kg": "60 KG",
+   "bar": 0.02,
+   "lv": "PROGRAM 1",
+   "load": "plates"
+  },
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S YEAR,",
+    "A NEW PLAN A WEEK"
+   ],
+   "hl": 1,
+   "hl_last": true,
+   "rows": [
+    [
+     "MONDAY 1",
+     "60 KG",
+     "program: beast mode"
+    ],
+    [
+     "MONDAY 10",
+     "60 KG",
+     "program: shred 30"
+    ],
+    [
+     "MONDAY 26",
+     "60 KG",
+     "program: some guy's reel"
+    ],
+    [
+     "MONDAY 52",
+     "60 KG",
+     "52 programs. same weight."
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "REAL LIFE:",
+    "ONE PLAN.",
+    "A NUMBER TO BEAT."
+   ],
+   "hl": 2,
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "type": "level",
+   "title": [
+    "MONDAY 52:",
+    "DALE FINDS",
+    "A NEW PROGRAM."
+   ],
+   "hl": 2,
+   "week": "MONDAY 52",
+   "kg": "60 KG",
+   "bar": 1.0,
+   "lv": "PROGRAM 52",
+   "load": "plates",
+   "caption": "still 60 kg."
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "SAME PLAN.",
+    "BEAT LAST WEEK."
+   ],
+   "hl": 2,
+   "body": [
+    "same exercises for weeks.",
+    "the weight goes up",
+    "when you've earned it."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ]
+}

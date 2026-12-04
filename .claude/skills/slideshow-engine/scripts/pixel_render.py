@@ -9,10 +9,13 @@ pixel.json slides:
    "load": "plates"|"vending"|"cow"|"car", "caption": "optional line under the scene", "sweat": false}
   {"type": "stats", "title": [...], "rows": [["WEEK 1", "60 KG", ""], ...], "hl_last": true}
   {"type": "end", "title": [...], "body": ["line", ...], "footer": "disclosure line"}
+  {"type": "app", "title": [...], "hl": 1, "shot": "01-app/assets/...png", "crop": [x0,y0,x1,y1], "example": true}
+     real app screen in a stroked frame + the App Store card (slide-3 rule, 2026-12-01)
 Dale is our own character: red headband, blue vest. No game's art, fonts or logos.
 """
 import json, os, sys
 from PIL import Image, ImageDraw, ImageFont
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 LW, LH, S = 135, 240, 8
 W, H = LW * S, LH * S
@@ -107,7 +110,7 @@ def render(set_dir):
         elif t == "stats":
             img = Image.new("RGB", (W, H), SKY0); d = ImageDraw.Draw(img)
             y = title(d, s["title"], s.get("hl", -1), y=200) + 60
-            d.rectangle([70, y, W - 70, y + 4 + 120 * len(s["rows"])], outline=WHITE, width=6)
+            d.rectangle([70, y, W - 70, y + 40 + 120 * len(s["rows"])], outline=WHITE, width=6)
             for i, (a, b, c) in enumerate(s["rows"]):
                 ry = y + 30 + i * 120; last = s.get("hl_last") and i == len(s["rows"]) - 1
                 d.text((110, ry), a, font=F(48), fill=GOLD if last else WHITE)
@@ -122,6 +125,24 @@ def render(set_dir):
             if s.get("footer"):
                 fy = 1620
                 for ln in s["footer"]: ctext(d, ln, fy, F(42), (200, 195, 225)); fy += 60
+        elif t == "app":
+            from store_card import paste_card
+            root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../.."))
+            img = Image.new("RGB", (W, H), SKY0); d = ImageDraw.Draw(img)
+            y = title(d, s["title"], s.get("hl", -1), y=170) + 50
+            sh = Image.open(os.path.join(root, s["shot"])).convert("RGB"); c = s.get("crop", [0, 0, 1, 1])
+            sh = sh.crop((int(c[0] * sh.width), int(c[1] * sh.height), int(c[2] * sh.width), int(c[3] * sh.height)))
+            sw = 640; sh = sh.resize((sw, int(sh.height * sw / sh.width)))
+            maxh = 1420 - y - 40
+            if sh.height > maxh: sh = sh.crop((0, 0, sw, maxh))
+            x = (W - sw) // 2; y += 30
+            d.rectangle([x - 10, y - 10, x + sw + 10, y + sh.height + 10], fill=(42, 45, 48))
+            img.paste(sh, (x, y))
+            if s.get("example"):
+                f = F(34); tw = d.textlength("EXAMPLE", font=f)
+                d.rectangle([x + sw - tw - 30, y - 56, x + sw + 10, y - 10], fill=GOLD)
+                d.text((x + sw - tw - 10, y - 50), "EXAMPLE", font=f, fill=SKY0)
+            paste_card(img, H - 330, theme="dark")
         img.save(os.path.join(out, f"slide-{n:02d}.jpg"), quality=92); pages.append(img)
     sheet = Image.new("RGB", (len(pages) * 280, 490), "white")
     for i, p in enumerate(pages): sheet.paste(p.resize((270, 480)), (i * 280, 5))

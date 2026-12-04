@@ -1,0 +1,50 @@
+{
+ "video": "half-kg-a-day.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -8,
+ "music_fade": [
+  15.3,
+  16.8
+ ],
+ "music_curve": [
+  [
+   0,
+   -5
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11.8,
+   -2
+  ]
+ ],
+ "sfx": [
+  {
+   "t": 2.72,
+   "type": "hit",
+   "db": -8
+  },
+  {
+   "t": 5.29,
+   "type": "hit",
+   "db": -8
+  },
+  {
+   "t": 8.03,
+   "type": "hit",
+   "db": -8
+  },
+  {
+   "t": 11.8,
+   "type": "boom",
+   "db": -6
+  },
+  {
+   "t": 13.0,
+   "type": "ding",
+   "db": -12
+  }
+ ]
+}
