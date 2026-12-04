@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-ryo-strongest-4-steps
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 23:40 UK.** Format: 'how X approach Y: N steps' (study-niche structure 512K, Watch) as Ryo steps, App Store card on slide 3. App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 23:40 UK.** Format: 'how X approach Y: N steps' (study-niche structure 512K, Watch) as Ryo steps, App Store card on slide 3. App Store card on slide 3.
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

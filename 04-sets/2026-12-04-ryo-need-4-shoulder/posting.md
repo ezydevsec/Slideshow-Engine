@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-ryo-need-4-shoulder
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 15:40 UK.** Format: full tier grid on slide 1, tier slides, App Store card on slide 3. App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 15:40 UK.** Format: full tier grid on slide 1, tier slides, App Store card on slide 3. App Store card on slide 3.
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

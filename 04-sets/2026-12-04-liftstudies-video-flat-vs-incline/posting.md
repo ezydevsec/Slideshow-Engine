@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-liftstudies-video-flat-vs-incline
 
-**Status: draft, for approval. Post by hand Fri 4 Dec 19:30 UK** (@lift.studies video slot). Format: narrated study duel (@dialed.lift layout; founder link 3 Dec: their 'flat vs incline' 428K TikTok / 1.8M IG), recreated with the study re-verified.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 19:30 UK** (@lift.studies video slot). Format: narrated study duel (@dialed.lift layout; founder link 3 Dec: their 'flat vs incline' 428K TikTok / 1.8M IG), recreated with the study re-verified.
 
 - **Account:** @lift.studies
 - **Upload:** `flat-vs-incline.mp4` (1080×1920, narrated)

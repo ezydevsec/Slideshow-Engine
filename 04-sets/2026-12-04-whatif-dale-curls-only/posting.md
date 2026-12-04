@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-whatif-dale-curls-only
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 14:50 UK.** Format: pixel-art what-if slideshow (back from 3D Dale, founder 4 Dec: pixel posts 899–903 vs 3D 580–645). App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 14:50 UK.** Format: pixel-art what-if slideshow (back from 3D Dale, founder 4 Dec: pixel posts 899–903 vs 3D 580–645). App Store card on slide 3.
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

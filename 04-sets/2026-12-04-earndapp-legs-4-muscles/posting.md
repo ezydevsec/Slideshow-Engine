@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-earndapp-legs-4-muscles
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 19:00 UK.** Format: giant-number cover, pick-1 per muscle, mascot, app + App Store card on slide 3. App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 19:00 UK.** Format: giant-number cover, pick-1 per muscle, mascot, app + App Store card on slide 3. App Store card on slide 3.
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

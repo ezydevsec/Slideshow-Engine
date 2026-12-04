@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-heavysoft-back-every-part
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 19:10 UK.** Format: scored list on slide 1 (C3), one exercise per back part. App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 19:10 UK.** Format: scored list on slide 1 (C3), one exercise per back part. App Store card on slide 3.
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`
