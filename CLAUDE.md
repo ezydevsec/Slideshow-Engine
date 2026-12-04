@@ -19,7 +19,7 @@ daily_batch_size: 24  # founder 2026-12-01: 8 accounts × 3 posts a day (@earnda
 winner_variation_share: 0.6
 trend_communities: [r/naturalbodybuilding, r/StrongerByScience, r/GYM]
 trend_scan: daily, 03:40 London (founder, 2026-11-17, so it is done before drafts at ~04:40; was 04:30, 00:00, 07:47), trend file refreshed every day (founder, 2026-11-06; replaces the weekly scan). No sound bank since 2026-11-19 (founder).
-stats_pull: weekly, Sunday morning (founder, 2026-11-01), Apify only (founder, 2026-11-22: the Postiz stats task was deleted). One clockworks/tiktok-scraper run on all 8 accounts (founder 2026-12-01: + @heavy.and.soft, @lift.studies, @first12weeks), capped at $0.50, updates 07-results/performance.csv and drafts the weekly review.
+stats_pull: **daily Mon–Sat at 03:10 London** (founder 2026-12-04, for fast iteration: same scraper on the 8 accounts, latest 10 posts each, capped at $0.50, scores day-1 numbers vs each account's median, queues remakes of winners, swaps out flops, gives 7-day verdicts, writes 07-results/daily/YYYY-MM-DD.md, which the 03:40 trend scan reads) + weekly, Sunday morning (founder, 2026-11-01), Apify only (founder, 2026-11-22: the Postiz stats task was deleted). One clockworks/tiktok-scraper run on all 8 accounts (founder 2026-12-01: + @heavy.and.soft, @lift.studies, @first12weeks), capped at $0.50, updates 07-results/performance.csv and drafts the weekly review.
 banned_words: []
 default_app_slide: 4
 
