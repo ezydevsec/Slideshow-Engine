@@ -48,3 +48,7 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 | **Maeo et al. 2021**, Med Sci Sports Exerc 53(4):825–837 (PMID 33009197) | 20 adults, one leg seated, one leg prone leg curl, 70% 1RM, 5 × 10, 2×/week, 12 weeks; MRI | Whole hamstrings **+14% seated vs +9% prone**; biarticular +8–24% vs +4–19%; short head same (+10% vs +9%) | appforthegym "seated vs lying" (1.9M) recreation |
 | **Kojić et al. 2021**, Biology of Sport | 20 untrained students, 7 weeks, 2×/week, biceps curl with 1 s vs 4 s lowering | Muscle thickness increased **equally**; strength **+6.0 kg slow vs +3.3 kg fast** (p<0.01), ~1.8×, not "doubled" | appforthegym "fast vs slow" (1.2M) recreation |
 | **Schoenfeld et al. 2015**, J Strength Cond Res 29(10):2954–2963 | 18 trained men, 25–35 vs 8–12 reps to failure, 8 weeks | Similar hypertrophy; heavy superior for strength (abstract). Exact % not verified: no numbers on screen | appforthegym "light vs heavy" (5.5M) recreation |
+
+## Checked 4 Dec 2026 (daily scan)
+- **Goto et al. 2019** (lying triceps extension, partial 45–90° vs full 0–120°, 8 wk, trained men, 3 × 8RM): partial grew triceps CSA more; measured at one mid-arm site; strength gains only at the trained angle. **Direction verified; the "+28% vs +49%" figures seen on @dialed.lift are NOT confirmed → no numbers on screen until the full text is read.**
+- @liftrunbang1 since 30 Nov: no new studies (3 Dec laterals/traps opinion; 30 Nov cable RDL tip).

@@ -106,7 +106,13 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | **Form fix, ❌ vs ✅ per exercise** (lat pulldown first) | scan 11-21: albertdorner 909K / 19K saves, wiilliamli 722K / 14.9K saves, trstnn.lifts 397K | **passed the gate 11-21** (3 accounts) | Ryo ("pulldown fixes, ranked" style) or @earndapp pick-1 slideshow; NOT the 11-08 wrong-vs-right mascot video (failure log) |
 | **"Here's my full split"** (split reveal, one day per slide) | scan 11-21: getfitwfola 1.3M, rubygrifiths 124K, misspanacea 97K | **passed the gate 11-21** (3 accounts) | Ryo "ryo's exact week" / @ezyxbt countdown (already running) |
 
+## 4 Dec scan: gate passed, queued
+- **"One exercise per muscle part"** slideshow (gymtipsforbeginners "1 exercise per head, 2 times a week" 191K / 3.3% saves; arrowfitnessapp "a weak back… only one muscle trained" 93.7K; aaliyahwellness back slideshow 160K / 8.7% saves). → @earndapp (mascot: "your back is 4 muscles. one exercise each"), @heavy.and.soft, Ryo (different look and hook per account).
+
 ## Watch (single-account outliers, not yet validated)
+- **"You don't need 10 machines, just X"** (4 Dec): workitapp dumbbell-only back 2.6M, one cable machine 1.2M; black.dude023 "big arms (no gym)" 487K. 2 accounts.
+- **"How X approach Y: N-step system"** (4 Dec, study niche): 512K / 5.9% saves. 1 account.
+- **Aging + strength research** (4 Dec, #exercisescience): 333K / 7.0% saves. 1 account; @lift.studies once a study is verified.
 | Format | Source | Accounts seen | Next check |
 |---|---|---|---|
 | **AI Pixar-style mini-drama, app as the turn** (roommates; one stuck, one effortless; the app is the "something better"; payoff shown after a time skip; wink ending) | founder link 12-01: @get_imprint ad, 4:24, 1.5K likes (paid, fails the gate) | 1 (ad) | @earndapp 60–75 s test once the founder says go; draft script in `02-research/swipe/2026-12-01-founder-link-imprint-pixar-drama.md` |
