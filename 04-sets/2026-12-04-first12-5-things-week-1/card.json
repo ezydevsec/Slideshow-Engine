@@ -1,0 +1,131 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "ticked checklist on slide 2 (C2), notebook",
+ "new_format_test": "julscales hook H16 '…i wish i knew in week 1' (page voice: 'nobody tells you')",
+ "pain_cover": false,
+ "topic_source": "EARND method: Week 0, double progression",
+ "caption": "5 things nobody tells you in week 1. number 5 saves you months #gymtipsforbeginners #beginnergym #gymtok #gymanxiety #firstgymday",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-first12-5-things-week-1",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "15:50",
+ "hook_type": "H8 nobody tells you",
+ "cover_style": "C2 ticked checklist",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "5 things",
+     false
+    ],
+    [
+     "nobody tells you",
+     false
+    ],
+    [
+     "in week 1",
+     true
+    ]
+   ],
+   "sub": "(tick the ones you didn't know)",
+   "size": 120
+  },
+  {
+   "type": "list",
+   "title": "week 1:",
+   "rows": [
+    [
+     "[x] feeling lost is normal",
+     ""
+    ],
+    [
+     "[x] start lighter than you think",
+     ""
+    ],
+    [
+     "[x] same exercises every week is good",
+     ""
+    ],
+    [
+     "[x] write every set down",
+     ""
+    ],
+    [
+     "[x] sore isn't progress",
+     ""
+    ]
+   ],
+   "note": "save it for day 1."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "#4 looks",
+     false
+    ],
+    [
+     "like this",
+     true
+    ]
+   ],
+   "lines": [
+    "last time's numbers, and the one to beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "#2:",
+     false
+    ],
+    [
+     "start lighter.",
+     true
+    ]
+   ],
+   "body": [
+    "week 0 is practice.",
+    "find weights you can lift 8 clean times."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "#5:",
+     false
+    ],
+    [
+     "sore isn't",
+     false
+    ],
+    [
+     "progress.",
+     true
+    ]
+   ],
+   "body": [
+    "the weight going up is.",
+    "follow for the next 12 weeks."
+   ],
+   "body_size": 52
+  }
+ ],
+ "theme": "notebook"
+}

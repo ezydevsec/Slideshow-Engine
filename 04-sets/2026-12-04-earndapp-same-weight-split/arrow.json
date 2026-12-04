@@ -1,0 +1,108 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot poses (generated art): AI label ON",
+ "format": "pain cover (rule 4), split cover ✗/✓ two poses, app + App Store card on slide 3",
+ "new_format_test": "split cover C4 (first run)",
+ "pain_cover": true,
+ "topic_source": "EARND method: double progression",
+ "caption": "same weight since september? one rule fixes it. #progressiveoverload #gymtips #gymtok #doubleprogression #upperlower",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "set_id": "2026-12-04-earndapp-same-weight-split",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "23:00",
+ "hook_type": "H1 pain",
+ "cover_style": "C4 split",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "same weight",
+     false
+    ],
+    [
+     "since",
+     false
+    ],
+    [
+     "september?",
+     true
+    ]
+   ],
+   "sub": "(one rule fixes it)",
+   "split": [
+    [
+     "thinking",
+     "guessing"
+    ],
+    [
+     "pointing",
+     "earning it"
+    ]
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression.",
+   "items": [
+    "pick a weight you can lift 4–8 times",
+    "2 hard sets, 1 rep left in the tank",
+    "every set hits 8 → add weight",
+    "back to 4–5 reps, build up again"
+   ],
+   "note": "example: 60 kg × 8, 8 → 62.5 kg"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "this is the",
+     false
+    ],
+    [
+     "moment it",
+     false
+    ],
+    [
+     "goes up",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.72
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "why you're stuck",
+   "sub": "usually one of these.",
+   "items": [
+    "you add weight before you've earned it",
+    "or never, because nothing's written down",
+    "or you change exercises every month"
+   ],
+   "note": "same exercises. a number to beat."
+  },
+  {
+   "type": "structure",
+   "title": "this week",
+   "sub": "start here.",
+   "items": [
+    "write today's weight and reps",
+    "beat one rep next time",
+    "every set hits 8 → add weight"
+   ],
+   "note": "beat last week. every week."
+  }
+ ]
+}

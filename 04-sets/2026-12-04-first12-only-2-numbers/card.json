@@ -1,0 +1,119 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "sticky-note style hook cover (C3), notebook",
+ "new_format_test": "'the only N you need' hook on @first12weeks",
+ "pain_cover": false,
+ "topic_source": "EARND method: log weight × reps",
+ "caption": "the only 2 numbers to write down every set. everything else is noise #gymtipsforbeginners #beginnergym #gymtok #progressiveoverload #gymnotes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-first12-only-2-numbers",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "23:50",
+ "hook_type": "H4 you're doing too much",
+ "cover_style": "C3 sticky note",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the only",
+     false
+    ],
+    [
+     "2 numbers",
+     true
+    ],
+    [
+     "to write down",
+     false
+    ],
+    [
+     "every set",
+     false
+    ]
+   ],
+   "sub": "(everything else is noise)",
+   "size": 120
+  },
+  {
+   "type": "list",
+   "title": "write these:",
+   "rows": [
+    [
+     "1. the weight",
+     "60 kg"
+    ],
+    [
+     "2. the reps",
+     "8, 7"
+    ]
+   ],
+   "note": "example. that's it."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "or let it",
+     false
+    ],
+    [
+     "remember them",
+     true
+    ]
+   ],
+   "lines": [
+    "last time's numbers show up on every set."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "next time:",
+     false
+    ],
+    [
+     "beat one.",
+     true
+    ]
+   ],
+   "body": [
+    "one more rep, or a bit more weight.",
+    "every set hits 8 = add weight."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "skip for now:",
+     false
+    ],
+    [
+     "everything else.",
+     true
+    ]
+   ],
+   "body": [
+    "just the 2 numbers.",
+    "follow for the next 12 weeks."
+   ],
+   "body_size": 52
+  }
+ ],
+ "theme": "notebook"
+}

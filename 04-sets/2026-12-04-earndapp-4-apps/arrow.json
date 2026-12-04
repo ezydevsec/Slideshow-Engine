@@ -1,0 +1,99 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot poses (generated art): AI label ON",
+ "format": "checklist cover, mascot, app + App Store card on slide 3",
+ "new_format_test": "julscales hook H15 '4 apps every lifter needs (#4 is ours)'",
+ "pain_cover": false,
+ "topic_source": "julscales hook list (founder 3 Dec: test these hooks)",
+ "caption": "4 apps every lifter needs. #4 is ours, we built it. #gymtips #gymtok #progressiveoverload #upperlower #gymapps",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "set_id": "2026-12-04-earndapp-4-apps",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "15:00",
+ "hook_type": "H15",
+ "cover_style": "C1 mascot + hook (checklist moved to slide 2)",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "4 apps",
+     false
+    ],
+    [
+     "every lifter needs",
+     false
+    ],
+    [
+     "(#4 is ours)",
+     true
+    ]
+   ],
+   "sub": "(3 are on your phone already)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the 4",
+   "sub": "what each one is for.",
+   "items": [
+    "music: one playlist, no skipping",
+    "focus mode: no texts mid-session",
+    "camera: film one set a week",
+    "EARND: last week's numbers, every set"
+   ],
+   "note": "#4 is the one that remembers."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "#4:",
+     false
+    ],
+    [
+     "the number to beat,",
+     false
+    ],
+    [
+     "on every set",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "why #4",
+   "sub": "it's ours. here's what it does.",
+   "items": [
+    "tells you what to lift on every set",
+    "logs a set in one tap",
+    "weight goes up only when it's earned"
+   ],
+   "note": "no notes app. no guessing."
+  },
+  {
+   "type": "structure",
+   "title": "before your next session",
+   "sub": "2 minutes of setup.",
+   "items": [
+    "one playlist",
+    "focus mode on",
+    "today's numbers ready"
+   ],
+   "note": "earn every kilo."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "small native caption cover, native tips, app + App Store card on slide 3",
+ "new_format_test": "julscales hook H16 'i wish i knew this sooner' + C3 small native caption",
+ "pain_cover": false,
+ "topic_source": "founder voice; EARND method (rest 3 min)",
+ "caption": "i wish i knew this sooner: rest 3 minutes between hard sets. set 2 actually counts. #gymtips #resttime #gymtok #progressiveoverload #hypertrophy",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-ezyxbt-wish-rest-3-min",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "15:20",
+ "hook_type": "H16",
+ "cover_style": "C3 small native caption",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "i wish i knew this sooner: rest 3 minutes between sets",
+   "sub": "",
+   "hook_y": 0.42,
+   "hook_size": 58
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why 3 minutes",
+   "lines": [
+    "60 s: set 2 falls apart",
+    "3 min: set 2 keeps up",
+    "a set that keeps up can earn the weight"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p111.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "so i put the timer on the lock screen",
+   "text": "log the set, the rest starts counting.",
+   "shot": "01-app/assets/demos/lock-screen-frame0.png",
+   "crop": [
+    0,
+    0.55,
+    1,
+    0.93
+   ],
+   "example": true,
+   "footer": "i built it. it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p045.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what i do in those 3 min",
+   "lines": [
+    "sit down",
+    "drink water",
+    "look at the number to beat"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "rest longer. lift more.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

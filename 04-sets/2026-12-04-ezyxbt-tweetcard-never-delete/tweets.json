@@ -1,0 +1,24 @@
+{
+ "cards": [
+  {
+   "name": "ezyxbt",
+   "handle": "@ezyxbt",
+   "avatar": "01-app/founder-photos/p021.jpg",
+   "avatar_crop": [
+    380,
+    0,
+    780,
+    400
+   ],
+   "text": "the one app i'll never delete. mostly because i built it.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "shot_crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  }
+ ]
+}

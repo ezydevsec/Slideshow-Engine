@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-08-liftstudies-race-fast-vs-slow
 
-**Status: draft, for approval. Post by hand Tue 8 Dec 15:30 UK.** Format: short study race, recreated from @appforthegym 'Fast vs slow' (1.2M, founder link 3 Dec).
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `race-fast-slow.mp4` (1080×1920, 15.5 s, music only, loops)

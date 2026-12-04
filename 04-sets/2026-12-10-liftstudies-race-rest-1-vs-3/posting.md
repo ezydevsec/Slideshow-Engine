@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-10-liftstudies-race-rest-1-vs-3
 
-**Status: draft, for approval. Post by hand Thu 10 Dec 15:30 UK.** Format: short study race (@appforthegym layout), original topic.
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `race-rest.mp4` (1080×1920)

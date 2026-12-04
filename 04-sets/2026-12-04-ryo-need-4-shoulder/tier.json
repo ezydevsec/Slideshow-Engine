@@ -1,0 +1,91 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "full tier grid on slide 1, tier slides, App Store card on slide 3",
+ "new_format_test": "julscales hook H19 'you NEED these 4' + C2 full grid cover",
+ "pain_cover": false,
+ "topic_source": "opinion ranking (our words)",
+ "caption": "you NEED these 4 shoulder exercises. ranked, and the 4th you can skip #shoulderworkout #tierlist #gymtok #delts #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-ryo-need-4-shoulder",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "15:40",
+ "hook_type": "H19",
+ "cover_style": "C2 full grid",
+ "slides": [
+  {
+   "type": "list",
+   "title": "you NEED these 4",
+   "sub": "shoulder exercises. ranked.",
+   "rows": [
+    [
+     "S",
+     [
+      "lateral raise"
+     ]
+    ],
+    [
+     "A",
+     [
+      "machine shoulder press",
+      "reverse fly"
+     ]
+    ],
+    [
+     "C",
+     [
+      "front raise"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "lateral raise",
+   "works": "side delts",
+   "lines": [
+    "nothing else hits the side of the shoulder.",
+    "light, strict, 2 hard sets."
+   ],
+   "pose": "lateral-raise"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "machine shoulder press",
+   "works": "front delts",
+   "lines": [
+    "easy to load, easy to add weight.",
+    "handles at shoulder height."
+   ],
+   "pose": "shoulder-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "reverse fly",
+   "works": "rear delts",
+   "lines": [
+    "the one everyone skips.",
+    "arms wide, pull back."
+   ],
+   "pose": "reverse-fly"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "front raise",
+   "works": "front delts (again)",
+   "lines": [
+    "your presses already hit the front.",
+    "swap it for another lateral set."
+   ],
+   "pose": "front-raise"
+  }
+ ]
+}

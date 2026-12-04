@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-09-liftstudies-race-kickback-abduction
 
-**Status: draft, for approval. Post by hand Wed 9 Dec 15:30 UK.** Format: short study race (@appforthegym layout), original topic.
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `race-kickback.mp4` (1080×1920)

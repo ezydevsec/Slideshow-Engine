@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-06-liftstudies-race-squeeze
 
-**Status: draft, for approval. Post by hand Sun 6 Dec 15:30 UK.** Format: short study race, recreated from @appforthegym 'Lift the weight vs squeeze the muscle' (2.8M, founder link 3 Dec).
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `race-squeeze.mp4` (1080×1920, 15.5 s, music only, loops)

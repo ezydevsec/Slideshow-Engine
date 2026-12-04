@@ -1,0 +1,92 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "tweet-card cover + native tip slides, app + App Store card on slide 3",
+ "new_format_test": "julscales hook H18 'the one app i'll never delete' as a tweet card",
+ "pain_cover": false,
+ "topic_source": "founder voice",
+ "caption": "the one app i'll never delete. mostly because i built it. #buildinpublic #gymtok #progressiveoverload #gymtips #iphoneapps",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-ezyxbt-tweetcard-never-delete",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "23:20",
+ "hook_type": "H18",
+ "cover_style": "C2 tweet card",
+ "slides": [
+  {
+   "type": "image",
+   "src": "04-sets/2026-12-04-ezyxbt-tweetcard-never-delete/final/preview/card-01.jpg",
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what it does",
+   "lines": [
+    "tells me what to lift on every set",
+    "logs a set in one tap",
+    "adds weight only when i've earned it"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p127.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the part i use most",
+   "text": "the number to beat, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why i'll never delete it",
+   "lines": [],
+   "text": "4 years of guessing my weights. never again."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "the one app i keep.",
+   "sub": "search EARND Hypertrophy on the App Store."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "study question + answer on slide 2 (C1 question card)",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "Maeo et al. 2021, Med Sci Sports Exerc (verified 3 Dec): seated +14% vs prone +9% hamstring growth, 20 adults, 12 weeks, MRI",
+ "caption": "seated or lying leg curls: which grows your hamstrings more? 20 people, 12 weeks, MRI. source: Maeo et al. 2021 (Med Sci Sports Exerc) #hamstrings #legday #gymscience #hypertrophy #legcurl",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-liftstudies-seated-vs-lying-curls",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "23:30",
+ "hook_type": "H3 X or Y",
+ "cover_style": "C1 question card",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "seated or lying",
+     false
+    ],
+    [
+     "leg curls:",
+     false
+    ],
+    [
+     "which grows",
+     false
+    ],
+    [
+     "hamstrings more?",
+     true
+    ]
+   ],
+   "sub": "20 people. 12 weeks. MRI scans.",
+   "size": 112,
+   "sub_size": 56
+  },
+  {
+   "type": "study",
+   "q": "seated vs lying leg curls",
+   "meta": [
+    "20 adults, one leg each",
+    "12 weeks",
+    "MRI"
+   ],
+   "bars": [
+    [
+     "seated",
+     14
+    ],
+    [
+     "lying",
+     9
+    ]
+   ],
+   "unit": "%",
+   "label": "hamstring growth",
+   "caveat": "same sets and reps. only the position changed.",
+   "cite": "Maeo et al. 2021, Med Sci Sports Exerc"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "same sets,",
+     false
+    ],
+    [
+     "same reps,",
+     false
+    ],
+    [
+     "only the seat changed",
+     true
+    ]
+   ],
+   "lines": [
+    "small changes only show up when every set is written down."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "why",
+     true
+    ]
+   ],
+   "size": 130,
+   "body": [
+    "sitting bends your hips.",
+    "that stretches the hamstrings.",
+    "the stretched position grew more."
+   ],
+   "body_size": 56
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the catch",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "one study. both curls worked.",
+    "if your gym only has lying, do lying."
+   ],
+   "body_size": 56
+  }
+ ],
+ "theme": "science"
+}

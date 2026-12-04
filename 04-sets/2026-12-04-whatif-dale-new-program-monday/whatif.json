@@ -1,0 +1,53 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D), reused, no new art: AI label ON",
+ "format": "Dale what-if escalation (existing stills; Dale under review for Sunday)",
+ "new_format_test": false,
+ "pain_cover": true,
+ "topic_source": "Dale persona; pillar 4 (random workouts)",
+ "caption": "what if Dale started a new program every monday? 👇 #gymhumor #gymtok #whatif #gymmemes #workoutplan",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-whatif-dale-new-program-monday",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "22:50",
+ "hook_type": "H1 pain (as a joke)",
+ "cover_style": "C1 caption box",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-30s-rest/d1.png",
+   "text": "what if Dale started a new program every monday?",
+   "counter": "monday 1"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-30s-rest/d2.png",
+   "text": "monday 3: Dale has done 3 programs. he remembers none of them.",
+   "counter": "monday 3"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d2.png",
+   "text": "real life: one plan, the same exercises, a number to beat.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d2.png",
+   "text": "monday 6: Dale is still lifting his monday-1 weights.",
+   "counter": "monday 6"
+  },
+  {
+   "image": "04-sets/2026-12-03-whatif-dale-which-one/doors.png",
+   "text": "monday 7: Dale finds a new program.",
+   "counter": "monday 7",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ]
+}

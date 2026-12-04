@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-05-liftstudies-race-calf-half-reps
 
-**Status: draft, for approval. Post by hand Sat 5 Dec 15:30 UK.** Format: short study race, recreated from @appforthegym 'Half reps vs full reps' (4.7M / 68K saves, founder link 3 Dec).
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `race-calf.mp4` (1080×1920, 15.5 s, music only, loops)

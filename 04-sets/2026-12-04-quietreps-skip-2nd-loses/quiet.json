@@ -1,0 +1,117 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "format": "personified traits 'which one are you? who is ???' (sticktoit16 629K, 4 Dec)",
+ "new_format_test": "traits format, 'first one to X loses' angle (sticktoit16 629K)",
+ "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona; double progression",
+ "caption": "first one to skip the 2nd set loses. who is ??? comment your guess 👇 #discipline #gymtok #gymmotivation #consistency #whichoneareyou",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-quietreps-skip-2nd-loses",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "22:30",
+ "hook_type": "H6 which one are you",
+ "cover_style": "C5 question",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "first one to skip",
+     "white",
+     64
+    ],
+    [
+     "the 2nd set loses.",
+     "gold",
+     64
+    ],
+    [
+     "which one are you?",
+     "grey",
+     44
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "ego skipped it. too heavy.",
+     "white",
+     46
+    ],
+    [
+     "rush skipped it. no time.",
+     "white",
+     46
+    ],
+    [
+     "fear skipped it. too hard.",
+     "white",
+     46
+    ],
+    [
+     "??? just did it.",
+     "gold",
+     56
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/earned-card.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.72
+   ],
+   "lines": [
+    [
+     "??? added 2.5 kg.",
+     "white",
+     56
+    ],
+    [
+     "because set 2 hit 8.",
+     "grey",
+     44
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/alone.png",
+   "lines": [
+    [
+     "week 12.",
+     "white",
+     80
+    ],
+    [
+     "??? is the only one still there.",
+     "grey",
+     44
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "who is ???",
+     "gold",
+     76
+    ],
+    [
+     "comment your guess.",
+     "grey",
+     44
+    ]
+   ]
+  }
+ ]
+}

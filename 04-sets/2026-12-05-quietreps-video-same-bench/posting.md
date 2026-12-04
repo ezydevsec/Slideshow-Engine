@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-quietreps-video-same-bench
 
-**Status: draft, for approval. Post by hand Sat 5 Dec 18:30 UK.** Format: 'same bench. only one progressively loaded.' (recreated from @stickmaxx 2.8M, founder link 3 Dec), our ending: the real EARNED screen.
+**Status: draft, for approval. Passed 4 Dec AI-slop QA. Moved to Fri 4 Dec 18:30 UK (@quiet.reps4 video slot).** Format: 'same bench. only one progressively loaded.' (recreated from @stickmaxx 2.8M, founder link 3 Dec), our ending: the real EARNED screen.
 
 - **Account:** @quiet.reps4
 - **Upload:** `same-bench.mp4` (1080×1920)

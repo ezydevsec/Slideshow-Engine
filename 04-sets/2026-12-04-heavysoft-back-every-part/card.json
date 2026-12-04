@@ -1,0 +1,113 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro), reused: AI label ON",
+ "format": "scored list on slide 1 (C3), one exercise per back part",
+ "new_format_test": "gate-passed 4 Dec: 'one exercise per muscle part' (recreation of aaliyahwellness back slideshow 160K)",
+ "pain_cover": false,
+ "topic_source": "exercise selection (opinion, our words)",
+ "caption": "one exercise for every part of your back. save it for back day #backworkout #girlswholift #gymtok #womenwholift #backday",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-heavysoft-back-every-part",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "19:10",
+ "hook_type": "H5 ranking",
+ "cover_style": "C3 scored list on slide 1",
+ "slides": [
+  {
+   "type": "list",
+   "title": "one exercise for every part of your back",
+   "rows": [
+    [
+     "lats: lat pulldown",
+     "9/10"
+    ],
+    [
+     "mid back: seated cable row",
+     "9/10"
+    ],
+    [
+     "rear delts: reverse fly",
+     "8/10"
+    ],
+    [
+     "lower back: back extension",
+     "7/10"
+    ]
+   ],
+   "note": "2 hard sets each. twice a week."
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "lat pulldown",
+   "score": "9/10",
+   "body": [
+    "the width.",
+    "elbows to your back pockets."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-swaps/pulldown.png"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "4 exercises,",
+     false
+    ],
+    [
+     "one number",
+     false
+    ],
+    [
+     "each",
+     true
+    ]
+   ],
+   "lines": [
+    "write it down. beat it next week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "seated cable row",
+   "score": "9/10",
+   "body": [
+    "the thickness.",
+    "chest up, squeeze 1 s."
+   ]
+  },
+  {
+   "type": "item",
+   "n": "3",
+   "title": "reverse fly",
+   "score": "8/10",
+   "body": [
+    "the back of the shoulder.",
+    "everyone skips it."
+   ]
+  },
+  {
+   "type": "item",
+   "n": "4",
+   "title": "back extension",
+   "score": "7/10",
+   "body": [
+    "the lower back.",
+    "slow, no swinging."
+   ]
+  }
+ ],
+ "theme": "women"
+}

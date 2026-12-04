@@ -25,3 +25,9 @@
 - **Tutorial pilot (in-app):** toy-like grey mannequin in Higgsfield 3D — founder: "bad", wants fully realistic 3D exactly like the posts' mascot.
 
 - 2026-11-29 review: **@earndapp comparison / study-race videos** cut — 13 posts 15–25 Nov at 596–725 views, ~1 save each (rule 6 of 22 Nov). **Ryo "pull day checklist"** dropped — 2 posts, 509 and 625 views, 0–1 saves.
+
+## 2026-12-04 · AI-slop QA on the queued videos (founder: "scrap anything that looks like AI slop")
+- **@lift.studies short study races (7 queued, 4–10 Dec):** chrome single limbs generated with Kling morph and bend mid-rep (elbows and knees melt, plates drift). Scrapped. Future races: rigid motion (code-rendered or stills with a slow zoom), never free Kling motion on a limb.
+- **@lift.studies duels "drop set" (5 Dec) and "overhead vs pushdown" (7 Dec):** visible body warping on the X-ray figures. Scrapped. Kept: flat vs incline (today), calf half reps (6 Dec), deep squat (8 Dec).
+- **@earndapp flatmates mini-drama (5 Dec):** on hold, Pixar-style AI look; founder call.
+- **Dale (@whatif.overload):** founder 4 Dec: "Dale is not looking good, need to change mascots or the animations." No new Dale art; 2 slideshows from existing stills today. Replacement decided at the 6 Dec review.

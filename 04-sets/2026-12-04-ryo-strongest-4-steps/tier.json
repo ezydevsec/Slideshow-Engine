@@ -1,0 +1,105 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "'how X approach Y: N steps' (study-niche structure 512K, Watch) as Ryo steps, App Store card on slide 3",
+ "new_format_test": "N-step system (Watch, 4 Dec scan)",
+ "pain_cover": false,
+ "topic_source": "EARND method",
+ "caption": "how the strongest guys in your gym do every set. 4 steps, no secrets #gymtips #gymtok #progressiveoverload #strength #lifting",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-ryo-strongest-4-steps",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "23:40",
+ "hook_type": "H new: N-step system",
+ "cover_style": "C1 pose + hook",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "how the strongest",
+    "guys do every set."
+   ],
+   "sub": "4 steps. no secrets.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "list",
+   "title": "the 4 steps",
+   "sub": "every set.",
+   "rows": [
+    [
+     "1",
+     [
+      "know last week's number"
+     ]
+    ],
+    [
+     "2",
+     [
+      "warm up: 2 lighter sets"
+     ]
+    ],
+    [
+     "3",
+     [
+      "stop 1 rep short"
+     ]
+    ],
+    [
+     "4",
+     [
+      "rest 3 min"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "1",
+   "name": "know the number",
+   "tag": "step 1",
+   "lines": [
+    "they don't guess.",
+    "last week's weight and reps, before the set."
+   ],
+   "pose": "chest-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "2",
+   "name": "warm up",
+   "tag": "step 2",
+   "lines": [
+    "1 × 10 light, 1 × 5 heavier.",
+    "then the 2 working sets."
+   ],
+   "pose": "warm-up-plate"
+  },
+  {
+   "type": "tier",
+   "tier": "3",
+   "name": "stop 1 rep short",
+   "tag": "step 3",
+   "lines": [
+    "about 1 rep left in the tank.",
+    "not to failure, every set."
+   ],
+   "pose": "leg-press"
+  },
+  {
+   "type": "tier",
+   "tier": "4",
+   "name": "rest 3 min",
+   "tag": "step 4",
+   "lines": [
+    "set 2 should almost match set 1.",
+    "then beat it next week."
+   ],
+   "pose": "cover-arms-crossed"
+  }
+ ]
+}

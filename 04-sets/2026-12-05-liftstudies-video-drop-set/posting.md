@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-05-liftstudies-video-drop-set
 
-**Status: draft, for approval. Post by hand Sat 5 Dec 19:30 UK** (@lift.studies video slot). Format: narrated study duel (@dialed.lift layout; their 'one drop set or three full sets' 1.4M IG), recreated with the study re-verified.
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `drop-set.mp4` (1080×1920, narrated)

@@ -1,0 +1,132 @@
+{
+ "account": "@lift.studies",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "result-first giant number cover (C2), study card",
+ "new_format_test": "julscales hook H19 'you NEED to see this…' + C2 giant result",
+ "pain_cover": false,
+ "topic_source": "Kassiano et al. 2023, J Strength Cond Res (verified 3 Dec): inner calf +15.2% bottom half, +6.7% full, +3.4% top half",
+ "caption": "you NEED to see this calf study. bottom-half reps vs full reps, 42 people, 8 weeks. source: Kassiano et al. 2023 (J Strength Cond Res) #calves #legday #gymscience #hypertrophy #exercisescience",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-liftstudies-calf-study",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "15:30",
+ "hook_type": "H19",
+ "cover_style": "C2 giant result",
+ "slides": [
+  {
+   "type": "cover",
+   "bignum": "+15%",
+   "bignum_size": 300,
+   "title": [
+    [
+     "you NEED to see",
+     false
+    ],
+    [
+     "this calf",
+     true
+    ],
+    [
+     "study",
+     false
+    ]
+   ],
+   "sub": "42 young women. 8 weeks."
+  },
+  {
+   "type": "study",
+   "q": "half reps or full reps for calves?",
+   "meta": [
+    "42 young women",
+    "8 weeks"
+   ],
+   "bars": [
+    [
+     "bottom half",
+     15.2
+    ],
+    [
+     "full reps",
+     6.7
+    ],
+    [
+     "top half",
+     3.4
+    ]
+   ],
+   "unit": "%",
+   "label": "inner calf growth",
+   "caveat": "one calf head, measured by ultrasound.",
+   "cite": "Kassiano et al. 2023, J Strength Cond Res"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "same sets,",
+     false
+    ],
+    [
+     "written down,",
+     false
+    ],
+    [
+     "every week",
+     true
+    ]
+   ],
+   "lines": [
+    "that's how a study stays fair. and how you see it in your own numbers."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the catch",
+     true
+    ]
+   ],
+   "size": 120,
+   "body": [
+    "one study, young women, one part of the calf.",
+    "the bottom half is the stretched part.",
+    "full reps still grew it."
+   ],
+   "body_size": 54
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "calves first.",
+     false
+    ],
+    [
+     "3–5 s",
+     false
+    ],
+    [
+     "in the stretch.",
+     true
+    ]
+   ],
+   "body": [
+    "follow for one study a day."
+   ],
+   "body_size": 56
+  }
+ ],
+ "theme": "science"
+}
