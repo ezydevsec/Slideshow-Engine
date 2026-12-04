@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-04-liftstudies-race-light-vs-heavy
 
-**Status: draft, for approval. Post by hand Fri 4 Dec 15:30 UK.** Format: short study race, recreated from @appforthegym 'Light vs heavy' (5.5M, founder link 3 Dec): chrome limbs, blue vs orange, WEEK n OF 8, bars, result, twist, loops.
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `light-vs-heavy.mp4` (1080×1920, 15.5 s, music only, loops)

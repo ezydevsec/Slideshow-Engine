@@ -1,0 +1,145 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot poses (generated art): AI label ON",
+ "format": "giant-number cover, pick-1 per muscle, mascot, app + App Store card on slide 3",
+ "new_format_test": "gate-passed 4 Dec: 'one exercise per muscle part' (gymtipsforbeginners 191K, arrow 93.7K, aaliyah 160K)",
+ "pain_cover": false,
+ "topic_source": "EARND method: lower day, calves first",
+ "caption": "your legs are 4 muscles. one exercise each, two hard sets, twice a week. calves first. #legday #legworkout #gymtips #upperlower #gymtok",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "set_id": "2026-12-04-earndapp-legs-4-muscles",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "19:00",
+ "hook_type": "H2 number",
+ "cover_style": "C2 giant number",
+ "slides": [
+  {
+   "type": "cover",
+   "bignum": "4",
+   "bignum_size": 360,
+   "title": [
+    [
+     "your legs are",
+     false
+    ],
+    [
+     "4 muscles.",
+     false
+    ],
+    [
+     "one exercise each",
+     true
+    ]
+   ],
+   "sub": "(2 hard sets, twice a week)"
+  },
+  {
+   "type": "structure",
+   "title": "the whole lower day",
+   "sub": "4 muscles. 4 exercises.",
+   "items": [
+    "calves: calf press (first)",
+    "quads: leg press",
+    "hamstrings: leg curl",
+    "glutes: hip thrust"
+   ],
+   "note": "2 × 4–8 each. rest 3 min."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "calves first.",
+     false
+    ],
+    [
+     "then the numbers",
+     false
+    ],
+    [
+     "you have to beat",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "calves",
+   "sets": "2 × 4–8",
+   "anatomy": "calves",
+   "options": [
+    [
+     "calf press",
+     "calf-press"
+    ]
+   ],
+   "note": "3–5 s in the stretch at the bottom"
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "quads",
+   "sets": "2 × 4–8",
+   "anatomy": "quads",
+   "options": [
+    [
+     "leg press",
+     "hack-squat"
+    ]
+   ],
+   "note": "feet mid-platform, go deep"
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "hamstrings",
+   "sets": "2 × 4–8",
+   "anatomy": "hamstrings",
+   "options": [
+    [
+     "leg curl",
+     "leg-curl"
+    ]
+   ],
+   "note": "seated if your gym has it: longer stretch"
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "glutes",
+   "sets": "2 × 4–8",
+   "anatomy": "glutes",
+   "options": [
+    [
+     "hip thrust",
+     "hip-thrust"
+    ]
+   ],
+   "note": "1 s pause at the top"
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on every set",
+    "→ add weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ]
+}

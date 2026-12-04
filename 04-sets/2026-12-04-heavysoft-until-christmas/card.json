@@ -1,0 +1,130 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro), reused: AI label ON",
+ "format": "deadline cover 'until christmas' (black.dude 560K + workitapp, Watch 2 accounts)",
+ "new_format_test": "Christmas deadline hook on @heavy.and.soft",
+ "pain_cover": false,
+ "topic_source": "EARND method: lower day",
+ "caption": "do these 3 every lower day until christmas. 2 hard sets each, twice a week #glutes #girlswholift #gymtok #legday #christmas",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-heavysoft-until-christmas",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "23:10",
+ "hook_type": "H9 deadline",
+ "cover_style": "C1 title + illustration",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "do these 3",
+     false
+    ],
+    [
+     "every lower day",
+     false
+    ],
+    [
+     "until christmas",
+     true
+    ]
+   ],
+   "sub": "(3 weeks. 2 sets each.)",
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/hipthrust.png"
+  },
+  {
+   "type": "list",
+   "title": "the 3",
+   "rows": [
+    [
+     "hip thrust",
+     "2 × 4–8"
+    ],
+    [
+     "romanian deadlift",
+     "2 × 4–8"
+    ],
+    [
+     "leg press",
+     "2 × 4–8"
+    ]
+   ],
+   "note": "twice a week. rest 3 min."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "by christmas:",
+     false
+    ],
+    [
+     "6 sessions,",
+     false
+    ],
+    [
+     "all written down",
+     true
+    ]
+   ],
+   "lines": [
+    "you'll see exactly what went up."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "1",
+   "title": "hip thrust",
+   "score": "2 × 4–8",
+   "body": [
+    "pause 1 s at the top.",
+    "chin down, ribs down."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/hipthrust.png"
+  },
+  {
+   "type": "item",
+   "n": "2",
+   "title": "romanian deadlift",
+   "score": "2 × 4–8",
+   "body": [
+    "hips back, soft knees.",
+    "stop when the hamstrings stretch."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/rdl.png"
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "not a",
+     false
+    ],
+    [
+     "transformation.",
+     false
+    ],
+    [
+     "a habit.",
+     true
+    ]
+   ],
+   "body": [
+    "3 weeks of beating last week.",
+    "start it now, not in january."
+   ]
+  }
+ ],
+ "theme": "women"
+}

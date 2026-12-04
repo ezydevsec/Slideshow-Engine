@@ -1,0 +1,117 @@
+{
+ "account": "@first12weeks",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "no generated art: real photos / drawn cards + real app screen",
+ "format": "day-counter cover (C4), notebook; @stickmaxx push-up guide 579K = our notebook version",
+ "new_format_test": "@stickmaxx 'push-up variations' (579K IG, 4 Dec) as a notebook list",
+ "pain_cover": false,
+ "topic_source": "push-up hand position (common coaching cues, our words)",
+ "caption": "push-ups: 3 hand spots, 3 jobs. save it for day 1 #pushups #gymtipsforbeginners #beginnerworkout #homeworkout #gymtok",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-first12-pushup-3-spots",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "19:50",
+ "hook_type": "H5 list",
+ "cover_style": "C4 day counter",
+ "slides": [
+  {
+   "type": "cover",
+   "bignum": "day 1",
+   "bignum_size": 220,
+   "title": [
+    [
+     "push-ups:",
+     false
+    ],
+    [
+     "3 hand spots,",
+     false
+    ],
+    [
+     "3 jobs",
+     true
+    ]
+   ],
+   "sub": "(no machine needed)"
+  },
+  {
+   "type": "list",
+   "title": "the 3:",
+   "rows": [
+    [
+     "wide hands",
+     "more chest stretch"
+    ],
+    [
+     "shoulder-width",
+     "the classic"
+    ],
+    [
+     "close hands",
+     "more triceps"
+    ]
+   ],
+   "note": "pick one. 2 sets. stop 1 rep short."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "write down",
+     false
+    ],
+    [
+     "your reps",
+     true
+    ]
+   ],
+   "lines": [
+    "the number to beat, every set."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "too hard?",
+     false
+    ],
+    [
+     "hands on a bench.",
+     true
+    ]
+   ],
+   "body": [
+    "too easy?",
+    "feet on the bench."
+   ],
+   "body_size": 52
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "the rule",
+     true
+    ]
+   ],
+   "body": [
+    "when every set hits 8,",
+    "make it a bit harder.",
+    "follow for the next 12 weeks."
+   ],
+   "body_size": 52
+  }
+ ],
+ "theme": "notebook"
+}

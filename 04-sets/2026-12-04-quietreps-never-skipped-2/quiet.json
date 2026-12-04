@@ -1,0 +1,107 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "format": "single huge word cover (C3), gold line",
+ "new_format_test": "julscales hook H18 'he never skipped these 2 sets' + C3 single huge word",
+ "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona; EARND method",
+ "caption": "he never skipped the second set. #discipline #gymtok #progressiveoverload #consistency #gymmotivation",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-quietreps-never-skipped-2",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "14:30",
+ "hook_type": "H18",
+ "cover_style": "C3 single huge word",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "2.",
+     "gold",
+     300
+    ],
+    [
+     "he never skipped",
+     "white",
+     56
+    ],
+    [
+     "the second set.",
+     "grey",
+     48
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/alone.png",
+   "lines": [
+    [
+     "set 1: everyone does it.",
+     "white",
+     56
+    ],
+    [
+     "set 2: where it counts.",
+     "gold",
+     56
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "lines": [
+    [
+     "2 sets.",
+     "white",
+     60
+    ],
+    [
+     "both written down.",
+     "grey",
+     44
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "2 hard sets.",
+     "white",
+     62
+    ],
+    [
+     "twice a week. for months.",
+     "grey",
+     44
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-11-30-quietreps-video-go-quiet/hf/start.png",
+   "lines": [
+    [
+     "he didn't do more.",
+     "white",
+     60
+    ],
+    [
+     "he did the second one.",
+     "gold",
+     60
+    ]
+   ]
+  }
+ ]
+}

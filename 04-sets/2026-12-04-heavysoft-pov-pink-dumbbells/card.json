@@ -1,0 +1,127 @@
+{
+ "account": "@heavy.and.soft",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "illustrated lifter (Higgsfield Nano Banana Pro), reused: AI label ON",
+ "format": "POV cover (C5)",
+ "new_format_test": "julscales hook H17 'POV: you…' + C5",
+ "pain_cover": false,
+ "topic_source": "EARND method",
+ "caption": "POV: you stopped doing 50 reps with pink dumbbells. #girlswholift #liftheavy #gymtok #womenwholift #strengthtraining",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-heavysoft-pov-pink-dumbbells",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "15:10",
+ "hook_type": "H17",
+ "cover_style": "C5 POV",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "POV:",
+     true
+    ],
+    [
+     "you stopped doing",
+     false
+    ],
+    [
+     "50 reps with",
+     false
+    ],
+    [
+     "pink dumbbells",
+     false
+    ]
+   ],
+   "sub": "(and picked up something heavy)",
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/cover.png"
+  },
+  {
+   "type": "list",
+   "title": "what changed",
+   "rows": [
+    [
+     "50 reps → 4–8 heavy reps",
+     ""
+    ],
+    [
+     "every day → 2–3 sessions a week",
+     ""
+    ],
+    [
+     "random → the same plan",
+     ""
+    ],
+    [
+     "guessing → written down",
+     ""
+    ]
+   ],
+   "note": "shorter sessions. every set counts."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the same plan,",
+     false
+    ],
+    [
+     "a number",
+     false
+    ],
+    [
+     "to beat",
+     true
+    ]
+   ],
+   "lines": [
+    "that's what 'the same plan' looks like."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "item",
+   "n": "",
+   "title": "4–8 reps",
+   "score": "",
+   "body": [
+    "heavy enough that 8 is hard.",
+    "stop 1 rep before you can't."
+   ],
+   "image": "04-sets/2026-12-02-heavysoft-glutes-ranked/rdl.png"
+  },
+  {
+   "type": "text",
+   "title": [
+    [
+     "heavy",
+     false
+    ],
+    [
+     "is a number,",
+     false
+    ],
+    [
+     "not a size.",
+     true
+    ]
+   ],
+   "body": [
+    "you'll see when you're stronger,",
+    "because it's written down."
+   ]
+  }
+ ],
+ "theme": "women"
+}

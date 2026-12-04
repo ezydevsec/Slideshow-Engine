@@ -1,0 +1,53 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Dale stills Higgsfield Nano Banana (Explainer 3D), reused, no new art: AI label ON",
+ "format": "Dale what-if escalation (existing stills; Dale under review for Sunday)",
+ "new_format_test": false,
+ "pain_cover": false,
+ "topic_source": "Dale persona; one exercise per muscle part (gate passed 4 Dec)",
+ "caption": "what if Dale only did curls for 12 weeks? 👇 #gymhumor #gymtok #whatif #gymmemes #legday",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-04-whatif-dale-curls-only",
+ "status": "draft (4 Dec), awaiting approval",
+ "post_at": "14:50",
+ "hook_type": "H what-if",
+ "cover_style": "C2 huge what-if title",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/curl.png",
+   "text": "what if Dale only did curls for 12 weeks?",
+   "counter": "week 1"
+  },
+  {
+   "image": "04-sets/2026-12-01-whatif-dale-20-sets-biceps/d1.png",
+   "text": "week 4: Dale has done 1,000 curls. zero squats.",
+   "counter": "week 4"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/curl.png",
+   "text": "real life: one exercise per muscle. 2 hard sets each. legs included.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/stairs.png",
+   "text": "week 8: the stairs have entered the chat.",
+   "counter": "week 8"
+  },
+  {
+   "image": "04-sets/2026-12-02-whatif-dale-failure/floor.png",
+   "text": "week 12: Dale's legs filed a complaint.",
+   "counter": "week 12",
+   "sub": "Get the EARND app. Search EARND Hypertrophy."
+  }
+ ]
+}

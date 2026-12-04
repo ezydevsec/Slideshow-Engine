@@ -1,6 +1,7 @@
 # Posting pack: 2026-12-07-liftstudies-video-overhead-vs-pushdown
 
-**Status: draft, for approval. Post by hand Mon 7 Dec 19:30 UK.** Format: narrated study duel, recreated from @dialedlift 'pushdowns or overhead extensions?' (476K, founder link 3 Dec).
+**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+
 
 - **Account:** @lift.studies
 - **Upload:** `overhead-vs-pushdown.mp4` (1080×1920)
