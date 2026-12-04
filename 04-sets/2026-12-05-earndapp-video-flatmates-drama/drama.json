@@ -2,7 +2,7 @@
  "out": "flatmates.mp4",
  "music": "audio/music.mp3",
  "music_db": -19,
- "status": "approved (founder 1 Dec); post Sat 5 Dec 19:00",
+ "status": "approved (founder 4 Dec); post on 2026-12-05 19:00",
  "segments": [
   {
    "clip": "hf/c0.mp4",
@@ -86,5 +86,6 @@
    "image": "hf/card.png",
    "dur": 3.0
   }
- ]
+ ],
+ "post_at": "19:00"
 }
