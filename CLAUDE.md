@@ -81,6 +81,10 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-04 (founder, from @whatif.overload's grid: the first pixel-art videos got 903 / 899 / 666, every 3D Dale post since sits at 580–645):
+  1. **One week max per test.** Any new format, mascot, character redesign or animation style gets at most 7 days on an account. If it isn't beating what it replaced (account median views and saves) by then, drop it and go back to the best performer. Don't carry a losing style into a second week. The Sunday review lists every test with its start date and verdict.
+  2. **@whatif.overload goes back to pixel-art Dale** (`pixel_render.py` / `pixel_video.py`, drawn by code, nothing generated, so no AI label needed). The 3D Explainer Dale is dropped. Videos remake the pixel winners (+1 rep / +1 kg / GTA wait) with new escalations; slideshows use the pixel `level` / `stats` / `app` (App Store card) / `end` slides.
+
 - 2026-12-02 (founder; @julscales links + the 22-account viral scan, `02-research/swipe/2026-12-02-viral-scan-22-accounts.md`):
   1. **The app is part of the story, never an ad** (founder: "our content should not feel like an ad, make sure the app feels part of the story"). Slide 3 continues the post's own logic (the study only worked because every set was written down → this is what that looks like; a 9/10 exercise at the same weight for 3 months is a 2 → the moment the weight goes up). Never "download / try / get the app" as a slide headline; the App Store card is the only label. Before showing a day's sets, check each one against jul's 3 questions: would slide 1 stop your scroll? does slide 2 make you want slide 3? does the app feel like part of the story?
   2. **Copy what already went viral, keep the structure, swap in EARND** (jul). The daily scan also pulls the latest 25–30 posts of the niche accounts in our swipe files, **last 60 days only**, and ranks posts by views ÷ that account's median (outlier ≥5×). New tests come from those outliers first.
