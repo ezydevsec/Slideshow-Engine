@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-whatif-video-half-kg-a-day
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 18:50 UK.** Format: pixel-art what-if escalation video, 16.8 s, remake of the +1 rep (903) / +1 kg (899) winners. Sound baked in (generated chiptune bed + hits on each stage + boom at the reveal).
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 18:50 UK.** Format: pixel-art what-if escalation video, 16.8 s, remake of the +1 rep (903) / +1 kg (899) winners. Sound baked in (generated chiptune bed + hits on each stage + boom at the reveal).
 
 - **Account:** @whatif.overload
 - **Upload:** `half-kg-a-day.mp4`

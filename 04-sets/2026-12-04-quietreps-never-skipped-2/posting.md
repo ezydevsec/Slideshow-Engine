@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-quietreps-never-skipped-2
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 14:30 UK.** Format: single huge word cover (C3), gold line. App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 14:30 UK.** Format: single huge word cover (C3), gold line. App Store card on slide 3.
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

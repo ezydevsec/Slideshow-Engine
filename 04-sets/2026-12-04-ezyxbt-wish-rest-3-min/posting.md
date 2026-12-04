@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-ezyxbt-wish-rest-3-min
 
-**Status: draft (4 Dec), awaiting founder approval. Post by hand Fri 4 Dec 15:20 UK.** Format: small native caption cover, native tips, app + App Store card on slide 3. App Store card on slide 3.
+**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 15:20 UK.** Format: small native caption cover, native tips, app + App Store card on slide 3. App Store card on slide 3.
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`
