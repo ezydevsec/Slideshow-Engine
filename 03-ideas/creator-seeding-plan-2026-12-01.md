@@ -1,6 +1,6 @@
 # Creator seeding plan (Gamma's micro-creator lesson), drafted 1 Dec 2026
 
-**Status: plan only. Nothing sent. Founder approves the list and the message, then sends the DMs himself.**
+**Status: GO on Sat 5 Dec 2026 (founder 4 Dec): 10–20 creators.** Saturday: Claude rechecks the shortlist (fresh scrape: still active, UK/US, lifts, no competing app deal, adult), tops it up to ~20 candidates, and writes one personalised DM per creator; the founder picks, makes the codes in App Store Connect and sends the DMs himself. Nothing is sent by Claude.
 
 Why: ~1,000 small creators drove over half of Gamma's signups (`02-research/2026-12-01-fastest-apps-to-100m-study.md`). Small accounts that beat their follower count are lottery tickets with real audiences (Jake Castillo teardown: under-10K creators averaged 7.6× their followers on their best video).
 
