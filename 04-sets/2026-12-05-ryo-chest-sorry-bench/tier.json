@@ -1,0 +1,120 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "topic_source": "opinion ranking (our words)",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "giant letter grade cover (C4), grid on slide 2, tier slides, App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H20 'ranking every X. sorry, Y fans.' (arrowfitnessapp series 3.7–4.7×) × C4 giant grade (first run)",
+ "caption": "every chest exercise, ranked. sorry, bench press fans. it's not bad, it's just not S #chestworkout #tierlist #gymtok #benchpress #gymtips",
+ "hook_type": "H20 contrarian ranking",
+ "cover_style": "C4 giant grade",
+ "post_at": "20:55",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "every chest exercise,",
+    "ranked."
+   ],
+   "grade": [
+    "B",
+    "barbell bench press"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "chest exercises. ranked.",
+   "rows": [
+    [
+     "S",
+     [
+      "machine chest press",
+      "pec deck"
+     ]
+    ],
+    [
+     "A",
+     [
+      "machine dip"
+     ]
+    ],
+    [
+     "B",
+     [
+      "barbell bench press"
+     ]
+    ],
+    [
+     "C",
+     [
+      "push-up"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "machine chest press",
+   "works": "chest",
+   "lines": [
+    "the path is fixed. you just push.",
+    "easy to add 2.5 kg when you earn it."
+   ],
+   "pose": "chest-press",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "pec deck",
+   "works": "chest (stretched)",
+   "lines": [
+    "huge stretch, no balance needed.",
+    "2 hard sets, 4–8 reps."
+   ],
+   "pose": "pec-deck"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "machine dip",
+   "works": "lower chest + triceps",
+   "lines": [
+    "lean forward for more chest.",
+    "loads like a machine."
+   ],
+   "pose": "machine-dip"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "barbell bench press",
+   "works": "chest + front delts",
+   "lines": [
+    "it works. it's just not S.",
+    "your shoulders and the bar path",
+    "decide the set, not your chest.",
+    "great if you love it. keep it."
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "push-up",
+   "works": "chest",
+   "lines": [
+    "fine at home.",
+    "hard to know when to add weight."
+   ],
+   "pose": "push-up"
+  }
+ ],
+ "set_id": "2026-12-05-ryo-chest-sorry-bench",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 20:55"
+}

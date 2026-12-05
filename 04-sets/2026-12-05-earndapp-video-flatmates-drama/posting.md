@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-earndapp-video-flatmates-drama
 
-**Status: approved (founder 4 Dec, after the AI-slop hold). Post by hand Sat 5 Dec 19:00 UK.** (@earndapp's video slot on a non-hero day). New-format test: AI animated mini-drama with the app as the turn (founder link 1 Dec, Imprint ad; Watch list).
+**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 21:30 UK** (moved: today's sets were built in the evening).
 
 - **Account:** @earndapp
 - **Upload:** flatmates.mp4 (1080×1920, 55 s, lip-synced dialogue + light score baked in, word captions)

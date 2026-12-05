@@ -1,0 +1,107 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "topic_source": "opinion ranking (our words)",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "pose + pain hook cover (C1), ranked fixes, App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "rule 4 pain cover in the 'ranked' format (Ryo's pain covers live in rankings since 22 Nov)",
+ "caption": "half a year, same stack on the lat pulldown. what actually moves it, ranked best to worst #latpulldown #backday #gymtok #tierlist #progressiveoverload",
+ "hook_type": "H1 pain",
+ "cover_style": "C1 pose + pain hook",
+ "post_at": "23:40",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "6 months on the same",
+    "pulldown weight?"
+   ],
+   "sub": "the fixes. ranked.",
+   "pose": "pulldown"
+  },
+  {
+   "type": "list",
+   "title": "the fixes",
+   "sub": "ranked by how much they help.",
+   "rows": [
+    [
+     "S",
+     [
+      "write every set down",
+      "add weight only at 8 reps"
+     ]
+    ],
+    [
+     "A",
+     [
+      "rest 3 min",
+      "elbows to your pockets"
+     ]
+    ],
+    [
+     "C",
+     [
+      "new grip every week"
+     ]
+    ],
+    [
+     "F",
+     [
+      "more sets to failure"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "write every set down",
+   "works": "knowing what to beat",
+   "lines": [
+    "you can't beat a number",
+    "you don't remember."
+   ],
+   "pose": "pulldown",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "add weight only at 8",
+   "works": "double progression",
+   "lines": [
+    "every set hits 8 → add weight.",
+    "back to 4–5, build up again."
+   ],
+   "pose": "straight-arm-pulldown"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "rest 3 minutes",
+   "works": "set 2",
+   "lines": [
+    "60 s and set 2 falls apart.",
+    "3 min and it keeps up."
+   ],
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "tier",
+   "tier": "F",
+   "name": "more sets to failure",
+   "works": "nothing",
+   "lines": [
+    "2 hard sets, 1 rep left.",
+    "more sets just means more tired."
+   ],
+   "pose": "walking-sore"
+  }
+ ],
+ "set_id": "2026-12-05-ryo-pulldown-6-months",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 23:40"
+}

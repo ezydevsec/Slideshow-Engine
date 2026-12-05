@@ -1,0 +1,117 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona; EARND method (double progression)",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "counter cover (C2), gold line story",
+ "new_format_test": "recreation of sticktoit16 '100 steps challenge, ego/fear/anger' (105K, 7.2×) in our words",
+ "caption": "12-week challenge. +2.5 kg a week, only when set 2 hits 8. four started. #discipline #gymtok #progressiveoverload #consistency #gymmotivation",
+ "hook_type": "H6 find yourself",
+ "cover_style": "C2 counter",
+ "post_at": "20:15",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-05-quietreps-12-week-challenge/squat-rack.png",
+   "lines": [
+    [
+     "week 1 / 12",
+     "gold",
+     150
+    ],
+    [
+     "+2.5 kg a week.",
+     "white",
+     60
+    ],
+    [
+     "only when set 2 hits 8.",
+     "grey",
+     46
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "four started.",
+     "white",
+     60
+    ],
+    [
+     "ego. fear. rush. him.",
+     "gold",
+     56
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "lines": [
+    [
+     "he only added it",
+     "white",
+     58
+    ],
+    [
+     "when set 2 hit 8.",
+     "gold",
+     58
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/alone.png",
+   "lines": [
+    [
+     "week 12.",
+     "white",
+     60
+    ],
+    [
+     "ego added weight it hadn't earned.",
+     "grey",
+     42
+    ],
+    [
+     "fear never added any.",
+     "grey",
+     42
+    ],
+    [
+     "rush did 9 sets and quit.",
+     "grey",
+     42
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "one finished.",
+     "white",
+     62
+    ],
+    [
+     "he never talked about it.",
+     "gold",
+     52
+    ]
+   ]
+  }
+ ],
+ "set_id": "2026-12-05-quietreps-12-week-challenge",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 20:15"
+}

@@ -1,0 +1,119 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "pain_cover": false,
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "whatif-escalation-slideshow (pixel art)",
+ "new_format_test": "winner remake ×5 #1: 'dale lost 3 kg of sweat' (1,427, 2.4×) as a pixel gag",
+ "topic_source": "Dale persona; myth: sweat = progress",
+ "caption": "dale sweated out 3 kg on press day. so he's 3 kg stronger, right? 👇 #gymhumor #gymtok #whatif #gymmemes #shoulderday",
+ "hook_type": "H10 contrarian myth",
+ "cover_style": "C4 meme top/bottom",
+ "post_at": "20:25",
+ "slides": [
+  {
+   "type": "level",
+   "title": [
+    "DALE SWEATED OUT",
+    "3 KG ON PRESS DAY.",
+    "GAINS?"
+   ],
+   "hl": 2,
+   "week": "SESSION 1",
+   "kg": "-3 KG SWEAT",
+   "bar": 0.9,
+   "lv": "LV 1",
+   "load": "plates",
+   "sweat": true,
+   "caption": "he weighed himself. twice."
+  },
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S SWEAT",
+    "PROGRAM"
+   ],
+   "hl": 1,
+   "hl_last": true,
+   "rows": [
+    [
+     "MON",
+     "-3 KG SWEAT",
+     "\"shredded\""
+    ],
+    [
+     "TUE",
+     "+3 KG WATER",
+     "\"bloated\""
+    ],
+    [
+     "WED",
+     "-3 KG SWEAT",
+     "\"shredded again\""
+    ],
+    [
+     "WEEK 12",
+     "SAME 60 KG PRESS",
+     "\"confused\""
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "REAL LIFE:",
+    "THE NUMBER THAT",
+    "MATTERS IS THIS ONE"
+   ],
+   "hl": 2,
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "type": "level",
+   "title": [
+    "WEEK 12:",
+    "DALE BOUGHT",
+    "A SAUNA SUIT."
+   ],
+   "hl": 2,
+   "week": "WEEK 12",
+   "kg": "60 KG",
+   "bar": 0.3,
+   "lv": "LV 1 (SOGGY)",
+   "load": "plates",
+   "sweat": true,
+   "caption": "press: still 60 kg."
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "SWEAT ISN'T",
+    "THE RECEIPT"
+   ],
+   "hl": 2,
+   "body": [
+    "the weight on the bar is.",
+    "every set hits 8 → add weight.",
+    "drink some water, dale."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ],
+ "set_id": "2026-12-05-whatif-dale-sweat-gains",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 20:25"
+}

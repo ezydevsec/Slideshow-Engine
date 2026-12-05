@@ -1,0 +1,97 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "format": "identity format (rule 5), small native caption cover (C3), app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "identity format (rule 5) × small native caption C3",
+ "topic_source": "identity format; EARND method",
+ "caption": "be the guy who beats last week. quietly. #gymmotivation #discipline #gymtok #consistency #progressiveoverload",
+ "hook_type": "H12 identity",
+ "cover_style": "C3 small native caption",
+ "post_at": "23:20",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "be the guy who beats last week. quietly.",
+   "sub": "",
+   "hook_y": 0.42,
+   "hook_size": 58
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "he doesn't",
+   "lines": [
+    "post his max",
+    "change program every month",
+    "guess his weights"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "he just knows the number to beat",
+   "text": "last time and today's target, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p092.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "one rep",
+   "lines": [],
+   "text": "that's all he needs to beat."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p120.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "be that guy.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-05-ezyxbt-identity-beats-last-week",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 23:20"
+}

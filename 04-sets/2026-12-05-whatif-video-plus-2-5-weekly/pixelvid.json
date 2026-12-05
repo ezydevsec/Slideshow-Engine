@@ -1,0 +1,62 @@
+{
+ "set_id": "2026-12-05-whatif-video-plus-2-5-weekly",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 21:50",
+ "post_at": "21:50",
+ "format": "what-if escalation video (pixel art; remake ×5 of the +1 rep / +1 kg winners, 903 / 899)",
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "new_format_test": false,
+ "topic_source": "remake of the pixel winners (rule 1); EARND rule: weight goes up only when every set hits 8",
+ "out": "plus-2-5-weekly.mp4",
+ "caption": "dale adds 2.5 kg every week. no matter what. here's year 10. #gymtok #progressiveoverload #gymhumor #whatif #overheadpress",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "title": [
+  "WHAT IF DALE ADDED",
+  "+2.5 KG EVERY WEEK?"
+ ],
+ "start": 60,
+ "per_week": 2.5,
+ "unit": "KG",
+ "counter": "WEEK",
+ "stages": [
+  {
+   "until_week": 100,
+   "load": "plates",
+   "caption": ""
+  },
+  {
+   "until_week": 200,
+   "load": "vending",
+   "caption": "about a vending machine"
+  },
+  {
+   "until_week": 400,
+   "load": "cow",
+   "caption": "about a dairy cow"
+  },
+  {
+   "until_week": 520,
+   "load": "car",
+   "caption": "about a small car"
+  }
+ ],
+ "end_title": [
+  "REAL LIFE:",
+  "THE WEIGHT GOES UP",
+  "WHEN YOU EARN IT"
+ ],
+ "end_body": [
+  "every set hits 8 first.",
+  "then +2.5 kg, back to 4–5 reps.",
+  "dale skipped the reps."
+ ],
+ "disclose": [
+  "Get the EARND app",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code; music bed generated (instrumental)",
+ "hook_type": "H what-if escalation",
+ "cover_style": "pixel title"
+}

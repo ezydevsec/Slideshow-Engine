@@ -85,6 +85,13 @@ def render(set_dir):
             for text, hl in s["title"]: y = hl_line(d, 0, y, text, 92, hl, center=True)
             if s.get("sub"):
                 f = F(ITAL, 34); tw = d.textlength(s["sub"], font=f); d.text(((W - tw) / 2, y + 20), s["sub"], font=f, fill=SOFT); y += 80
+            if s.get("checklist"):   # cover style C6: ticked items visible on slide 1, mascot small on the right
+                fc = F(BOLD, 52); yy = y + 40
+                for it in s["checklist"]:
+                    d.rounded_rectangle([M, yy, M + 64, yy + 64], 14, fill=LIME); d.text((M + 12, yy - 2), "✓", font=F(BLACK, 54), fill=BG)
+                    d.text((M + 96, yy + 2), it, font=fc, fill=(245, 244, 240)); yy += 100
+                if s.get("pose"): fit_in(img, pose(s["pose"]), (W // 2 + 100, y + 120, W - 20, H - 30))
+                s = dict(s, pose=None)
             if s.get("pose"): fit_in(img, pose(s["pose"]), (M, y + 20, W - M, H - 40))   # no mascot on @earndapp since the brief (2026-11-24)
             if s.get("shot"):                          # real screen under the cover title, in a stroked phone frame (brief look)
                 sh = Image.open(os.path.join(ROOT, s["shot"])).convert("RGB"); c = s.get("crop", [0, 0, 1, 1])

@@ -1,0 +1,161 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot poses (generated art): AI label ON",
+ "format": "checklist cover (C6), pick-1 per exercise, 9 slides, mascot, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H19 'you NEED these N' × checklist cover C6 (first run); topic from the scan's #1 ('N leg day routines' 16.8M, 'maximize your X' winner)",
+ "topic_source": "EARND method: lower day, 2 hard sets of 4–8, rest 3 min",
+ "caption": "the 5 exercises we never skip on lower day. two hard sets each, twice a week. save it for leg day #legday #legworkout #gymtips #upperlower #gymtok",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "hook_type": "H19 you NEED these N",
+ "cover_style": "C6 checklist",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "you NEED these 5",
+     false
+    ],
+    [
+     "on lower day",
+     true
+    ]
+   ],
+   "checklist": [
+    "hack squat",
+    "leg extension",
+    "romanian deadlift",
+    "leg curl",
+    "adductor"
+   ],
+   "pose": "hack-squat"
+  },
+  {
+   "type": "structure",
+   "title": "the whole lower day",
+   "sub": "5 exercises. 2 hard sets each.",
+   "items": [
+    "quads: hack squat",
+    "quads: leg extension",
+    "hamstrings: romanian deadlift",
+    "hamstrings: leg curl",
+    "inner thighs: adductor"
+   ],
+   "note": "4–8 reps. rest 3 min."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "2 sets each.",
+     false
+    ],
+    [
+     "the number to beat",
+     false
+    ],
+    [
+     "is already there",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "hack squat",
+   "sets": "2 × 4–8",
+   "anatomy": "quads",
+   "options": [
+    [
+     "hack squat",
+     "hack-squat"
+    ]
+   ],
+   "note": "go deep, knees forward"
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "leg extension",
+   "sets": "2 × 4–8",
+   "anatomy": "quads",
+   "options": [
+    [
+     "leg extension",
+     "leg-extension"
+    ]
+   ],
+   "note": "1 s squeeze at the top"
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "romanian deadlift",
+   "sets": "2 × 4–8",
+   "anatomy": "hamstrings",
+   "options": [
+    [
+     "romanian deadlift",
+     "romanian-deadlift"
+    ]
+   ],
+   "note": "hips back, feel the stretch"
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "leg curl",
+   "sets": "2 × 4–8",
+   "anatomy": "hamstrings",
+   "options": [
+    [
+     "leg curl",
+     "leg-curl"
+    ]
+   ],
+   "note": "seated if your gym has it"
+  },
+  {
+   "type": "pick",
+   "n": 5,
+   "muscle": "adductor",
+   "sets": "2 × 4–8",
+   "anatomy": "adductors",
+   "options": [
+    [
+     "adductor machine",
+     "adductor"
+    ]
+   ],
+   "note": "wide stretch, control it back"
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on every set",
+    "→ add weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ],
+ "set_id": "2026-12-05-earndapp-need-legs-5",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 23:00",
+ "post_at": "23:00"
+}
