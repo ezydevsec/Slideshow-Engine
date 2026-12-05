@@ -380,3 +380,9 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 - **@lift.studies** (1 duel + 1 race + 1 slideshow): duel 19:30 flat vs incline (built, needs approval) · race 15:30 light vs heavy (built, needs approval) · slideshow H19 "you NEED to see this calf study" (Kassiano 2023, C2 giant "+15%").
 - **@first12weeks** (3): H16 "5 things i wish i knew in week 1" (C2 ticked checklist) · **push-up variations, 3 panels** (@stickmaxx 579K; C4 day counter) · "the only 2 numbers to write down every set" (C3 sticky note).
 - Weekly 3D stickman comparison still due this week on @earndapp, @ezyxbt, Dale, @heavy.and.soft, @first12weeks.
+
+
+## Daily stats 2026-12-05 → remakes queued (rule 1, ×5 each, from Sun 6 Dec)
+- @ezyxbt: founder-voice regret/contrast hooks ("i used to change my program every monday" 1,413 · "things i wish i knew in my first year" 1,535 · "your notes app is not a workout plan" 1,438). 5 remakes: new photos, new wording, same hook type.
+- @earndapp: "3 months of guessing vs 3 months with a plan" (1,423, 2.3×). 5 remakes of the side-by-side contrast cover.
+- @whatif.overload: "dale lost 3 kg of sweat" (1,427, 2.4×, 3D slideshow). 5 remakes of the myth-bust gag in pixel art.
