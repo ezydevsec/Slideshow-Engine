@@ -52,3 +52,9 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 ## Checked 4 Dec 2026 (daily scan)
 - **Goto et al. 2019** (lying triceps extension, partial 45–90° vs full 0–120°, 8 wk, trained men, 3 × 8RM): partial grew triceps CSA more; measured at one mid-arm site; strength gains only at the trained angle. **Direction verified; the "+28% vs +49%" figures seen on @dialed.lift are NOT confirmed → no numbers on screen until the full text is read.**
 - @liftrunbang1 since 30 Nov: no new studies (3 Dec laterals/traps opinion; 30 Nov cable RDL tip).
+
+
+## Checked 5 Dec 2026 (daily scan)
+- **Goto et al. 2019** (J Strength Cond Res): numbers now verified: 44 resistance-trained men, 8 weeks, lying triceps extension, partial 45–90° (n=22) vs full 0–120° (n=22), 3 × 8RM: triceps CSA **+48.7 ± 14.5% vs +28.2 ± 10.9%**, MVC torque **+40% vs +24%**. Caveats: one mid-arm measurement site; strength tested at the trained angle; a later review finds full ROM better for lower-body muscles. Use: @lift.studies "half reps grew +49% vs +28%". (Sources: bisp-surf PU201907004948; PMC8489980 review.)
+- **Larsen et al. 2025**, Front Physiol, doi 10.3389/fphys.2025.1611468 (PMC12277279): 24 resistance-trained lifters, 8 weeks, 2×/week, 5 sets to failure, within-participant (one arm cable, one arm dumbbell lateral raise), ultrasound: lateral delt thickness **+3.3–4.6%**, **no meaningful difference** (Bayesian: moderate support for no difference per site, extreme in the multivariate analysis). The authors had predicted cables would win. Use: @lift.studies myth-stamp "cables beat dumbbells for side delts? a tie." **verified**
+- @liftrunbang1 4 Dec (DgieRNFMECB, 69K): back days = vertical pull + high-elbow row, then horizontal row + shrug, 2 × 4–8 each; hinge on lower days (45° hyper, RDL). Opinion, no study. Topic for Ryo / @earndapp (our words).

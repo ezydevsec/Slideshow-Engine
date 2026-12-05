@@ -386,3 +386,12 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 - @ezyxbt: founder-voice regret/contrast hooks ("i used to change my program every monday" 1,413 · "things i wish i knew in my first year" 1,535 · "your notes app is not a workout plan" 1,438). 5 remakes: new photos, new wording, same hook type.
 - @earndapp: "3 months of guessing vs 3 months with a plan" (1,423, 2.3×). 5 remakes of the side-by-side contrast cover.
 - @whatif.overload: "dale lost 3 kg of sweat" (1,427, 2.4×, 3D slideshow). 5 remakes of the myth-bust gag in pixel art.
+
+
+## Daily scan 2026-12-05 (plan for Sat 5 Dec; full table in 02-research/trends/2026-12-05.md)
+- @earndapp: remake "6 weeks of guessing vs 6 weeks with a plan" (H12 × C4) · flatmates video 19:00 · "maximize your legs with these 4" (H19 × C6; allymaiez 16.8M / rajandroh 1.7M) · idea: "your Lock Screen is underemployed" (productivity bridge, Watch).
+- @ezyxbt: remakes "i used to max out every monday. now i beat last week." (H12 × C1) and "things i wish i knew before my first program" (H8 × C6) · identity "be the guy whose notes app has numbers in it" (H12 × C3).
+- Ryo: TEST "every chest exercise, ranked. sorry, bench press fans." (H20 new × C4) · "every split, ranked" (H5 × C5) · pain "6 months on the same pulldown weight?" (H1 × C3).
+- @quiet.reps4: RECREATION sticktoit16 "12-week challenge. every week +2.5 kg. ego / fear / rush / ???" (H6 × C2) · "Same bench. Same days. Different notebook." (H12 × C4; gate passed) · "soreness isn't the receipt." (H10 × C3).
+- @whatif.overload (pixel): remake "dale sweated out 3 kg. gains?" (H10 × C4) · video "+1 set every week?" · "what if dale only did the top half of every rep?" (H3 × C5).
+- PAUSED until TikTok Studio check (0 views): @heavy.and.soft "upper vs lower glutes: which exercise grows which" (Plotkin 2023, H3 × C2) · @lift.studies Goto 2019 skull crushers (+49% vs +28%, H2 × C2) and Larsen 2025 cable vs dumbbell laterals (H10 × C5) · @first12weeks "the exact 4-day plan i'd start with" (H8 × C2).

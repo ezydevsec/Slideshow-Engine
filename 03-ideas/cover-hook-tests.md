@@ -30,6 +30,7 @@
 | H17 | **"POV: you found…"** | "POV: you finally have a number to beat on every set" (never "POV: you found this app" on a theme page) | julscales |
 | H18 | **"I'll never stop / never uninstall…"** | "3 exercises i'll never drop from upper day" · founder: "the one app i'll never delete (i built it)" | julscales |
 | H19 | **"You NEED these N…"** | "you NEED these 4 machines on lower day" | julscales |
+| H20 | **"Ranking every X. Sorry, Y fans."** (contrarian ranking) | "every chest exercise, ranked. sorry, bench press fans." | arrowfitnessapp series 3–4 Dec (3.7–4.7×) |
 
 ## Cover styles per account (rotate; one per post)
 | Account | Styles to rotate |
