@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ezyxbt-wish-before-first-program
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 22:00 UK.** Format: question-sticker cover (C6), native tips, app + App Store card on slide 3.
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 19:20 UK.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

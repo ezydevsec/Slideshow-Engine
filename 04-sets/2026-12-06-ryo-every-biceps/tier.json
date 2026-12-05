@@ -1,0 +1,91 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "full tier grid on slide 1 (C2), tier slides, App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "winner remake ×5: 'every X, ranked' (biceps 1,047)",
+ "topic_source": "opinion ranking (our words)",
+ "caption": "every biceps exercise, ranked. the S tier isn't the one you do most #bicepsworkout #tierlist #gymtok #armday #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H5 ranking",
+ "cover_style": "C2 full grid",
+ "slides": [
+  {
+   "type": "list",
+   "title": "every biceps exercise,",
+   "sub": "ranked.",
+   "rows": [
+    [
+     "S",
+     [
+      "preacher curl",
+      "bayesian curl"
+     ]
+    ],
+    [
+     "A",
+     [
+      "hammer curl"
+     ]
+    ],
+    [
+     "F",
+     [
+      "cheat curl"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "preacher curl",
+   "works": "biceps (stretched)",
+   "lines": [
+    "the pad stops the swing.",
+    "hardest at the bottom, where it counts."
+   ],
+   "pose": "preacher-curl"
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "bayesian curl",
+   "works": "biceps (stretched)",
+   "lines": [
+    "cable behind you, arm back.",
+    "2 hard sets, 4–8 reps."
+   ],
+   "pose": "bayesian-curl",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "hammer curl",
+   "works": "brachialis + forearm",
+   "lines": [
+    "the arm thickness one.",
+    "thumbs up, no swing."
+   ],
+   "pose": "hammer-curl"
+  },
+  {
+   "type": "tier",
+   "tier": "F",
+   "name": "cheat curl",
+   "works": "your lower back",
+   "lines": [
+    "the weight goes up.",
+    "your biceps don't."
+   ],
+   "pose": "cheat-curl"
+  }
+ ],
+ "set_id": "2026-12-06-ryo-every-biceps",
+ "status": "approved (founder 5 Dec: moved to tomorrow); post Sun 6 Dec 15:40",
+ "post_at": "15:40"
+}

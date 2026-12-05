@@ -1,0 +1,92 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "tweet-card cover + native tip slides, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "winner remake ×5 #3: tweet-card 'notes app' (1,438, 2.3×)",
+ "topic_source": "founder voice; content pillar 4 (Notes-app logging)",
+ "caption": "every set in my notes app. never read once before a set. so i built the thing that reads it for me. #buildinpublic #gymtok #progressiveoverload #gymtips #workoutlog",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "hook_type": "H12 i used to",
+ "cover_style": "C2 tweet card",
+ "slides": [
+  {
+   "type": "image",
+   "src": "04-sets/2026-12-06-ezyxbt-tweetcard-never-looked/final/preview/card-01.jpg",
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p081.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what was in there",
+   "lines": [
+    "\"chest 60 8 8 7\"",
+    "\"legs?? heavy\"",
+    "no idea what to beat"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p111.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "so i built the opposite",
+   "text": "last time and today's target, before every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the difference",
+   "lines": [],
+   "text": "a log remembers. a plan tells you what's next."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p116.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "read your numbers before the set.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-06-ezyxbt-tweetcard-never-looked",
+ "status": "approved (founder 5 Dec: moved to tomorrow); post Sun 6 Dec 15:20",
+ "post_at": "15:20"
+}

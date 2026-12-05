@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ryo-pulldown-6-months
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 23:40 UK.** Format: pose + pain hook cover (C1), ranked fixes, App Store card on slide 3.
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 23:40 UK.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

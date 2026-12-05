@@ -1,0 +1,97 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose (generated art): AI label ON",
+ "format": "text-only statement cover (C5), 5 slides, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "cover C5 text-only bold statement (first run) × pain hook",
+ "topic_source": "EARND method; content pillar 4 (Notes-app logging)",
+ "caption": "your notes app says 60 kg × 8. now what? here's the rule that answers it every time. #progressiveoverload #gymtips #gymtok #workoutlog #doubleprogression",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "hook_type": "H1 pain",
+ "cover_style": "C5 text-only",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "your notes app",
+     false
+    ],
+    [
+     "says 60 kg × 8.",
+     false
+    ],
+    [
+     "now what?",
+     true
+    ]
+   ],
+   "sub": "(example)"
+  },
+  {
+   "type": "structure",
+   "title": "the answer",
+   "sub": "double progression.",
+   "items": [
+    "every set hit 8? → add weight",
+    "not yet? → same weight, beat a rep",
+    "added weight? → back to 4–5 reps"
+   ],
+   "note": "example: 60 kg × 8, 8 → 62.5 kg"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the answer,",
+     false
+    ],
+    [
+     "already on",
+     false
+    ],
+    [
+     "the next set",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "what notes can't do",
+   "sub": "it only remembers.",
+   "items": [
+    "tell you today's target",
+    "know when you've earned it",
+    "show you if you're stronger"
+   ],
+   "note": "a log isn't a plan."
+  },
+  {
+   "type": "structure",
+   "title": "this week",
+   "sub": "start here.",
+   "items": [
+    "2 hard sets, 4–8 reps",
+    "rest 3 min",
+    "every set hits 8 → add weight"
+   ],
+   "note": "beat last week. every week."
+  }
+ ],
+ "set_id": "2026-12-06-earndapp-notes-60x8",
+ "status": "approved (founder 5 Dec: moved to tomorrow); post Sun 6 Dec 15:00",
+ "post_at": "15:00"
+}

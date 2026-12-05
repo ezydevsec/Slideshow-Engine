@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-whatif-video-plus-2-5-weekly
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 21:50 UK.** Format: what-if escalation video (pixel art; remake ×5 of the +1 rep / +1 kg winners, 903 / 899).
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 18:50 UK.**
 
 - **Account:** @whatif.overload
 - **Upload:** `plus-2-5-weekly.mp4` (1080×1920, music baked in)
