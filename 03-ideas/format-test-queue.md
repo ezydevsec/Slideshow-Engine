@@ -169,3 +169,10 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 
 ## 3 Dec: promoted (founder) — @lift.studies daily study-duel video (dialed.lift layout)
 Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat vs incline, Fri 4), Fink 2018 (drop set, Sat 5), Kassiano 2023 (calf half reps, Sun 6). Next to verify: Larsen 2024 (leaning back on leg extensions), Sato 2022 (lifting vs lowering), Pedrosa 2023 (preacher bottom half), Halonen 2024 (detraining), Taboada-Iglesias 2024 (row grip).
+
+
+## 5 Dec scan: gate passed / reference queue
+- **@quiet.reps4: "Same X. Same Y. Different Z." contrast line** (smarterchoicevs 654K–1.9M, neuronvisuals 0.2–1M, @stickmaxx 2–3M; all under 30 days). Gate passed.
+- **@quiet.reps4: sticktoit16 "N-step challenge, every step +load, ego / fear / anger / ???"** (105K, 7.2×, 4 Dec). Reference account → straight to queue.
+- **Ryo: arrowfitnessapp "ranking every X exercise. sorry, Y fans."** (series of 5, 3.7–4.7× its median, 3–4 Dec). Reference account → straight to queue. New hook H20.
+- Watch +: "N leg day routines" (allymaiez 16.8M, 1) · "your [device] is underemployed" (odia.ok 145K, productivity, 1) · "the EXACT split I follow" (liftwsarah + getfitwfola, 2).
