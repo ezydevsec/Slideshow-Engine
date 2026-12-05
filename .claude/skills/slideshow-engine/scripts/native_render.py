@@ -100,6 +100,15 @@ def render(s):
     t = s["type"]
     if t == "cover":
         img = photo_bg(s["photo"], dim=0.12)
+        if s.get("sticker"):   # cover style C6: TikTok-style question sticker (founder's own question, never a fake viewer)
+            d = ImageDraw.Draw(img); fh, fq = F(SEMI, 34), F(BOLD, s.get("hook_size", 62))
+            lines = wrap(d, s["hook"], fq, 760); lh = int(fq.size * 1.2)
+            bw, bh = 860, 120 + lh * len(lines) + 50; x0 = (W - bw) // 2; y0 = int(H * s.get("hook_y", 0.16))
+            d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), 44, fill="white")
+            d.rounded_rectangle((x0, y0, x0 + bw, y0 + 96), 44, fill=(254, 44, 85)); d.rectangle((x0, y0 + 50, x0 + bw, y0 + 96), fill=(254, 44, 85))
+            t = s["sticker"]; d.text(((W - d.textlength(t, font=fh)) / 2, y0 + 26), t, font=fh, fill="white")
+            for i, ln in enumerate(lines): d.text(((W - d.textlength(ln, font=fq)) / 2, y0 + 130 + i * lh), ln, font=fq, fill=(20, 20, 22))
+            return img
         # learned rule 2026-11-08: big hook in the top third ("hook_y" overrides; 0.60 was the old bottom placement)
         y = native_text(img, s["hook"], s.get("hook_size", 88), int(H * s.get("hook_y", 0.22)))
         if s.get("sub"): native_text(img, s["sub"], 46, y + 50, font=SEMI)

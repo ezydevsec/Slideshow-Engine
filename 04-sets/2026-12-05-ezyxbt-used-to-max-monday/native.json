@@ -1,0 +1,100 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "format": "native tip slideshow, big hook top (C1), app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "winner remake ×5 #1: founder 'i used to X. now Y.' (2.2–2.4× on 3–4 Dec)",
+ "topic_source": "founder voice; EARND method (double progression)",
+ "caption": "i used to max out every monday. now i just beat last week. #gymtips #progressiveoverload #gymtok #buildinpublic #lifting",
+ "hook_type": "H12 identity / before-after",
+ "cover_style": "C1 big hook top",
+ "post_at": "20:45",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "i used to max out every monday. now i just beat last week.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 76
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p042.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what maxing out got me",
+   "lines": [
+    "one heavy single",
+    "two days feeling wrecked",
+    "the same max in march"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i do now",
+   "text": "last week's numbers on every set. beat one rep.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built it. it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p097.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "beating last week",
+   "lines": [
+    "2 hard sets of 4–8",
+    "every set hits 8 → add weight",
+    "back to 4–5, build up again"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "beat last week. every week.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-05-ezyxbt-used-to-max-monday",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 20:45"
+}

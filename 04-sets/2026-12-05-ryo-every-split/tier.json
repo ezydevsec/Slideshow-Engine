@@ -1,0 +1,129 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "topic_source": "opinion ranking (our words)",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "versus cover (C5), grid on slide 2, tier slides, App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H5 ranking × C5 versus cover (first run)",
+ "caption": "every split, ranked. which one are you on? 👇 #gymsplit #upperlower #tierlist #gymtok #workoutplan",
+ "hook_type": "H5 ranking",
+ "cover_style": "C5 versus",
+ "post_at": "22:10",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "every split,",
+    "ranked."
+   ],
+   "versus": [
+    [
+     "pec-deck",
+     "bro split"
+    ],
+    [
+     "pulldown",
+     "upper / lower"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "the whole list",
+   "sub": "splits. ranked by how often each muscle gets trained.",
+   "rows": [
+    [
+     "S",
+     [
+      "upper / lower, 4 days"
+     ]
+    ],
+    [
+     "A",
+     [
+      "full body, 3 days"
+     ]
+    ],
+    [
+     "B",
+     [
+      "push / pull / legs, once a week"
+     ]
+    ],
+    [
+     "C",
+     [
+      "bro split"
+     ]
+    ],
+    [
+     "F",
+     [
+      "whatever i feel like"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "upper / lower",
+   "works": "every muscle, twice a week",
+   "lines": [
+    "4 days. 2 hard sets each.",
+    "the same exercises, a number to beat."
+   ],
+   "pose": "pulldown",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "full body, 3 days",
+   "works": "every muscle, 3× a week",
+   "lines": [
+    "great when time is short.",
+    "long sessions if you're not careful."
+   ],
+   "pose": "leg-press"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "push / pull / legs ×1",
+   "works": "every muscle, once a week",
+   "lines": [
+    "6 days for once a week.",
+    "run it twice and it moves up."
+   ],
+   "pose": "shoulder-press"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "bro split",
+   "works": "every muscle, once a week",
+   "lines": [
+    "chest monday. then wait 7 days.",
+    "fun. slow."
+   ],
+   "pose": "pec-deck"
+  },
+  {
+   "type": "tier",
+   "tier": "F",
+   "name": "whatever i feel like",
+   "works": "nothing, on purpose",
+   "lines": [
+    "no plan, no numbers to beat."
+   ],
+   "pose": "couch-controller"
+  }
+ ],
+ "set_id": "2026-12-05-ryo-every-split",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 22:10"
+}

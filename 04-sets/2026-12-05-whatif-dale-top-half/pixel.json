@@ -1,0 +1,117 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "pain_cover": false,
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "whatif-escalation-slideshow (pixel art)",
+ "new_format_test": "scoreboard cover C5 (first run on pixel Dale)",
+ "topic_source": "Dale persona; full range of motion (no study numbers on the slides)",
+ "caption": "what if dale only did the top half of every rep? 👇 #gymhumor #gymtok #whatif #gymmemes #overheadpress",
+ "hook_type": "H3 what-if question",
+ "cover_style": "C5 scoreboard",
+ "post_at": "22:50",
+ "slides": [
+  {
+   "type": "level",
+   "title": [
+    "DALE vs THE BOTTOM",
+    "OF THE REP: 0–12"
+   ],
+   "hl": 1,
+   "week": "WEEK 12",
+   "kg": "300 KG (TOP HALF)",
+   "bar": 0.15,
+   "lv": "LV 1",
+   "load": "plates",
+   "caption": "bar moved: about 5 cm."
+  },
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S",
+    "TOP-HALF PRESS"
+   ],
+   "hl": 1,
+   "hl_last": true,
+   "rows": [
+    [
+     "WEEK 1",
+     "100 KG",
+     "5 cm of range"
+    ],
+    [
+     "WEEK 4",
+     "180 KG",
+     "4 cm of range"
+    ],
+    [
+     "WEEK 8",
+     "250 KG",
+     "3 cm of range"
+    ],
+    [
+     "WEEK 12",
+     "300 KG",
+     "he just stands there"
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "REAL LIFE:",
+    "FULL RANGE, A",
+    "NUMBER TO BEAT"
+   ],
+   "hl": 2,
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "type": "level",
+   "title": [
+    "WEEK 12:",
+    "FULL PRESS WITH",
+    "DALE'S 300 KG?"
+   ],
+   "hl": 2,
+   "week": "WEEK 12",
+   "kg": "300 KG",
+   "bar": 1.0,
+   "lv": "LV 1",
+   "load": "vending",
+   "sweat": true,
+   "caption": "nope."
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "THE BOTTOM",
+    "IS THE GOOD PART"
+   ],
+   "hl": 2,
+   "body": [
+    "the whole rep counts.",
+    "lower it all the way.",
+    "then add weight, dale."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ],
+ "set_id": "2026-12-05-whatif-dale-top-half",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 22:50"
+}

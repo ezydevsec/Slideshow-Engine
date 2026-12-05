@@ -1,0 +1,112 @@
+{
+ "account": "@quiet.reps4",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "pain_cover": false,
+ "topic_source": "@quiet.reps4 persona; EARND method (double progression)",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "format": "two-figure contrast cover (C4), gold line",
+ "new_format_test": "'Same X. Same Y. Different Z.' (gate passed 5 Dec: smarterchoicevs + neuronvisuals + @stickmaxx)",
+ "caption": "same bench. same days. different notebook. #discipline #gymtok #progressiveoverload #workoutlog #consistency",
+ "hook_type": "H12 identity contrast",
+ "cover_style": "C4 two figures",
+ "post_at": "22:30",
+ "slides": [
+  {
+   "image": "04-sets/2026-12-05-quietreps-different-notebook/two-benches.png",
+   "lines": [
+    [
+     "same bench.",
+     "white",
+     64
+    ],
+    [
+     "same days.",
+     "white",
+     64
+    ],
+    [
+     "different notebook.",
+     "gold",
+     68
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-video-wrote-it-down/hf/start.png",
+   "lines": [
+    [
+     "12 weeks later.",
+     "white",
+     58
+    ],
+    [
+     "one knew what to beat.",
+     "gold",
+     54
+    ],
+    [
+     "one was guessing.",
+     "grey",
+     46
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "lines": [
+    [
+     "the notebook,",
+     "white",
+     60
+    ],
+    [
+     "on every set.",
+     "gold",
+     60
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-video-rest-3-min/hf/start.png",
+   "lines": [
+    [
+     "no notes:",
+     "grey",
+     48
+    ],
+    [
+     "\"was it 60 or 62.5?\"",
+     "white",
+     56
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "write it down.",
+     "white",
+     62
+    ],
+    [
+     "beat it next week.",
+     "gold",
+     56
+    ]
+   ]
+  }
+ ],
+ "set_id": "2026-12-05-quietreps-different-notebook",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 22:30"
+}

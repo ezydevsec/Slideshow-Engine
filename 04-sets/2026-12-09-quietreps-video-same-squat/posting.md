@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-09-quietreps-video-same-squat
 
-**Status: draft, for approval. Post by hand Wed 9 Dec 18:30 UK.** Format: ORIGINAL in the @stickmaxx comparison format: 'same squat. only one went deep.'.
+**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 21:40 UK** (moved: today's sets were built in the evening).
 
 - **Account:** @quiet.reps4
 - **Upload:** `same-squat.mp4` (1080×1920)

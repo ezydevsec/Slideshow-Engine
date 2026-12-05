@@ -1,0 +1,107 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot poses (generated art): AI label ON",
+ "format": "split cover ✗/✓ (C4), 5 slides, mascot, app + App Store card on slide 3",
+ "pain_cover": true,
+ "new_format_test": "winner remake ×5 #1: '3 months of guessing vs 3 months with a plan' (1,423, 2.3×), now 6 weeks, split cover",
+ "topic_source": "EARND method; content pillar 4 (the problem)",
+ "caption": "6 weeks of guessing vs 6 weeks with a plan. same sessions, same sweat. one of them can prove it got stronger. #progressiveoverload #gymtips #gymtok #upperlower #workoutplan",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "hook_type": "H12 identity / before-after of habits",
+ "cover_style": "C4 split",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "6 weeks of guessing",
+     false
+    ],
+    [
+     "vs 6 weeks",
+     false
+    ],
+    [
+     "with a plan",
+     true
+    ]
+   ],
+   "split": [
+    [
+     "thinking",
+     "guessing"
+    ],
+    [
+     "pointing",
+     "a plan"
+    ]
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "after 6 weeks",
+   "sub": "same sessions. same sweat.",
+   "items": [
+    "guessing: \"felt good today\"",
+    "guessing: no idea if you're stronger",
+    "plan: every set written down",
+    "plan: you can see what went up"
+   ],
+   "note": "the plan can prove it."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "week 6,",
+     false
+    ],
+    [
+     "the proof is",
+     false
+    ],
+    [
+     "in the numbers",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "weeks 1–2",
+   "sub": "boring on purpose.",
+   "items": [
+    "week 0: find your weights",
+    "2 hard sets, 4–8 reps",
+    "rest 3 min between sets"
+   ],
+   "note": "write every set down."
+  },
+  {
+   "type": "structure",
+   "title": "weeks 3–6",
+   "sub": "the rule does the rest.",
+   "items": [
+    "every set hits 8 → add weight",
+    "back to 4–5 reps, build up again",
+    "same exercises the whole time"
+   ],
+   "note": "beat last week. every week."
+  }
+ ],
+ "set_id": "2026-12-05-earndapp-6-weeks-guessing",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 20:35",
+ "post_at": "20:35"
+}

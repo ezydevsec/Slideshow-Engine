@@ -1,0 +1,105 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "format": "question-sticker cover (C6), native tips, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "winner remake ×5 #2: 'things i wish i knew' (1,535, 2.4×) × question-sticker cover C6 (first run)",
+ "topic_source": "founder voice; EARND method",
+ "caption": "things i wish i knew before my first program. number 2 cost me a year #gymtips #beginnergym #gymtok #progressiveoverload #lifting",
+ "hook_type": "H8 i wish i knew",
+ "cover_style": "C6 question sticker",
+ "post_at": "22:00",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p020.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0,
+     0,
+     1,
+     0.88
+    ]
+   },
+   "sticker": "question for past me",
+   "hook": "what do you wish you knew before your first program?",
+   "hook_y": 0.14,
+   "hook_size": 60
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p073.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "1–3",
+   "lines": [
+    "pick a program and keep it",
+    "the weight only goes up when you earn it",
+    "2 hard sets beat 5 easy ones"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p112.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "number 2 cost me a year",
+   "text": "so i built a tracker that only adds weight when every set hits 8.",
+   "shot": "01-app/assets/demos/earned-card.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.72
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p079.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "4–5",
+   "lines": [
+    "rest 3 min between hard sets",
+    "stop 1 rep short, not at failure"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "send this to past you.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-05-ezyxbt-wish-before-first-program",
+ "status": "approved (founder 5 Dec: 'give me todays zips'); post Sat 5 Dec 22:00"
+}
