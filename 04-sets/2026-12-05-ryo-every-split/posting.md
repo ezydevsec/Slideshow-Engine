@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ryo-every-split
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 22:10 UK.** Format: versus cover (C5), grid on slide 2, tier slides, App Store card on slide 3.
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 19:40 UK.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

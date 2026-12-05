@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-earndapp-need-legs-5
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 23:00 UK.** Format: checklist cover (C6), pick-1 per exercise, 9 slides, mascot, app + App Store card on slide 3.
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 23:00 UK.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

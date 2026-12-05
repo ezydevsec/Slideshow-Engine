@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-quietreps-different-notebook
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 22:30 UK.** Format: two-figure contrast cover (C4), gold line.
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 22:30 UK.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ezyxbt-identity-beats-last-week
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 23:20 UK.** Format: identity format (rule 5), small native caption cover (C3), app + App Store card on slide 3.
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 23:20 UK.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

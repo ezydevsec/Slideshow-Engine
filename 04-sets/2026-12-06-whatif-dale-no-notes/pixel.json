@@ -1,0 +1,117 @@
+{
+ "account": "@whatif.overload",
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "pain_cover": false,
+ "format": "whatif-escalation-slideshow (pixel art)",
+ "new_format_test": false,
+ "topic_source": "Dale persona; content pillar 4 (no log)",
+ "caption": "what if dale never wrote anything down? 👇 #gymhumor #gymtok #whatif #gymmemes #progressiveoverload",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H what-if",
+ "cover_style": "C2 what-if huge title",
+ "slides": [
+  {
+   "type": "level",
+   "title": [
+    "WHAT IF DALE",
+    "NEVER WROTE",
+    "ANYTHING DOWN?"
+   ],
+   "hl": 2,
+   "week": "WEEK 1",
+   "kg": "60 KG?",
+   "bar": 0.1,
+   "lv": "LV ?",
+   "load": "plates",
+   "caption": "\"was it 60? or 65?\""
+  },
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S",
+    "MEMORY LOG"
+   ],
+   "hl": 1,
+   "hl_last": true,
+   "rows": [
+    [
+     "WEEK 1",
+     "60 KG",
+     "\"felt heavy\""
+    ],
+    [
+     "WEEK 2",
+     "57.5 KG?",
+     "\"felt light\""
+    ],
+    [
+     "WEEK 6",
+     "62.5 KG??",
+     "\"felt weird\""
+    ],
+    [
+     "WEEK 12",
+     "60 KG",
+     "\"back where i started\""
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "REAL LIFE:",
+    "LAST WEEK'S NUMBER,",
+    "ON EVERY SET"
+   ],
+   "hl": 2,
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "type": "level",
+   "title": [
+    "WEEK 12:",
+    "DALE IS",
+    "\"PRETTY SURE\"."
+   ],
+   "hl": 2,
+   "week": "WEEK 12",
+   "kg": "60 KG (PROBABLY)",
+   "bar": 0.1,
+   "lv": "LV ?",
+   "load": "plates",
+   "caption": "he guessed. again."
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "WRITE IT DOWN.",
+    "BEAT IT NEXT WEEK."
+   ],
+   "hl": 2,
+   "body": [
+    "every set, every session.",
+    "every set hits 8 → add weight.",
+    "no guessing, dale."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ],
+ "set_id": "2026-12-06-whatif-dale-no-notes",
+ "status": "approved (founder 5 Dec: moved to tomorrow); post Sun 6 Dec 14:50",
+ "post_at": "14:50"
+}
