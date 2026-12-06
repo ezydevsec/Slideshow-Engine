@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-earndapp-notes-60x8
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 15:00 UK.** Format: text-only statement cover (C5), 5 slides, app + App Store card on slide 3.
+**Status: approved. Post by hand Mon 7 Dec 15:00 UK.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

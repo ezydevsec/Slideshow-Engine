@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-whatif-dale-no-notes
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 14:50 UK.** Format: whatif-escalation-slideshow (pixel art).
+**Status: approved. Post by hand Mon 7 Dec 14:50 UK.**
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

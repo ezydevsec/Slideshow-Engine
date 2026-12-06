@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-ryo-every-biceps
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 15:40 UK.** Format: full tier grid on slide 1 (C2), tier slides, App Store card on slide 3.
+**Status: approved. Post by hand Mon 7 Dec 15:40 UK.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

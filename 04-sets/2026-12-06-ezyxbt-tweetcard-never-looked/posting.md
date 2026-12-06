@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-ezyxbt-tweetcard-never-looked
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 15:20 UK.** Format: tweet-card cover + native tip slides, app + App Store card on slide 3.
+**Status: approved. Post by hand Mon 7 Dec 15:20 UK.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`
