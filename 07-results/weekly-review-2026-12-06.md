@@ -1,4 +1,4 @@
-# Weekly review: 29 Nov – 5 Dec 2026 (draft, waiting for founder approval)
+# Weekly review: 29 Nov – 5 Dec 2026 (approved by founder 2026-12-06)
 
 Source: Apify `clockworks/tiktok-scraper`, Sun 6 Dec 08:51 UTC, run ENcIBce44MkMNILXf. All 8 accounts, latest 30 posts each, 151 rows (143 unique posts), one run under the $0.75 cap. Comments: `clockworks/tiktok-comments-scraper` run cZGhNuKT4Me2Pg9Rg on the only post with 3+ comments, under the $0.25 cap.
 

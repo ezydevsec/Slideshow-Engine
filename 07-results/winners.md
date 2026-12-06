@@ -15,3 +15,11 @@
 
 - **"maximize your chest with these 2"** — @earndapp, 25 Nov, 1,027 views (1.6× median), 0 saves. Remake ×5 (rule 1).
 - **"curls never grow your arms? every biceps exercise, ranked"** — Ryo, 24 Nov, 1,047 views (1.67×), 4 saves. Keep "every X, ranked" + pain cover.
+
+## Week of 29 Nov – 5 Dec 2026 (approved by founder 2026-12-06; source 07-results/weekly-review-2026-12-06.md)
+- **"things i wish i knew in my first year of lifting. number 3 is why i built an app"**: @ezyxbt, 1,538 views (2.5×). Remake ×5.
+- **"your notes app is not a workout plan. here's what it can't do."**: @ezyxbt tweet card, 1,441 (2.3×).
+- **"i used to change my program every monday. now the only thing that changes is the weight."**: @ezyxbt tweet card, 1,417 (2.3×). Hook type: "i used to X. now Y."
+- **"3 months of guessing vs 3 months with a plan. same gym, same effort."**: @earndapp, 1,427 (2.3×). Remake ×5.
+- **"dale lost 3 kg of sweat. gains."**: @whatif.overload, 1,432 (2.3×). Remake the myth gag ×5 in pixel art.
+- Top saver: **"maximize your back with these 4"**: @earndapp, 888 views, 4 saves.

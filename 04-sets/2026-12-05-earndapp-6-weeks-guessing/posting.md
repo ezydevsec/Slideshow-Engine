@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-earndapp-6-weeks-guessing
 
-**Status: approved. Post by hand Sun 6 Dec 15:00 UK.**
+**Status: approved. Post by hand Sun 6 Dec 19:00 UK.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`
