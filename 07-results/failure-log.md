@@ -31,3 +31,10 @@
 - **@lift.studies duels "drop set" (5 Dec) and "overhead vs pushdown" (7 Dec):** visible body warping on the X-ray figures. Scrapped. Kept: flat vs incline (today), calf half reps (6 Dec), deep squat (8 Dec).
 - **@earndapp flatmates mini-drama (5 Dec):** on hold, Pixar-style AI look; founder call.
 - **Dale (@whatif.overload):** founder 4 Dec: "Dale is not looking good, need to change mascots or the animations." No new Dale art; 2 slideshows from existing stills today. Replacement decided at the 6 Dec review.
+
+## 2026-12-06 weekly review (founder-approved)
+- **@earndapp "maximize your arms / shoulders" remakes:** 429, 254, 451 views, 0 saves. Remake run ended (rule 1). "Maximize" stays for back and legs only.
+- **@earndapp "you're probably doing too many sets":** 268 views, 0 saves (0.44×). Single test under half the median. Dropped.
+- **Ryo "pain cover + every X, ranked":** 5 posts 29 Nov – 3 Dec at 529–625 views, 0–3 saves, under the median on views and saves. Replaced by "studies, ranked" covers (first: 2026-12-06-ryo-recovery-ranked).
+- **@ezyxbt "be the guy who…" identity lines:** 5 posts at 559–667, 1 save. Kept at the required 2 a week, rewritten as "i used to X. now Y."
+- **Posting order:** the strongest post of the day goes in the 19:00 slot (the 15:00 slot ran ~5% lower on median views two weeks running). Video slots on @quiet.reps4 / @whatif.overload stay at 18:30 / 18:50.

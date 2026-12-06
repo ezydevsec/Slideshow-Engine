@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ryo-pulldown-6-months
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 23:40 UK.**
+**Status: replaced 6 Dec (weekly review: Ryo pain covers culled). Not posted; slot goes to 2026-12-06-ryo-recovery-ranked.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

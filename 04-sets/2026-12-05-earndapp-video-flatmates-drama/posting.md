@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-earndapp-video-flatmates-drama
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 19:00 UK.**
+**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 15:00 UK.**
 
 - **Account:** @earndapp
 - **Upload:** flatmates.mp4 (1080×1920, 55 s, lip-synced dialogue + light score baked in, word captions)

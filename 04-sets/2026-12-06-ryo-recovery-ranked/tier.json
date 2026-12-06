@@ -1,0 +1,21 @@
+{
+ "account": "@ryo.lifts0",
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "bluebro-style tier list (white, colour Ryo), App Store card on slide 3",
+ "pain_cover": false,
+ "hook_type": "H studies-ranked",
+ "cover_style": "C1 pose + hook",
+ "topic_source": "Bartolomei 2017 (verified 11-16), Haun 2017 (verified 11-20), Farrow 2020 (verified 11-19)",
+ "caption": "heavy or light sets: which one leaves you tired for days? ranked by what the studies show #gymtok #tierlist #hypertrophy #sciencebasedlifting #recovery",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slides": [
+  {"type": "cover", "title": ["heavy or light?", "ranked by recovery."], "sub": "what the studies show.", "pose": "cover-arms-crossed"},
+  {"type": "list", "title": "the whole list", "sub": "fastest recovery first.", "rows": [["S", ["heavy sets, 3–8 reps"]], ["B", ["sets of 10"]], ["C", ["light sets to failure"]]]},
+  {"type": "tier", "tier": "S", "name": "heavy sets, 3–8 reps", "works": "fast recovery", "lines": ["8 heavy sets of 3:", "strength bounced back far sooner."], "pose": "hack-squat", "store_card": true},
+  {"type": "tier", "tier": "B", "name": "sets of 10", "works": "slow recovery", "lines": ["8 sets of 10, lighter weight:", "still weaker 3 days later."], "pose": "leg-press"},
+  {"type": "tier", "tier": "C", "name": "light sets to failure", "works": "most fatigue", "lines": ["light loads to failure tired", "the muscle more than heavy ones."], "pose": "leg-extension"}
+ ]
+}
