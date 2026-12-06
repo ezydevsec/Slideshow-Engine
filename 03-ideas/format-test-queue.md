@@ -176,3 +176,9 @@ Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat v
 - **@quiet.reps4: sticktoit16 "N-step challenge, every step +load, ego / fear / anger / ???"** (105K, 7.2×, 4 Dec). Reference account → straight to queue.
 - **Ryo: arrowfitnessapp "ranking every X exercise. sorry, Y fans."** (series of 5, 3.7–4.7× its median, 3–4 Dec). Reference account → straight to queue. New hook H20.
 - Watch +: "N leg day routines" (allymaiez 16.8M, 1) · "your [device] is underemployed" (odia.ok 145K, productivity, 1) · "the EXACT split I follow" (liftwsarah + getfitwfola, 2).
+
+## 6 Dec scan: gate passed / reference queue
+- **"Wish I knew this when I started training"** (johns.workout 100K, harleyalexander.fit 242K, aleynabarrera 24K) → @ezyxbt (running), @first12weeks. Gate passed.
+- **"The EXACT split I follow"** (liftwsarah 63K, getfitwfola 2M, samanthabanwer 270K) → @first12weeks, @heavy.and.soft, @earndapp. Gate passed (promoted from Watch).
+- **sticktoit16 "First one to quit loses"** (1.1M, 73.8×, 2 Dec) → @quiet.reps4 "first one to skip set 2 loses" + Dale pixel. Reference account → queue.
+- Watch +: "repetitive and boring" (2) · "observations after years in a women's gym" (1) · "abs with progressive overload" (1) · "things you learn too late" (self-improvement, 1).
