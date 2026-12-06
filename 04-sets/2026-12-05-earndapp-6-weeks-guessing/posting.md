@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-earndapp-6-weeks-guessing
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 20:35 UK.** Format: split cover ✗/✓ (C4), 5 slides, mascot, app + App Store card on slide 3.
+**Status: approved. Post by hand Sun 6 Dec 15:00 UK.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

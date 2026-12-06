@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-quietreps-12-week-challenge
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 20:15 UK.** Format: counter cover (C2), gold line story.
+**Status: approved. Post by hand Sun 6 Dec 14:30 UK.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

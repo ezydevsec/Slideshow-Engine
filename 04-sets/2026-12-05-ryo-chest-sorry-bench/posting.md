@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ryo-chest-sorry-bench
 
-**Status: approved (founder 5 Dec). Post by hand Sat 5 Dec 20:55 UK.** Format: giant letter grade cover (C4), grid on slide 2, tier slides, App Store card on slide 3.
+**Status: approved. Post by hand Sun 6 Dec 15:40 UK.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`
