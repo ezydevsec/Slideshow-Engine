@@ -63,3 +63,8 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 - @liftrunbang1 since 4 Dec: 6 Dec "top 10 foods for muscle" (diet, skipped).
 - **Varović et al. 2021**, Sports 9(9):119, PMID 34564324 (verified, abstract): 16 recreationally active men, 8 wk, within-subject leg extensions, drop sets vs traditional: rectus femoris thickness grew more with drop sets at 30% and 50% of its length; no difference at 70% or in vastus lateralis; strength +34.6% vs +32.0% (no difference). Per-site % (dialed.lift's +3.7% vs +17.7%) NOT yet checked: full text first.
 - **Larsen et al. 2025**, Front Psychol, doi 10.3389/fpsyg.2025.1494323, PMID 39995432 (verified, abstract): 23 untrained men, 10 wk, within-subject calf raises: to failure +6.7% vs past-failure lengthened partials +9.6% medial gastrocnemius (ultrasound), BF 13.3. Trained-lifter follow-up (Eur J Sport Sci 2025) unclear.
+
+## Checked 7 Dec 2026 (daily scan)
+- **Sato et al. 2022**, Eur J Appl Physiol, PMID 36107233 (verified, abstract): 42 untrained young adults in 3 groups of 14 (CON-ECC, CON, ECC) + 11 controls; dominant-arm elbow flexors at 0–50°, 2×/week for 5 weeks. Muscle thickness **+10.6 ± 5.4% (CON-ECC)**, **+9.7 ± 7.2% (ECC only, half the volume)**, **+2.5 ± 4.8% (CON only, n.s.)**. Strength up similarly in ECC and CON-ECC. Caveats: beginners, short range of motion, 5 weeks. Use: @lift.studies duel "lift it or lower it?" and Ryo "studies, ranked" (control the way down). Source seen on @dialed.lift IG 6 Dec (47K); our wording.
+- @liftrunbang1 DgfsNjvPD4A (3 Dec, 147K): "feeling your traps in lateral raises is fine; the traps stabilise the scapula". No study cited: topic only.
+- @liftrunbang1 DgljqYyRSQy (6 Dec, 123K): top 10 foods for muscle. Diet: skipped.

@@ -398,3 +398,10 @@ New formats: mascot explainer video (`02-research/formats/mascot-explainer-video
 
 ## 6 Dec scan → Mon 7 Dec plan
 See `02-research/trends/2026-12-06.md` (table). Remakes: @earndapp contrast #3, @ezyxbt "learned too late" + tweet card #4, Ryo "sorry, deadlift fans" + triceps ranking, quiet "first one to skip set 2 loses" + "go quiet for 12 weeks", Dale "first one to skip leg day loses" + "+1 rep every day?" video. Weekly stickman comparison: quiet (same-squat posted Sun), Dale (pixel), others pending the Sunday review. New 3 accounts paused. Study for @lift.studies once unpaused: Larsen 2025 calf partials (verified), Varović 2021 (verified, full text needed for %).
+
+
+## 7 Dec scan → Tue 8 Dec (moved) + Wed 9 Dec plan
+See `02-research/trends/2026-12-07.md`.
+- No posts went up Sat/Sun: Sun zips → Mon 7 Dec, Mon 3 pm posts → Tue 8 Dec 3 pm, 6 Dec plan's 7/11 pm → Tue 8 Dec.
+- Review changes applied: strongest post at 19:00; Ryo "studies, ranked" (Sato 2022 replaces the Tue pain post); "maximize" back/legs only.
+- Wed 9 Dec: @earndapp contrast remake #4 at 19:00 · @ezyxbt "things i wish i knew" v3 at 19:20 · Ryo "sorry, deadlift fans" (or "sorry, barbell row fans") at 19:40 · @quiet.reps4 recreation "last one still on set 2 wins" · Dale "found the control panel" pixel video.
