@@ -182,3 +182,8 @@ Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat v
 - **"The EXACT split I follow"** (liftwsarah 63K, getfitwfola 2M, samanthabanwer 270K) → @first12weeks, @heavy.and.soft, @earndapp. Gate passed (promoted from Watch).
 - **sticktoit16 "First one to quit loses"** (1.1M, 73.8×, 2 Dec) → @quiet.reps4 "first one to skip set 2 loses" + Dale pixel. Reference account → queue.
 - Watch +: "repetitive and boring" (2) · "observations after years in a women's gym" (1) · "abs with progressive overload" (1) · "things you learn too late" (self-improvement, 1).
+
+## 2026-12-07 scan
+- **Passed the gate:** "ranked using science" tier list (leanxpress 431K + @dialed.lift 116K + arrowfitnessapp 96K) → Ryo (approved switch from pain covers).
+- **Reference to queue:** sticktoit16 "last one holding it wins. who is ???" (5.4×) → @quiet.reps4 ("last one still on set 2 wins") + Dale pixel gag. @dialed.lift "lift vs lower" (Sato 2022, verified) → @lift.studies duel (paused).
+- **Watch:** "beginner women's guide / where to start" (whatmojoloves 64K 9.3% saves, higherupwellness 260K): 2 of 3 accounts.
