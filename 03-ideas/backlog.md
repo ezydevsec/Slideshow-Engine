@@ -405,3 +405,15 @@ See `02-research/trends/2026-12-07.md`.
 - No posts went up Sat/Sun: Sun zips → Mon 7 Dec, Mon 3 pm posts → Tue 8 Dec 3 pm, 6 Dec plan's 7/11 pm → Tue 8 Dec.
 - Review changes applied: strongest post at 19:00; Ryo "studies, ranked" (Sato 2022 replaces the Tue pain post); "maximize" back/legs only.
 - Wed 9 Dec: @earndapp contrast remake #4 at 19:00 · @ezyxbt "things i wish i knew" v3 at 19:20 · Ryo "sorry, deadlift fans" (or "sorry, barbell row fans") at 19:40 · @quiet.reps4 recreation "last one still on set 2 wins" · Dale "found the control panel" pixel video.
+
+## New accounts: 1 post a day from Mon 7 Dec (founder 7 Dec), from the approved, unposted sets
+| Day | @heavy.and.soft 19:10 | @lift.studies 19:30 | @first12weeks 19:50 |
+|---|---|---|---|
+| Mon 7 | back-every-part | thrust-vs-squat | 5-things-week-1 |
+| Tue 8 | until-christmas | kickback-vs-abduction | when-to-add-weight |
+| Wed 9 | shoulders-scored | seated-vs-lying-curls | only-2-numbers |
+| Thu 10 | nobody-tells-you | new: Sato 2022 "lift it or lower it?" (build) | pushup-3-spots |
+| Fri 11 | swaps-2 | new (build) | still-lost |
+| Sat 12 | pov-pink-dumbbells | new (build) | gym-words |
+| Sun 13 | new (build) | new (build) | first-day-minute |
+Check views after each post; if still 0 after 3 days, stop and check TikTok Studio.
