@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-first12-5-things-week-1
 
-**Status: approved (founder 4 Dec). Post by hand Fri 4 Dec 15:50 UK.** Format: ticked checklist on slide 2 (C2), notebook. App Store card on slide 3.
+**Status: approved. Post by hand Mon 7 Dec 19:50 UK (1 a day while the account is tested).** Format: ticked checklist on slide 2 (C2), notebook. App Store card on slide 3.
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-liftstudies-thrust-vs-squat
 
-**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 17:30 UK.** Format: study question + answer on slide 2 (dialed.lift / deadliftdividends structure).
+**Status: approved. Post by hand Mon 7 Dec 19:30 UK (1 a day while the account is tested).** Format: study question + answer on slide 2 (dialed.lift / deadliftdividends structure).
 
 - **Account:** @lift.studies
 - **Upload:** `final/preview/slide-*.jpg`
