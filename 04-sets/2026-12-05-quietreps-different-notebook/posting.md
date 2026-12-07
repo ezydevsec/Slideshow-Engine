@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-quietreps-different-notebook
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 22:30 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 22:30 UK.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

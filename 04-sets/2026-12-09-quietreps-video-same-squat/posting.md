@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-09-quietreps-video-same-squat
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 18:30 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 18:30 UK.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `same-squat.mp4` (1080×1920)

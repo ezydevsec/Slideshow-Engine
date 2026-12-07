@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-earndapp-need-legs-5
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 23:00 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 23:00 UK.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

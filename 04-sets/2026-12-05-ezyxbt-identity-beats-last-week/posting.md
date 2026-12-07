@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ezyxbt-identity-beats-last-week
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 23:20 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 23:20 UK.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

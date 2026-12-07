@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-ryo-recovery-ranked
 
-**Status: approved (founder 6 Dec, weekly review: Ryo pain covers → "studies, ranked"). Post by hand Sun 6 Dec 23:40 UK.** Replaces `2026-12-05-ryo-pulldown-6-months` (pain cover, culled). Format: bluebro-style tier list (white, colour Ryo), App Store card on slide 3.
+**Status: approved (founder 6 Dec, weekly review: Ryo pain covers → "studies, ranked"). Post by hand Mon 7 Dec 23:40 UK.** Replaces `2026-12-05-ryo-pulldown-6-months` (pain cover, culled). Format: bluebro-style tier list (white, colour Ryo), App Store card on slide 3.
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ezyxbt-used-to-max-monday
 
-**Status: approved. Post by hand Sun 6 Dec 15:20 UK.**
+**Status: approved. Post by hand Mon 7 Dec 15:20 UK.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`

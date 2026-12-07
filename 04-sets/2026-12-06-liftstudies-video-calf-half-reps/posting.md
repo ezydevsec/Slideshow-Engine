@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-liftstudies-video-calf-half-reps
 
-**Status: draft, for approval. Post by hand Sun 6 Dec 19:30 UK** (@lift.studies video slot). Format: narrated study duel (@dialed.lift layout; appforthegym 4.7M on this study).
+**Status: draft, for approval. Post by hand Mon 7 Dec 19:30 UK** (@lift.studies video slot). Format: narrated study duel (@dialed.lift layout; appforthegym 4.7M on this study).
 
 - **Account:** @lift.studies
 - **Upload:** `calf-half-reps.mp4` (1080×1920, narrated)

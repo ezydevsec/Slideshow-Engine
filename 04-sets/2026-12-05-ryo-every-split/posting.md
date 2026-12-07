@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-ryo-every-split
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 19:40 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 19:40 UK.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`
