@@ -180,3 +180,13 @@ How Ezy applies it, keeping the Dan Koe form (short lines, one idea, a quotable 
 - **No expert posing.** Use "here's what I'm doing" and "here's what I got wrong", not "here's how you should". Use "How to" only for things Ezy has actually done.
 - **Repeat the why:** clearing debt, buying time back, building something of his own.
 - **Daily input:** every brief asks Ezy for one real thing from his day (a screenshot, a decision, a bug, a message from a user, a gym session). Never invent it. With no input, fall back to a decision Ezy has already made.
+
+## Week 2 review (1–7 Dec 2026)
+- Impressions roughly doubled to 792. Profile visits went from 1 to 4. Followers went from 53 to 59.
+- Personal story posts beat lessons. The seven-figure post on 5 Dec was the best original, and 4 follows came that day.
+- Fast replies beat volume. The reply to @casparbuilds within an hour of his post got 351 views and a reply back. Batches posted late at night get 1–3 views.
+- Next week:
+  - One personal story post a day. Ezy sends one real moment.
+  - Every reply goes on a post under an hour old.
+  - At most 10 good replies, rather than 15 rushed ones.
+  - Keep quote-posting the Article.
