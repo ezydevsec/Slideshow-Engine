@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-whatif-dale-top-half
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 22:50 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 22:50 UK.**
 
 - **Account:** @whatif.overload
 - **Upload:** `final/preview/slide-*.jpg`

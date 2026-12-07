@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-quietreps-12-week-challenge
 
-**Status: approved. Post by hand Sun 6 Dec 14:30 UK.**
+**Status: approved. Post by hand Mon 7 Dec 14:30 UK.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

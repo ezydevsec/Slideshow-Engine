@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-05-whatif-video-plus-2-5-weekly
 
-**Status: approved (founder 5 Dec). Post by hand Sun 6 Dec 18:50 UK.**
+**Status: approved (founder 5 Dec). Post by hand Mon 7 Dec 18:50 UK.**
 
 - **Account:** @whatif.overload
 - **Upload:** `plus-2-5-weekly.mp4` (1080×1920, music baked in)

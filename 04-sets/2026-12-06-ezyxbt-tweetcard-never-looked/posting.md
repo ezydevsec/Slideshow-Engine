@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-ezyxbt-tweetcard-never-looked
 
-**Status: approved. Post by hand Mon 7 Dec 15:20 UK.**
+**Status: approved. Post by hand Tue 8 Dec 15:20 UK.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-*.jpg`
