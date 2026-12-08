@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "glute exercises, scored out of 10. the kickback isn't the 10 #gluteworkout #girlswholift #gymtok #womenwholift #glutes",
+ "hook_type": "H5 ranking",
+ "cover_style": "score cover",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-08/heavy/kickback.png",
+   "title": [
+    "glute exercises,",
+    "scored out of 10"
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "name": "hip thrust",
+   "score": "9/10",
+   "line": "easy to load, easy to add weight every week."
+  },
+  {
+   "type": "app",
+   "title": [
+    "the score that matters:",
+    "did the number",
+    "go up this week?"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/legpress.png",
+   "name": "leg press",
+   "score": "8/10",
+   "line": "feet high and wide. glutes and quads together."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/kickback.png",
+   "name": "cable kickback",
+   "score": "6/10",
+   "line": "fine finisher. hard to add weight to."
+  }
+ ],
+ "set_id": "2026-12-08-heavysoft-glutes-scored",
+ "account": "@heavy.and.soft",
+ "post_at": "15:10",
+ "status": "post Tue 8 Dec 15:10 UK",
+ "new_format_test": "format reset 8 Dec: score /10 over soft-light photos"
+}

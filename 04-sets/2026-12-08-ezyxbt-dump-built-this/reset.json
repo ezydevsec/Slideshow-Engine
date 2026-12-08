@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "4 years of guessing my weights. so i built the thing i needed #buildinpublic #gymtok #progressiveoverload #photodump #appdev",
+ "hook_type": "H12 i used to",
+ "cover_style": "photo dump",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "4 years of guessing what to lift",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "notes app: \"chest 60 8 8 7??\"",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "so i built an app that",
+    "tells me the next set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p023.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "last time + today's target. every set.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p092.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "it's called EARND. i still use it every session.",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-08-ezyxbt-dump-built-this",
+ "account": "@ezyxbt",
+ "post_at": "15:20",
+ "status": "post Tue 8 Dec 15:20 UK",
+ "new_format_test": "format reset 8 Dec: founder photo dump, one plain line per photo"
+}

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-08-earndapp-boring-12-weeks
 
-**Status: draft for Tue 8 Dec 23:00 UK (needs founder OK).**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-01.jpg … slide-05.jpg`

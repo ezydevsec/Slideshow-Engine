@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-ryo-every-biceps
 
-**Status: approved. Post by hand Tue 8 Dec 15:40 UK.**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-*.jpg`

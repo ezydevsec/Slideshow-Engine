@@ -1,0 +1,82 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "caption": "half reps beat full reps for triceps growth in this study. here's the catch (Goto et al. 2019, J Strength Cond Res) #gymscience #triceps #hypertrophy #partialreps #gymtok",
+ "hook_type": "H study result",
+ "cover_style": "chart title",
+ "topic_source": "Goto et al. 2019 (verified numbers in study-bank)",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "STUDY · 8 WEEKS · 44 TRAINED MEN",
+   "title": [
+    "half reps",
+    "vs full reps"
+   ],
+   "sub": "lying triceps extension. 3 sets of 8.",
+   "cite": "Goto et al. 2019 · J Strength Cond Res"
+  },
+  {
+   "type": "bars",
+   "title": "triceps size after 8 weeks",
+   "bars": [
+    [
+     "partial (45–90°)",
+     48.7,
+     "+48.7%"
+    ],
+    [
+     "full (0–120°)",
+     28.2,
+     "+28.2%"
+    ]
+   ],
+   "hl": 0,
+   "note": "the half reps in the middle grew more.",
+   "cite": "Goto et al. 2019 · measured at one spot on the arm"
+  },
+  {
+   "type": "app",
+   "title": [
+    "whatever range you use,",
+    "the same rule:",
+    "8 reps → add weight"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "one arm. one spot."
+   ],
+   "sub": "triceps only, one measuring site, strength tested at that angle. for legs, full range still wins.",
+   "cite": "Goto et al. 2019"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "full range, then add weight."
+   ],
+   "sub": "one study isn't a rule. send this to whoever only does half reps."
+  }
+ ],
+ "set_id": "2026-12-08-liftstudies-chart-partials",
+ "account": "@lift.studies",
+ "post_at": "19:30",
+ "status": "post Tue 8 Dec 19:30 UK",
+ "new_format_test": "format reset 8 Dec: dark one-number chart slides"
+}

@@ -1,0 +1,108 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "sore isn't the receipt. #discipline #gymtok #progressiveoverload #consistency #gymmotivation",
+ "hook_type": "H10 contrarian",
+ "cover_style": "b&w photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/seated.png",
+   "lines": [
+    [
+     "sore",
+     110,
+     "white"
+    ],
+    [
+     "isn't the receipt.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/chalk.png",
+   "lines": [
+    [
+     "the receipt is",
+     56,
+     "white"
+    ],
+    [
+     "the number on the bar.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "app",
+   "title": [
+    "last week's number.",
+    "today's to beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/plates.png",
+   "lines": [
+    [
+     "more weight than last month.",
+     54,
+     "white"
+    ],
+    [
+     "that's the proof.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/bench.png",
+   "lines": [
+    [
+     "no pain story.",
+     54,
+     "grey"
+    ],
+    [
+     "just a heavier bar.",
+     62,
+     "white"
+    ]
+   ],
+   "y": 0.16
+  }
+ ],
+ "set_id": "2026-12-08-quietreps-bw-receipt",
+ "account": "@quiet.reps4",
+ "post_at": "18:30",
+ "status": "post Tue 8 Dec 18:30 UK",
+ "new_format_test": "format reset 8 Dec: black-and-white cinematic photography, serif lines"
+}

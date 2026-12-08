@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-04-heavysoft-until-christmas
 
-**Status: approved. Post by hand Tue 8 Dec 19:10 UK.** Format: deadline cover 'until christmas' (black.dude 560K + workitapp, Watch 2 accounts). App Store card on slide 3.
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @heavy.and.soft
 - **Upload:** `final/preview/slide-*.jpg`

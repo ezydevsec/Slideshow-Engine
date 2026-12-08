@@ -1,0 +1,123 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "when do you actually add weight? one rule, no guessing #gymbeginner #progressiveoverload #beginnergym #gymtok #gymtips",
+ "hook_type": "H beginner question",
+ "cover_style": "empty gym photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/dumbbells.png",
+   "lines": [
+    [
+     "when do you",
+     72,
+     "white"
+    ],
+    [
+     "add weight?",
+     80,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/legpress.png",
+   "lines": [
+    [
+     "when every set hits 8 reps",
+     56,
+     "white"
+    ],
+    [
+     "with clean form.",
+     56,
+     "white"
+    ],
+    [
+     "then add the smallest jump.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "8 on every set?",
+    "the next weight",
+    "is already there"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/chestpress.png",
+   "lines": [
+    [
+     "example: 30 kg × 8, 8",
+     56,
+     "white"
+    ],
+    [
+     "→ 32.5 kg × 5, 5",
+     64,
+     "accent"
+    ],
+    [
+     "build back up to 8.",
+     52,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "no guessing.",
+     64,
+     "white"
+    ],
+    [
+     "just one rule.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-08-first12-when-add-weight",
+ "account": "@first12weeks",
+ "post_at": "23:50",
+ "status": "post Tue 8 Dec 23:50 UK",
+ "new_format_test": "format reset 8 Dec: 'day 1' text over quiet empty-gym photos"
+}

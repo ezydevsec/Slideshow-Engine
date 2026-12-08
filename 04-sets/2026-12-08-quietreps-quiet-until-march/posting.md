@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-08-quietreps-quiet-until-march
 
-**Status: draft for Tue 8 Dec 22:30 UK (needs founder OK).**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-01.jpg … slide-05.jpg`

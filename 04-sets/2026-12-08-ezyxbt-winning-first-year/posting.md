@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-08-ezyxbt-winning-first-year
 
-**Status: draft for Tue 8 Dec 19:20 UK (needs founder OK).**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @ezyxbt
 - **Upload:** `final/preview/slide-01.jpg … slide-05.jpg`

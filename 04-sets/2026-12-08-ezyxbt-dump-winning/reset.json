@@ -1,0 +1,97 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "you're winning if you did these in your first year of lifting. most people do 2 #gymtok #beginnergym #gymtips #progressiveoverload #photodump",
+ "hook_type": "H7 you're winning if",
+ "cover_style": "photo dump",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "you're winning if you did these in your first year of lifting",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "1. trained more weeks than you missed",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "2. wrote every set down",
+    "(the one i skipped. so i built this)"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p111.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "3. ran one program for 12+ weeks",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p073.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "4. added weight to most lifts",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p120.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "5. stopped going to failure on everything",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-08-ezyxbt-dump-winning",
+ "account": "@ezyxbt",
+ "post_at": "19:20",
+ "status": "post Tue 8 Dec 19:20 UK",
+ "new_format_test": "format reset 8 Dec: founder photo dump, one plain line per photo"
+}

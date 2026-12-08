@@ -1,0 +1,94 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "the exact upper/lower we'd run. screenshot it before monday #upperlower #workoutsplit #gymtips #gymtok #hypertrophy",
+ "hook_type": "H2 the exact X",
+ "cover_style": "notes screenshot",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Sunday 21:03",
+   "title": "the exact upper/lower (screenshot this)",
+   "lines": [
+    "mon  upper A",
+    "tue  lower A",
+    "wed  rest",
+    "thu  upper B",
+    "fri  lower B",
+    "sat + sun  rest",
+    "",
+    "2 hard sets. 4–8 reps. rest 3 min.",
+    "train 3 days? the order just rolls on."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Sunday 21:05",
+   "title": "upper A",
+   "lines": [
+    "[ ] chest press",
+    "[ ] wide-grip pulldown",
+    "[ ] machine shoulder press",
+    "[ ] chest-supported row",
+    "[ ] preacher curl",
+    "",
+    "2 × 4–8 each"
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "every session written.",
+    "the number to beat",
+    "on every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Sunday 21:07",
+   "title": "lower A",
+   "lines": [
+    "[ ] calf press (first)",
+    "[ ] pendulum squat",
+    "[ ] romanian deadlift",
+    "[ ] seated leg curl",
+    "[ ] adductor",
+    "",
+    "2 × 4–8 each"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Sunday 21:09",
+   "title": "upper B + lower B",
+   "lines": [
+    "[ ] pec deck",
+    "[ ] chest-supported row",
+    "[ ] shoulder press",
+    "[ ] bayesian curl · pushdown",
+    "",
+    "[ ] calf press",
+    "[ ] hack squat · hip thrust",
+    "[ ] leg extension · leg curl"
+   ]
+  }
+ ],
+ "set_id": "2026-12-08-earndapp-notes-exact-split",
+ "account": "@earndapp",
+ "post_at": "19:00",
+ "status": "post Tue 8 Dec 19:00 UK",
+ "new_format_test": "format reset 8 Dec: iPhone Notes screenshots"
+}

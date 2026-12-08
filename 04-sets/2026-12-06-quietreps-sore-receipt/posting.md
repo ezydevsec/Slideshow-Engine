@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-quietreps-sore-receipt
 
-**Status: approved. Post by hand Tue 8 Dec 14:30 UK.**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-*.jpg`

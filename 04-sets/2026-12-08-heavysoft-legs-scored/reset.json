@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "leg day, scored out of 10. the 10/10 isn't an exercise #legday #girlswholift #gymtok #womenwholift #legworkout",
+ "hook_type": "H5 ranking",
+ "cover_style": "score cover",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "title": [
+    "leg day,",
+    "scored out of 10"
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/legpress.png",
+   "name": "leg press",
+   "score": "9/10",
+   "line": "the easiest leg lift to add weight to."
+  },
+  {
+   "type": "app",
+   "title": [
+    "every set hits 8?",
+    "then the weight",
+    "goes up"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/legcurl.png",
+   "name": "leg extension",
+   "score": "8/10",
+   "line": "lean back a little, squeeze at the top."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/rest.png",
+   "name": "doing the same leg day for 12 weeks",
+   "score": "10/10",
+   "line": "same exercises, more weight. that's the plan."
+  }
+ ],
+ "set_id": "2026-12-08-heavysoft-legs-scored",
+ "account": "@heavy.and.soft",
+ "post_at": "23:10",
+ "status": "post Tue 8 Dec 23:10 UK",
+ "new_format_test": "format reset 8 Dec: score /10 over soft-light photos"
+}

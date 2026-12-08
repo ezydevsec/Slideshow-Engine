@@ -1,0 +1,108 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "nobody claps for set 2. #discipline #gymtok #consistency #gymmotivation #hypertrophy",
+ "hook_type": "H quiet statement",
+ "cover_style": "b&w photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/rack.png",
+   "lines": [
+    [
+     "nobody claps",
+     90,
+     "white"
+    ],
+    [
+     "for set 2.",
+     90,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/bench.png",
+   "lines": [
+    [
+     "set 1 is for showing up.",
+     56,
+     "white"
+    ],
+    [
+     "set 2 is where it counts.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "app",
+   "title": [
+    "both sets to 8.",
+    "then the weight goes up."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/row.png",
+   "lines": [
+    [
+     "two hard sets.",
+     64,
+     "white"
+    ],
+    [
+     "not five easy ones.",
+     56,
+     "grey"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/street.png",
+   "lines": [
+    [
+     "do it.",
+     66,
+     "white"
+    ],
+    [
+     "go home.",
+     66,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  }
+ ],
+ "set_id": "2026-12-08-quietreps-bw-set-2",
+ "account": "@quiet.reps4",
+ "post_at": "22:30",
+ "status": "post Tue 8 Dec 22:30 UK",
+ "new_format_test": "format reset 8 Dec: black-and-white cinematic photography, serif lines"
+}

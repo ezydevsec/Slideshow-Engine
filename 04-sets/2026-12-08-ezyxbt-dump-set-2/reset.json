@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "i used to skip set 2. now it's the one that counts #gymmotivation #discipline #gymtok #consistency #photodump",
+ "hook_type": "H12 i used to",
+ "cover_style": "photo dump",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "i used to skip set 2",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p112.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "set 1 felt like enough",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "now set 2 has a target too.",
+    "both sets to 8 → weight goes up"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p116.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p042.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "two hard sets. not five easy ones.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "now it's the one that counts",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-08-ezyxbt-dump-set-2",
+ "account": "@ezyxbt",
+ "post_at": "23:20",
+ "status": "post Tue 8 Dec 23:20 UK",
+ "new_format_test": "format reset 8 Dec: founder photo dump, one plain line per photo"
+}
