@@ -17,3 +17,9 @@ Scraped 8 Dec (apify/instagram-scraper, last 60 days, 84 posts; calai.app return
 - **Wed / Sat: neuron-style gym metaphor**: one line of life truth told with clay figures, 12 s, ending on the app.
 - **Sun: character explainer** (our own character, one common mistake + the fix), 30–40 s.
 Our art, our words, nothing implying we're them. 7-day hard rule applies (check Tue 15 Dec).
+
+
+## Update 8 Dec (founder: "I like it big time" → @linkinaction)
+New lead format: **animated gym mini-drama** (`02-research/swipe/2026-12-08-founder-link-linkinaction.md`), Sam vs Brody, one rule per episode.
+Rotation from Wed 9 Dec: **drama Wed / Fri / Sun**, stickmaxx comparison Mon / Thu, study duel Tue, neuron metaphor Sat.
+Episode 1 "Two sets." built (`04-sets/2026-12-09-ig-reel-drama-two-sets/`). ~210 credits per 30 s episode (Seedance 2.5, 720p).
