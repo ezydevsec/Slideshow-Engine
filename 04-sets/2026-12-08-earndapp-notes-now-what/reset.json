@@ -1,0 +1,85 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "your notes say 60 kg × 8. here's what to do next, every time #gymtips #progressiveoverload #gymtok #workoutlog #doubleprogression",
+ "hook_type": "H1 pain",
+ "cover_style": "notes screenshot",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 18:42",
+   "title": "chest press 60 kg × 8, 8. now what?",
+   "lines": [
+    "(example)",
+    "",
+    "the rule:",
+    "[x] every set hit 8 → add 2.5 kg",
+    "[ ] missed one → same weight, beat a rep",
+    "[ ] added weight → back to 4–5 reps, build up again"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 18:44",
+   "title": "what my notes never told me",
+   "lines": [
+    "[ ] today's target",
+    "[ ] when i've earned the jump",
+    "[ ] if i'm actually getting stronger",
+    "",
+    "a log only remembers.",
+    "a plan tells you what's next."
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "the note that writes",
+    "the next set for you"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 18:51",
+   "title": "this week",
+   "lines": [
+    "[x] 2 hard sets per exercise",
+    "[x] 4–8 reps, ~1 rep left in the tank",
+    "[x] rest 3 min",
+    "[ ] every set hits 8 → add weight",
+    "",
+    "beat last week. every week."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 18:55",
+   "title": "save this for next session",
+   "lines": [
+    "1. read last time's numbers",
+    "2. beat one of them",
+    "3. every set hits 8 → add weight",
+    "",
+    "that's the whole system."
+   ]
+  }
+ ],
+ "set_id": "2026-12-08-earndapp-notes-now-what",
+ "account": "@earndapp",
+ "post_at": "15:00",
+ "status": "post Tue 8 Dec 15:00 UK",
+ "new_format_test": "format reset 8 Dec: iPhone Notes screenshots"
+}

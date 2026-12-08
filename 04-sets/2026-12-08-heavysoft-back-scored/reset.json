@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "back exercises, scored out of 10. save it for back day #backworkout #girlswholift #gymtok #womenwholift #backday",
+ "hook_type": "H5 ranking",
+ "cover_style": "score cover",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-08/heavy/shoulderpress.png",
+   "title": [
+    "back exercises,",
+    "scored out of 10"
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/pulldown.png",
+   "name": "lat pulldown",
+   "score": "9/10",
+   "line": "full stretch at the top. 2 hard sets."
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets each.",
+    "the number to beat",
+    "is already there"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/row.png",
+   "name": "seated cable row",
+   "score": "8/10",
+   "line": "chest up, elbows back, pause."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/rest.png",
+   "name": "resting 3 min between sets",
+   "score": "10/10",
+   "line": "you'll hit more reps on set 2. it's not lazy."
+  }
+ ],
+ "set_id": "2026-12-08-heavysoft-back-scored",
+ "account": "@heavy.and.soft",
+ "post_at": "19:10",
+ "status": "post Tue 8 Dec 19:10 UK",
+ "new_format_test": "format reset 8 Dec: score /10 over soft-light photos"
+}

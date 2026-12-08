@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-09-liftstudies-race-kickback-abduction
 
-**Status: SCRAPPED (4 Dec QA): AI artifacts (limbs morph / bend, reads as AI slop). Do not post.**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 
 - **Account:** @lift.studies

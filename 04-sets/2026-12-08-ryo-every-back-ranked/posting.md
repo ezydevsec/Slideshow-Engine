@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-08-ryo-every-back-ranked
 
-**Status: draft for Tue 8 Dec 19:40 UK (needs founder OK).**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-01.jpg … slide-07.jpg`

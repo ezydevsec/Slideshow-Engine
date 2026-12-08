@@ -1,0 +1,87 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "caption": "1 set vs 3 sets vs 6 sets. the jump after 3 was too small to be sure (Krieger 2010 meta-analysis) #gymscience #hypertrophy #gymtips #howmanysets #gymtok",
+ "hook_type": "H study result",
+ "cover_style": "chart title",
+ "topic_source": "Krieger 2010, PMID 20300012 (verified)",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "META-ANALYSIS · 8 STUDIES",
+   "title": [
+    "1 set, 3 sets",
+    "or 6 sets?"
+   ],
+   "sub": "sets per exercise vs muscle growth.",
+   "cite": "Krieger 2010 · J Strength Cond Res"
+  },
+  {
+   "type": "bars",
+   "title": "growth effect (effect size)",
+   "bars": [
+    [
+     "1 set",
+     0.24,
+     "0.24"
+    ],
+    [
+     "2–3 sets",
+     0.34,
+     "0.34"
+    ],
+    [
+     "4–6 sets",
+     0.44,
+     "0.44"
+    ]
+   ],
+   "hl": 1,
+   "note": "2–3 vs 4–6: not a significant difference.",
+   "cite": "Krieger 2010 · p = 0.29 for 2–3 vs 4–6"
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "every set",
+    "has a target"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "older studies."
+   ],
+   "sub": "8 studies, mixed lifters. more sets can still add a bit. two hard ones get most of it.",
+   "cite": "Krieger 2010 · PMID 20300012"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "2 hard sets. beat them."
+   ],
+   "sub": "close to failure, 4–8 reps, rest 3 min. send this to the 5-sets guy."
+  }
+ ],
+ "set_id": "2026-12-08-liftstudies-chart-sets",
+ "account": "@lift.studies",
+ "post_at": "23:30",
+ "status": "post Tue 8 Dec 23:30 UK",
+ "new_format_test": "format reset 8 Dec: dark one-number chart slides"
+}

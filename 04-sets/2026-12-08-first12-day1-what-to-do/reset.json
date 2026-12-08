@@ -1,0 +1,123 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "day 1 at the gym and no idea what to do? do exactly this #gymbeginner #beginnergym #gymtok #firstdayatthegym #gymanxiety",
+ "hook_type": "H beginner fear",
+ "cover_style": "empty gym photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/gym.png",
+   "lines": [
+    [
+     "day 1 at the gym.",
+     72,
+     "white"
+    ],
+    [
+     "no idea what to do?",
+     72,
+     "accent"
+    ],
+    [
+     "do exactly this.",
+     56,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/chestpress.png",
+   "lines": [
+    [
+     "pick 5 machines.",
+     68,
+     "white"
+    ],
+    [
+     "2 sets each. that's it.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "write every set down.",
+    "next time, beat",
+    "one number"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/dumbbells.png",
+   "lines": [
+    [
+     "pick a weight you can do",
+     54,
+     "white"
+    ],
+    [
+     "8 clean reps with.",
+     64,
+     "accent"
+    ],
+    [
+     "not a hero weight.",
+     48,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "come back in 2 days.",
+     64,
+     "white"
+    ],
+    [
+     "do it again.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-08-first12-day1-what-to-do",
+ "account": "@first12weeks",
+ "post_at": "15:50",
+ "status": "post Tue 8 Dec 15:50 UK",
+ "new_format_test": "format reset 8 Dec: 'day 1' text over quiet empty-gym photos"
+}

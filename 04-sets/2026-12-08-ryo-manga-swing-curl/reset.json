@@ -1,0 +1,66 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "he curled 30 kg. his lower back did the work. ryo went the other way (Sato et al. 2022) #anime #manga #gymtok #bicepsworkout #eccentric",
+ "hook_type": "H story",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/swinger.png",
+   "title": [
+    "HE CURLED 30 KG.",
+    "HIS LOWER BACK",
+    "DID THE WORK."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/curl.png",
+   "bubble": "3 seconds down.",
+   "pos": "tr",
+   "box": "RYO DROPPED THE WEIGHT AND SLOWED THE WAY DOWN.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "SAME RULE AS ALWAYS: EVERY SET HITS 8 → ADD WEIGHT."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/shock.png",
+   "box": "A STUDY: LOWERING-ONLY CURLS GREW BICEPS ALMOST AS MUCH AS FULL REPS (SATO 2022 · 42 BEGINNERS · 5 WEEKS).",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "EGO OFF. CONTROL THE WAY DOWN. NUMBER UP.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-08-ryo-manga-swing-curl",
+ "account": "@ryo.lifts0",
+ "post_at": "23:40",
+ "status": "post Tue 8 Dec 23:40 UK",
+ "new_format_test": "format reset 8 Dec: colour manga pages, story"
+}

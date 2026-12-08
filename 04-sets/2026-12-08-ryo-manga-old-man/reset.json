@@ -1,0 +1,68 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "the old man at ryo's gym said one thing. ryo hasn't done 5 sets since #anime #manga #gymtok #hypertrophy #gymtips",
+ "hook_type": "H story",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/veteran.png",
+   "title": [
+    "THE OLD MAN",
+    "AT RYO'S GYM",
+    "SAID ONE THING."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/shock.png",
+   "bubble": "TWO SETS?!",
+   "pos": "tr",
+   "box": "\"two hard sets. 4 to 8 reps. stop counting the rest.\"",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "SO RYO GAVE EVERY SET A TARGET."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/press.png",
+   "bubble": "last one.",
+   "pos": "tl",
+   "box": "SET 2. ONE REP LEFT IN THE TANK. NOT FIVE EASY SETS.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "LESS VOLUME. MORE EFFORT. SAME TIME IN THE GYM, HALF THE SETS.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-08-ryo-manga-old-man",
+ "account": "@ryo.lifts0",
+ "post_at": "19:40",
+ "status": "post Tue 8 Dec 19:40 UK",
+ "new_format_test": "format reset 8 Dec: colour manga pages, story"
+}

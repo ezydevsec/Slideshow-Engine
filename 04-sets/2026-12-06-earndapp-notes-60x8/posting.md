@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-06-earndapp-notes-60x8
 
-**Status: approved. Post by hand Tue 8 Dec 15:00 UK.**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-*.jpg`

@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-08-earndapp-exact-upper-lower
 
-**Status: draft for Tue 8 Dec 19:00 UK (needs founder OK).**
+**Status: replaced (format reset 8 Dec: old look dropped). Do not post.**
 
 - **Account:** @earndapp
 - **Upload:** `final/preview/slide-01.jpg … slide-08.jpg`

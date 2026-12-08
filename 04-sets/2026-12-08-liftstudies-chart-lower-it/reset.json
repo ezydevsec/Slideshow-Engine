@@ -1,0 +1,87 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "caption": "lift it or lower it? the lowering-only group grew almost as much with half the reps (Sato et al. 2022, Eur J Appl Physiol) #gymscience #hypertrophy #bicepsworkout #eccentric #gymtok",
+ "hook_type": "H study result",
+ "cover_style": "chart title",
+ "topic_source": "Sato et al. 2022, PMID 36107233 (verified)",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "STUDY · 5 WEEKS · ARM CURLS",
+   "title": [
+    "lift it",
+    "or lower it?"
+   ],
+   "sub": "42 beginners. three groups. one arm each.",
+   "cite": "Sato et al. 2022 · Eur J Appl Physiol"
+  },
+  {
+   "type": "bars",
+   "title": "biceps thickness after 5 weeks",
+   "bars": [
+    [
+     "up + down",
+     10.6,
+     "+10.6%"
+    ],
+    [
+     "lowering only",
+     9.7,
+     "+9.7%"
+    ],
+    [
+     "lifting only",
+     2.5,
+     "+2.5%"
+    ]
+   ],
+   "hl": 1,
+   "note": "lowering only: half the reps, almost the same growth.",
+   "cite": "Sato et al. 2022 · lifting only was not significant"
+  },
+  {
+   "type": "app",
+   "title": [
+    "control the way down.",
+    "then beat the number",
+    "next week"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "beginners. 5 weeks."
+   ],
+   "sub": "short study, small range of motion. take it as: don't drop the weight, lower it.",
+   "cite": "Sato et al. 2022 · PMID 36107233"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "2–3 s on the way down."
+   ],
+   "sub": "every rep, every exercise. same rule: 8 reps on every set → add weight."
+  }
+ ],
+ "set_id": "2026-12-08-liftstudies-chart-lower-it",
+ "account": "@lift.studies",
+ "post_at": "15:30",
+ "status": "post Tue 8 Dec 15:30 UK",
+ "new_format_test": "format reset 8 Dec: dark one-number chart slides"
+}

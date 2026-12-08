@@ -1,0 +1,88 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "rules for the next 12 weeks. boring on purpose #gymtips #progressiveoverload #gymtok #consistency #hypertrophy",
+ "hook_type": "H10 contrarian",
+ "cover_style": "notes screenshot",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 23:01",
+   "title": "rules for the next 12 weeks",
+   "lines": [
+    "[x] same 8 exercises",
+    "[x] 2 hard sets each",
+    "[x] 4–8 reps, rest 3 min",
+    "[ ] new program every month",
+    "[ ] chasing soreness",
+    "",
+    "boring plan. moving numbers."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 23:03",
+   "title": "why boring works",
+   "lines": [
+    "same exercises → you can compare weeks",
+    "new program → you start from zero again",
+    "",
+    "the only thing that should change",
+    "is the number on the bar."
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "same session.",
+    "the only thing that moves",
+    "is the number"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 23:06",
+   "title": "week 1 vs week 12 (example)",
+   "lines": [
+    "wk 1   60 kg × 5, 5",
+    "wk 4   60 kg × 8, 8",
+    "wk 5   62.5 kg × 5, 5",
+    "wk 12  65 kg × 7, 6",
+    "",
+    "reps first. then weight."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 23:09",
+   "title": "what's allowed to change",
+   "lines": [
+    "[x] the weight",
+    "[x] the reps",
+    "[ ] the exercises",
+    "[ ] the split",
+    "[ ] the number of sets",
+    "",
+    "see you in 12 weeks."
+   ]
+  }
+ ],
+ "set_id": "2026-12-08-earndapp-notes-boring",
+ "account": "@earndapp",
+ "post_at": "23:00",
+ "status": "post Tue 8 Dec 23:00 UK",
+ "new_format_test": "format reset 8 Dec: iPhone Notes screenshots"
+}
