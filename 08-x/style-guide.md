@@ -196,7 +196,7 @@ How Ezy applies it, keeping the Dan Koe form (short lines, one idea, a quotable 
 - Originals get a median of about 1,450 views. Replies get a median of 41, and most are 1–5 words ("congrats G", "spilling the sauce") to a tight circle of peers: @marlbuilds 19 times, @kylekane 13, @marcdly_ 10. It's a mutual-support group that replies to each other every day.
 - One proof line repeated in nearly every post: "$5.7k, 10k users, $0 ads, 45 days, tiktok slideshows only", plus his story (20, a 9-5, built in a week).
 - Top formats:
-  - An Article (33k views).
+  - A bare link post, most likely an Article (33k views).
   - A numbers recap ("45 days of my first ever app": 9.7k).
   - A question to the audience (valuation 8.6k; "hard paywall or free trial?" 8.5k and 46 replies).
   - An intro post ("never introduced myself… lets connect": 7.4k and 91 replies).
