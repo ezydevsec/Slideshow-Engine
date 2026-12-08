@@ -81,6 +81,13 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-08 (founder, after 395 posts with none over 1,540 views and every account's median at ~575–650):
+  1. **Hard rule: 7 days, then the format goes.** Any format, look or template that has run 7+ days and still sits at the ~600 first-batch floor (no post at 1.5× the account median) is dropped, logged in `failure-log.md` with its numbers, and replaced with **a new look, not a new hook**: different visuals, medium, layout and structure. A new hook or cover on the same template does not count as a test.
+  2. **3 posts a day per account stays** (founder: "we stick to 3 posts per day").
+  3. **Sounds: the founder adds them himself when posting.** Still no sound picks in posting.md.
+  4. **No filming** (founder 8 Dec): no founder face or POV clips; real visuals come from his existing photos, real app screens / the demo pack, and our own art.
+  5. The reset plan, every account's drops and replacements and its 7-day check date: `03-ideas/reset-plan-2026-12-09.md`.
+
 - 2026-12-04 (founder, from @whatif.overload's grid: the first pixel-art videos got 903 / 899 / 666, every 3D Dale post since sits at 580–645):
   1. **One week max per test.** Any new format, mascot, character redesign or animation style gets at most 7 days on an account. If it isn't beating what it replaced (account median views and saves) by then, drop it and go back to the best performer. Don't carry a losing style into a second week. The Sunday review lists every test with its start date and verdict.
   2. **@whatif.overload goes back to pixel-art Dale** (`pixel_render.py` / `pixel_video.py`, drawn by code, nothing generated, so no AI label needed). The 3D Explainer Dale is dropped. Videos remake the pixel winners (+1 rep / +1 kg / GTA wait) with new escalations; slideshows use the pixel `level` / `stats` / `app` (App Store card) / `end` slides.
