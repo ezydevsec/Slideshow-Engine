@@ -38,3 +38,13 @@
 - **Ryo "pain cover + every X, ranked":** 5 posts 29 Nov – 3 Dec at 529–625 views, 0–3 saves, under the median on views and saves. Replaced by "studies, ranked" covers (first: 2026-12-06-ryo-recovery-ranked).
 - **@ezyxbt "be the guy who…" identity lines:** 5 posts at 559–667, 1 save. Kept at the required 2 a week, rewritten as "i used to X. now Y."
 - **Posting order:** the strongest post of the day goes in the 19:00 slot (the 15:00 slot ran ~5% lower on median views two weeks running). Video slots on @quiet.reps4 / @whatif.overload stay at 18:30 / 18:50.
+
+## 2026-12-08: format reset (founder, hard rule: 7 days at the floor → drop)
+395 posts 1 Nov – 8 Dec, best 1,540, nothing over 2K. Dropped from Wed 9 Dec, replacements in `03-ideas/reset-plan-2026-12-09.md`:
+- **@earndapp dark graphic cards + graphite mascot:** median 587 (29 Nov – 8 Dec, 20 posts), best 1,428.
+- **@ezyxbt text pills over photos + tweet cards:** median 580 (21 posts), best 1,540.
+- **Ryo white tier cards:** median 608 (20 posts), best 717.
+- **@quiet.reps4 gold Minimal Line:** median 604 (17 posts), best 714.
+- **@heavy.and.soft illustrated cards / @lift.studies paper cards:** 0 views on all 4 posts each (check for an account restriction).
+- **@first12weeks notebook checklists:** median 105 (4 posts), best 211.
+- @whatif.overload pixel Dale: verdict Fri 11 Dec.
