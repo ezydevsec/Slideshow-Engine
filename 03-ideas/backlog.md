@@ -417,3 +417,9 @@ See `02-research/trends/2026-12-07.md`.
 | Sat 12 | pov-pink-dumbbells | new (build) | gym-words |
 | Sun 13 | new (build) | new (build) | first-day-minute |
 Check views after each post; if still 0 after 3 days, stop and check TikTok Studio.
+
+
+## 8 Dec scan → Wed 9 Dec plan (full table: 02-research/trends/2026-12-08.md)
+- Remake runs ended (back at the median). Tests: @earndapp "the right order for your leg day" · @ezyxbt "you're winning if you've done these 5" · Ryo "every ab exercise, sorry crunch fans" · @quiet.reps4 comfort-zone rings video (neuronvisuals 726K) · Dale "gym advent calendar, day 1".
+- @first12weeks goes to 2 a day (distributing again); @heavy.and.soft and @lift.studies stay at 1 a day while they sit at 0.
+- @lift.studies next studies: Sato 2022 (lift vs lower), Larsen 2024 (lean back on leg extensions).
