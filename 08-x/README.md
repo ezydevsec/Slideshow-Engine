@@ -15,6 +15,8 @@ On X, never name the app in posts or replies (Ezy, 29 Nov 2026, after launch). R
 
 ## The brief
 
+Posting schedule (Ezy, 8 Dec 2026): three originals a day, at 14:00, 18:00 and 22:00 London time. This replaces the two-post schedule and the 13:00/18:00 times below. Mix them: one document or story post, one idea post, and one Article quote or lifting post.
+
 Deliver for the publication day:
 
 1. Two original posts, both directly about mobile apps.
