@@ -1,0 +1,65 @@
+{
+ "format": "what-if escalation video (pixel art; remake of the +1 rep winner, 903)",
+ "account_type": "theme",
+ "new_format_test": false,
+ "topic_source": "remake of the pixel winners (rule 1); EARND rule: 4–8 reps, then the weight goes up",
+ "out": "plus-1-rep-daily.mp4",
+ "caption": "what if dale added 1 rep every day? here's day 365 #gymtok #progressiveoverload #gymhumor #whatif #gymmemes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "title": [
+  "WHAT IF DALE ADDED",
+  "+1 REP EVERY DAY?"
+ ],
+ "start": 8,
+ "per_week": 1,
+ "unit": "REPS",
+ "counter": "DAY",
+ "stages": [
+  {
+   "until_week": 40,
+   "load": "plates",
+   "caption": ""
+  },
+  {
+   "until_week": 120,
+   "load": "plates",
+   "caption": "one set takes 6 minutes",
+   "sweat": true
+  },
+  {
+   "until_week": 250,
+   "load": "plates",
+   "caption": "the gym closes mid-set",
+   "sweat": true
+  },
+  {
+   "until_week": 365,
+   "load": "plates",
+   "caption": "he's been on set 1 since tuesday",
+   "sweat": true
+  }
+ ],
+ "end_title": [
+  "REAL LIFE:",
+  "8 REPS,",
+  "THEN ADD WEIGHT"
+ ],
+ "end_body": [
+  "every set hits 8 → +2.5 kg.",
+  "back to 4–5 reps.",
+  "dale never added the weight."
+ ],
+ "disclose": [
+  "Get the EARND app",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code; music bed generated (instrumental)",
+ "hook_type": "H what-if escalation",
+ "cover_style": "pixel title",
+ "set_id": "2026-12-08-whatif-video-plus-1-rep-daily",
+ "post_at": "18:50",
+ "account": "@whatif.overload",
+ "status": "post Tue 8 Dec 18:50 UK"
+}

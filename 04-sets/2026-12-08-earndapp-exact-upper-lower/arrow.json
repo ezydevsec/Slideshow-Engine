@@ -1,0 +1,143 @@
+{
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose (generated art): AI label ON",
+ "format": "checklist cover (C6), whole-week structure, 8 slides, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H2 'the exact X' × checklist cover C6 (EXACT-split gate passed in the 7 Dec scan)",
+ "topic_source": "EARND method: upper/lower, 2 hard sets, 4–8 reps, rest 3 min",
+ "caption": "the exact upper/lower we'd run. 4 days, 2 hard sets, 4–8 reps. save it for monday #upperlower #workoutsplit #gymtips #gymtok #hypertrophy",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "hook_type": "H2 the exact X",
+ "cover_style": "C6 checklist",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the exact upper/lower",
+     false
+    ],
+    [
+     "we'd run",
+     true
+    ]
+   ],
+   "checklist": [
+    "4 days a week",
+    "2 hard sets each",
+    "4–8 reps",
+    "rest 3 min"
+   ],
+   "pose": "chest-press"
+  },
+  {
+   "type": "structure",
+   "title": "the whole week",
+   "sub": "4 sessions, in this order.",
+   "items": [
+    "upper A",
+    "lower A",
+    "rest",
+    "upper B",
+    "lower B",
+    "rest, rest"
+   ],
+   "note": "train 3 days? the order just rolls on."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "every session written.",
+     false
+    ],
+    [
+     "the number to beat",
+     false
+    ],
+    [
+     "on every set",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "upper A",
+   "sub": "2 × 4–8 each.",
+   "items": [
+    "chest press",
+    "wide-grip pulldown",
+    "machine shoulder press",
+    "chest-supported row",
+    "preacher curl"
+   ],
+   "note": "rest 3 min."
+  },
+  {
+   "type": "structure",
+   "title": "lower A",
+   "sub": "calves first.",
+   "items": [
+    "calf press",
+    "pendulum squat",
+    "romanian deadlift",
+    "seated leg curl",
+    "adductor"
+   ],
+   "note": "rest 3 min."
+  },
+  {
+   "type": "structure",
+   "title": "upper B",
+   "sub": "2 × 4–8 each.",
+   "items": [
+    "pec deck",
+    "chest-supported row",
+    "machine shoulder press",
+    "bayesian curl",
+    "pushdown"
+   ],
+   "note": "rest 3 min."
+  },
+  {
+   "type": "structure",
+   "title": "lower B",
+   "sub": "calves first.",
+   "items": [
+    "calf press",
+    "hack squat",
+    "hip thrust",
+    "leg extension",
+    "seated leg curl"
+   ],
+   "note": "rest 3 min."
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on every set",
+    "→ add weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ],
+ "set_id": "2026-12-08-earndapp-exact-upper-lower",
+ "post_at": "19:00",
+ "account": "@earndapp",
+ "status": "post Tue 8 Dec 19:00 UK"
+}

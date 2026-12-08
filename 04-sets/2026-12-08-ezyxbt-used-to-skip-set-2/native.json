@@ -1,0 +1,96 @@
+{
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "identity format (rule 5) 'i used to X. now Y.', small native caption cover (C3), app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "identity 'i used to X. now Y.' (6 Dec review: kept 2 a week)",
+ "topic_source": "identity format; EARND method (two hard sets)",
+ "caption": "i used to skip set 2. now it's the one that counts. #gymmotivation #discipline #gymtok #consistency #progressiveoverload",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "hook_type": "H12 i used to",
+ "cover_style": "C3 small native caption",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "i used to skip set 2. now it's the one that counts.",
+   "sub": "",
+   "hook_y": 0.42,
+   "hook_size": 58
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p076.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "set 1",
+   "lines": [
+    "you're fresh",
+    "it feels like enough"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p111.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "set 2 is where the number moves",
+   "text": "both sets to 8 → the weight goes up. so set 2 has a target too.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "two hard sets",
+   "lines": [],
+   "text": "not five easy ones."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p116.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "do set 2.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-08-ezyxbt-used-to-skip-set-2",
+ "post_at": "23:20",
+ "account": "@ezyxbt",
+ "status": "post Tue 8 Dec 23:20 UK"
+}

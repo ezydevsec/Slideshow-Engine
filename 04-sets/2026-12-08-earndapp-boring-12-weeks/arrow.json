@@ -1,0 +1,97 @@
+{
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "text + real app screen only",
+ "format": "giant number cover (C2), 5 slides, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H10 contrarian × giant number cover C2",
+ "topic_source": "EARND method; content pillar 4 (random workouts)",
+ "caption": "your workouts should be boring. same 8 exercises for 12 weeks. the only thing that changes is the number #gymtips #progressiveoverload #gymtok #hypertrophy #consistency",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "hook_type": "H10 contrarian",
+ "cover_style": "C2 giant number",
+ "slides": [
+  {
+   "type": "cover",
+   "bignum": "12",
+   "title": [
+    [
+     "weeks.",
+     false
+    ],
+    [
+     "same 8 exercises.",
+     false
+    ],
+    [
+     "boring on purpose.",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "structure",
+   "title": "why boring works",
+   "sub": "you can only beat what you repeat.",
+   "items": [
+    "same exercises → weeks to compare",
+    "new program monthly → no baseline",
+    "one thing changes: the number"
+   ],
+   "note": "boring plan. moving numbers."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "same session.",
+     false
+    ],
+    [
+     "the only thing that moves",
+     false
+    ],
+    [
+     "is the number",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "what changes",
+   "sub": "example: one exercise, 12 weeks.",
+   "items": [
+    "60 kg × 5, 5",
+    "60 kg × 8, 8",
+    "→ 62.5 kg × 5, 5 (example)"
+   ],
+   "note": "reps first. then weight."
+  },
+  {
+   "type": "structure",
+   "title": "this week",
+   "sub": "start here.",
+   "items": [
+    "pick your 8 exercises",
+    "keep them 12 weeks",
+    "2 hard sets, 4–8 reps, rest 3 min"
+   ],
+   "note": "beat last week. every week."
+  }
+ ],
+ "set_id": "2026-12-08-earndapp-boring-12-weeks",
+ "post_at": "23:00",
+ "account": "@earndapp",
+ "status": "post Tue 8 Dec 23:00 UK"
+}

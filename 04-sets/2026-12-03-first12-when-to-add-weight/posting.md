@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-03-first12-when-to-add-weight
 
-**Status: approved (founder 3 Dec). Post by hand Thu 3 Dec 17:50 UK.** Format: beginner checklist (notebook).
+**Status: approved. Post by hand Tue 8 Dec 19:50 UK.** Format: beginner checklist (notebook).
 
 - **Account:** @first12weeks
 - **Upload:** `final/preview/slide-*.jpg`

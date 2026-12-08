@@ -1,0 +1,119 @@
+{
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "giant letter grade cover (C4), tier slides, App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H20 'sorry, X fans' × grade cover C4",
+ "topic_source": "opinion ranking for back size (our words)",
+ "caption": "every back exercise, ranked for back size. sorry, deadlift fans #backworkout #tierlist #gymtok #backday #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H20 sorry, X fans",
+ "cover_style": "C4 grade",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "every back exercise, ranked.",
+    "sorry, deadlift fans."
+   ],
+   "grade": [
+    "C",
+    "deadlift (for back size)"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "every back exercise,",
+   "sub": "ranked for size.",
+   "rows": [
+    [
+     "S",
+     [
+      "lat pulldown",
+      "single-arm row"
+     ]
+    ],
+    [
+     "A",
+     [
+      "pull-up"
+     ]
+    ],
+    [
+     "B",
+     [
+      "straight-arm pulldown"
+     ]
+    ],
+    [
+     "C",
+     [
+      "deadlift"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "lat pulldown",
+   "works": "lats",
+   "lines": [
+    "load it, stretch at the top.",
+    "2 hard sets, 4–8 reps."
+   ],
+   "pose": "pulldown",
+   "store_card": true
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "single-arm row",
+   "works": "lats + mid back",
+   "lines": [
+    "one side at a time.",
+    "long stretch, elbow to hip."
+   ],
+   "pose": "single-arm-row"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "pull-up",
+   "works": "lats",
+   "lines": [
+    "great if you can add weight.",
+    "hard to progress in small jumps."
+   ],
+   "pose": "pull-up"
+  },
+  {
+   "type": "tier",
+   "tier": "B",
+   "name": "straight-arm pulldown",
+   "works": "lats",
+   "lines": [
+    "good finisher.",
+    "light, so slow to progress."
+   ],
+   "pose": "straight-arm-pulldown"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "deadlift",
+   "works": "everything a bit",
+   "lines": [
+    "great lift. tiring for what it gives your back.",
+    "for back size, row instead."
+   ],
+   "pose": "deadlift"
+  }
+ ],
+ "set_id": "2026-12-08-ryo-every-back-ranked",
+ "post_at": "19:40",
+ "account": "@ryo.lifts0",
+ "status": "post Tue 8 Dec 19:40 UK"
+}
