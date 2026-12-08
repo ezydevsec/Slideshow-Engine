@@ -1,0 +1,102 @@
+{
+ "account_type": "theme",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "Ryo art generated with Higgsfield: TikTok AI label ON",
+ "format": "pose cover (C1), studies ranked, App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "'studies, ranked' (replaces Ryo pain covers, 6 Dec review)",
+ "topic_source": "Sato et al. 2022, Eur J Appl Physiol, PMID 36107233 (verified in study-bank)",
+ "caption": "lift it or lower it? ranked by what the study found. the lowering half did almost all the work (Sato et al. 2022, 42 beginners, 5 weeks) #bicepsworkout #tierlist #gymtok #eccentric #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H study ranked",
+ "cover_style": "C1 pose cover",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "lift it or lower it?",
+    "ranked by a study."
+   ],
+   "sub": "5 weeks of curls.",
+   "pose": "preacher-curl"
+  },
+  {
+   "type": "list",
+   "title": "lift it or lower it?",
+   "sub": "muscle growth, 5 weeks.",
+   "rows": [
+    [
+     "S",
+     [
+      "both (up + down)"
+     ]
+    ],
+    [
+     "A",
+     [
+      "lowering only"
+     ]
+    ],
+    [
+     "C",
+     [
+      "lifting only"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "both",
+   "works": "+10.6% biceps thickness",
+   "lines": [
+    "full reps, up and down.",
+    "what you'd normally do."
+   ],
+   "pose": "preacher-curl",
+   "store_card": true,
+   "footer": "Sato et al. 2022 · 42 beginners · 5 weeks"
+  },
+  {
+   "type": "tier",
+   "tier": "A",
+   "name": "lowering only",
+   "works": "+9.7%",
+   "lines": [
+    "half the reps.",
+    "almost the same growth."
+   ],
+   "pose": "preacher-curl",
+   "footer": "Sato et al. 2022 · 42 beginners · 5 weeks"
+  },
+  {
+   "type": "tier",
+   "tier": "C",
+   "name": "lifting only",
+   "works": "+2.5% (not significant)",
+   "lines": [
+    "drop the weight down fast",
+    "and you skip the part that grows."
+   ],
+   "pose": "preacher-curl",
+   "footer": "Sato et al. 2022 · 42 beginners · 5 weeks"
+  },
+  {
+   "type": "tier",
+   "tier": "S",
+   "name": "the takeaway",
+   "works": "control the way down",
+   "lines": [
+    "2–3 s on every lowering.",
+    "beginners, arms, 5 weeks: a small study."
+   ],
+   "pose": "cover-arms-crossed"
+  }
+ ],
+ "set_id": "2026-12-08-ryo-lift-or-lower-ranked",
+ "post_at": "23:40",
+ "account": "@ryo.lifts0",
+ "status": "post Tue 8 Dec 23:40 UK"
+}

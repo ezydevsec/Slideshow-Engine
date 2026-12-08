@@ -1,0 +1,107 @@
+{
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": true,
+ "ai_note": "Minimal Line gold art Higgsfield Nano Banana: AI label ON",
+ "format": "two-line statement cover (C2), gold line",
+ "pain_cover": false,
+ "new_format_test": "hook H9 'go quiet until' × statement cover C2",
+ "topic_source": "@quiet.reps4 persona; EARND method (12-week target)",
+ "caption": "go quiet until march. come back with different numbers. #discipline #gymtok #progressiveoverload #consistency #gymmotivation",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H9 go quiet until",
+ "cover_style": "C2 statement",
+ "slides": [
+  {
+   "image": "04-sets/2026-11-30-quietreps-video-go-quiet/hf/start.png",
+   "lines": [
+    [
+     "go quiet",
+     "white",
+     130
+    ],
+    [
+     "until march.",
+     "gold",
+     130
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/four.png",
+   "lines": [
+    [
+     "12 weeks.",
+     "gold",
+     110
+    ],
+    [
+     "same exercises. 2 hard sets.",
+     "white",
+     54
+    ],
+    [
+     "no announcements.",
+     "grey",
+     48
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "lines": [
+    [
+     "no posting about it.",
+     "white",
+     58
+    ],
+    [
+     "just the number, going up.",
+     "gold",
+     58
+    ]
+   ],
+   "example": true
+  },
+  {
+   "image": "04-sets/2026-12-01-quietreps-quiet-rules/walk.png",
+   "lines": [
+    [
+     "december: nobody notices.",
+     "white",
+     54
+    ],
+    [
+     "march: they ask.",
+     "gold",
+     60
+    ]
+   ]
+  },
+  {
+   "image": "04-sets/2026-12-02-quietreps-who-is/alone.png",
+   "lines": [
+    [
+     "start this week.",
+     "white",
+     60
+    ],
+    [
+     "say nothing.",
+     "gold",
+     60
+    ]
+   ]
+  }
+ ],
+ "set_id": "2026-12-08-quietreps-quiet-until-march",
+ "post_at": "22:30",
+ "account": "@quiet.reps4",
+ "status": "post Tue 8 Dec 22:30 UK"
+}

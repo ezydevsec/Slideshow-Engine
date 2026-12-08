@@ -1,0 +1,98 @@
+{
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "format": "big native hook cover (C1), 5 slides, app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "hook H7 'you're winning if' × big native hook C1 (first run; scan 7 Dec)",
+ "topic_source": "founder voice; EARND method",
+ "caption": "you're winning if you've done these 5 in your first year. most people do 2 #gymtok #beginnergym #gymtips #progressiveoverload #firstyear",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "hook_type": "H7 you're winning if",
+ "cover_style": "C1 big native hook",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "you're winning if you did these 5 in your first year of lifting",
+   "hook_y": 0.16,
+   "hook_size": 80
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the 5",
+   "lines": [
+    "1. trained more weeks than you missed",
+    "2. ran one program 12+ weeks",
+    "3. added weight to most lifts",
+    "4. wrote every set down",
+    "5. stopped going to failure on everything"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "number 4 is the one i skipped",
+   "text": "so i built it: last time and today's target on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "it's called EARND.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "if you got 2 or 3",
+   "lines": [],
+   "text": "you're not behind. pick the next one and start this week."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p120.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "text": "which one are you missing?",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-08-ezyxbt-winning-first-year",
+ "post_at": "19:20",
+ "account": "@ezyxbt",
+ "status": "post Tue 8 Dec 19:20 UK"
+}

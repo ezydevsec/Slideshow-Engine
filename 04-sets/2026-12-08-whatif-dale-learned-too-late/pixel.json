@@ -1,0 +1,114 @@
+{
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "pain_cover": false,
+ "format": "whatif-escalation-slideshow (pixel art)",
+ "new_format_test": "hook 'things X learned too late' × pixel stats cover",
+ "topic_source": "Dale persona; EARND method",
+ "caption": "things dale learned too late. number 3 took him 4 years 👇 #gymhumor #gymtok #gymmemes #progressiveoverload #gymtips",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H learned too late",
+ "cover_style": "C pixel stats",
+ "slides": [
+  {
+   "type": "stats",
+   "title": [
+    "THINGS DALE",
+    "LEARNED",
+    "TOO LATE"
+   ],
+   "hl": 2,
+   "rows": [
+    [
+     "YEAR 1",
+     "SORE",
+     "≠ GROWING"
+    ],
+    [
+     "YEAR 2",
+     "NEW PROGRAM",
+     "≠ PROGRESS"
+    ],
+    [
+     "YEAR 4",
+     "GUESSING",
+     "≠ A PLAN"
+    ]
+   ],
+   "footer": "(he's still learning)"
+  },
+  {
+   "type": "level",
+   "title": [
+    "YEAR 1:",
+    "\"I'M SORE,",
+    "SO IT WORKED.\""
+   ],
+   "hl": 2,
+   "week": "YEAR 1",
+   "kg": "60 KG",
+   "bar": 0.12,
+   "lv": "LV 1",
+   "load": "plates",
+   "caption": "same 60 kg. very sore.",
+   "sweat": true
+  },
+  {
+   "type": "app",
+   "title": [
+    "REAL LIFE:",
+    "THE NUMBER",
+    "IS THE RECEIPT"
+   ],
+   "hl": 2,
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true
+  },
+  {
+   "type": "level",
+   "title": [
+    "YEAR 4:",
+    "STILL",
+    "GUESSING."
+   ],
+   "hl": 2,
+   "week": "YEAR 4",
+   "kg": "62.5 KG?",
+   "bar": 0.14,
+   "lv": "LV 2?",
+   "load": "plates",
+   "caption": "\"was it 60 or 65 last time?\""
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "LEARN IT",
+    "IN WEEK 1."
+   ],
+   "hl": 2,
+   "body": [
+    "same exercises for 12 weeks.",
+    "every set hits 8 → add weight.",
+    "write it all down, dale."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ],
+ "set_id": "2026-12-08-whatif-dale-learned-too-late",
+ "post_at": "22:50",
+ "account": "@whatif.overload",
+ "status": "post Tue 8 Dec 22:50 UK"
+}
