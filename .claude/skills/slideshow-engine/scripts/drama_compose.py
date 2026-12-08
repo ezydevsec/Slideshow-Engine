@@ -10,7 +10,11 @@ drama.json: {"out": "x.mp4", "music": "audio/music.mp3", "music_db": -20,
     {"app": "01-app/assets/demos/one-tap.mp4", "dur": 4.2, "voice": "voice/d6.mp3", "caption": true},  # REAL app recording in a stroked phone frame
     {"clip": "hf/c7.mp4", "dur": 3.0, "title": "3 weeks later"},
     {"image": "hf/card.png", "dur": 3.0}                                           # end card
-  ]}
+  ],
+  "overlays": [{"image": "01-app/assets/demos/earned-card.png", "t0": 22.0, "t1": 24.5, "tag": "example"},   # REAL screen in a stroked frame, over the shot, audio keeps playing
+               {"text": "12 WEEKS LATER", "t0": 13.0, "t1": 15.0}]}                # big centred title over the shot
+A clip segment may take "start" (seconds into the clip) so one long clip can be split around inserts.
+Top-level "captions": [[t0, t1, "text", y?], ...] replaces the whisper chunks when set (use whisper word times to place them).
 Captions: 1–3 words at a time from faster-whisper word timings, Inter Black with outline, lower third (above TikTok's caption strip).
 """
 import json, os, subprocess, sys, tempfile
@@ -46,6 +50,11 @@ def words_for(audio_path, offset):
     out = subprocess.run([FW, "-I", "-c", code, raw], capture_output=True, text=True).stdout
     os.remove(raw)
     ws = json.loads(out.strip().splitlines()[-1]) if out.strip() else []
+    merged = []
+    for a, b, t in ws:   # whisper splits "warm-up" into "warm" + "-up": glue them back
+        if merged and t.startswith("-"): merged[-1] = [merged[-1][0], b, merged[-1][2] + t]
+        else: merged.append([a, b, t])
+    ws = merged
     chunks, cur = [], []
     for a, b, t in ws:
         cur.append((a, b, t))
@@ -76,12 +85,20 @@ def render(set_dir):
     pr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", tmpv], stdin=subprocess.PIPE)
     T = 0.0; audio_parts = []; caps = []
+    fixed = [(c[0], c[1], c[2], c[3] if len(c) > 3 else None) for c in sp.get("captions", [])]   # hand-set [t0, t1, text, y?] beat whisper chunking
+    ovs = []
+    for o in sp.get("overlays", []):
+        if o.get("image"):
+            im = Image.open(os.path.join(ROOT, o["image"])).convert("RGB"); w = int(W * o.get("w", 0.62)); h = int(im.height * w / im.width)
+            if h > int(H * o.get("h", 0.62)): h = int(H * o.get("h", 0.62)); w = int(im.width * h / im.height)
+            im = im.resize((w, h), Image.LANCZOS); ovs.append((o, im))
+        else: ovs.append((o, None))
     for sg in sp["segments"]:
         dur = sg["dur"]; n = int(round(dur * FPS))
         if sg.get("clip"):
-            src = os.path.join(set_dir, sg["clip"]); it = frames(src, dur)
-            if sg.get("audio") == "clip": audio_parts.append((src, T, dur))
-            if sg.get("caption") and sg.get("audio") == "clip": caps += words_for(src, T)
+            src = os.path.join(set_dir, sg["clip"]); st0 = sg.get("start", 0.0); it = frames(src, dur, start=st0)
+            if sg.get("audio") == "clip": audio_parts.append((src, T, dur, st0))
+            if sg.get("caption") and sg.get("audio") == "clip" and not sp.get("captions"): caps += [(a, b, t) for a, b, t in words_for(src, T - st0) if T <= a < T + dur]
         elif sg.get("app"):
             src = os.path.join(ROOT, sg["app"]); it = (phone_frame(f) for f in frames(src, dur, (1080, 1920), start=sg.get("start", 0.0)))
         else:
@@ -94,15 +111,25 @@ def render(set_dir):
             if sg.get("hook"):
                 for i, line in enumerate(sg["hook"]): draw_center(d, line, 230 + i * 120, 84, LIME if i == 0 else INK)
             if sg.get("title") and k < int(1.6 * FPS): draw_center(d, sg["title"], 260, 96, INK)
+            for o, im in ovs:
+                if not (o["t0"] <= t < o["t1"]): continue
+                if im is None: draw_center(d, o["text"], o.get("y", 260), o.get("size", 96), INK); continue
+                x, y = int(W * o.get("cx", 0.5) - im.width / 2), (H - im.height) // 2 - 60
+                d.rounded_rectangle([x - 14, y - 14, x + im.width + 14, y + im.height + 14], 40, fill=BG, outline=(42, 45, 48), width=10)
+                img.paste(im, (x, y)); d = ImageDraw.Draw(img)
+                if o.get("tag"): draw_center(d, o["tag"], y + im.height + 34, 34, (138, 142, 146), stroke=4)
+            for a, b, txt, cy in fixed:
+                if a <= t < b: draw_center(d, txt, int(H * (cy if cy is not None else sp.get("caption_y", 0.66))), 88, INK)
             for a, b, txt in caps:
-                if a <= t < b: draw_center(d, txt, int(H * 0.66), 88, INK)
+                if a <= t < b and not any(o["t0"] <= t < o["t1"] and im is not None for o, im in ovs): draw_center(d, txt, int(H * sp.get("caption_y", 0.66)), 88, INK)
             pr.stdin.write(img.tobytes())
         T += dur
     pr.stdin.close(); pr.wait()
     # audio: each part placed at its start, plus a quiet music bed
     inputs, filt = [], []
-    for i, (p, st, du) in enumerate(audio_parts):
-        inputs += ["-i", p]; filt.append(f"[{i+1}:a]atrim=0:{du:.3f},asetpts=PTS-STARTPTS,adelay={int(st*1000)}|{int(st*1000)},apad[a{i}]")
+    for i, part in enumerate(audio_parts):
+        p, st, du = part[:3]; s0 = part[3] if len(part) > 3 else 0.0
+        inputs += ["-i", p]; filt.append(f"[{i+1}:a]atrim={s0:.3f}:{s0+du:.3f},asetpts=PTS-STARTPTS,adelay={int(st*1000)}|{int(st*1000)},apad[a{i}]")
     mix = "".join(f"[a{i}]" for i in range(len(audio_parts)))
     n_in = len(audio_parts)
     if sp.get("music"):
