@@ -1,0 +1,155 @@
+{
+ "account": "@earnd_app (Instagram)",
+ "account_type": "brand",
+ "status": "draft, for approval",
+ "accent": [
+  198,
+  255,
+  61
+ ],
+ "endcard": [
+  "EARND is on the App Store.",
+  "Search EARND Hypertrophy"
+ ],
+ "ai_images": true,
+ "ai_note": "figures Higgsfield gpt_image_2_6 + Kling 3.0 Turbo: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "set_id": "2026-12-08-ig-reel-same-leg-press",
+ "out": "same-leg-press.mp4",
+ "format": "IG daily reel #1: @stickmaxx-style comparison (same machine, one progressively loaded), our ending: the real EARNED screen",
+ "new_format_test": "IG reel rotation Mon/Thu: stickmaxx comparison",
+ "topic_source": "EARND double progression (+2.5 kg only when earned, labelled example)",
+ "caption": "same machine. same days. only one of them earned the next plate. #legday #progressiveoverload #gymtok #legpress #hypertrophy",
+ "segments": [
+  {
+   "dur": 12,
+   "clips": [
+    "hf/c1.mp4"
+   ]
+  },
+  {
+   "dur": 2.6,
+   "image": "../../01-app/assets/demos/earned-card.png",
+   "height": 1250,
+   "y": 460
+  }
+ ],
+ "text": [
+  {
+   "t0": 0.0,
+   "t1": 9.4,
+   "text": "WEEK {n}  >>",
+   "n0": 1,
+   "step": 1,
+   "rate": 1.15,
+   "max": 11,
+   "x": 540,
+   "y": 110,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 0.0,
+   "t1": 9.4,
+   "text": "SAME MACHINE. SAME DAYS.",
+   "x": 540,
+   "y": 190,
+   "size": 30,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 12,
+   "text": "SAME WEIGHT",
+   "x": 290,
+   "y": 300,
+   "size": 38,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 12,
+   "text": "LEG PRESS: 100 KG",
+   "x": 290,
+   "y": 350,
+   "size": 32,
+   "color": "grey"
+  },
+  {
+   "t0": 0.0,
+   "t1": 12,
+   "text": "+2.5 KG WHEN EARNED",
+   "x": 790,
+   "y": 300,
+   "size": 38,
+   "color": "acc"
+  },
+  {
+   "t0": 0.0,
+   "t1": 9.4,
+   "text": "LEG PRESS: {n} KG",
+   "n0": 100,
+   "step": 2.5,
+   "rate": 1.05,
+   "max": 10,
+   "x": 790,
+   "y": 350,
+   "size": 32,
+   "color": "acc"
+  },
+  {
+   "t0": 9.4,
+   "t1": 12,
+   "text": "LEG PRESS: 125 KG",
+   "x": 790,
+   "y": 350,
+   "size": 32,
+   "color": "acc"
+  },
+  {
+   "t0": 0.0,
+   "t1": 12,
+   "text": "example",
+   "x": 790,
+   "y": 395,
+   "size": 24,
+   "color": "grey"
+  },
+  {
+   "t0": 9.4,
+   "t1": 12,
+   "text": "SAME EFFORT.",
+   "x": 540,
+   "y": 110,
+   "size": 60,
+   "color": "white"
+  },
+  {
+   "t0": 10.2,
+   "t1": 12,
+   "text": "ONLY ONE EARNED THE NEXT PLATE.",
+   "x": 540,
+   "y": 190,
+   "size": 44,
+   "color": "acc"
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.6,
+   "text": "HE ADDED IT WHEN HE EARNED IT.",
+   "x": 540,
+   "y": 150,
+   "size": 44,
+   "color": "white"
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.6,
+   "text": "example",
+   "x": 540,
+   "y": 1740,
+   "size": 28,
+   "color": "grey"
+  }
+ ]
+}

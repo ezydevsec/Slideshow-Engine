@@ -1,0 +1,19 @@
+# Instagram @earnd_app: 1 reel a day (founder 8 Dec)
+
+"take inspo from the profiles I follow": @purple.faction, @neuronvisuals, @speedy_devv, @stickmaxx, @dialed.lift, @calai.app.
+Scraped 8 Dec (apify/instagram-scraper, last 60 days, 84 posts; calai.app returned none in that window).
+
+| Account | Median plays | Best (60 days) | Format | Fit for EARND |
+|---|---|---|---|---|
+| @stickmaxx | 629K | 3.08M "Same exercise. Same effort. One kept adding weight." (16 s), 2.79M "Same bench. Only one progressively loaded." (14 s) | two white stick figures side by side on a dark glossy stage, WEEK n counter, "SAME WEIGHT" vs "+5 KG A WEEK", the progressing one glows, ends "SAME EFFORT." | **direct**: it's our core rule |
+| @neuronvisuals | 190K | 5.53M "The reward for finishing first is more work" (13 s), 4.14M (22 s) | clay 3D figures in a life metaphor, counters on screen, 11–13 s, music only | gym-life metaphors ("the reward for hitting 8 reps is a heavier bar") |
+| @dialed.lift | 114K | 1.56M "One drop set or three full sets?" (30 s) | glass X-ray figures on machines, narrated, word-by-word caps, MRI result bars | study duels (we have `duel_compose.py`) |
+| @purple.faction | 47K | 4.96M "It's not fat, it's your pelvic tilt" (39 s) | purple 3D muscle character explaining one fix on a lilac background | character explainer (our own character, never theirs) |
+| @speedy_devv | 215K | 6.25M (92 s) | long narrated tech explainers | off-niche: skip |
+
+## Rotation (one reel a day, posted by hand, AI label ON, founder adds the sound)
+- **Mon / Thu: stickmaxx-style comparison**: same exercise, same days, one adds 2.5 kg only when every set hits 8 (example numbers), the earned one glows lime; ending = real EARNED screen. 13–16 s.
+- **Tue / Fri: study duel** (dialed.lift layout, our figures, narrated, verified study, the catch in the script). 25–30 s.
+- **Wed / Sat: neuron-style gym metaphor**: one line of life truth told with clay figures, 12 s, ending on the app.
+- **Sun: character explainer** (our own character, one common mistake + the fix), 30–40 s.
+Our art, our words, nothing implying we're them. 7-day hard rule applies (check Tue 15 Dec).
