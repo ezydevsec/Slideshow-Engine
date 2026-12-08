@@ -86,6 +86,7 @@ default_app_slide: 4
   2. **3 posts a day per account stays** (founder: "we stick to 3 posts per day").
   3. **Sounds: the founder adds them himself when posting.** Still no sound picks in posting.md.
   4. **No filming** (founder 8 Dec): no founder face or POV clips; real visuals come from his existing photos, real app screens / the demo pack, and our own art.
+  6. **From the @rsalimx slideshow method (founder link 8 Dec, `02-research/swipe/2026-12-08-founder-link-rsalimx-slideshow-method.md`):** the daily scan also lists **series accounts** (3+ posts over 100K in the last 30 days with the same skeleton) and we copy the skeleton, not one lucky post; the **tutorial CTA** ("open EARND, look at the target…") joins routine and list CTAs on slide 3. Pending founder: 3 accounts per phone (we run 8 on one), IG + YouTube cross-posting, warm-up posts without the app slide on the 0-view accounts, idol-name hooks.
   5. The reset plan, every account's drops and replacements and its 7-day check date: `03-ideas/reset-plan-2026-12-09.md`.
 
 - 2026-12-04 (founder, from @whatif.overload's grid: the first pixel-art videos got 903 / 899 / 666, every 3D Dale post since sits at 580–645):
