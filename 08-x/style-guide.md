@@ -190,3 +190,23 @@ How Ezy applies it, keeping the Dan Koe form (short lines, one idea, a quotable 
   - Every reply goes on a post under an hour old.
   - At most 10 good replies, rather than 15 rushed ones.
   - Keep quote-posting the Article.
+
+## @julscales analysis (8 Dec 2026, 400 posts and replies from 24 Nov to 8 Dec)
+- About 2,200 followers. Volume: 10–23 originals a day, plus 80–93 replies a day, at all hours.
+- Originals get a median of about 1,450 views. Replies get a median of 41, and most are 1–5 words ("congrats G", "spilling the sauce") to a tight circle of peers: @marlbuilds 19 times, @kylekane 13, @marcdly_ 10. It's a mutual-support group that replies to each other every day.
+- One proof line repeated in nearly every post: "$5.7k, 10k users, $0 ads, 45 days, tiktok slideshows only", plus his story (20, a 9-5, built in a week).
+- Top formats:
+  - An Article (33k views).
+  - A numbers recap ("45 days of my first ever app": 9.7k).
+  - A question to the audience (valuation 8.6k; "hard paywall or free trial?" 8.5k and 46 replies).
+  - An intro post ("never introduced myself… lets connect": 7.4k and 91 replies).
+  - How-to with proof and an arrow-down 👇 (5–8k).
+  - A contrarian take ("worst excuse": 3.9k).
+- Weakest: vague teasers and replies without context (270–480 views).
+
+How Ezy applies it (within Ezy's rules):
+- **Post the intro post once.** Ask questions people can answer easily.
+- **One proof line repeated in every post:** two jobs, clearing debt, first app live since 25 Nov. Add real numbers only if Ezy gives them; never invent them.
+- **Build a circle of 10–15 peer builders** and reply to them every day, short and warm, and always reply back.
+- **Ramp up replies** from 10 to 30 a day over two weeks, spaced out, never copy-paste. Ezy's account had a reach label on 26 Nov, so it can't jump straight to 80.
+- **Three originals a day** now. Go to five once there's enough real material.
