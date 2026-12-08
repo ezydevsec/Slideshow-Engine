@@ -187,3 +187,8 @@ Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat v
 - **Passed the gate:** "ranked using science" tier list (leanxpress 431K + @dialed.lift 116K + arrowfitnessapp 96K) → Ryo (approved switch from pain covers).
 - **Reference to queue:** sticktoit16 "last one holding it wins. who is ???" (5.4×) → @quiet.reps4 ("last one still on set 2 wins") + Dale pixel gag. @dialed.lift "lift vs lower" (Sato 2022, verified) → @lift.studies duel (paused).
 - **Watch:** "beginner women's guide / where to start" (whatmojoloves 64K 9.3% saves, higherupwellness 260K): 2 of 3 accounts.
+
+## 2026-12-08 scan
+- **Reference to queue:** neuronvisuals "comfort zone moves out to meet you" (726K, 77×) → @quiet.reps4 gold-line video (rings). arrowfitnessapp "ranking every ab exercise. sorry, X fans" (5.3×) → Ryo. @dialed.lift "lean back on leg extensions?" (Larsen 2024, verified) → @lift.studies duel.
+- **Watch:** "advent calendar challenge" (hermoneymastery 300K / 6.1%, 1; seasonal, test now) · "the right order for…" (dermiyo.skin 1.8M + vaaaaalo 67K, 2) · "you're winning if you've done these" (wealthwlee 54K / 8.4%, 1) · beginner women's guides (2) · "built his own" metaphor (neuronvisuals 399K, 1).
+- **Ended (rule 1, 8 Dec daily):** remake runs of @ezyxbt "i used to / i wish i knew" (476/450), @earndapp "N weeks of guessing vs a plan" (618), Dale "sweat" (490): the remakes are back at the median.

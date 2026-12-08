@@ -68,3 +68,7 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 - **Sato et al. 2022**, Eur J Appl Physiol, PMID 36107233 (verified, abstract): 42 untrained young adults in 3 groups of 14 (CON-ECC, CON, ECC) + 11 controls; dominant-arm elbow flexors at 0–50°, 2×/week for 5 weeks. Muscle thickness **+10.6 ± 5.4% (CON-ECC)**, **+9.7 ± 7.2% (ECC only, half the volume)**, **+2.5 ± 4.8% (CON only, n.s.)**. Strength up similarly in ECC and CON-ECC. Caveats: beginners, short range of motion, 5 weeks. Use: @lift.studies duel "lift it or lower it?" and Ryo "studies, ranked" (control the way down). Source seen on @dialed.lift IG 6 Dec (47K); our wording.
 - @liftrunbang1 DgfsNjvPD4A (3 Dec, 147K): "feeling your traps in lateral raises is fine; the traps stabilise the scapula". No study cited: topic only.
 - @liftrunbang1 DgljqYyRSQy (6 Dec, 123K): top 10 foods for muscle. Diet: skipped.
+
+## Checked 8 Dec 2026 (daily scan)
+- **Larsen et al. 2024/25**, J Sports Sci, PMID 39699974 (preprint SportRxiv 407) (verified, abstract): 22 untrained men, 10 wk, 2×/wk, within-participant leg extensions at 40° (reclined) vs 90° (upright) hip flexion, ultrasound. Rectus femoris grew more at 40° (extreme evidence, BF > 100); vastus lateralis no difference (strong evidence, BF 0.07). Exact % (dialed.lift "almost doubled") NOT checked: no % on screen. Use: @lift.studies duel "lean back on leg extensions?".
+- @liftrunbang1 DgqF3Deuq3R (7 Dec, 102K): cable hip adduction on the floor vs the adductor machine. No study: topic only.
