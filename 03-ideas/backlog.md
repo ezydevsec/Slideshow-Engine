@@ -423,3 +423,13 @@ Check views after each post; if still 0 after 3 days, stop and check TikTok Stud
 - Remake runs ended (back at the median). Tests: @earndapp "the right order for your leg day" · @ezyxbt "you're winning if you've done these 5" · Ryo "every ab exercise, sorry crunch fans" · @quiet.reps4 comfort-zone rings video (neuronvisuals 726K) · Dale "gym advent calendar, day 1".
 - @first12weeks goes to 2 a day (distributing again); @heavy.and.soft and @lift.studies stay at 1 a day while they sit at 0.
 - @lift.studies next studies: Sato 2022 (lift vs lower), Larsen 2024 (lean back on leg extensions).
+
+## 9 Dec 2026 (daily scan) — new looks, day 2
+- @earndapp Notes: (pain) same weight since september · exercises we deleted (bluebro "wasting your sets" 3.1×) · the right order for leg day.
+- @ezyxbt photo dump: identity "doesn't skip set 2" · rule of 8 compounding (finance bridge, example weights) · what i wish i knew when i started (pain).
+- Ryo manga: (pain) bench since summer · Ryo tries the Arnold split (idol hook, public facts, no likeness) · Ryo deletes 4 exercises.
+- @quiet.reps4 B&W: hard pills to swallow · same-squat video (built) · (pain) nobody claps for week 7.
+- @whatif.overload pixel: advent calendar day 9 · video 7 post-workout habits · (pain) weight since june.
+- @heavy.and.soft score/10: back day · glute warm-up · (pain) same hip thrust weight.
+- @lift.studies: Larsen lean-back chart · kickback vs abduction race (built) · Schoenfeld 2017 light vs heavy chart.
+- @first12weeks: series "week 1 of 12" · 3 things before your first session · (pain) can't get 8 yet.
