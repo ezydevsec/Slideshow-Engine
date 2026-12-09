@@ -1,0 +1,86 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "the right order for leg day. most people do calves last, if at all #legday #gymtips #gymtok #calves #workoutplan",
+ "hook_type": "H7 the right order",
+ "cover_style": "notes numbered list",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 22:41",
+   "title": "the right order for leg day",
+   "lines": [
+    "1. calves (yes, first)",
+    "2. pendulum squat or leg press",
+    "3. RDL",
+    "4. leg extension",
+    "5. seated leg curl",
+    "",
+    "why calves first? →"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 22:43",
+   "title": "calves first, because",
+   "lines": [
+    "last = skipped, or done half-dead",
+    "first = fresh, full stretch",
+    "",
+    "[x] 3–5 s stretch at the bottom",
+    "[x] up to neutral",
+    "[x] 2 hard sets, 4–8 reps"
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "lower day,",
+    "in order,",
+    "target on every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 22:49",
+   "title": "the rest of the order",
+   "lines": [
+    "big lifts early, while you're fresh",
+    "single-joint work after",
+    "",
+    "rest 3 min between working sets.",
+    "2 sets each. ~1 rep left in the tank."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 22:52",
+   "title": "save for lower day",
+   "lines": [
+    "calves → squat → RDL → extension → curl",
+    "",
+    "every set hits 8 → add weight.",
+    "",
+    "beat last week. every week."
+   ]
+  }
+ ],
+ "set_id": "2026-12-09-earndapp-notes-leg-day-order",
+ "account": "@earndapp",
+ "post_at": "23:00",
+ "status": "post Wed 9 Dec 23:00 UK (needs founder OK)",
+ "new_format_test": "hook test: 'the right order' (skincare-routine bridge, Watch 2)"
+}

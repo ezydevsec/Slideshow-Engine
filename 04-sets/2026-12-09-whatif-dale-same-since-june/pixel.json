@@ -1,0 +1,115 @@
+{
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "topic_source": "Dale persona; EARND method",
+ "pain_cover": true,
+ "format": "whatif-escalation-slideshow (pixel art)",
+ "new_format_test": "pain cover × pixel level cover",
+ "caption": "what if dale's weight hadn't moved since june? (it hasn't) 👇 #gymhumor #gymtok #plateau #progressiveoverload #gymmemes",
+ "hook_type": "H1 pain (what-if)",
+ "cover_style": "C pixel level",
+ "slides": [
+  {
+   "type": "level",
+   "title": [
+    "WHAT IF DALE'S",
+    "WEIGHT HADN'T MOVED",
+    "SINCE JUNE?"
+   ],
+   "hl": 2,
+   "week": "JUNE",
+   "kg": "70 KG",
+   "bar": 0.14,
+   "lv": "LV 3",
+   "load": "plates",
+   "caption": "same 70 kg. same 6 reps.",
+   "sweat": false
+  },
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S",
+    "LOG BOOK",
+    "JUNE → DEC"
+   ],
+   "hl": 2,
+   "rows": [
+    [
+     "JUNE",
+     "70 KG",
+     "× 6"
+    ],
+    [
+     "SEPT",
+     "70 KG",
+     "× 6"
+    ],
+    [
+     "DEC",
+     "70 KG",
+     "× 6, 5"
+    ]
+   ],
+   "footer": "(he calls it \"maintaining\")"
+  },
+  {
+   "type": "app",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true,
+   "hl": 2,
+   "title": [
+    "REAL LIFE:",
+    "EVERY SET HAS",
+    "A NUMBER TO BEAT"
+   ]
+  },
+  {
+   "type": "level",
+   "title": [
+    "DEC:",
+    "\"MAYBE I NEED",
+    "A NEW PROGRAM\""
+   ],
+   "hl": 2,
+   "week": "DEC",
+   "kg": "70 KG",
+   "bar": 0.14,
+   "lv": "LV 3",
+   "load": "plates",
+   "caption": "program #7 this year",
+   "sweat": true
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "+1 REP",
+    "THEN +2.5 KG"
+   ],
+   "hl": 2,
+   "body": [
+    "beat one number each session.",
+    "every set hits 8 → add weight.",
+    "same program, dale."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ],
+ "set_id": "2026-12-09-whatif-dale-same-since-june",
+ "account": "@whatif.overload",
+ "post_at": "22:50",
+ "status": "post Wed 9 Dec 22:50 UK (needs founder OK)"
+}

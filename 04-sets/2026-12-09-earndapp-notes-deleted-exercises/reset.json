@@ -1,0 +1,83 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "exercises we deleted from our plan, and what replaced them #gymtips #workoutplan #gymtok #upperlower #hypertrophy",
+ "hook_type": "H6 deleted list (bluebro recreation)",
+ "cover_style": "notes checklist",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 18:40",
+   "title": "exercises we deleted from our plan",
+   "lines": [
+    "[ ] decline bench",
+    "[ ] bosu ball squats",
+    "[ ] 100-rep finishers",
+    "[ ] calves \"if there's time\"",
+    "",
+    "what replaced them →"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 18:42",
+   "title": "what replaced them",
+   "lines": [
+    "decline bench → machine chest press",
+    "bosu squats → pendulum squat / leg press",
+    "100-rep finishers → 2 hard sets, 4–8",
+    "calves last → calves first, 3–5 s stretch"
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "every replacement",
+    "has a target",
+    "on every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 18:47",
+   "title": "why",
+   "lines": [
+    "[x] stable machine → you can push close to failure",
+    "[x] small jumps → +2.5 kg when you've earned it",
+    "[x] fewer sets → each one counts",
+    "[x] calves first → they actually get trained"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 18:50",
+   "title": "the whole week",
+   "lines": [
+    "Upper A · Lower A · rest",
+    "Upper B · Lower B · rest · rest",
+    "",
+    "2 hard sets. 4–8 reps. rest 3 min.",
+    "",
+    "send this to whoever still does decline bench."
+   ]
+  }
+ ],
+ "set_id": "2026-12-09-earndapp-notes-deleted-exercises",
+ "account": "@earndapp",
+ "post_at": "19:00",
+ "status": "post Wed 9 Dec 19:00 UK (needs founder OK)",
+ "new_format_test": "recreation: bluebro.fit 'wasting your sets' (17.7K, 3.1×) in our Notes look"
+}

@@ -1,0 +1,113 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "3 things to know before your first gym session #gymbeginner #firstdayatthegym #gymtok #gymanxiety #beginnergym",
+ "hook_type": "H things to know (Watch 2)",
+ "cover_style": "empty gym photo (locker)",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/first12/locker.png",
+   "lines": [
+    [
+     "3 things to know",
+     72,
+     "white"
+    ],
+    [
+     "before your first session.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/legpress.png",
+   "lines": [
+    [
+     "1. machines first.",
+     64,
+     "accent"
+    ],
+    [
+     "they show you the movement.",
+     52,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "2. write down every set.",
+    "next time you'll know",
+    "what to beat"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/dumbbells.png",
+   "lines": [
+    [
+     "3. nobody is watching.",
+     64,
+     "accent"
+    ],
+    [
+     "they're counting their own reps.",
+     50,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "2 sets. 5 machines.",
+     60,
+     "white"
+    ],
+    [
+     "you're done in an hour.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-09-first12-3-things-first-session",
+ "account": "@first12weeks",
+ "post_at": "19:50",
+ "status": "post Wed 9 Dec 19:50 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): 'day 1' text over quiet empty-gym photos"
+}

@@ -1,0 +1,67 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "ryo tried the arnold split. day 5 went badly #anime #manga #gymtok #arnoldsplit #upperlower",
+ "hook_type": "H idol hook (approved 8 Dec, public facts only)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/calendar.png",
+   "title": [
+    "RYO TRIED",
+    "THE ARNOLD SPLIT."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/floor.png",
+   "bubble": "day... 5...",
+   "pos": "tr",
+   "box": "CHEST & BACK. SHOULDERS & ARMS. LEGS. 6 DAYS A WEEK. RYO HAS A JOB.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "SO RYO PICKED A SPLIT HE COULD KEEP: 4 DAYS."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/press.png",
+   "bubble": "2 sets. done.",
+   "pos": "tl",
+   "box": "UPPER · LOWER · REST · UPPER · LOWER. EACH MUSCLE TWICE A WEEK.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "THE BEST SPLIT IS THE ONE YOU STILL DO IN WEEK 12.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-09-ryo-manga-arnold-split",
+ "account": "@ryo.lifts0",
+ "post_at": "19:40",
+ "status": "post Wed 9 Dec 19:40 UK (needs founder OK)",
+ "new_format_test": "hook test: idol-name hook (Arnold split, public facts, no likeness)"
+}

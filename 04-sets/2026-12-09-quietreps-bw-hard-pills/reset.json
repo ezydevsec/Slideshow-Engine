@@ -1,0 +1,112 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "hard pills to swallow. set 2 is one of them. #discipline #gymtok #hardpillstoswallow #consistency #gymmotivation",
+ "hook_type": "H hard pills (finance bridge, Watch 1)",
+ "cover_style": "b&w photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/empty-gym.png",
+   "lines": [
+    [
+     "hard pills",
+     110,
+     "white"
+    ],
+    [
+     "to swallow.",
+     72,
+     "accent"
+    ]
+   ],
+   "y": 0.4,
+   "dim": 0.35
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/rack.png",
+   "lines": [
+    [
+     "set 2 is harder",
+     56,
+     "white"
+    ],
+    [
+     "than set 1. do it anyway.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  },
+  {
+   "type": "app",
+   "title": [
+    "the number from last week.",
+    "the one to beat today."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/chalk.png",
+   "lines": [
+    [
+     "sore isn't progress.",
+     56,
+     "white"
+    ],
+    [
+     "a heavier bar is.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/between-sets.png",
+   "lines": [
+    [
+     "nobody's coming",
+     54,
+     "grey"
+    ],
+    [
+     "to do set 2 for you.",
+     60,
+     "white"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  }
+ ],
+ "set_id": "2026-12-09-quietreps-bw-hard-pills",
+ "account": "@quiet.reps4",
+ "post_at": "14:30",
+ "status": "post Wed 9 Dec 14:30 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): black-and-white cinematic photography, serif lines"
+}

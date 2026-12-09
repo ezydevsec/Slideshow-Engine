@@ -1,0 +1,128 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "week 1 of 12: what to lift. follow for week 2 #gymbeginner #beginnergym #gymtok #first12weeks #gymanxiety",
+ "hook_type": "H series ep. 1 (rsalimx series skeleton)",
+ "cover_style": "series cover 'week N of 12'",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/gym.png",
+   "lines": [
+    [
+     "week 1 of 12.",
+     80,
+     "accent"
+    ],
+    [
+     "what to lift.",
+     72,
+     "white"
+    ],
+    [
+     "(save this)",
+     48,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/chestpress.png",
+   "lines": [
+    [
+     "day A: chest press,",
+     54,
+     "white"
+    ],
+    [
+     "pulldown, shoulder press, row.",
+     50,
+     "white"
+    ],
+    [
+     "day B: calves, leg press, leg curl.",
+     50,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "week 1 is practice.",
+    "find your weights.",
+    "write them down."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/first12/notebook.png",
+   "lines": [
+    [
+     "2 sets each.",
+     64,
+     "white"
+    ],
+    [
+     "stop with ~1 rep left.",
+     56,
+     "accent"
+    ],
+    [
+     "not a hero weight.",
+     48,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "week 2:",
+     72,
+     "accent"
+    ],
+    [
+     "beat one number. see you there.",
+     52,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-09-first12-week-1-of-12",
+ "account": "@first12weeks",
+ "post_at": "15:50",
+ "status": "post Wed 9 Dec 15:50 UK (needs founder OK)",
+ "new_format_test": "series test: 'week N of 12' running series, same cover skeleton every episode"
+}

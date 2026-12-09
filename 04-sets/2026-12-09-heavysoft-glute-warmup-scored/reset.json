@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "glute warm-up, scored. the last one is most people #glutes #girlswholift #gymtok #warmup #womenwholift",
+ "hook_type": "H5 ranking (warm-up)",
+ "cover_style": "score cover (new photo)",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-09/heavy/bridge.png",
+   "title": [
+    "glute warm-up,",
+    "scored out of 10"
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-09/heavy/bridge.png",
+   "name": "bodyweight glute bridge",
+   "score": "9/10",
+   "line": "10 slow reps. squeeze at the top."
+  },
+  {
+   "type": "app",
+   "title": [
+    "then 2 hard sets.",
+    "the target's",
+    "already there"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "name": "1–2 light hip thrust sets",
+   "score": "10/10",
+   "line": "45–60 s rest. find the groove, don't tire out."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/legpress.png",
+   "name": "20 minutes of warm-up",
+   "score": "3/10",
+   "line": "save it for the 2 sets that count."
+  }
+ ],
+ "set_id": "2026-12-09-heavysoft-glute-warmup-scored",
+ "account": "@heavy.and.soft",
+ "post_at": "19:10",
+ "status": "post Wed 9 Dec 19:10 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): score /10 over soft-light photos"
+}

@@ -1,0 +1,87 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "same weight since september? it's usually one of these 4 #gymtips #progressiveoverload #gymtok #plateau #doubleprogression",
+ "hook_type": "H1 pain",
+ "cover_style": "notes screenshot (pain checklist)",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 14:52",
+   "title": "same weight since september. here's why.",
+   "lines": [
+    "(example) chest press 60 kg × 6, 7",
+    "",
+    "[ ] no target for today",
+    "[ ] set 2 skipped when tired",
+    "[ ] weight added before 8 reps",
+    "[ ] new program every 6 weeks"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 14:55",
+   "title": "the fix",
+   "lines": [
+    "[x] same exercises for 12 weeks",
+    "[x] 2 hard sets, 4–8 reps",
+    "[x] every set hits 8 → add 2.5 kg",
+    "[x] missed one → same weight, beat a rep",
+    "",
+    "the weight moves when the rule does."
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "every set gets a target.",
+    "hit it, the weight",
+    "goes up"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 15:01",
+   "title": "check yours tonight",
+   "lines": [
+    "open your last 3 sessions.",
+    "same weight? same reps?",
+    "",
+    "→ pick one set.",
+    "→ beat it by 1 rep.",
+    "",
+    "that's week 1 of moving again."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 15:04",
+   "title": "save this for next session",
+   "lines": [
+    "1. read last time's numbers",
+    "2. beat one of them",
+    "3. both sets hit 8 → add weight",
+    "",
+    "beat last week. every week."
+   ]
+  }
+ ],
+ "set_id": "2026-12-09-earndapp-notes-same-since-september",
+ "account": "@earndapp",
+ "post_at": "15:00",
+ "status": "post Wed 9 Dec 15:00 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): iPhone Notes screenshots"
+}

@@ -1,0 +1,67 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "ryo deleted 4 things from his plan. the gym got shorter, the bar got heavier #anime #manga #gymtok #gymtips #hypertrophy",
+ "hook_type": "H6 deleted list (bluebro original)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/strike.png",
+   "title": [
+    "RYO DELETED",
+    "4 EXERCISES."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/shock.png",
+   "bubble": "ALL OF THEM?!",
+   "pos": "tr",
+   "box": "5×12 ON EVERYTHING. NEW EXERCISE EVERY WEEK. FINISHERS. CALVES \"IF THERE'S TIME\".",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "WHAT STAYED: SAME LIST, A TARGET ON EVERY SET."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/curl.png",
+   "bubble": "same list. heavier.",
+   "pos": "tl",
+   "box": "2 HARD SETS. 4–8 REPS. REST 3 MIN.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "LESS IN THE PLAN. MORE ON THE BAR.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-09-ryo-manga-deletes-4",
+ "account": "@ryo.lifts0",
+ "post_at": "23:40",
+ "status": "post Wed 9 Dec 23:40 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): colour manga pages, story"
+}

@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "what i wish i knew when i started lifting #gymbeginner #gymtips #gymtok #progressiveoverload #photodump",
+ "hook_type": "H1 pain / wish i knew",
+ "cover_style": "photo dump list",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "4 years of guessing. what i wish i knew at the start:",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "1. sore isn't progress. a heavier bar is.",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "2. write every set down.",
+    "i built the app i needed"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p023.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p107.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "3. two hard sets beat five easy ones",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p079.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "4. stop switching programs. beat last week.",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-09-ezyxbt-dump-wish-i-knew",
+ "account": "@ezyxbt",
+ "post_at": "23:20",
+ "status": "post Wed 9 Dec 23:20 UK (needs founder OK)",
+ "new_format_test": "hook test: 'wish I knew when I started' (Watch 2)"
+}

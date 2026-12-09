@@ -1,0 +1,72 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "topic_source": "Schoenfeld et al. 2015 J Strength Cond Res (PMID 25853914) + Schoenfeld et al. 2017 meta-analysis J Strength Cond Res (PMID 28834797), verified",
+ "caption": "light or heavy for muscle? the meta-analysis says growth was about the same (Schoenfeld 2017) #gymscience #hypertrophy #gymtips #gymtok #heavyvslight",
+ "hook_type": "H study A vs B",
+ "cover_style": "chart title",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "META-ANALYSIS · LOW VS HIGH LOAD",
+   "title": [
+    "light or heavy",
+    "for muscle?"
+   ],
+   "sub": "light vs heavy loads, sets taken to failure. what grew more?",
+   "cite": "Schoenfeld et al. 2017 · J Strength Cond Res"
+  },
+  {
+   "type": "title",
+   "title": [
+    "growth:",
+    "about the same."
+   ],
+   "sub": "similar muscle growth with light and heavy loads. strength: heavier won.",
+   "cite": "Schoenfeld et al. 2017 · PMID 28834797"
+  },
+  {
+   "type": "app",
+   "title": [
+    "4–8 reps:",
+    "heavy enough for strength,",
+    "a target every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "light means long."
+   ],
+   "sub": "in the trained-men study, the light group went to failure at 25–35 reps. heavy: 8–12. heavy got stronger.",
+   "cite": "Schoenfeld et al. 2015 · PMID 25853914"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "4–8 reps."
+   ],
+   "sub": "growth either way, more strength, shorter sets. 2 hard sets, rest 3 min."
+  }
+ ],
+ "set_id": "2026-12-09-liftstudies-chart-light-heavy",
+ "account": "@lift.studies",
+ "post_at": "23:30",
+ "status": "post Wed 9 Dec 23:30 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): dark one-number chart slides"
+}

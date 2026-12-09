@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "3 months on the same hip thrust weight? here's the signal you're missing #hipthrust #girlswholift #gymtok #glutes #progressiveoverload",
+ "hook_type": "H1 pain (scored)",
+ "cover_style": "score cover (pain)",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-09/heavy/thrust-stuck.png",
+   "title": [
+    "3 months on the same",
+    "hip thrust weight?"
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-09/heavy/thrust-stuck.png",
+   "name": "\"i'll add weight when it feels easy\"",
+   "score": "2/10",
+   "line": "it never feels easy. that's not the signal."
+  },
+  {
+   "type": "app",
+   "title": [
+    "the signal:",
+    "both sets hit 8",
+    "→ weight goes up"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "name": "both sets to 8 → add weight",
+   "score": "10/10",
+   "line": "then back to 4–5 reps and build again."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/kickback.png",
+   "name": "a new glute exercise every week",
+   "score": "3/10",
+   "line": "keep the same ones long enough to beat them."
+  }
+ ],
+ "set_id": "2026-12-09-heavysoft-same-hip-thrust",
+ "account": "@heavy.and.soft",
+ "post_at": "23:10",
+ "status": "post Wed 9 Dec 23:10 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): score /10 over soft-light photos"
+}

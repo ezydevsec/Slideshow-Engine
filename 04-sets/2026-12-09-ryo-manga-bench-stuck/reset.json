@@ -1,0 +1,68 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "ryo's bench hadn't moved since summer. then he gave every set a target #anime #manga #gymtok #benchpress #progressiveoverload",
+ "hook_type": "H1 pain (story)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/bench-stuck.png",
+   "title": [
+    "RYO'S BENCH",
+    "HADN'T MOVED",
+    "SINCE SUMMER."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/notebook.png",
+   "bubble": "...same.",
+   "pos": "tr",
+   "box": "EVERY PAGE THE SAME. NO TARGET. JUST \"BENCH, HEAVY\".",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "SO EVERY SET GOT A NUMBER TO BEAT."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/press.png",
+   "bubble": "eight.",
+   "pos": "tl",
+   "box": "BOTH SETS HIT 8 → +2.5 KG. BACK TO 4–5 REPS. BUILD AGAIN.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/plate.png",
+   "box": "THE BAR MOVED WHEN RYO STOPPED GUESSING.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-09-ryo-manga-bench-stuck",
+ "account": "@ryo.lifts0",
+ "post_at": "15:40",
+ "status": "post Wed 9 Dec 15:40 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): colour manga pages, story"
+}

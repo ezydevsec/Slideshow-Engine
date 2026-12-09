@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "the rule of 8. it's boring and it compounds #progressiveoverload #gymtok #gymtips #doubleprogression #photodump",
+ "hook_type": "H rule of N (finance compounding bridge)",
+ "cover_style": "photo dump rule",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p020.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "the rule of 8 changed how i lift",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "every set hits 8 → add 2.5 kg. back to 4–5 reps.",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "so i built an app",
+    "that runs the rule for me"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p116.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p015.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "(example) 60 kg in week 1. +2.5 kg every time i earn it",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "slow. boring. it compounds.",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-09-ezyxbt-dump-rule-of-8",
+ "account": "@ezyxbt",
+ "post_at": "19:20",
+ "status": "post Wed 9 Dec 19:20 UK (needs founder OK)",
+ "new_format_test": "hook test: 'rule of 72' → 'rule of 8' (nolledge 222K, Watch 1)"
+}

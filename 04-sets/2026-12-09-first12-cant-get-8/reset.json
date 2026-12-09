@@ -1,0 +1,113 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "can't get 8 reps yet? that's exactly the plan #gymbeginner #beginnergym #gymtok #progressiveoverload #gymanxiety",
+ "hook_type": "H1 pain (beginner)",
+ "cover_style": "empty gym photo (notebook)",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/first12/notebook.png",
+   "lines": [
+    [
+     "can't get 8 reps yet?",
+     68,
+     "white"
+    ],
+    [
+     "good. that's the plan.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/chestpress.png",
+   "lines": [
+    [
+     "5 reps today.",
+     64,
+     "white"
+    ],
+    [
+     "6 next time. then 7. then 8.",
+     52,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "the target tells you",
+    "the one rep",
+    "to add next time"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/legpress.png",
+   "lines": [
+    [
+     "8 on every set?",
+     64,
+     "white"
+    ],
+    [
+     "now add weight. start at 4–5 again.",
+     50,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/gym.png",
+   "lines": [
+    [
+     "that's not failing.",
+     64,
+     "white"
+    ],
+    [
+     "that's how it works.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-09-first12-cant-get-8",
+ "account": "@first12weeks",
+ "post_at": "23:50",
+ "status": "post Wed 9 Dec 23:50 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): 'day 1' text over quiet empty-gym photos"
+}
