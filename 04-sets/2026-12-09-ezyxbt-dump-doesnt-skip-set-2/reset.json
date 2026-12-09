@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "be the guy who doesn't skip set 2 #gymmotivation #discipline #gymtok #consistency #photodump",
+ "hook_type": "H identity (rule 5)",
+ "cover_style": "photo dump identity",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "be the guy who doesn't skip set 2",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p056.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "set 2 is where it gets hard. that's the point.",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "i built this so set 2",
+    "has a number to hit"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p114.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p073.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "same machines. 12 weeks. no new program every month.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p045.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "the guy who writes it down and beats it",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-09-ezyxbt-dump-doesnt-skip-set-2",
+ "account": "@ezyxbt",
+ "post_at": "15:20",
+ "status": "post Wed 9 Dec 15:20 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): founder photo dump, one plain line per photo"
+}

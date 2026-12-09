@@ -1,0 +1,112 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "nobody claps for week 7. #discipline #gymtok #consistency #progressiveoverload #gymmotivation",
+ "hook_type": "H1 pain (quiet)",
+ "cover_style": "b&w photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/between-sets.png",
+   "lines": [
+    [
+     "nobody claps",
+     104,
+     "white"
+    ],
+    [
+     "for week 7.",
+     80,
+     "accent"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/door.png",
+   "lines": [
+    [
+     "week 1 is exciting.",
+     54,
+     "white"
+    ],
+    [
+     "week 7 is just the work.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  },
+  {
+   "type": "app",
+   "title": [
+    "week 7. same exercises.",
+    "a little more than week 6."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/plates.png",
+   "lines": [
+    [
+     "+2.5 kg.",
+     96,
+     "accent"
+    ],
+    [
+     "nobody noticed. you did.",
+     50,
+     "white"
+    ]
+   ],
+   "y": 0.12,
+   "dim": 0.5
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/empty-gym.png",
+   "lines": [
+    [
+     "show up for",
+     54,
+     "grey"
+    ],
+    [
+     "the week nobody claps for.",
+     56,
+     "white"
+    ]
+   ],
+   "y": 0.4,
+   "dim": 0.35
+  }
+ ],
+ "set_id": "2026-12-09-quietreps-bw-week-7",
+ "account": "@quiet.reps4",
+ "post_at": "22:30",
+ "status": "post Wed 9 Dec 22:30 UK (needs founder OK)",
+ "new_format_test": "new look day 2 (from 8 Dec): black-and-white cinematic photography, serif lines"
+}

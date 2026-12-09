@@ -1,0 +1,65 @@
+{
+ "format": "what-if escalation video (pixel art; remake of the +1 rep winner, 903, new escalation: sets)",
+ "account_type": "theme",
+ "new_format_test": false,
+ "topic_source": "remake of the pixel winners (rule 1); EARND rule: two hard sets, no junk volume",
+ "out": "plus-1-set.mp4",
+ "caption": "what if dale added +1 set every workout? session 100 is rough #gymtok #junkvolume #gymhumor #whatif #gymmemes",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "title": [
+  "WHAT IF DALE ADDED",
+  "+1 SET EVERY WORKOUT?"
+ ],
+ "start": 2,
+ "per_week": 1,
+ "unit": "SETS",
+ "counter": "SESSION",
+ "stages": [
+  {
+   "until_week": 12,
+   "load": "plates",
+   "caption": ""
+  },
+  {
+   "until_week": 35,
+   "load": "plates",
+   "caption": "the workout takes 3 hours",
+   "sweat": true
+  },
+  {
+   "until_week": 70,
+   "load": "plates",
+   "caption": "the gym gives him a key",
+   "sweat": true
+  },
+  {
+   "until_week": 100,
+   "load": "plates",
+   "caption": "he lives here now",
+   "sweat": true
+  }
+ ],
+ "end_title": [
+  "REAL LIFE:",
+  "2 HARD SETS.",
+  "NO JUNK VOLUME."
+ ],
+ "end_body": [
+  "4–8 reps, ~1 rep left.",
+  "every set hits 8 → add weight.",
+  "dale's still on set 87."
+ ],
+ "disclose": [
+  "Get the EARND app",
+  "Search EARND Hypertrophy",
+  "on the App Store"
+ ],
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code; music bed generated (instrumental)",
+ "hook_type": "H what-if escalation",
+ "cover_style": "pixel title",
+ "set_id": "2026-12-09-whatif-video-plus-1-set",
+ "post_at": "18:50",
+ "account": "@whatif.overload",
+ "status": "post Wed 9 Dec 18:50 UK"
+}

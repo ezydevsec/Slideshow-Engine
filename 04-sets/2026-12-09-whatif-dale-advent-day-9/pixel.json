@@ -1,0 +1,115 @@
+{
+ "account_type": "theme",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "pixel art drawn by code, nothing generated",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "topic_source": "Dale persona; EARND method",
+ "pain_cover": false,
+ "format": "whatif-escalation-slideshow (pixel art)",
+ "new_format_test": "hook test: advent calendar (seasonal, Watch) × pixel stats cover",
+ "caption": "dale's gym advent calendar. day 9 is the worst one yet 👇 #gymhumor #gymtok #gymmemes #adventcalendar #progressiveoverload",
+ "hook_type": "H seasonal countdown",
+ "cover_style": "C pixel stats",
+ "slides": [
+  {
+   "type": "stats",
+   "title": [
+    "DALE'S GYM",
+    "ADVENT",
+    "CALENDAR"
+   ],
+   "hl": 2,
+   "rows": [
+    [
+     "DAY 1",
+     "NEW PROGRAM",
+     "AGAIN"
+    ],
+    [
+     "DAY 5",
+     "\"WAS IT 60",
+     "OR 65?\""
+    ],
+    [
+     "DAY 9",
+     "SKIPS SET 2",
+     "\"FELT DONE\""
+    ]
+   ],
+   "footer": "(25 doors. no progress.)"
+  },
+  {
+   "type": "level",
+   "title": [
+    "DAY 9:",
+    "\"SET 1 WAS",
+    "ENOUGH.\""
+   ],
+   "hl": 2,
+   "week": "DAY 9",
+   "kg": "60 KG",
+   "bar": 0.12,
+   "lv": "LV 1",
+   "load": "plates",
+   "caption": "one set. straight to the showers.",
+   "sweat": false
+  },
+  {
+   "type": "app",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "example": true,
+   "hl": 2,
+   "title": [
+    "REAL LIFE:",
+    "SET 2 HAS",
+    "A TARGET TOO"
+   ]
+  },
+  {
+   "type": "level",
+   "title": [
+    "DAY 24:",
+    "STILL",
+    "60 KG."
+   ],
+   "hl": 2,
+   "week": "DAY 24",
+   "kg": "60 KG",
+   "bar": 0.12,
+   "lv": "LV 1",
+   "load": "plates",
+   "caption": "\"must be the festive food\"",
+   "sweat": true
+  },
+  {
+   "type": "end",
+   "title": [
+    "REAL LIFE:",
+    "2 HARD SETS.",
+    "BEAT LAST WEEK."
+   ],
+   "hl": 2,
+   "body": [
+    "both sets hit 8 → add weight.",
+    "back to 4–5 reps.",
+    "dale opened the wrong door."
+   ],
+   "footer": [
+    "Get the EARND app",
+    "Search EARND Hypertrophy",
+    "on the App Store"
+   ]
+  }
+ ],
+ "set_id": "2026-12-09-whatif-dale-advent-day-9",
+ "account": "@whatif.overload",
+ "post_at": "14:50",
+ "status": "post Wed 9 Dec 14:50 UK (needs founder OK)"
+}
