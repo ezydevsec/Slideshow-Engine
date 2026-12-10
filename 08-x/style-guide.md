@@ -223,3 +223,4 @@ Also:
 - No question posts, no intro posts, no engagement bait.
 - Sentence case, short lines, no emojis, no hashtags, no hype, under 280 characters.
 - Replies are unchanged: lowercase, 1–2 lines, sharpest point first.
+- Amendment (Ezy, 10 Dec 2026): one original a day may end with a short, specific question after the quotable line, to invite replies. The rest of the shape stays strict. Never a vague question like "thoughts?".
