@@ -235,3 +235,12 @@ Also:
 - **Lead magnet.** The Article is the magnet; keep quote-posting it. Next magnet: a free "first app launch checklist" (subscriptions attached, billing grace period, restore on a second device, an email list Apple can't switch off) as an Article or image, built only from what Ezy actually did or learned.
 - **Rule of 100, scaled down.** Count primary actions per day: posts, replies, reply-backs and follow-ups. Target about 50 a day by the end of December (3 posts, up to 30 replies, every reply-back, plus follows). Volume makes the skill. Track actions, not just views.
 - **Gian's TikTok tip** (out of scope for X, noted for Ezy): if the Add to Story button is missing on your own TikTok posts, reach is usually restricted. Open a support ticket with a screenshot, without the words shadowban or algorithm, then post 2–3 a day for a week.
+
+## Dan Koe growth checklist (paraphrased by @Denche2005, 9 Dec 2026, 5.8k views). Added 10 Dec.
+Already covered: write every day (3 originals), one list into many posts (the Article), invest in relationships (the reply circle).
+
+New rules for every original:
+1. **Start broad.** Write about problems most people share: building something next to a job, finding time, discipline, money pressure, training consistently. App mechanics (paywalls, onboarding) only appear as Ezy's proof line, not as the topic. Aim for at least 2 of 3 daily posts on broad topics.
+2. **Stranger-share test.** Before delivering, ask: would someone scrolling who has never heard of Ezy send this to a friend? If not, rewrite or cut it.
+3. **Leave them something to use.** Every post gives one thing the reader can do today: a rule, a test, a question to ask themselves.
+4. **Short posts test, long posts keep.** Any short post that does well (above the week's median) becomes a thread or an Article section within 7 days.
