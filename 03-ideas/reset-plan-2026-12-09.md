@@ -18,3 +18,8 @@ Hard rule: every look below gets 7 days. If no post reaches 1.5× the account me
 Every new look keeps the standing rules: App Store card on slide 3, the app inside the story, verified studies, "example" on weights, no fake users, no physique promises, AI label ON for generated images.
 
 Today (Tue 8 Dec) still uses the old templates (already built and zipped).
+
+## TikTok account cut (Sun 13 Dec) — founder 10 Dec: "By Sunday lmk if I should drop any TikTok accounts"
+Context: the IG drama reel got 28.3K vs 458 for the same video on TikTok @earndapp; every TikTok account sits at the ~500–650 first batch.
+For each of the 8 accounts, report: 30-day median, best post (× median), last-7-day trend, saves ÷ views, followers, app questions, whether its current look has had a fair run (new looks from 8–11 Dec are only a few days old), and whether it has an Instagram twin.
+Verdict per account: **KEEP** (best post ≥1.5× or a look still inside its 7 days with a rising trend), **DROP** (no post ≥1.5× in 30 days, flat trend, no saves, nothing new left to test), or **MOVE TO IG** (format suits Reels, e.g. videos). Show the posting hours each drop frees for Instagram. Recommendation only; the founder decides. Reminder set for Sun 13 Dec 10:30 UK.
