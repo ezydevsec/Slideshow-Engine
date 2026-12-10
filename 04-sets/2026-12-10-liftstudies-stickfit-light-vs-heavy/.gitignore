@@ -1,0 +1,6 @@
+frames/
+stills_frames/
+*.json.cache
+anim.json
+blender.log
+*.wav
