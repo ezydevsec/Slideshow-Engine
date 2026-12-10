@@ -9,17 +9,17 @@ Know what to lift, every set.
 🔎 Search EARND Hypertrophy
 ```
 
-## @ezyxbt
+## @ezyxbt (updated 10 Dec: matches the founder-character series)
 ```
-Building EARND
-The app that plans every set
+4 years of guessing my weights.
+So I built EARND.
 🔎 Search EARND Hypertrophy
 ```
 
-## Ryo (@earnie.lifts)
+## Ryo (@ryo.lifts0) (updated 10 Dec: new handle; "Ryo trains on EARND" read as a user endorsement)
 ```
 Every exercise, ranked.
-Ryo trains on EARND
+Get the EARND app
 🔎 Search EARND Hypertrophy
 ```
 
@@ -37,7 +37,7 @@ Get a real plan.
 🔎 Search EARND Hypertrophy
 ```
 
-## New accounts (1 Dec, planned — handles to confirm once created)
+## Theme accounts added 1 Dec (handles confirmed)
 
 ### Women's strength — @heavy.and.soft (display name: Heavy & Soft)
 ```
@@ -59,3 +59,17 @@ Your first 12 weeks, sorted.
 No jargon. No guessing.
 🔎 Search EARND Hypertrophy
 ```
+
+## Instagram (founder to-do 10 Dec: add the App Store link)
+Link field on every IG account: `https://apps.apple.com/app/id6838016180` (Edit profile → Links → Add external link). IG bio limit 150 characters.
+
+### @earnd_app
+```
+Know exactly what to lift, every set.
+Weight only goes up when you've earned it.
+New gym drama ep. Wed / Fri / Sun.
+🔎 Search EARND Hypertrophy
+```
+
+### @earnie.lifts (Ryo), @whatif.overload, @gymbro.skits
+Use the same bio as the matching TikTok account above, plus the App Store link in the link field.
