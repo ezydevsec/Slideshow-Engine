@@ -1,0 +1,33 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield (reused from 8–9 Dec): AI label ON",
+ "caption": "ryo trained every set to failure. then he read the study #anime #manga #gymtok #hypertrophy #gymtips",
+ "hook_type": "H story + study twist",
+ "cover_style": "manga page",
+ "slides": [
+  {"type": "panel", "image": "01-app/brand/reset-2026-12-09/ryo/floor.png",
+   "title": ["RYO TRAINED EVERY", "SET TO FAILURE."]},
+  {"type": "panel", "image": "01-app/brand/reset-2026-12-09/ryo/notebook.png",
+   "bubble": "THE SAME?!", "pos": "tr",
+   "box": "18 TRAINED LIFTERS, 8 WEEKS. FAILURE vs 1–2 REPS LEFT. SAME QUAD GROWTH. (REFALO 2024)", "box_pos": "bottom"},
+  {"type": "app", "title": ["", "", ""],
+   "shot": "01-app/assets/demos/one-tap-frame0.png", "crop": [0, 0.03, 1, 0.55], "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "NOW EVERY SET HAS A TARGET. HE STOPS ~1 REP SHORT."},
+  {"type": "panel", "image": "01-app/brand/reset-2026-12-08/ryo/press.png",
+   "bubble": "one left. done.", "pos": "tl",
+   "box": "2 HARD SETS. ~1 REP IN RESERVE. REST 3 MIN.", "box_pos": "bottom"},
+  {"type": "panel", "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "SAME GROWTH. LESS FATIGUE.", "box_pos": "top"}
+ ],
+ "set_id": "2026-12-10-ryo-manga-stopped-failure",
+ "account": "@ryo.lifts0",
+ "post_at": "15:40",
+ "status": "post Thu 10 Dec (founder's free slot)",
+ "new_format_test": "new look day 3 (from 8 Dec): colour manga pages, story; study twist (Refalo 2024)"
+}
