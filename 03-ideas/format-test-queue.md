@@ -14,6 +14,11 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 | 1 | **Study race A vs B** ("N guys did X for 8 weeks… here's the catch"): @earndapp's daily video for a week | @appforthegym 4.1M/2.2M/1.1M (13K→33K followers in 6 days), @dialed.lift 536K, @stickmaxx 3M: **passed the gate 11-15** | proposed; `02-research/formats/a-vs-b-sim-video.md` |
 | 2 | **3D stickman comparison** ("same X, only one Y"), each account in its own look | @stickmaxx 3.05M/2.7M/1.9M, @neuronvisuals 65M/40M/36M, @focus.habits 3.6M: **passed the gate 11-15** | first round 16–22 Nov, every account; `02-research/formats/stick-comparison-3d.md` |
 
+## ALL ACCOUNTS: passed the gate 10 Dec
+| # | Format | Source | Status |
+|---|---|---|---|
+| 3 | **"My exact split / exact routine"** ("the EXACT upper lower I follow", screenshot it), each account in its own look and voice (theme pages: "the exact split Ryo runs", never a fake first-person user) | aryc.fitness 106K / 5.4% saves, liftwsarah 128K / 3.9%, getfitwfola 2.3M / 3.2%, _lucasaiello 27.5K: 4 accounts | first: @earndapp + @ezyxbt Thu 10 Dec |
+
 ## @quiet.reps4
 | # | Format | Source | Status |
 |---|---|---|---|
@@ -110,6 +115,8 @@ Founder rule (2026-11-10): every account tests at least one new format **every d
 - **"One exercise per muscle part"** slideshow (gymtipsforbeginners "1 exercise per head, 2 times a week" 191K / 3.3% saves; arrowfitnessapp "a weak back… only one muscle trained" 93.7K; aaliyahwellness back slideshow 160K / 8.7% saves). → @earndapp (mascot: "your back is 4 muscles. one exercise each"), @heavy.and.soft, Ryo (different look and hook per account).
 
 ## Watch (single-account outliers, not yet validated)
+- **"Go quiet for N months"** (10 Dec): nodecash 874K / 5.4% saves + our own @quiet.reps4 source. 2.
+- **"ep. N" series** (10 Dec): studywithlizzz 56K / 5.5%, kailee.friezen 26.8K. 2.
 - **"You don't need 10 machines, just X"** (4 Dec): workitapp dumbbell-only back 2.6M, one cable machine 1.2M; black.dude023 "big arms (no gym)" 487K. 2 accounts.
 - **"How X approach Y: N-step system"** (4 Dec, study niche): 512K / 5.9% saves. 1 account.
 - **Aging + strength research** (4 Dec, #exercisescience): 333K / 7.0% saves. 1 account; @lift.studies once a study is verified.

@@ -433,3 +433,7 @@ Check views after each post; if still 0 after 3 days, stop and check TikTok Stud
 - @heavy.and.soft score/10: back day · glute warm-up · (pain) same hip thrust weight.
 - @lift.studies: Larsen lean-back chart · kickback vs abduction race (built) · Schoenfeld 2017 light vs heavy chart.
 - @first12weeks: series "week 1 of 12" · 3 things before your first session · (pain) can't get 8 yet.
+
+## 10 Dec scan → Thu 10 Dec plan (full table: 02-research/trends/2026-12-10.md)
+- Today = the 21 unposted 9 Dec sets (same slot times) + 3 new: @earndapp Notes "the exact upper day we'd run" · @ezyxbt dump "the exact split i built the app around" · Ryo manga "Ryo stopped training to failure" (Refalo 2024).
+- Fri 11 Dec queue: @heavy.and.soft "your glutes are 3 muscles" (gymbratzzzz 6.5× recreation) + "your shoulders are 3 heads" (original) · @lift.studies Refalo 2024 narrated duel · @quiet.reps4 "go quiet for 12 weeks" · @first12weeks "week 2 of 12" + beginner dumbbell list · Dale new look if Fri's verdict drops pixel art.
