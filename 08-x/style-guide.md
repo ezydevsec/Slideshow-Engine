@@ -210,3 +210,16 @@ How Ezy applies it (within Ezy's rules):
 - **Build a circle of 10–15 peer builders** and reply to them every day, short and warm, and always reply back.
 - **Ramp up replies** from 10 to 30 a day over two weeks, spaced out, never copy-paste. Ezy's account had a reach label on 26 Nov, so it can't jump straight to 80.
 - **Three originals a day** now. Go to five once there's enough real material.
+
+## STRICT Dan Koe mode (Ezy, 10 Dec 2026). Overrides every earlier format note for originals.
+Every original follows this shape, with no exceptions:
+1. **Line 1:** a bold claim or contrast that works on its own in the feed. Never a question, never "Hey X", never "Someone asked me", never "I just…".
+2. **Line 2:** the why, in plain words.
+3. **Line 3:** one line of Ezy's real proof (two jobs, clearing debt, first app live, slideshows, the app's rules). Never invented.
+4. **Last line:** a short, quotable closing line that restates the idea.
+
+Also:
+- Stories open with the lesson, not the event.
+- No question posts, no intro posts, no engagement bait.
+- Sentence case, short lines, no emojis, no hashtags, no hype, under 280 characters.
+- Replies are unchanged: lowercase, 1–2 lines, sharpest point first.
