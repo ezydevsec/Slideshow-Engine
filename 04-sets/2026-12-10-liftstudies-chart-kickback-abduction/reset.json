@@ -1,0 +1,82 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "caption": "kickback or abduction machine: which grew more glute? one leg did each for 10 weeks (Attarieh 2026) #glutes #gluteworkout #gymscience #girlswholift #gymtok",
+ "hook_type": "H study A vs B",
+ "cover_style": "chart title",
+ "topic_source": "Attarieh et al. 2026, J Strength Cond Res, PMID 42842490 (verified 27 Nov)",
+ "account": "@lift.studies",
+ "post_at": "19:30",
+ "status": "post Thu 10 Dec 19:30 UK (replaces the scrapped kickback race video)",
+ "new_format_test": "new look day 3: dark one-number chart slides",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "10 WEEKS · ONE LEG EACH",
+   "title": [
+    "kickback or",
+    "abduction?"
+   ],
+   "sub": "17 adults. one leg did cable kickbacks, the other the abduction machine.",
+   "cite": "Attarieh et al. 2026 · J Strength Cond Res"
+  },
+  {
+   "type": "bars",
+   "title": "total glute max growth",
+   "bars": [
+    [
+     "abduction",
+     5,
+     "~5%"
+    ],
+    [
+     "kickback",
+     9,
+     "~9%"
+    ]
+   ],
+   "hl": 1,
+   "note": "kickbacks grew more glute overall.",
+   "cite": "Attarieh et al. 2026 · PMID 42842490"
+  },
+  {
+   "type": "app",
+   "title": [
+    "both exercises.",
+    "a target on",
+    "every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "abduction won up top."
+   ],
+   "sub": "the abduction leg grew the upper glutes most (~10%) and the lower glutes barely (~1%). untrained adults, small study.",
+   "cite": "Attarieh et al. 2026"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "both, 2 hard sets."
+   ],
+   "sub": "kickbacks for the whole glute, abduction for the top. 4–8 reps, rest 3 min. send this to your gym buddy."
+  }
+ ],
+ "set_id": "2026-12-10-liftstudies-chart-kickback-abduction"
+}

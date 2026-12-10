@@ -1,0 +1,113 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "same squat. same weight. only one went all the way down. glutes: +6.7% vs +2.2% (Kubo et al. 2019, 17 men, 10 weeks) #squats #glutes #legday #gymtok #discipline",
+ "hook_type": "H study contrast (quiet)",
+ "cover_style": "b&w photo",
+ "topic_source": "Kubo et al. 2019, Eur J Appl Physiol, PMID 31230110 (verified)",
+ "account": "@quiet.reps4",
+ "post_at": "18:30",
+ "status": "post Thu 10 Dec 18:30 UK (replaces the scrapped same-squat video)",
+ "new_format_test": "new look day 3: black-and-white photography, serif lines",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/rack.png",
+   "lines": [
+    [
+     "same squat.",
+     96,
+     "white"
+    ],
+    [
+     "same weight.",
+     72,
+     "accent"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/chalk.png",
+   "lines": [
+    [
+     "one went all the way down.",
+     54,
+     "white"
+    ],
+    [
+     "glutes: +6.7% vs +2.2%.",
+     58,
+     "accent"
+    ]
+   ],
+   "y": 0.16,
+   "dim": 0.35
+  },
+  {
+   "type": "app",
+   "title": [
+    "full depth. last week's weight.",
+    "the weight to beat today."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/plates.png",
+   "lines": [
+    [
+     "10 weeks. 17 men.",
+     50,
+     "white"
+    ],
+    [
+     "full squat vs half squat.",
+     54,
+     "accent"
+    ]
+   ],
+   "y": 0.12,
+   "dim": 0.5
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/empty-gym.png",
+   "lines": [
+    [
+     "nobody sees the depth.",
+     54,
+     "grey"
+    ],
+    [
+     "the glutes do.",
+     62,
+     "white"
+    ]
+   ],
+   "y": 0.4,
+   "dim": 0.35
+  }
+ ],
+ "set_id": "2026-12-10-quietreps-bw-same-squat"
+}
