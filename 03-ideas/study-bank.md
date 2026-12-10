@@ -72,3 +72,6 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 ## Checked 8 Dec 2026 (daily scan)
 - **Larsen et al. 2024/25**, J Sports Sci, PMID 39699974 (preprint SportRxiv 407) (verified, abstract): 22 untrained men, 10 wk, 2×/wk, within-participant leg extensions at 40° (reclined) vs 90° (upright) hip flexion, ultrasound. Rectus femoris grew more at 40° (extreme evidence, BF > 100); vastus lateralis no difference (strong evidence, BF 0.07). Exact % (dialed.lift "almost doubled") NOT checked: no % on screen. Use: @lift.studies duel "lean back on leg extensions?".
 - @liftrunbang1 DgqF3Deuq3R (7 Dec, 102K): cable hip adduction on the floor vs the adductor machine. No study: topic only.
+
+- **Refalo et al. 2024**, J Sports Sci, doi 10.1080/02640414.2024.2321021, PMID 38393985 (verified, abstract): 18 trained lifters (12 M, 6 F), 8 wk, 2×/wk, within-subject leg press + leg extension to failure vs ~2/~1 reps in reserve: quad thickness +0.181 cm vs +0.182 cm (no difference); RF slightly favoured RIR, VL slightly favoured failure; failure = bigger velocity/rep drops. Caveat: single-set study 2025 (PMID 40249908) found failure may modestly help some hypertrophy measures. Source of the angle: @dialed.lift IG 9 Dec (42K). → @lift.studies duel + Ryo story.
+- @liftrunbang1 since 7 Dec: nothing new.
