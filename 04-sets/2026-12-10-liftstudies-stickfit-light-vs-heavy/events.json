@@ -1,0 +1,66 @@
+[
+ {
+  "t": 2.0,
+  "type": "tick"
+ },
+ {
+  "t": 3.0,
+  "type": "tick"
+ },
+ {
+  "t": 4.0,
+  "type": "tick"
+ },
+ {
+  "t": 5.0,
+  "type": "tick"
+ },
+ {
+  "t": 6.0,
+  "type": "tick"
+ },
+ {
+  "t": 7.0,
+  "type": "tick"
+ },
+ {
+  "t": 8.0,
+  "type": "tick"
+ },
+ {
+  "t": 9.0,
+  "type": "tick"
+ },
+ {
+  "t": 10.45,
+  "type": "whoosh"
+ },
+ {
+  "t": 11.8,
+  "type": "pop"
+ },
+ {
+  "t": 12.8,
+  "type": "pop"
+ },
+ {
+  "t": 10.9,
+  "type": "pop",
+  "gain": 0.6
+ },
+ {
+  "t": 11.8,
+  "type": "pop",
+  "gain": 0.6
+ },
+ {
+  "t": 12.8,
+  "type": "pop",
+  "gain": 0.6
+ },
+ {
+  "t": 14.85,
+  "type": "whoosh",
+  "gain": 0.7
+ }
+]
