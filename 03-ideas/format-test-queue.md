@@ -199,3 +199,15 @@ Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat v
 - **Reference to queue:** neuronvisuals "comfort zone moves out to meet you" (726K, 77×) → @quiet.reps4 gold-line video (rings). arrowfitnessapp "ranking every ab exercise. sorry, X fans" (5.3×) → Ryo. @dialed.lift "lean back on leg extensions?" (Larsen 2024, verified) → @lift.studies duel.
 - **Watch:** "advent calendar challenge" (hermoneymastery 300K / 6.1%, 1; seasonal, test now) · "the right order for…" (dermiyo.skin 1.8M + vaaaaalo 67K, 2) · "you're winning if you've done these" (wealthwlee 54K / 8.4%, 1) · beginner women's guides (2) · "built his own" metaphor (neuronvisuals 399K, 1).
 - **Ended (rule 1, 8 Dec daily):** remake runs of @ezyxbt "i used to / i wish i knew" (476/450), @earndapp "N weeks of guessing vs a plan" (618), Dale "sweat" (490): the remakes are back at the median.
+
+## @ezyxbt: founder character test (11–17 Dec, founder 10 Dec)
+| Day | Look | Slot |
+|---|---|---|
+| Fri 11 | #3 flat cartoon (`01-app/brand/founder-character/3-flat-cartoon.png`) | 1 of 3 |
+| Sat 12 | #1 3D film (`1-3d-film.png`) | 1 of 3 |
+| Sun 13 | #3 | 1 of 3 |
+| Mon 14 | #1 | 1 of 3 |
+| Tue 15 | #3 | 1 of 3 |
+| Wed 16 | #1 | 1 of 3 |
+| Thu 17 | verdict: views, avg watch, follows vs @ezyxbt median → keep the winner, drop the other | |
+8–12 s episodes, story skeleton of the IG drama breakout, AI label ON, frame check every clip.
