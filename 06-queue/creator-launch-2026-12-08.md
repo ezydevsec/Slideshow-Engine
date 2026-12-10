@@ -145,8 +145,8 @@ US; 211K pinned; active 5 Dec · email: ellylynch22@gmail.com
 ## Replies log
 | Date | Creator | Reply | Status |
 |---|---|---|---|
-| 8 Dec | @notorioussbd (Sam, UK, PureGym) | Will try it over a few sessions and give feedback. Open to a **paid** "what I trained today" PureGym video; asks for our budget. | Code sent. Paid offer: founder to decide (plan says no paid deals yet). Draft reply below. |
-| 9 Dec | @torq.method | "defo interested, could you share more details", then "i've made videos for a few clients, could i ask for your budget". | Code sent. Wants paid UGC. Founder to decide. Draft reply below. |
+| 8 Dec | @notorioussbd (Sam, UK, PureGym) | Will try it over a few sessions and give feedback. Open to a **paid** "what I trained today" PureGym video; asks for our budget. | Code sent. **Founder 10 Dec: unpaid for now**, reply with the "no budget yet" draft. |
+| 9 Dec | @torq.method | "defo interested, could you share more details", then "i've made videos for a few clients, could i ask for your budget". | Code sent. **Founder 10 Dec: unpaid for now**, reply with the "no budget yet" draft. |
 | 10 Dec | remaining DMs sent (osheafit, elly lynch, FueltoLift, Intro To Fitness, Nick Mau, …) | waiting | |
 
 ### Draft replies (founder's voice; edit freely)
