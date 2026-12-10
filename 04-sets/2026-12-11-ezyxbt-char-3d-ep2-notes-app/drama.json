@@ -1,0 +1,56 @@
+{
+ "out": "ep2-notes-app.mp4",
+ "music": "music.wav",
+ "music_db": -6,
+ "caption_y": 0.7,
+ "segments": [
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 4.0,
+   "hook": [
+    "my old program:",
+    "a notes app."
+   ]
+  },
+  {
+   "clip": "hf/c2-still.mp4",
+   "dur": 3.0
+  },
+  {
+   "app": "01-app/assets/demos/one-tap.mp4",
+   "start": 0.3,
+   "dur": 4.6
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 2.4
+  }
+ ],
+ "overlays": [
+  {
+   "text": "example",
+   "t0": 7.0,
+   "t1": 11.6,
+   "y": 150,
+   "size": 40
+  }
+ ],
+ "captions": [
+  [
+   1.6,
+   4.0,
+   "random numbers. nothing to beat."
+  ],
+  [
+   4.0,
+   7.0,
+   "now every set has a target."
+  ],
+  [
+   7.0,
+   11.6,
+   "last time 7 reps. today: 8.",
+   0.03
+  ]
+ ]
+}
