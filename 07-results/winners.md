@@ -23,3 +23,6 @@
 - **"3 months of guessing vs 3 months with a plan. same gym, same effort."**: @earndapp, 1,427 (2.3×). Remake ×5.
 - **"dale lost 3 kg of sweat. gains."**: @whatif.overload, 1,432 (2.3×). Remake the myth gag ×5 in pixel art.
 - Top saver: **"maximize your back with these 4"**: @earndapp, 888 views, 4 saves.
+
+## 10 Dec 2026: first breakout (Instagram)
+- **"He laughed at his 2 sets."**: @earnd_app Instagram reel, animated gym mini-drama ep. 1 "Two sets." (Sam vs Brody, @linkinaction skeleton: mockery → 12 weeks later → twist → callback; `04-sets/2026-12-09-ig-reel-drama-two-sets/`). **18.2K views** in ~1 day vs 20–158 for the account's other 3 posts (founder screenshot, 10 Dec). Breakout (10K+). Milk it: an episode every Wed/Fri/Sun on IG in the same skeleton (new rule per episode), and cross-post this reel to TikTok @earndapp + YouTube Shorts (proven-post rule, 8 Dec).
