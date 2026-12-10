@@ -48,3 +48,9 @@
 - **@heavy.and.soft illustrated cards / @lift.studies paper cards:** 0 views on all 4 posts each (check for an account restriction).
 - **@first12weeks notebook checklists:** median 105 (4 posts), best 211.
 - @whatif.overload pixel Dale: verdict Fri 11 Dec.
+
+## 10 Dec 2026: two Kling 3D comparison videos pulled before posting (founder caught one)
+- `2026-12-09-liftstudies-race-kickback-abduction`: the "abduction" chrome leg does a backward kick, not a sideways abduction. Both sides showed kickbacks (founder, 10 Dec). Also, the Kling chrome-limb races were scrapped on 4 Dec for morphing and should not have been queued.
+- `2026-12-09-quietreps-video-same-squat`: the "half squat" figure also goes to full depth in several frames, so the comparison isn't visible.
+- Replaced with code-drawn / still versions: `2026-12-10-liftstudies-chart-kickback-abduction` (Attarieh 2026 chart) and `2026-12-10-quietreps-bw-same-squat` (Kubo 2019, B&W serif).
+- Rule going forward: every AI video gets a frame-by-frame movement check (both sides, every beat) before it goes in a zip. Movement comparisons use stills or code-drawn figures, not Kling, until a check passes.
