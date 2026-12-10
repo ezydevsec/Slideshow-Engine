@@ -437,3 +437,9 @@ Check views after each post; if still 0 after 3 days, stop and check TikTok Stud
 ## 10 Dec scan → Thu 10 Dec plan (full table: 02-research/trends/2026-12-10.md)
 - Today = the 21 unposted 9 Dec sets (same slot times) + 3 new: @earndapp Notes "the exact upper day we'd run" · @ezyxbt dump "the exact split i built the app around" · Ryo manga "Ryo stopped training to failure" (Refalo 2024).
 - Fri 11 Dec queue: @heavy.and.soft "your glutes are 3 muscles" (gymbratzzzz 6.5× recreation) + "your shoulders are 3 heads" (original) · @lift.studies Refalo 2024 narrated duel · @quiet.reps4 "go quiet for 12 weeks" · @first12weeks "week 2 of 12" + beginner dumbbell list · Dale new look if Fri's verdict drops pixel art.
+
+## 10 Dec: founder link (Hormozi "infinite leads", notes: 02-research/swipe/2026-12-10-founder-link-hormozi-leads.md)
+- More → better → new: the IG drama gets more episodes (Wed/Fri/Sun) + cross-posts before any new format is added. No extra tests beyond the daily 24.
+- Track posts made per day (target 24) in each daily file; missed slots are the main leak.
+- Founder replies to every comment in the first hour, not only app questions.
+- Slide 2 gets a save trigger where it fits ("save this for leg day").
