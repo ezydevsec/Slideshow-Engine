@@ -54,3 +54,7 @@
 - `2026-12-09-quietreps-video-same-squat`: the "half squat" figure also goes to full depth in several frames, so the comparison isn't visible.
 - Replaced with code-drawn / still versions: `2026-12-10-liftstudies-chart-kickback-abduction` (Attarieh 2026 chart) and `2026-12-10-quietreps-bw-same-squat` (Kubo 2019, B&W serif).
 - Rule going forward: every AI video gets a frame-by-frame movement check (both sides, every beat) before it goes in a zip. Movement comparisons use stills or code-drawn figures, not Kling, until a check passes.
+
+## 10 Dec 2026: @whatif.overload pixel Dale dropped (7-day rule)
+- Ran 4–10 Dec: 9 pixel posts, median 532 (0.91× the account median), range 490–597, vs the 3D Dale median 580–645. The pixel remake of the 1,432 "sweat" post got 490.
+- Replaced with a new look (founder, option A): stickfit toon "You vs Dale." mannequins (Blender, code-posed), from Fri 11 Dec. 7-day check Thu 17 Dec.
