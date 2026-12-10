@@ -141,3 +141,18 @@ US; 211K pinned; active 5 Dec · email: ellylynch22@gmail.com
 - Upper / Lower, 4 days, 2 hard sets per exercise, 4–8 reps, ~1 rep short of failure, 3 min rest.
 - Target on every set; log a set in one tap, even from the Lock Screen; the weight goes up only when every set hits 8.
 - Please don't say: free trial, free version, Android, Apple Watch, AI coach, guaranteed results.
+
+## Replies log
+| Date | Creator | Reply | Status |
+|---|---|---|---|
+| 8 Dec | @notorioussbd (Sam, UK, PureGym) | Will try it over a few sessions and give feedback. Open to a **paid** "what I trained today" PureGym video; asks for our budget. | Code sent. Paid offer: founder to decide (plan says no paid deals yet). Draft reply below. |
+| 9 Dec | @torq.method | "defo interested, could you share more details", then "i've made videos for a few clients, could i ask for your budget". | Code sent. Wants paid UGC. Founder to decide. Draft reply below. |
+| 10 Dec | remaining DMs sent (osheafit, elly lynch, FueltoLift, Intro To Fitness, Nick Mau, …) | waiting | |
+
+### Draft replies (founder's voice; edit freely)
+**If no paid budget yet (default, matches the plan):**
+> @notorioussbd: cheers sam, appreciate it. no budget for paid features yet, so for now it's just the code: give it a few sessions and tell me straight what's good and what's annoying. if you end up liking it and want to mention it, own words + #ad. when we start paid features you're first on the list, the puregym series is exactly the kind of thing i'd want.
+
+> @torq.method: appreciate it. honestly no budget for paid content yet, it's just me building it. the code's yours either way, use it for a few weeks and tell me what you'd change, your bio's literally the point of the app. if we start paid videos later i'll come back to you first.
+
+**If the founder wants to test one paid post:** ask their rate first, don't offer a number ("what would you charge for one video + usage rights for 30 days?"). Terms: their own words, no script, Paid partnership toggle ON, no claims from the "please don't say" list, we can repost it on our accounts only with their OK. Sam is the better first test (24.6K, UK, PureGym = our target market).
