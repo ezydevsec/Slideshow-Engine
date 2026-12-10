@@ -224,3 +224,14 @@ Also:
 - Sentence case, short lines, no emojis, no hashtags, no hype, under 280 characters.
 - Replies are unchanged: lowercase, 1–2 lines, sharpest point first.
 - Amendment (Ezy, 10 Dec 2026): one original a day may end with a short, specific question after the quotable line, to invite replies. The rest of the shape stays strict. Never a vague question like "thoughts?".
+
+## Hormozi lead rules (Vadim's 3 Dec post) and @gianmauric's slideshow Article (29 Nov, 73k views). Applied 10 Dec 2026.
+- **More, then better, then new.** Personal posts and the intro post got the most replies, so make more of that shape before inventing new formats. Retire formats that get under 10 views twice.
+- **Engagers are warm leads.** Everyone who likes, replies to or reposts Ezy is followed up the same day:
+  - reply back to them,
+  - follow builders who engage twice,
+  - add them to the daily reply circle.
+  Every brief starts with a reply-back list.
+- **Lead magnet.** The Article is the magnet; keep quote-posting it. Next magnet: a free "first app launch checklist" (subscriptions attached, billing grace period, restore on a second device, an email list Apple can't switch off) as an Article or image, built only from what Ezy actually did or learned.
+- **Rule of 100, scaled down.** Count primary actions per day: posts, replies, reply-backs and follow-ups. Target about 50 a day by the end of December (3 posts, up to 30 replies, every reply-back, plus follows). Volume makes the skill. Track actions, not just views.
+- **Gian's TikTok tip** (out of scope for X, noted for Ezy): if the Add to Story button is missing on your own TikTok posts, reach is usually restricted. Open a support ticket with a screenshot, without the words shadowban or algorithm, then post 2–3 a day for a week.
