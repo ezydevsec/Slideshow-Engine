@@ -81,6 +81,12 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-10 (founder: "make sure u do not make these mistakes", after the @lift.studies kickback-vs-abduction video showed two kickbacks and the @quiet.reps4 "half squat" figure went to full depth):
+  1. **Every video gets a frame check before it goes in a zip.** Pull a tile of frames at 2 per second (`ffmpeg -vf "fps=2,scale=270:-1,tile=6x4"`) and look at every beat. Each side must show the exact movement its label names, for the whole clip: abduction = leg out to the side, kickback = leg straight back, half squat never below parallel, etc. One wrong frame = the video doesn't ship.
+  2. **No AI-generated motion for exercise comparisons.** Kling/Seedance cannot hold two different movements apart (chrome-limb races scrapped 4 Dec for warping, these two on 10 Dec). A vs B exercise content is stills, charts, or code-drawn figures. AI video only for story scenes where the exact movement doesn't matter (e.g. the IG drama), and those still get the frame check.
+  3. **Every still gets the same pose check** (already a rule for Ryo): the image must show the exercise the slide names, correctly. Redo it before rendering if it doesn't.
+  4. **Every slide line must be something the app or the study actually does** (e.g. the app tracks weight and reps, not squat depth).
+
 - 2026-12-08 (founder, after 395 posts with none over 1,540 views and every account's median at ~575–650):
   1. **Hard rule: 7 days, then the format goes.** Any format, look or template that has run 7+ days and still sits at the ~600 first-batch floor (no post at 1.5× the account median) is dropped, logged in `failure-log.md` with its numbers, and replaced with **a new look, not a new hook**: different visuals, medium, layout and structure. A new hook or cover on the same template does not count as a test.
   2. **3 posts a day per account stays** (founder: "we stick to 3 posts per day").
