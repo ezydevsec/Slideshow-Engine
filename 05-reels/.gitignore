@@ -4,3 +4,7 @@ stills_frames/
 */stills_frames/
 *.log
 */anim.json
+audio.wav
+events.json
+*/audio.wav
+*/events.json
