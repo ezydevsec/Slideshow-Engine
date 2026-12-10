@@ -200,14 +200,13 @@ Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat v
 - **Watch:** "advent calendar challenge" (hermoneymastery 300K / 6.1%, 1; seasonal, test now) · "the right order for…" (dermiyo.skin 1.8M + vaaaaalo 67K, 2) · "you're winning if you've done these" (wealthwlee 54K / 8.4%, 1) · beginner women's guides (2) · "built his own" metaphor (neuronvisuals 399K, 1).
 - **Ended (rule 1, 8 Dec daily):** remake runs of @ezyxbt "i used to / i wish i knew" (476/450), @earndapp "N weeks of guessing vs a plan" (618), Dale "sweat" (490): the remakes are back at the median.
 
-## @ezyxbt: founder character test (11–17 Dec, founder 10 Dec)
-| Day | Look | Slot |
-|---|---|---|
-| Fri 11 | #3 flat cartoon (`01-app/brand/founder-character/3-flat-cartoon.png`) | 1 of 3 |
-| Sat 12 | #1 3D film (`1-3d-film.png`) | 1 of 3 |
-| Sun 13 | #3 | 1 of 3 |
-| Mon 14 | #1 | 1 of 3 |
-| Tue 15 | #3 | 1 of 3 |
-| Wed 16 | #1 | 1 of 3 |
-| Thu 17 | verdict: views, avg watch, follows vs @ezyxbt median → keep the winner, drop the other | |
+## @ezyxbt: founder character test (10–13 Dec; founder 10 Dec: "based on performance, we pick one format and run it from Monday")
+| Day | Look | Episode | Slot |
+|---|---|---|---|
+| Thu 10 | #3 flat cartoon | ep. 1 "4 years of guessing" (`2026-12-10-ezyxbt-char-flat-ep1-guessing`) | 23:20 |
+| Fri 11 | #1 3D film | ep. 2 "notes app" (`2026-12-11-ezyxbt-char-3d-ep2-notes-app`) | 19:20 |
+| Sat 12 | #1 3D film | ep. 3 "lock screen" (`2026-12-12-ezyxbt-char-3d-ep3-lock-screen`) | 19:20 |
+| Sun 13 | #3 flat cartoon | ep. 4 "stronger? no idea" (`2026-12-13-ezyxbt-char-flat-ep4-stronger`) | 19:20 |
+| **Mon 14** | **verdict at the 03:10 stats pull:** views, avg watch time, follows vs @ezyxbt median, 2 flat vs 2 3D → the winner runs from Mon 14 in 1 of 3 daily slots, the other is dropped | | |
+Caveat: ep. 4 will only have ~8 h of data on Monday morning; compare day-1 numbers (first 8–12 h) for all four, from the founder's TikTok Studio if the scraper lags.
 8–12 s episodes, story skeleton of the IG drama breakout, AI label ON, frame check every clip.
