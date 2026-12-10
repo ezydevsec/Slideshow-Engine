@@ -1,0 +1,6 @@
+frames/
+stills_frames/
+*/frames/
+*/stills_frames/
+*.log
+*/anim.json
