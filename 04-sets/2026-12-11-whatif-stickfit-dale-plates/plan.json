@@ -1,0 +1,129 @@
+{
+ "name": "dale-plates",
+ "style": "toon",
+ "fps": 30,
+ "duration": 16.0,
+ "colors": {
+  "a": "#85D3FA",
+  "b": "#E5484D"
+ },
+ "title": "{a:You} vs {b:Dale}.",
+ "subtitle": "What if you added plates every week?",
+ "sides": [
+  {
+   "label": "You",
+   "sub": "+1 rep until you earn it",
+   "color": "a",
+   "exercise": "squat",
+   "params": {
+    "depth": 1.0,
+    "plates": "light"
+   },
+   "tempo": [
+    0.85,
+    0.05,
+    0.85,
+    0.3
+   ]
+  },
+  {
+   "label": "Dale",
+   "sub": "+20 kg every week",
+   "color": "b",
+   "exercise": "squat",
+   "params": {
+    "depth": 1.0,
+    "plates": [
+     [
+      0.25,
+      0.085
+     ],
+     [
+      0.25,
+      0.085
+     ],
+     [
+      0.25,
+      0.085
+     ],
+     [
+      0.25,
+      0.085
+     ]
+    ],
+    "bar_drop": 0.25
+   },
+   "range": [
+    0,
+    0.22
+   ],
+   "tempo": [
+    0.3,
+    0.0,
+    0.3,
+    0.1
+   ]
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.9,
+  "title_out": 2.0,
+  "verdict": 10.6,
+  "outro": 15.0
+ },
+ "weeks": {
+  "start": 2.0,
+  "each": 1.0,
+  "count": 8
+ },
+ "verdict": {
+  "title": "Dale: 4 plates.",
+  "lines": [
+   {
+    "text": "Dale: 5 cm of depth.",
+    "color": "b",
+    "at": 11.6
+   },
+   {
+    "text": "You: full reps, earned.",
+    "color": "a",
+    "at": 12.6
+   }
+  ]
+ },
+ "cover_t": 1.4,
+ "music": {
+  "bpm": 100,
+  "seed": 11
+ },
+ "metrics": [
+  {
+   "name": "Weight added",
+   "values": [
+    12,
+    80
+   ],
+   "labels": [
+    "+10 kg",
+    "+160 kg"
+   ],
+   "chip": "Dale wins",
+   "chip_color": "b",
+   "at": 10.9
+  },
+  {
+   "name": "Depth",
+   "values": [
+    80,
+    4
+   ],
+   "labels": [
+    "full",
+    "5 cm"
+   ],
+   "chip": "You win",
+   "chip_color": "a",
+   "at": 11.6
+  }
+ ]
+}
