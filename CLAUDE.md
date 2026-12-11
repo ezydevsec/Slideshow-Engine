@@ -15,7 +15,7 @@ This folder runs TikTok and Instagram slideshows for EARND using the `slideshow-
 
 ## Settings
 
-daily_batch_size: 24  # founder 2026-12-01: 8 accounts × 3 posts a day (@earndapp, @ezyxbt, Ryo @ryo.lifts0, @quiet.reps4, @whatif.overload, @heavy.and.soft, @lift.studies, @first12weeks); new accounts 1–2 a day during warm-up (2–6 Dec)
+daily_batch_size: 18  # founder 2026-12-11 (option b): @heavy.and.soft, @lift.studies, @first12weeks cut to 1 post a day (19:10 / 19:30 / 19:50) until they warm up; the other 5 stay at 3. Was 24: founder 2026-12-01: 8 accounts × 3 posts a day (@earndapp, @ezyxbt, Ryo @ryo.lifts0, @quiet.reps4, @whatif.overload, @heavy.and.soft, @lift.studies, @first12weeks); new accounts 1–2 a day during warm-up (2–6 Dec)
 winner_variation_share: 0.6
 trend_communities: [r/naturalbodybuilding, r/StrongerByScience, r/GYM]
 trend_scan: daily, 03:40 London (founder, 2026-11-17, so it is done before drafts at ~04:40; was 04:30, 00:00, 07:47), trend file refreshed every day (founder, 2026-11-06; replaces the weekly scan). No sound bank since 2026-11-19 (founder).
@@ -80,6 +80,8 @@ default_app_slide: 4
 ## Learned rules
 
 (Added after each weekly review. Newest at the top.)
+
+- 2026-12-11 (founder: "(b) cut to 1 a day for the new accounts"; "i want the animated ones"): **@heavy.and.soft, @lift.studies and @first12weeks post 1 a day** (their 19:xx slot) until they pass the warm-up bar in `03-ideas/account-angles-2026-12-11.md`. **Videos for @earndapp and @ezyxbt = the animated episodes**, not demo-footage reels: @earndapp TikTok posts the Sam vs Brody drama episodes (same files as @earnd_app IG, AI label ON) in its 19:00 slot; @ezyxbt posts his founder-character episode in its 19:20 slot.
 
 - 2026-12-11 (founder: "add accounts gradually, make each one's content clearly different, and don't scale until the accounts are warmed up. Give each account its own angle."): **every account owns one angle**, listed in `03-ideas/account-angles-2026-12-11.md` (who it's for, the one question it answers, what it owns, what it never posts, and who owns each shared topic). Check every set against that table before showing it; a post that could sit on another account's feed gets rewritten. **No new accounts until the current ones are warmed up** (7 days at their normal first batch with no 0-view posts); then add one at a time, at most one a week, each with a new angle, warmed up before 3 a day. Instagram: @earnd_app first (the main channel); other IG accounts open one at a time.
 

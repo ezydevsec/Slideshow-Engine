@@ -20,3 +20,4 @@ __pycache__/
 
 # 3D render caches (one PNG per pose)
 04-sets/*/3d/
+04-sets/*/frames/
