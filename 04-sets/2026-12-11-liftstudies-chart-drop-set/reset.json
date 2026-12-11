@@ -1,0 +1,82 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "topic_source": "Fink et al. 2018, J Sports Med Phys Fitness 58(5):597–605, PMID 28474868 (verified, study bank): triceps CSA +10.0% drop set vs +5.1% normal sets, ~half the time; between-group significance not confirmed",
+ "caption": "one drop set vs 3 normal sets on triceps. the drop set grew about twice as much (Fink 2018, one small study) #gymscience #triceps #gymtok #hypertrophy #dropset",
+ "hook_type": "H study A vs B",
+ "cover_style": "chart title",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "6 WEEKS · 16 MEN · MRI",
+   "title": [
+    "one drop set",
+    "or 3 normal sets?"
+   ],
+   "sub": "triceps pushdowns. same total work. which grew more?",
+   "cite": "Fink et al. 2018 · J Sports Med Phys Fitness"
+  },
+  {
+   "type": "bars",
+   "title": "triceps size, 6 weeks",
+   "bars": [
+    [
+     "1 drop set",
+     10.0,
+     "+10.0%"
+    ],
+    [
+     "3 normal sets",
+     5.1,
+     "+5.1%"
+    ]
+   ],
+   "hl": 0,
+   "note": "the drop set took about half the time.",
+   "cite": "Fink et al. 2018 · PMID 28474868"
+  },
+  {
+   "type": "app",
+   "title": [
+    "whatever the method:",
+    "the weight you beat",
+    "is written down"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "one small study."
+   ],
+   "sub": "16 men, 6 weeks, one exercise. about twice the growth, but don't build a program on it yet.",
+   "cite": "Fink et al. 2018"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "2 hard sets."
+   ],
+   "sub": "4–8 reps, ~1 rep left, rest 3 min. send this to whoever does 5 sets of pushdowns."
+  }
+ ],
+ "set_id": "2026-12-11-liftstudies-chart-drop-set",
+ "account": "@lift.studies",
+ "post_at": "15:30",
+ "status": "post Fri 11 Dec 15:30 UK",
+ "new_format_test": "recreation: dialed.lift 'one drop set or three full sets' (IG 1.6M + 194K) as a chart slideshow"
+}

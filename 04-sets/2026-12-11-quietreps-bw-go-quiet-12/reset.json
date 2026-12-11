@@ -1,0 +1,108 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "go quiet for 12 weeks. two sets. tell no one. #discipline #gymtok #consistency #glowup #gymmotivation",
+ "hook_type": "H go quiet (nodecash 874K, Watch 2)",
+ "cover_style": "b&w photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/empty-gym.png",
+   "lines": [
+    [
+     "go quiet",
+     120,
+     "white"
+    ],
+    [
+     "for 12 weeks.",
+     76,
+     "accent"
+    ]
+   ],
+   "y": 0.34
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/rack.png",
+   "lines": [
+    [
+     "two sets.",
+     64,
+     "white"
+    ],
+    [
+     "same exercises. tell no one.",
+     54,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "app",
+   "title": [
+    "12 weeks of numbers.",
+    "nobody else needs to see them."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/chalk.png",
+   "lines": [
+    [
+     "week 1: write it down.",
+     54,
+     "white"
+    ],
+    [
+     "week 12: read it back.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/door.png",
+   "lines": [
+    [
+     "they'll notice",
+     56,
+     "grey"
+    ],
+    [
+     "the bar before they notice you.",
+     52,
+     "white"
+    ]
+   ],
+   "y": 0.16
+  }
+ ],
+ "set_id": "2026-12-11-quietreps-bw-go-quiet-12",
+ "account": "@quiet.reps4",
+ "post_at": "14:30",
+ "status": "post Fri 11 Dec 14:30 UK",
+ "new_format_test": "go quiet for N months (self-improvement 874K, 5.4% saves) + @quiet.reps4 'go quiet until march'"
+}

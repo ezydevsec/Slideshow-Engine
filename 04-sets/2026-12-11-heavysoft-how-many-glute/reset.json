@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "how many glute exercises per day? fewer than you think #glutes #girlswholift #gymtok #gluteday #womenwholift",
+ "hook_type": "H comment question",
+ "cover_style": "score cover (question)",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-09/heavy/bridge.png",
+   "title": [
+    "how many glute exercises",
+    "per day? fewer than you think"
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "name": "2 exercises",
+   "score": "10/10",
+   "line": "one for glute max, one for the sides. 2 hard sets each."
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 exercises.",
+    "a target on",
+    "every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-11/heavy/abduction.png",
+   "name": "twice a week",
+   "score": "9/10",
+   "line": "each muscle twice a week beats one huge glute day."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/kickback.png",
+   "name": "6 exercises × 4 sets",
+   "score": "3/10",
+   "line": "junk volume. you're tired, not stronger."
+  }
+ ],
+ "set_id": "2026-12-11-heavysoft-how-many-glute",
+ "account": "@heavy.and.soft",
+ "post_at": "23:10",
+ "status": "post Fri 11 Dec 23:10 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): gymbratzzzz 28.2K / 22.5K ('how many exercises for glute day?')"
+}

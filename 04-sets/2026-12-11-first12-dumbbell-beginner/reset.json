@@ -1,0 +1,123 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "4 dumbbell exercises for your first month at the gym #gymbeginner #dumbbellworkout #beginnergym #gymtok #gymanxiety",
+ "hook_type": "H best X as a beginner (britanywilliams 117K, 9.2% saves)",
+ "cover_style": "empty gym photo (dumbbells)",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/dumbbells.png",
+   "lines": [
+    [
+     "4 dumbbell exercises",
+     70,
+     "white"
+    ],
+    [
+     "for your first month.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/dumbbells.png",
+   "lines": [
+    [
+     "1. dumbbell bench press",
+     52,
+     "white"
+    ],
+    [
+     "2. one-arm row",
+     52,
+     "white"
+    ],
+    [
+     "3. seated shoulder press",
+     52,
+     "white"
+    ],
+    [
+     "4. romanian deadlift",
+     52,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 sets each.",
+    "write the weight down.",
+    "beat it next time."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/chestpress.png",
+   "lines": [
+    [
+     "light enough for 8 clean reps.",
+     52,
+     "white"
+    ],
+    [
+     "stop with 1–2 left.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "8 on both sets?",
+     60,
+     "white"
+    ],
+    [
+     "next size up.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-11-first12-dumbbell-beginner",
+ "account": "@first12weeks",
+ "post_at": "19:50",
+ "status": "post Fri 11 Dec 19:50 UK",
+ "new_format_test": "recreation: britanywilliams 'best dumbbell exercises as a beginner' (116.9K, 9.2% saves)"
+}

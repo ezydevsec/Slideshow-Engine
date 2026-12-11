@@ -1,0 +1,68 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "ryo thought machines were cheating. then his chest press went up #anime #manga #gymtok #machines #hypertrophy",
+ "hook_type": "H myth from comments (story)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/veteran.png",
+   "title": [
+    "RYO THOUGHT",
+    "MACHINES WERE",
+    "CHEATING."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/shock.png",
+   "bubble": "a MACHINE?!",
+   "pos": "tr",
+   "box": "\"REAL LIFTERS USE BARBELLS.\" HIS BENCH HADN'T MOVED IN MONTHS.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "THE MACHINE GOT A TARGET. EVERY SET."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/press.png",
+   "bubble": "one more.",
+   "pos": "tl",
+   "box": "STABLE SEAT. NO BALANCING. HE COULD PUSH TO 1 REP LEFT, SAFELY.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "YOUR MUSCLE DOESN'T KNOW IT'S A MACHINE. IT KNOWS THE WEIGHT WENT UP.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-11-ryo-manga-machines-cheating",
+ "account": "@ryo.lifts0",
+ "post_at": "19:40",
+ "status": "post Fri 11 Dec 19:40 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): arrowfit shoulders (14.1K) comment 'machine only trains shape'"
+}

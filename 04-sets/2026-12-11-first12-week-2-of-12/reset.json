@@ -1,0 +1,118 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "week 2 of 12: beat one number. follow for week 3 #gymbeginner #beginnergym #gymtok #first12weeks #gymanxiety",
+ "hook_type": "H series ep. 2",
+ "cover_style": "series cover 'week N of 12'",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/gym.png",
+   "lines": [
+    [
+     "week 2 of 12.",
+     80,
+     "accent"
+    ],
+    [
+     "beat one number.",
+     72,
+     "white"
+    ],
+    [
+     "(save this)",
+     48,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/chestpress.png",
+   "lines": [
+    [
+     "same exercises as week 1.",
+     54,
+     "white"
+    ],
+    [
+     "same weight. try for 1 more rep.",
+     50,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "last week's number",
+    "is right there.",
+    "beat it by one."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/first12/notebook.png",
+   "lines": [
+    [
+     "already got 8 on both sets?",
+     54,
+     "white"
+    ],
+    [
+     "add the smallest weight.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "week 3:",
+     72,
+     "accent"
+    ],
+    [
+     "the rest timer. see you there.",
+     52,
+     "white"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-11-first12-week-2-of-12",
+ "account": "@first12weeks",
+ "post_at": "15:50",
+ "status": "post Fri 11 Dec 15:50 UK",
+ "new_format_test": "series test: 'week N of 12' ep. 2"
+}

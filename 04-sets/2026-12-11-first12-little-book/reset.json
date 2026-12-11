@@ -1,0 +1,113 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "sans",
+ "accent": [
+  255,
+  214,
+  120
+ ],
+ "look": "'day 1' text over quiet empty-gym photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "gym photos generated with Higgsfield: AI label ON",
+ "caption": "making a little book before your first gym day? write these 4 things #gymbeginner #gymanxiety #beginnergym #gymtok #firstdayatthegym",
+ "hook_type": "H comment question",
+ "cover_style": "empty gym photo (notebook)",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/first12/notebook.png",
+   "lines": [
+    [
+     "making a little book",
+     66,
+     "white"
+    ],
+    [
+     "before your first gym day?",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/first12/locker.png",
+   "lines": [
+    [
+     "write 4 things per exercise:",
+     54,
+     "white"
+    ],
+    [
+     "name · weight · reps · set 1 and 2",
+     50,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "app",
+   "title": [
+    "or let the app",
+    "write it for you.",
+    "one tap a set."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/legpress.png",
+   "lines": [
+    [
+     "next time, open it first.",
+     54,
+     "white"
+    ],
+    [
+     "beat one number.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/first12/entrance.png",
+   "lines": [
+    [
+     "you don't need confidence",
+     52,
+     "white"
+    ],
+    [
+     "to walk in. you need a plan.",
+     54,
+     "accent"
+    ]
+   ],
+   "y": 0.14,
+   "dim": 0.25
+  }
+ ],
+ "set_id": "2026-12-11-first12-little-book",
+ "account": "@first12weeks",
+ "post_at": "23:50",
+ "status": "post Fri 11 Dec 23:50 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): workitapp 5-day plan (71.8K, 3,129 saves) comment 'making a little book to take with me'"
+}

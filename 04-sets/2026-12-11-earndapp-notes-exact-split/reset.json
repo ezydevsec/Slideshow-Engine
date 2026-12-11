@@ -1,0 +1,83 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "the exact 4-day split we'd run. screenshot it #workoutsplit #upperlower #gymtips #gymtok #workoutplan",
+ "hook_type": "H exact routine",
+ "cover_style": "notes list (split)",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 18:41",
+   "title": "the exact 4-day split we'd run. screenshot it.",
+   "lines": [
+    "Mon: Upper A",
+    "Tue: Lower A",
+    "Wed: rest",
+    "Thu: Upper B",
+    "Fri: Lower B",
+    "Sat + Sun: rest"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 18:43",
+   "title": "the rules",
+   "lines": [
+    "2 hard sets per exercise",
+    "4–8 reps, ~1 rep left in the tank",
+    "rest 3 min between working sets",
+    "every set hits 8 → add weight",
+    "each muscle twice a week"
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "the split, with",
+    "a target on",
+    "every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 18:47",
+   "title": "upper A",
+   "lines": [
+    "chest press · lat pulldown",
+    "shoulder press · seated row",
+    "lateral raise · curl · pushdown",
+    "",
+    "2 sets each. done in about an hour."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 18:50",
+   "title": "only training 2–3 days?",
+   "lines": [
+    "the order just rolls on.",
+    "Upper A → Lower A → Upper B → Lower B",
+    "",
+    "you never miss a day. you do the next one."
+   ]
+  }
+ ],
+ "set_id": "2026-12-11-earndapp-notes-exact-split",
+ "account": "@earndapp",
+ "post_at": "19:00",
+ "status": "post Fri 11 Dec 19:00 UK",
+ "new_format_test": "gate pass 10 Dec: 'my exact split / exact routine' (getfitwfola 2.3M, liftwsarah 131K, aryc 106K, _lucasaiello 28K)"
+}

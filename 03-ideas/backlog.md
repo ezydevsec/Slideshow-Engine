@@ -447,3 +447,12 @@ Check views after each post; if still 0 after 3 days, stop and check TikTok Stud
 ## 11 Dec scan (web-only, no Apify; 02-research/trends/2026-12-11.md)
 - [ ] 2026-12-11 | start before January | bridge: Week 0 is the practice week, so start it now and 1 Jan is already week 3 with numbers to beat | format: @first12weeks series / @earndapp own look | hook: "start week 0 now. 1 january is week 3." | app on slide 3 | score 32 | expires: 2027-01-05
 - [ ] 2026-12-11 | training over Christmas | bridge: no rescheduling needed; 2 sessions in Christmas week and the sequence just rolls on | format: @earndapp slideshow | hook: "2 sessions over christmas. here's which two." | app on slide 3 | score 29 | expires: 2027-01-02
+
+## 11 Dec full scan + founder "viral formats only" + comment hooks (02-research/trends/2026-12-11.md, 03-ideas/comment-hooks.md)
+- Fri 11 Dec: 18 slideshows built and zipped (06-queue/zips-2026-12-11). Each is a viral structure, 8 with comment-question hooks.
+- Sat 12 Dec queue from comment questions:
+  - @heavy.and.soft "4 glute exercises, 2–3× a week. enough?" + "every shoulder exercise, scored" (comment "shoulder next pls"; lateral / rear-delt images made 11 Dec, pose-checked)
+  - @heavy.and.soft "your shoulders are 3 heads" (gymbratzzzz original)
+  - @earndapp "one machine, 3 seat positions" (arrowfit Watch)
+  - @first12weeks "start week 0 now" (pre-January)
+- Dale stickfit-look slideshows still need a stills plan (open slots 14:50 / 22:50).
