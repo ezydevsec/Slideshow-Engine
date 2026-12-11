@@ -12,16 +12,16 @@ Each account owns **one viewer, one question and one kind of post**. A topic can
 | **@ryo.lifts0** | lifters who want the "best" exercise | **Ryo ranks it: every exercise, rated, no feelings.** | "Which one is best?" | tier lists, "every X, ranked", manga look | studies with citations, jokes |
 | **@quiet.reps4** | discipline / self-improvement scrollers | **The one who never talks about it: quiet consistency beats noise.** | "How do I keep going?" | gold-line figures, "go quiet for 12 weeks", one-liners, slow dark music | numbers-heavy charts, jokes |
 | **@whatif.overload** | people who share gym memes | **Dale takes the rule too literally, every time.** | "What if you did this forever?" | Dale escalations (+20 kg a week), stickfit toon gags | real advice tone, studies |
-| **@heavy.and.soft** | women who lift (or want to) | **Put down the 2 kg dumbbells: swap this for this.** | "What should I do instead?" | swap cards, glutes/legs/back, cream + terracotta | men's split talk, Dale humour |
+| ~~**@heavy.and.soft**~~ (scrapped 11 Dec, logged out) | women who lift (or want to) | **Put down the 2 kg dumbbells: swap this for this.** | "What should I do instead?" | swap cards, glutes/legs/back, cream + terracotta | men's split talk, Dale humour |
 | **@lift.studies** | science-minded lifters | **The lab notebook: one study, one number, read for you.** | "What does the research actually say?" | verified study duels, charts, citations | opinions without a paper, rankings |
-| **@first12weeks** | complete beginners, gym-anxious | **The older friend who remembers being scared: your first 12 weeks, step by step.** | "Where do I even start?" | week-by-week checklists, notebook paper, "week N of 12" | advanced techniques, studies, rankings |
+| ~~**@first12weeks**~~ (scrapped 11 Dec, logged out) | complete beginners, gym-anxious | **The older friend who remembers being scared: your first 12 weeks, step by step.** | "Where do I even start?" | week-by-week checklists, notebook paper, "week N of 12" | advanced techniques, studies, rankings |
 
 ## Topic ownership (shared topics, split by angle)
 
-- **Rest times:** @earnd_app drama (Brody mocks the 3 min) · @lift.studies (the study) · @first12weeks ("why you wait 3 min"). Nobody else.
+- **Rest times:** @earnd_app drama (Brody mocks the 3 min) · @lift.studies (the study). Nobody else.
 - **Progressive overload / double progression:** @earndapp (the fix for being stuck) · @ezyxbt (why he built it) · @quiet.reps4 (one line, no numbers) · Dale (taken too far). Each keeps its own look; `dup_check.py` still runs daily.
-- **Exercise choice:** Ryo ranks it · @heavy.and.soft swaps it · @lift.studies tests it. @earndapp doesn't rank exercises any more.
-- **Failure / reps in reserve:** drama ep. 4 · @lift.studies · @first12weeks. Not on Ryo or @earndapp.
+- **Exercise choice:** Ryo ranks it · @lift.studies tests it. @earndapp doesn't rank exercises any more.
+- **Failure / reps in reserve:** drama ep. 4 · @lift.studies. Not on Ryo or @earndapp.
 
 ## Scaling: gradual, distinct, warmed up
 
