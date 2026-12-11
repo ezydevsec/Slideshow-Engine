@@ -456,3 +456,16 @@ Check views after each post; if still 0 after 3 days, stop and check TikTok Stud
   - @earndapp "one machine, 3 seat positions" (arrowfit Watch)
   - @first12weeks "start week 0 now" (pre-January)
 - Dale stickfit-look slideshows still need a stills plan (open slots 14:50 / 22:50).
+
+## @ezyxbt "dream line" photos (founder link 11 Dec, `02-research/swipe/2026-12-11-founder-link-karim-dream-line.md`)
+One real photo + one sincere line, native white text. Founder approves each line (must be true for him). Draft lines:
+1. I want to build something my family never has to worry about.
+2. I started building an app at night so one day my mum can stop working so hard.
+3. My goal isn't a bigger bench. It's a life where the people I love don't have to stress about money.
+4. Some nights I code until 3am. I want my kids to never have to.
+5. I don't want to be rich. I want the people I love to be able to rest.
+6. Every rep and every line of code is for the version of my family that gets to relax.
+7. I'm building this so one day "how are we going to pay for it" isn't a question in our house.
+8. I lift to stay sane. I build so the people I love can stop surviving and start living.
+9. If it works, the first thing I'm doing is taking my parents somewhere they've only seen on TV.
+10. Quiet work now, so my family gets loud, happy years later.
