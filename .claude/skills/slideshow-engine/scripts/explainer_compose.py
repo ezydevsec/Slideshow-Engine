@@ -103,8 +103,9 @@ def overlay(img, d, o, t):
         x, y = o["x"] * W, o["y"] * H; big = o["big"]
         if o.get("count"):
             c0, c1 = o["count"]; v = c0 + (c1 - c0) * ease((t - o["t0"]) / 1.2); big = o["big"].replace(str(c1), str(int(round(v))))
-        d.rounded_rectangle((x - 330, y - 150, x + 330, y + 120), 28, fill=(11, 12, 13, 230))
-        d.text((x, y - 40), big, font=F(BOLD, 150), fill=LIME, anchor="mm")
+        fb = F(BOLD, o.get("size", 150)); hw = max(330, d.textlength(big, font=fb) / 2 + 50, d.textlength(o.get("small", ""), font=F(SEMI, 40)) / 2 + 40)
+        d.rounded_rectangle((x - hw, y - 150, x + hw, y + 120), 28, fill=(11, 12, 13, 230))
+        d.text((x, y - 40), big, font=fb, fill=LIME, anchor="mm")
         d.text((x, y + 70), o.get("small", ""), font=F(SEMI, 40), fill=INK, anchor="mm")
     elif o["type"] == "cross":
         x, y, r = o["x"] * W, o["y"] * H, 170
