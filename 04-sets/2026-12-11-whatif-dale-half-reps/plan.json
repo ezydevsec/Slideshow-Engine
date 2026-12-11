@@ -1,0 +1,109 @@
+{
+ "name": "dale-half-reps",
+ "style": "toon",
+ "fps": 30,
+ "duration": 16.0,
+ "colors": {
+  "a": "#85D3FA",
+  "b": "#E5484D"
+ },
+ "title": "{a:You} vs {b:Dale}.",
+ "subtitle": "What if you only did half reps?",
+ "sides": [
+  {
+   "label": "You",
+   "sub": "full reps",
+   "color": "a",
+   "exercise": "curl",
+   "params": {
+    "dumbbell": 0.07
+   },
+   "tempo": [
+    0.9,
+    0.05,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "label": "Dale",
+   "sub": "the top 3 cm",
+   "color": "b",
+   "exercise": "curl",
+   "params": {
+    "dumbbell": 0.13
+   },
+   "range": [
+    0.75,
+    1.0
+   ],
+   "tempo": [
+    0.25,
+    0,
+    0.25,
+    0.05
+   ]
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.9,
+  "title_out": 2.0,
+  "verdict": 10.6,
+  "outro": 15.0
+ },
+ "weeks": {
+  "start": 2.0,
+  "each": 1.0,
+  "count": 8
+ },
+ "verdict": {
+  "title": "Dale: 30 kg.",
+  "lines": [
+   {
+    "text": "Dale: 3 cm of curl.",
+    "color": "b",
+    "at": 11.6
+   },
+   {
+    "text": "You: full reps, earned.",
+    "color": "a",
+    "at": 12.6
+   }
+  ]
+ },
+ "cover_t": 1.4,
+ "music": {
+  "bpm": 100,
+  "seed": 11
+ },
+ "metrics": [
+  {
+   "name": "Dumbbell",
+   "values": [
+    12,
+    30
+   ],
+   "labels": [
+    "12 kg",
+    "30 kg"
+   ],
+   "chip": "Dale wins",
+   "chip_color": "b",
+   "at": 10.9
+  },
+  {
+   "name": "Range",
+   "values": [
+    80,
+    4
+   ],
+   "labels": [
+    "full",
+    "3 cm"
+   ],
+   "chip": "You win",
+   "chip_color": "a",
+   "at": 11.6
+  }
+ ]
+}
