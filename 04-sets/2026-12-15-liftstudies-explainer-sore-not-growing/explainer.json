@@ -1,0 +1,19 @@
+{"out": "sore-not-growing.mp4", "voice": "audio/voice.mp3", "words": "audio/words.json", "music": "audio/music.mp3", "music_db": -22,
+ "scenes": [
+  {"image": "img/s0.png", "t0": 0, "t1": 7.1, "zoom": [1.0, 1.2], "pan": [[0.5, 0.5], [0.4, 0.4]]},
+  {"image": "img/s1.png", "t0": 7.1, "t1": 18.4, "zoom": [1.0, 1.25], "pan": [[0.5, 0.5], [0.55, 0.45]]},
+  {"image": "img/s2.png", "t0": 18.4, "t1": 24.8, "zoom": [1.0, 1.15], "pan": [[0.5, 0.55], [0.5, 0.6]]},
+  {"image": "img/s3p.png", "t0": 24.8, "t1": 43.2, "zoom": [1.0, 1.0], "pan": [[0.5, 0.5], [0.5, 0.5]]},
+  {"image": "img/s4.png", "t0": 43.2, "t1": 52.2, "zoom": [1.0, 1.2], "pan": [[0.5, 0.5], [0.5, 0.45]]},
+  {"image": "img/s5.png", "t0": 52.2, "t1": 56.4, "zoom": [1.0, 1.12], "pan": [[0.5, 0.5], [0.45, 0.5]]},
+  {"app": "01-app/assets/demos/one-tap-frame0.png", "t0": 56.4, "t1": 64.0, "tag": "example"}],
+ "overlays": [
+  {"type": "cross", "x": 0.5, "y": 0.55, "t0": 5.4, "t1": 7.0},
+  {"type": "label", "text": "REPAIR", "x": 0.7, "y": 0.75, "to": [0.55, 0.55], "t0": 13.6, "t1": 18.3},
+  {"type": "cite", "text": "Damas et al. 2016 · 10 young men · 10 weeks · leg training", "t0": 18.6, "t1": 43.1},
+  {"type": "label", "text": "WEEK 1: REPAIR", "x": 0.77, "y": 0.22, "to": [0.6, 0.28], "t0": 25.2, "t1": 43.1},
+  {"type": "label", "text": "WEEK 3: HEALED", "x": 0.77, "y": 0.4, "to": [0.62, 0.46], "t0": 32.3, "t1": 43.1},
+  {"type": "label", "text": "WEEK 10: BIGGER", "x": 0.74, "y": 0.6, "to": [0.66, 0.68], "t0": 39.2, "t1": 43.1},
+  {"type": "steps", "items": ["100 kg × 7", "100 kg × 8"], "y": 0.6, "t0": 54.4, "each": 1.1, "t1": 56.3},
+  {"type": "cite", "text": "example weights", "t0": 54.4, "t1": 56.3}],
+ "end": 64.0}

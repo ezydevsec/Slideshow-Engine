@@ -53,7 +53,7 @@ def app_frame(sc, set_dir, cache):
         base = Image.new("RGB", (W, H), BG)
         shot = Image.open(path(sc["app"], set_dir)).convert("RGB")
         sw = 700; sh = int(shot.height * sw / shot.width)
-        crop = shot.resize((sw, sh), Image.LANCZOS).crop((0, 0, sw, min(sh, 1000)))
+        cy = int(sh * sc.get("crop_top", 0)); crop = shot.resize((sw, sh), Image.LANCZOS).crop((0, cy, sw, min(sh, cy + 1000)))
         m = Image.new("L", crop.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, *crop.size), 56, fill=255)
         x, y = (W - sw) // 2, 430
         base.paste(crop, (x, y), m)
