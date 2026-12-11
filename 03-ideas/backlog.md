@@ -469,3 +469,8 @@ One real photo + one sincere line, native white text. Founder approves each line
 8. I lift to stay sane. I build so the people I love can stop surviving and start living.
 9. If it works, the first thing I'm doing is taking my parents somewhere they've only seen on TV.
 10. Quiet work now, so my family gets loud, happy years later.
+
+## @ezyxbt from the 11 Dec founder links (`02-research/swipe/2026-12-11-founder-links-ezy-photo-formats.md`)
+- **A. Routine word dump** (annaaaa.66 299K): up. / train. / log. (real Lock Screen widget) / rest. / build. (laptop at night) / repeat. / patience. Needs his alarm screenshot + a laptop/desk photo.
+- **B. "Why I started"** (dadomiiii 57K on 221 followers): cover "when i want to quit building this, i remember why i started" → his old Notes log → a real EARND screen; true story in a long caption.
+- **C. Quote over B&W photo** (joshharrisonfit 2.5% saves): lines — "nobody claps for week 6. that's the week that counts." · "the weight you're scared to write down is the one you need to beat." · "4 years of guessing. i'd rather be bored and stronger." · "discipline is just doing the boring set again." · "you don't need a new program. you need to remember the last one."
