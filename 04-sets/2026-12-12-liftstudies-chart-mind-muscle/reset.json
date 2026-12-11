@@ -1,0 +1,22 @@
+{
+ "style": "chart", "canvas": "1080x1350", "look": "dark one-number chart slides", "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false, "ai_note": "charts drawn by code from a verified study, nothing generated",
+ "topic_source": "Schoenfeld et al. 2018, Eur J Sport Sci 18(5):705–712, PMID 29533715 (abstract checked 11 Dec): 30 untrained men, 8 weeks, 3×/week, 4 × 8–12; elbow flexor thickness +12.4% internal focus vs +6.9% external (significant); quads similar; strength differences not significant",
+ "caption": "30 guys did the same curls for 8 weeks. one group thought about the muscle. (Schoenfeld 2018) #gymscience #biceps #mindmuscleconnection #gymtok #hypertrophy",
+ "hook_type": "H study A vs B (only difference)",
+ "cover_style": "chart title",
+ "slides": [
+  {"type": "title", "kicker": "8 WEEKS · 30 MEN · ULTRASOUND", "title": ["same curls.", "only difference:", "what they thought about."],
+   "sub": "half squeezed the biceps. half just moved the weight. which arms grew more?", "cite": "Schoenfeld et al. 2018 · Eur J Sport Sci"},
+  {"type": "bars", "title": "arm (elbow flexor) thickness, 8 weeks", "bars": [["squeeze the muscle", 12.4, "+12.4%"], ["just lift the weight", 6.9, "+6.9%"]], "hl": 0,
+   "note": "almost twice the growth in the arms.", "cite": "Schoenfeld et al. 2018 · PMID 29533715"},
+  {"type": "app", "title": ["squeeze it.", "then write down", "the number."], "shot": "01-app/assets/demos/one-tap-frame0.png", "crop": [0, 0.03, 1, 0.55], "example": true},
+  {"type": "title", "title": ["the catch:", "legs didn't care."],
+   "sub": "the quads grew about the same either way. beginners, one study, 8 weeks. it worked for curls, not for squats.", "cite": "Schoenfeld et al. 2018"},
+  {"type": "title", "title": ["what we'd do:", "feel it on arms."], "sub": "small muscles: think about the squeeze. big lifts: just move the weight well. send this to the guy who swings his curls."}
+ ],
+ "set_id": "2026-12-12-liftstudies-chart-mind-muscle", "account": "@lift.studies", "post_at": "19:30",
+ "status": "draft, needs founder OK; Sat 12 Dec 19:30 UK (@lift.studies, 1 a day)",
+ "new_format_test": "recreation: appforthegym '30 guys did the same curls for 8 weeks' (2.8M, 7.1× median) as a chart slideshow"
+}
