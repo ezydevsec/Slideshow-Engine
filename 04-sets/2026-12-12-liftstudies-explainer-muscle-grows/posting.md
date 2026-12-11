@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-12-liftstudies-explainer-muscle-grows
 
-**Status: draft, needs founder OK. Proposed Sun 13 Dec 19:30 UK (@lift.studies, 1 a day; Sat 19:30 is the mind-muscle chart).**
+**Status: APPROVED by founder 11 Dec; Proposed Sun 13 Dec 19:30 UK (@lift.studies, 1 a day; Sat 19:30 is the mind-muscle chart).**
 
 - **Account:** @lift.studies
 - **Upload:** `muscle-grows.mp4` (65 s, 1080×1920, voice + music baked in)

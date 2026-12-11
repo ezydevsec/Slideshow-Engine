@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-15-liftstudies-explainer-sore-not-growing
 
-**Status: draft, needs founder OK. Proposed Tue 15 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: APPROVED by founder 11 Dec; Proposed Tue 15 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `sore-not-growing.mp4` (voice + music baked in)

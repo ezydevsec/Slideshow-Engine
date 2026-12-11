@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-14-liftstudies-explainer-rest-3-min
 
-**Status: draft, needs founder OK. Proposed Mon 14 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: APPROVED by founder 11 Dec; Proposed Mon 14 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `rest-3-min.mp4` (voice + music baked in)
