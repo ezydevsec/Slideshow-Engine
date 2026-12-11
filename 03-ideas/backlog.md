@@ -443,3 +443,7 @@ Check views after each post; if still 0 after 3 days, stop and check TikTok Stud
 - Track posts made per day (target 24) in each daily file; missed slots are the main leak.
 - Founder replies to every comment in the first hour, not only app questions.
 - Slide 2 gets a save trigger where it fits ("save this for leg day").
+
+## 11 Dec scan (web-only, no Apify; 02-research/trends/2026-12-11.md)
+- [ ] 2026-12-11 | start before January | bridge: Week 0 is the practice week, so start it now and 1 Jan is already week 3 with numbers to beat | format: @first12weeks series / @earndapp own look | hook: "start week 0 now. 1 january is week 3." | app on slide 3 | score 32 | expires: 2027-01-05
+- [ ] 2026-12-11 | training over Christmas | bridge: no rescheduling needed; 2 sessions in Christmas week and the sequence just rolls on | format: @earndapp slideshow | hook: "2 sessions over christmas. here's which two." | app on slide 3 | score 29 | expires: 2027-01-02
