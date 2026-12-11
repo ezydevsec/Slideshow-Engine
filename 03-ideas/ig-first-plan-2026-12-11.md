@@ -35,6 +35,7 @@
 3. **TikTok drops to maintenance**, the founder's call. Options:
    - (a) keep 3 a day per account as now
    - (b) cut to 1 a day per account and put the time into IG
+   - **Founder decision 11 Dec: (b), but only for the 3 new accounts** (@heavy.and.soft, @lift.studies, @first12weeks → 1 a day at 19:10 / 19:30 / 19:50). The other 5 stay at 3 a day.
    - (c) test the cap: post the drama episodes on one TikTok account that sits **on its own phone / SIM** for 7 days. If they clear 1K there, the cap is the device.
 4. **Cross-posting:** the drama reels may also go to TikTok @earndapp and YouTube Shorts, as a test only (ep. 1 got 610 on TikTok).
 
