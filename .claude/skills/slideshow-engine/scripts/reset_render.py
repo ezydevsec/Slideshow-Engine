@@ -24,6 +24,43 @@ I = "/usr/share/fonts/opentype/inter/"
 BOLD, SEMI, REG, BLK = I + "Inter-Bold.otf", I + "Inter-SemiBold.otf", I + "Inter-Regular.otf", I + "Inter-Black.otf"
 SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf"
 def F(p, s): return ImageFont.truetype(p, s)
+CAVEAT = os.path.join(ROOT, "01-app", "brand", "fonts", "Caveat.ttf")
+def FC(s):
+    f = ImageFont.truetype(CAVEAT, s)
+    try: f.set_variation_by_name(b"Bold")
+    except Exception:
+        try: f.set_variation_by_name("Bold")
+        except Exception: pass
+    return f
+
+# Account palettes (06-queue/accounts.json -> visual_template). One accent per account, never borrowed:
+LIME = (198, 255, 61)                                      # @earndapp only
+PAPER, RULE, MARGIN, INK, BALLPOINT = (251, 248, 240), (178, 205, 232), (214, 76, 70), (36, 38, 48), (31, 63, 160)  # @first12weeks
+STUDY_BLUE = (47, 91, 234)                                 # @lift.studies #2F5BEA
+TERRACOTTA = (200, 97, 74)                                 # @heavy.and.soft #C8614A
+
+def notebook_page(W, H):
+    img = Image.new("RGB", (W, H), PAPER); d = ImageDraw.Draw(img)
+    for y in range(260, H, 64): d.line([(0, y), (W, y)], fill=RULE, width=2)
+    d.line([(118, 0), (118, H)], fill=MARGIN, width=3)
+    return img
+
+def notebook_card(img, s, W, H):
+    """@first12weeks: the slide's lines handwritten in blue ballpoint on a torn-out notebook strip over the photo."""
+    d = ImageDraw.Draw(img); x0, x1 = 50, W - 50; tx = x0 + 110; mw = x1 - tx - 40; lh = 74
+    rows = []
+    for t, size, c in s["lines"]:
+        f = FC(int(size * 1.35))
+        for ln in wrap(d, t, f, mw): rows.append((ln, f, BALLPOINT if c == "accent" else INK))
+    y0 = int(H * s.get("y", 0.14)); h = 60 + len(rows) * lh + 30
+    card = Image.new("RGBA", (x1 - x0, h), PAPER + (250,)); cd = ImageDraw.Draw(card)
+    for yy in range(60, h, lh): cd.line([(0, yy + lh - 14), (x1 - x0, yy + lh - 14)], fill=RULE, width=2)
+    cd.line([(80, 0), (80, h)], fill=MARGIN, width=3)
+    sh = Image.new("RGBA", (x1 - x0 + 40, h + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([20, 26, x1 - x0 + 20, h + 26], fill=(0, 0, 0, 110))
+    sh = sh.filter(ImageFilter.GaussianBlur(10)); img.paste(sh, (x0 - 20, y0 - 20), sh); img.paste(card, (x0, y0), card)
+    y = y0 + 40
+    for ln, f, col in rows: d.text((tx, y), ln, font=f, fill=col); y += lh
+    return img
 
 def wrap(d, text, f, maxw):
     out = []
@@ -54,10 +91,20 @@ def ctext(d, y, text, f, fill, W, stroke=0, sfill=(0, 0, 0), maxw=None, lh=1.22)
         d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=fill, stroke_width=stroke, stroke_fill=sfill); y += int(f.size * lh)
     return y
 
-def app_slide(s, W, H, bg, fg, accent, theme="dark", font=BOLD, size=58):
-    img = Image.new("RGB", (W, H), bg) if not s.get("image") else ImageEnhance.Brightness(cover_fit(load(s["image"]), W, H)).enhance(0.35)
+def app_slide_on(img, s, W, H, fg, accent):
+    """App slide on an existing light background (notebook page): handwritten title, light store card."""
     d = ImageDraw.Draw(img); y = 110
     for i, t in enumerate(s["title"]):
+        y = ctext(d, y, t, FC(80), accent if i == len(s["title"]) - 1 else fg, W, lh=1.0)
+    return app_slide(s, W, H, None, fg, accent, theme="light", base=img, y0=y)
+
+def app_slide(s, W, H, bg, fg, accent, theme="dark", font=BOLD, size=58, base=None, y0=None):
+    if base is not None: img = base
+    else: img = Image.new("RGB", (W, H), bg) if not s.get("image") else ImageEnhance.Brightness(cover_fit(load(s["image"]), W, H)).enhance(0.35)
+    d = ImageDraw.Draw(img); y = 110
+    if y0 is not None: y = y0
+    else:
+      for i, t in enumerate(s["title"]):
         y = ctext(d, y, t, F(font, size), accent if i == len(s["title"]) - 1 else fg, W)
     sc = store_card(theme, 860); ch = sc.height
     sh, m = shot(s, W - 220, H - y - ch - 200)
@@ -72,7 +119,7 @@ def app_slide(s, W, H, bg, fg, accent, theme="dark", font=BOLD, size=58):
 
 # ---------------- styles
 def notes(s, W, H):
-    BG, FG, GREY, Y = (0, 0, 0), (255, 255, 255), (142, 142, 147), (255, 214, 10)
+    BG, FG, GREY, Y = (0, 0, 0), (255, 255, 255), (142, 142, 147), LIME  # @earndapp palette: lime, not iOS yellow
     if s["type"] == "app": return app_slide(s, W, H, BG, FG, Y, font=BOLD, size=54)
     img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
     d.text((60, 40), "9:41", font=F(SEMI, 38), fill=FG)
@@ -100,7 +147,7 @@ def notes(s, W, H):
 def dump(s, W, H):
     if s["type"] == "app":
         s = dict(s); s["image"] = os.path.join("01-app", "founder-photos", s["photo"]["file"])
-        return app_slide(s, W, H, (0, 0, 0), (255, 255, 255), (198, 255, 61), font=SEMI, size=50)
+        return app_slide(s, W, H, (0, 0, 0), (255, 255, 255), (255, 255, 255), font=SEMI, size=50)  # @ezyxbt palette: white only
     img = cover_fit(load(os.path.join("01-app", "founder-photos", s["photo"]["file"])), W, H, s["photo"].get("focus", (0.5, 0.45)))
     if s.get("text"):
         d = ImageDraw.Draw(img); f = F(SEMI, s.get("size", 52))
@@ -150,6 +197,12 @@ def manga(s, W, H):
 
 def photoline(s, W, H, sp):
     acc = tuple(sp.get("accent", (255, 255, 255)))
+    if sp.get("panel") == "notebook":
+        if s["type"] == "app":
+            img = notebook_page(W, H); bk = dict(s); return app_slide_on(img, bk, W, H, INK, BALLPOINT)
+        img = cover_fit(load(s["image"]), W, H, s.get("focus", (0.5, 0.5)))
+        if s.get("dim"): img = ImageEnhance.Brightness(img).enhance(1 - s["dim"])
+        return notebook_card(img, s, W, H)
     if s["type"] == "app": return app_slide(s, W, H, (8, 8, 8), (235, 235, 235), acc, font=SERIF if sp.get("font") == "serif" else SEMI, size=60)
     img = cover_fit(load(s["image"]), W, H, s.get("focus", (0.5, 0.5)))
     if s.get("dim"): img = ImageEnhance.Brightness(img).enhance(1 - s["dim"])
@@ -161,7 +214,7 @@ def photoline(s, W, H, sp):
     return img
 
 def score(s, W, H, sp):
-    TER, CREAM, INK = (196, 98, 66), (250, 244, 236), (40, 30, 25)
+    TER, CREAM, INK = TERRACOTTA, (250, 244, 236), (40, 30, 25)
     if s["type"] == "app": return app_slide(s, W, H, CREAM, INK, TER, theme="light", size=56)
     img = cover_fit(load(s["image"]), W, H, s.get("focus", (0.5, 0.45))); d = ImageDraw.Draw(img)
     if s["type"] == "cover":
@@ -182,7 +235,7 @@ def score(s, W, H, sp):
     return img
 
 def chart(s, W, H):
-    BG, FG, GREY, BLUE = (10, 12, 16), (240, 240, 240), (130, 135, 145), (64, 156, 255)
+    BG, FG, GREY, BLUE = (10, 12, 16), (240, 240, 240), (130, 135, 145), STUDY_BLUE
     if s["type"] == "app": return app_slide(s, W, H, BG, FG, BLUE, size=56)
     img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
     if s["type"] == "title":

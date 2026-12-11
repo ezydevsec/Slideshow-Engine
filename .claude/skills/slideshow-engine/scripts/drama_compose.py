@@ -81,6 +81,8 @@ def phone_frame(app_frame):
 
 def render(set_dir):
     sp = json.load(open(os.path.join(set_dir, "drama.json")))
+    global LIME
+    LIME = tuple(sp.get("accent", LIME))  # account palette: lime is @earndapp's; @ezyxbt = white
     out = os.path.join(set_dir, sp["out"]); tmpv = out + ".video.mp4"
     pr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", tmpv], stdin=subprocess.PIPE)

@@ -23,6 +23,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
 W, H, FPS = 1080, 1920, 30
 BG, INK, MUTED, LIME, STROKE = (11, 12, 13), (245, 244, 240), (138, 142, 146), (198, 255, 61), (42, 45, 48)
+ACTIVE_INK = (11, 12, 13)  # text colour inside the active-word box
 BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 SEMI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 F = lambda p, s: ImageFont.truetype(p, s)
@@ -83,7 +84,7 @@ def captions(d, words, t):
     for w, wd in zip(g, widths):
         active = w[0] <= t <= w[1] + 0.08
         if active: d.rounded_rectangle((x - 12, y - 46, x + wd + 12, y + 40), 14, fill=LIME)
-        d.text((x, y), w[2].strip(), font=f, fill=(11, 12, 13) if active else INK, anchor="lm",
+        d.text((x, y), w[2].strip(), font=f, fill=ACTIVE_INK if active else INK, anchor="lm",
                stroke_width=0 if active else 5, stroke_fill=(0, 0, 0))
         x += wd + sp
 
@@ -126,6 +127,9 @@ def overlay(img, d, o, t):
 
 def main(set_dir):
     sp = json.load(open(os.path.join(set_dir, "explainer.json")))
+    global LIME, ACTIVE_INK
+    LIME = tuple(sp.get("accent", LIME))              # account palette: lime = @earndapp; @lift.studies = #2F5BEA
+    ACTIVE_INK = tuple(sp.get("accent_ink", ACTIVE_INK))
     words = json.load(open(path(sp["words"], set_dir)))
     imgs = {}
     for sc in sp["scenes"]:
