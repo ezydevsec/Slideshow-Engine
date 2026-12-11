@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-12-liftstudies-chart-mind-muscle
 
-**Status: draft, needs founder OK; Sat 12 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: APPROVED by founder 11 Dec; Sat 12 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `final/preview/slide-01.jpg … slide-05.jpg`

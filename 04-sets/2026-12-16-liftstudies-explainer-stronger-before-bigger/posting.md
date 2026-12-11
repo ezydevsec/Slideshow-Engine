@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-16-liftstudies-explainer-stronger-before-bigger
 
-**Status: draft, needs founder OK. Proposed Wed 16 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: APPROVED by founder 11 Dec; Proposed Wed 16 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `stronger-before-bigger.mp4` (voice + music baked in)

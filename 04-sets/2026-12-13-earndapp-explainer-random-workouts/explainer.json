@@ -1,0 +1,14 @@
+{"out": "random-workouts.mp4", "voice": "audio/voice.mp3", "words": "audio/words.json", "music": "audio/music.mp3", "music_db": -22,
+ "scenes": [
+  {"image": "img/thinking.png", "t0": 0, "t1": 3.0, "zoom": [1.0, 1.1], "pan": [[0.5, 0.5], [0.5, 0.45]]},
+  {"image": "img/pulldown.png", "t0": 3.0, "t1": 9.3, "zoom": [1.0, 1.12], "pan": [[0.5, 0.5], [0.5, 0.45]]},
+  {"image": "img/cover-arms-open.png", "t0": 9.3, "t1": 14.7, "zoom": [1.0, 1.1], "pan": [[0.5, 0.5], [0.5, 0.45]]},
+  {"image": "img/hack-squat.png", "t0": 14.7, "t1": 23.4, "zoom": [1.0, 1.1], "pan": [[0.5, 0.5], [0.45, 0.5]]},
+  {"image": "img/pointing.png", "t0": 23.4, "t1": 24.9, "zoom": [1.0, 1.08], "pan": [[0.5, 0.5], [0.5, 0.45]]},
+  {"app": "01-app/assets/demos/one-tap-frame0.png", "t0": 24.9, "t1": 36.0, "tag": "example"}],
+ "overlays": [
+  {"type": "steps", "items": ["Mon: chest press", "next Mon: ???"], "y": 0.24, "t0": 9.4, "each": 1.4, "t1": 14.6},
+  {"type": "cross", "x": 0.5, "y": 0.6, "t0": 12.5, "t1": 14.6},
+  {"type": "steps", "items": ["Upper A", "Lower A", "rest", "Upper B", "Lower B", "rest", "rest"], "y": 0.2, "t0": 17.3, "each": 0.57, "t1": 21.2},
+  {"type": "stat", "big": "2× A WEEK", "small": "every muscle", "x": 0.5, "y": 0.3, "size": 120, "t0": 21.3, "t1": 23.3}],
+ "end": 36.0}

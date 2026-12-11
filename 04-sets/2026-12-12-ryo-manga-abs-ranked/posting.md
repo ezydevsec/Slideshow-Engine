@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-12-ryo-manga-abs-ranked
 
-**Status: draft, needs founder OK; Sat 12 Dec 15:40 UK.**
+**Status: APPROVED by founder 11 Dec; Sat 12 Dec 15:40 UK.**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-01.jpg … slide-05.jpg`

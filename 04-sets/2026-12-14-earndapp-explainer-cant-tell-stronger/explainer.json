@@ -1,0 +1,17 @@
+{"out": "cant-tell-stronger.mp4", "voice": "audio/voice.mp3", "words": "audio/words.json", "music": "audio/music.mp3", "music_db": -22,
+ "scenes": [
+  {"image": "img/thinking.png", "t0": 0, "t1": 8.9, "zoom": [1.0, 1.2], "pan": [[0.5, 0.5], [0.5, 0.42]]},
+  {"image": "img/chest-press.png", "t0": 8.9, "t1": 15.0, "zoom": [1.0, 1.12], "pan": [[0.5, 0.5], [0.45, 0.5]]},
+  {"image": "img/cover-arms-open.png", "t0": 15.0, "t1": 24.1, "zoom": [1.0, 1.12], "pan": [[0.5, 0.5], [0.5, 0.45]]},
+  {"image": "img/pointing.png", "t0": 24.1, "t1": 32.2, "zoom": [1.0, 1.15], "pan": [[0.5, 0.5], [0.5, 0.42]]},
+  {"image": "img/chest-press.png", "t0": 32.2, "t1": 37.4, "zoom": [1.1, 1.2], "pan": [[0.5, 0.55], [0.5, 0.5]]},
+  {"app": "01-app/assets/demos/earned-card.png", "t0": 37.4, "t1": 46.0, "tag": "example"}],
+ "overlays": [
+  {"type": "stat", "big": "?? kg × ??", "small": "last week", "x": 0.5, "y": 0.3, "size": 120, "t0": 3.6, "t1": 8.8},
+  {"type": "cross", "x": 0.5, "y": 0.6, "t0": 13.2, "t1": 14.9},
+  {"type": "steps", "items": ["sweat", "tired", "sore"], "y": 0.22, "t0": 17.5, "each": 1.2, "t1": 21.2},
+  {"type": "label", "text": "TIRED ≠ STRONGER", "x": 0.5, "y": 0.26, "t0": 21.4, "t1": 24.0},
+  {"type": "label", "text": "WEIGHT × REPS, EVERY SET", "x": 0.5, "y": 0.26, "t0": 27.0, "t1": 32.1},
+  {"type": "steps", "items": ["100 kg × 7", "100 kg × 8"], "y": 0.24, "t0": 33.3, "each": 1.4, "t1": 37.3},
+  {"type": "cite", "text": "example weights", "t0": 33.3, "t1": 37.3}],
+ "end": 46.0}
