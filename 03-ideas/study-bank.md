@@ -75,3 +75,7 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 
 - **Refalo et al. 2024**, J Sports Sci, doi 10.1080/02640414.2024.2321021, PMID 38393985 (verified, abstract): 18 trained lifters (12 M, 6 F), 8 wk, 2×/wk, within-subject leg press + leg extension to failure vs ~2/~1 reps in reserve: quad thickness +0.181 cm vs +0.182 cm (no difference); RF slightly favoured RIR, VL slightly favoured failure; failure = bigger velocity/rep drops. Caveat: single-set study 2025 (PMID 40249908) found failure may modestly help some hypertrophy measures. Source of the angle: @dialed.lift IG 9 Dec (42K). → @lift.studies duel + Ryo story.
 - @liftrunbang1 since 7 Dec: nothing new.
+
+## Checked 11 Dec 2026 (web scan, no Apify)
+- **Lees et al. 2025/26**, J Physiol, doi 10.1113/JP289684 (design + conclusion from the abstract; **numbers not checked yet**): 20 young men, 10 wk, 3×/wk, unilateral curls + knee extensions, heavier (8–12 reps, ~70–80% 1RM) vs lighter load per limb, to volitional fatigue. Hypertrophy similar across loads and **conserved within the individual** (arms track legs). MyoPS responses blunted after training despite progressive overload. Use: @lift.studies original "your arms grow like your legs" after the full-text read.
+- **Chaves et al.** (via StrongerByScience): load progression vs rep progression → similar leg-extension 1RM and quad growth. Supports double progression. PubMed check needed before use.
