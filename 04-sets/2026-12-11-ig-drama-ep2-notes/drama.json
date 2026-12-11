@@ -1,0 +1,14 @@
+{"out": "ep2-notes.mp4", "status": "draft, needs founder OK", "caption_y": 0.6,
+ "segments": [{"clip": "hf/c1.mp4", "dur": 30.0, "audio": "clip", "caption": true}, {"image": "hf/card.png", "dur": 3.0}],
+ "overlays": [
+  {"text": "HE LAUGHED AT HIS NOTES.", "t0": 0.0, "t1": 3.6, "size": 76},
+  {"text": "12 WEEKS LATER", "t0": 13.0, "t1": 15.4},
+  {"image": "01-app/assets/demos/earned-card.png", "t0": 21.2, "t1": 25.4, "tag": "example", "w": 0.74, "h": 0.7, "cx": 0.37}],
+ "captions": [
+  [3.82, 4.9, "You write it down?"], [4.9, 6.8, "It's a gym, not school."],
+  [7.34, 8.3, "If I don't write it down,"], [8.3, 9.3, "I can't beat it."],
+  [10.2, 11.3, "Just lift heavy, bro."], [11.3, 12.5, "Vibes."],
+  [18.92, 20.9, "Wait... you're pressing THAT now?"],
+  [21.64, 22.9, "Last week, seven reps.", 0.07], [22.9, 24.3, "Today, eight.", 0.07],
+  [25.8, 27.4, "So... where do I write it?"],
+  [27.42, 29.2, "It's a gym, not school."]]}

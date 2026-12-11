@@ -1,0 +1,13 @@
+{"out": "ep4-failure.mp4", "status": "draft, needs founder OK", "caption_y": 0.6,
+ "segments": [{"clip": "hf/c1.mp4", "dur": 30.0, "audio": "clip", "caption": true}, {"image": "hf/card.png", "dur": 3.0}],
+ "overlays": [
+  {"text": "HE SAID YOU DIDN'T EVEN FAIL IT.", "t0": 0.0, "t1": 3.6, "size": 68},
+  {"text": "12 WEEKS LATER", "t0": 13.0, "t1": 15.6},
+  {"image": "01-app/assets/demos/one-tap-frame0.png", "t0": 20.8, "t1": 25.4, "tag": "example", "w": 0.74, "h": 0.7, "cx": 0.62}],
+ "captions": [
+  [0.3, 2.4, "You stopped?"], [2.4, 4.8, "You didn't even fail it."],
+  [5.0, 6.9, "One left in the tank."], [6.9, 9.0, "I'll beat it next week."],
+  [9.2, 11.6, "Real lifters go to failure."], [11.6, 13.0, "Every set."],
+  [19.0, 20.8, "Okay... how?"],
+  [21.0, 23.2, "One left.", 0.07], [23.2, 25.6, "Every week, a bit more.", 0.07],
+  [26.0, 28.9, "You didn't even fail it."]]}
