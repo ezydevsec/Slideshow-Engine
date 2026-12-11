@@ -244,3 +244,55 @@ New rules for every original:
 2. **Stranger-share test.** Before delivering, ask: would someone scrolling who has never heard of Ezy send this to a friend? If not, rewrite or cut it.
 3. **Leave them something to use.** Every post gives one thing the reader can do today: a rule, a test, a question to ask themselves.
 4. **Short posts test, long posts keep.** Any short post that does well (above the week's median) becomes a thread or an Article section within 7 days.
+
+## Content series: the eight-accounts TikTok experiment (Ezy, 11 Dec 2026)
+Ezy runs 8 TikTok accounts on one phone. None has broken 2,000 views (Ezy, 11 Dec). Ezy wants more posts on this topic. Use one post from this series most days, in strict Dan Koe style, alongside the broad posts. Follow-ups need Ezy's real results (restriction checks, splitting across phones, views). Never invent them. Ask Ezy for an update in every brief.
+
+Bank:
+
+- (232 characters, use first)
+> Eight accounts don't give you eight chances.
+> 
+> If they share one phone, they can share one problem.
+> 
+> I'm running eight on one device. None has broken 2,000 views.
+> 
+> This week I'm checking every account before I post another slideshow.
+
+- (212 characters)
+> More output isn't a strategy if the first one isn't working.
+> 
+> Eight accounts posting a weak hook is just eight places to be ignored.
+> 
+> Two months of slideshows taught me that.
+> 
+> Fix one post before you multiply it.
+
+- (246 characters, actionable)
+> Quiet isn't the same as broken.
+> 
+> An account on 200 views might be restricted. Or the hook might just be weak.
+> 
+> I'm finding out which, across eight accounts.
+> 
+> Before you blame the algorithm, check if the Add to Story button is still on your posts.
+
+- (257 characters)
+> Most scary advice online is being sold to you.
+> 
+> Nearly every warning about running multiple TikTok accounts I found led to a phone farm or a proxy service.
+> 
+> I'm testing my eight accounts myself instead.
+> 
+> Check who profits from the fear before you act on it.
+
+- (178 characters, TEMPLATE: only with Ezy's real numbers)
+> Week {N} of fixing my eight TikTok accounts:
+> 
+> - {restricted count} restricted, {fixed count} fixed
+> - {phones} phones
+> - best post: {views} views
+> 
+> {one-line lesson}
+> 
+> {closing line}
