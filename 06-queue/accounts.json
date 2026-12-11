@@ -58,7 +58,9 @@
         "app_slide": "real current app screen in a stroked phone frame (#2A2D30), one lime #C6FF3D highlight",
         "text_mode": "plain (app slide: background)",
         "account_mark": "none: no handle/logo tag on slides (founder, 2026-10-30)",
-        "mascot_note": "No mascot on @earndapp (content brief, founder 2026-11-24)."
+        "mascot_note": "No mascot on @earndapp (content brief, founder 2026-11-24).",
+        "palette": "bg #0B0C0D, text #F5F4F0, grey #8A8E92, ONE accent: lime #C6FF3D (hook word, checkmarks, active caption word, 'example' pill). Lime is @earndapp's only: no other account uses it except inside real app screens and the App Store card.",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
       },
       "cta": {
         "prelaunch": "Coming soon to iPhone. Follow for the launch.",
@@ -108,7 +110,9 @@
         "slide_count_labels": false,
         "earnd_promotion": "Second-to-last slide only: 'real tip' slide with a real EARND screenshot, disclosed as the founder's app. Earlier slides don't mention EARND.",
         "account_mark": "none",
-        "note": "Approved by the founder 2026-11-01, replacing founder-photo-edu-3x4 (1080x1350)."
+        "note": "Approved by the founder 2026-11-01, replacing founder-photo-edu-3x4 (1080x1350).",
+        "palette": "founder's real photos (or his character's scenes), white text with soft shadow, white 'example' pill with black text. No lime, gold or any colour accent in our text.",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
       },
       "cta": {
         "prelaunch": "i'm building EARND. coming soon to iPhone.",
@@ -145,7 +149,11 @@
         "disclosure"
       ],
       "voice": "lowercase, deadpan, relatable gym moments from the pain bank (can't remember last week's weight, guessing, same reps for months, notes app chaos). One joke per slide, under 25 words. No physique promises; payoff is about tracking, never looks.",
-      "visual_template": "bluebro-style tier lists and rankings on white with gritty anime Ryo (tier_render.py); 3 slideshows a day, no videos (founder, 2026-11-15).",
+      "visual_template": {
+        "look": "bluebro-style tier lists and rankings on white with gritty anime Ryo (tier_render.py); 3 slideshows a day, no videos (founder, 2026-11-15).",
+        "palette": "manga pages: black panel borders on white, black narration boxes with white caps, white speech bubbles, ONE accent: warm yellow #FFD60A on the cover's last hook line; black 'example' pill.",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+      },
       "cta": {
         "prelaunch": "ryo trains on EARND. get the EARND app: coming soon to iPhone.",
         "launched": "ryo trains on EARND. get the EARND app: search EARND Hypertrophy on the App Store.",
@@ -200,7 +208,11 @@
       "format": "Narrated line-art gym mindset videos: manifesto, paradox essay, 'imagine a man' parable, named concept (02-research/formats/line-art-manifesto.md, paradox-essay-animation.md, imagine-a-man-parable.md, named-concept-diagram.md). AI narrator (founder 2026-11-11). 2 videos a day.",
       "character": "TO CONFIRM: two original recurring 3D gym bros. Not the lockin skeletons, Bob or Zack D. Films style.",
       "voice": "Calm, intense second-person narration (AI narrator, founder 2026-11-11). Our own scripts; never other creators' audio. No swearing, no physique promises.",
-      "visual_template": "Minimal Line (founder 2026-11-19, from the '10 animation styles' reel): thin warm-gold glowing single-line faceless figures on pure black (option B, founder 2026-11-19; reference 01-app/brand/quietreps/minimal-line-gold.png), minimal, lots of empty space, made with Higgsfield (Nano Banana start frames + Kling motion), our text and EARND end card baked on with hf_compose.py. AI label ON. Was: gold glow line art, code-drawn (anim_gold.py) and Blender stick figures.",
+      "visual_template": {
+        "look": "Minimal Line (founder 2026-11-19, from the '10 animation styles' reel): thin warm-gold glowing single-line faceless figures on pure black (option B, founder 2026-11-19; reference 01-app/brand/quietreps/minimal-line-gold.png), minimal, lots of empty space, made with Higgsfield (Nano Banana start frames + Kling motion), our text and EARND end card baked on with hf_compose.py. AI label ON. Was: gold glow line art, code-drawn (anim_gold.py) and Blender stick figures.",
+        "palette": "pure black + warm gold #E8C88C (serif line accents, 'You' in comparisons); everything else white/grey or black-and-white photography. Gold is @quiet.reps4's only.",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+      },
       "disclosure": "Brand-voice CTA on every end card ('Get the EARND app'), replaces 'this page is made by EARND' (founder 2026-11-26). Never pose as an independent user.",
       "bio": "small reps. every day. it adds up.",
       "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts). | 2026-11-11: founder chose a line-art account instead of 3D skits; launching weekend 14-15 Nov.",
@@ -240,7 +252,11 @@
       "format": "F. What-if escalation (02-research/swipe/2026-11-04-3d-character-accounts.md).",
       "character": "Dale (founder 2026-12-10, from Fri 11 Dec: stickfit look): a toon mannequin labelled 'Dale' in red (#E5484D) next to 'You' in blue (#85D3FA), rendered in Blender by the stickfit-reel skill (code-posed, nothing generated). Pixel Dale (4–10 Dec, median 532) dropped under the 7-day rule. Earlier looks: Explainer 3D (19 Nov – 4 Dec), pixel art.",
       "voice": "Deadpan, played straight. One rule repeated each step (+2.5 kg/week) until real objects turn absurd. Payoff is a joke, never a physique promise. No \"example\" tags on the escalation numbers (founder, 2026-11-04).",
-      "visual_template": "Stickfit toon (founder 2026-12-10, option A): dark stage, two spotlit mannequins, 'You vs Dale.' title, WEEK n of 8 counter, joke bars with Dale/You chips, verdict lines, App Store end card. Videos: ~/.claude/skills/stickfit-reel (make.py plan.json); slideshows: the same scenes as stills (make.py --stills) as cover / payoff / app slide / end. Dale's escalation numbers are jokes (no 'example' tag); never fake study numbers or sources. AI label OFF (nothing generated; music made in code). 7-day check Thu 17 Dec.",
+      "visual_template": {
+        "look": "Stickfit toon (founder 2026-12-10, option A): dark stage, two spotlit mannequins, 'You vs Dale.' title, WEEK n of 8 counter, joke bars with Dale/You chips, verdict lines, App Store end card. Videos: ~/.claude/skills/stickfit-reel (make.py plan.json); slideshows: the same scenes as stills (make.py --stills) as cover / payoff / app slide / end. Dale's escalation numbers are jokes (no 'example' tag); never fake study numbers or sources. AI label OFF (nothing generated; music made in code). 7-day check Thu 17 Dec.",
+        "palette": "dark stage #16171A–#0B0C0D, white figures, You = sky blue #85D3FA, Dale = red #F05252 (titles, chips, bars, slide-3 accent line).",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+      },
       "disclosure": "Brand-voice CTA on every end card ('Get the EARND app'), replaces 'this page is made by EARND' (founder 2026-11-26). Never pose as an independent user.",
       "bio": "what if dale never missed a week? 📈 +2.5 kg at a time.",
       "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts).",
@@ -270,7 +286,11 @@
       "character": "an original illustrated woman lifter (name TBD), drawn in Higgsfield in one locked soft-illustration style; no real person, no photoreal 'normal girl' who could pass as real",
       "voice": "warm, direct, a bit funny, second person; hates the word 'toning'; no body-shaming, no weight-loss or physique promises",
       "persona": "the friend who got you into lifting and won't let you go back to 2 kg dumbbells",
-      "visual_template": "cream #F6F1EA background, terracotta/rose accent #C8614A, ink #2A2522; Inter; illustrated character on cover and app slide; App Store card light theme on slide 3",
+      "visual_template": {
+        "look": "cream #F6F1EA background, terracotta/rose accent #C8614A, ink #2A2522; Inter; illustrated character on cover and app slide; App Store card light theme on slide 3",
+        "palette": "cream #F6F1EA cards / slide-3 page, ink #2A2522, ONE accent: terracotta #C8614A (scores, slide-3 last line, 'example' pill).",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+      },
       "cta": {
         "prelaunch": "n/a (app is live)",
         "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
@@ -306,7 +326,11 @@
       "character": null,
       "voice": "dry, exact, cites everything, never overclaims ('in this study', 'on average'); no medical claims",
       "persona": "the lab notebook: reads the paper so you don't have to",
-      "visual_template": "white paper cards #FFFFFF, black serif-style headline (Inter Bold is fine), one highlighted number in blue #2F5BEA, citation line in grey at the bottom; App Store card light theme on slide 3",
+      "visual_template": {
+        "look": "white paper cards #FFFFFF, black serif-style headline (Inter Bold is fine), one highlighted number in blue #2F5BEA, citation line in grey at the bottom; App Store card light theme on slide 3",
+        "palette": "one accent: study blue #2F5BEA (highlight number, bars, active caption word with white text, labels), on white paper (#FFFFFF stickfit / cards) or near-black #0A0C10 (charts, narrated explainers); grey citation line. No lime.",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+      },
       "cta": {
         "prelaunch": "n/a (app is live)",
         "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
@@ -341,7 +365,11 @@
       "character": "a hand-drawn doodle beginner in the notebook margins (original)",
       "voice": "kind, plain, zero jargon (or jargon explained), second person; makes the gym feel less scary",
       "persona": "the older gym friend who remembers being scared",
-      "visual_template": "lined notebook paper #FBF8F0 with a red margin line, blue ballpoint-style headings, doodles in the margin; App Store card light theme on slide 3",
+      "visual_template": {
+        "look": "lined notebook paper #FBF8F0 with a red margin line, blue ballpoint-style headings, doodles in the margin; App Store card light theme on slide 3",
+        "palette": "notebook paper #FBF8F0 with blue rules #B2CDE8 and a red margin line #D64C46; handwritten (Caveat) text in ink #242630 with blue ballpoint #1F3FA0 for the accent line; over photos the text sits on a torn-out notebook strip. No gold.",
+        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+      },
       "cta": {
         "prelaunch": "n/a (app is live)",
         "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",

@@ -4,17 +4,58 @@
  "music_db": -6,
  "caption_y": 0.7,
  "segments": [
-  {"clip": "hf/c1.mp4", "dur": 4.0, "hook": ["unlock. open the app.", "find the set. log it."]},
-  {"clip": "hf/c2.mp4", "dur": 3.0},
-  {"app": "01-app/assets/demos/lock-screen-tap.mp4", "start": 0.0, "dur": 4.6},
-  {"image": "hf/card.png", "dur": 2.4}
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 4.0,
+   "hook": [
+    "unlock. open the app.",
+    "find the set. log it."
+   ]
+  },
+  {
+   "clip": "hf/c2.mp4",
+   "dur": 3.0
+  },
+  {
+   "app": "01-app/assets/demos/lock-screen-tap.mp4",
+   "start": 0.0,
+   "dur": 4.6
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 2.4
+  }
  ],
  "overlays": [
-  {"text": "example", "t0": 7.0, "t1": 11.6, "y": 150, "size": 40}
+  {
+   "text": "example",
+   "t0": 7.0,
+   "t1": 11.6,
+   "y": 150,
+   "size": 40
+  }
  ],
  "captions": [
-  [1.6, 4.0, "every. single. set."],
-  [4.0, 7.0, "now i log it from my lock screen."],
-  [7.0, 11.6, "one tap. rest timer starts.", 0.03]
+  [
+   1.6,
+   4.0,
+   "every. single. set."
+  ],
+  [
+   4.0,
+   7.0,
+   "now i log it from my lock screen."
+  ],
+  [
+   7.0,
+   11.6,
+   "one tap. rest timer starts.",
+   0.03
+  ]
+ ],
+ "accent": [
+  255,
+  255,
+  255
  ]
 }

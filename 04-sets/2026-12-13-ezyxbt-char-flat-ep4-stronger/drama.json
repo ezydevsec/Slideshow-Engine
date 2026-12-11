@@ -4,17 +4,58 @@
  "music_db": -6,
  "caption_y": 0.7,
  "segments": [
-  {"clip": "hf/c1.mp4", "dur": 4.0, "hook": ["3 months in.", "stronger? no idea."]},
-  {"clip": "hf/c2.mp4", "dur": 3.0},
-  {"app": "04-sets/2026-12-13-ezyxbt-char-flat-ep4-stronger/hf/progress-clip.mp4", "start": 0.0, "dur": 4.6},
-  {"image": "hf/card.png", "dur": 2.4}
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 4.0,
+   "hook": [
+    "3 months in.",
+    "stronger? no idea."
+   ]
+  },
+  {
+   "clip": "hf/c2.mp4",
+   "dur": 3.0
+  },
+  {
+   "app": "04-sets/2026-12-13-ezyxbt-char-flat-ep4-stronger/hf/progress-clip.mp4",
+   "start": 0.0,
+   "dur": 4.6
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 2.4
+  }
  ],
  "overlays": [
-  {"text": "example", "t0": 7.0, "t1": 11.6, "y": 150, "size": 40}
+  {
+   "text": "example",
+   "t0": 7.0,
+   "t1": 11.6,
+   "y": 150,
+   "size": 40
+  }
  ],
  "captions": [
-  [1.6, 4.0, "same weights. same doubt."],
-  [4.0, 7.0, "so every lift got a chart."],
-  [7.0, 11.6, "this is what it looks like.", 0.03]
+  [
+   1.6,
+   4.0,
+   "same weights. same doubt."
+  ],
+  [
+   4.0,
+   7.0,
+   "so every lift got a chart."
+  ],
+  [
+   7.0,
+   11.6,
+   "this is what it looks like.",
+   0.03
+  ]
+ ],
+ "accent": [
+  255,
+  255,
+  255
  ]
 }
