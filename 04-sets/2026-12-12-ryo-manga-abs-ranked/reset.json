@@ -1,0 +1,68 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, ranking",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "every ab exercise, ranked. sorry, sit-up fans. abs are a muscle, train them like one #anime #manga #gymtok #abs #absworkout",
+ "hook_type": "H ranking + 'sorry, X fans' (contrarian)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-12/ryo/situps-sorry.png",
+   "title": [
+    "EVERY AB EXERCISE,",
+    "RANKED.",
+    "SORRY, SIT-UP FANS."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-12/ryo/cable-crunch.png",
+   "bubble": "you can add weight. so it wins.",
+   "pos": "tl",
+   "box": "S  CABLE CRUNCH\nA  MACHINE CRUNCH\nB  HANGING LEG RAISE (HIPS CURL UP)\nC  PLANK\nD  SIT-UP",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "WHATEVER HE PICKS: A NUMBER TO BEAT ON EVERY SET."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/notebook.png",
+   "bubble": "abs are a muscle.",
+   "pos": "tr",
+   "box": "SO RYO TRAINS THEM LIKE ONE: 2 HARD SETS, 4–8 REPS. 8 ON BOTH SETS → ONE PLATE MORE.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "WHY SIT-UPS ARE LAST: YOUR HIP FLEXORS DO A LOT OF THE PULLING, AND THERE'S NO EASY WAY TO ADD WEIGHT.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-12-ryo-manga-abs-ranked",
+ "account": "@ryo.lifts0",
+ "post_at": "15:40",
+ "status": "draft, needs founder OK; Sat 12 Dec 15:40 UK",
+ "new_format_test": "recreation: @arrowfitnessapp 'ranking every ab exercise. sorry, hanging leg raise fans.' (18.4K, 5.6× median, 215 saves; 6 posts of the series at 4–6× in one week) in Ryo's manga look"
+}
