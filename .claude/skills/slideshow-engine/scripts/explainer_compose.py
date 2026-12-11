@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Narrated "under the hood" explainer reel (founder link 11 Dec 2026: @speedy_devv, 13.7M / 10.2M reels; we build
+our own instead of buying the Keyframes pack). Dark cinematic stills with slow camera moves, labels / counters / bars
+drawn by code, word-by-word captions at the top with the spoken word boxed, real app screen + App Store card at the end.
+
+  python3 explainer_compose.py <set_dir>       # reads <set_dir>/explainer.json -> <set_dir>/<out>
+
+explainer.json:
+{"out": "x.mp4", "voice": "audio/voice.mp3", "words": "audio/words.json",      # words = [[start, end, "word"], ...]
+ "music": "audio/music.mp3", "music_db": -20,                                    # optional quiet bed under the voice
+ "scenes": [{"image": "path.png", "t0": 0, "t1": 3.2, "zoom": [1.0, 1.12], "pan": [[.5,.5],[.5,.45]]},
+            {"app": "01-app/assets/demos/one-tap-frame0.png", "t0": 40, "t1": 46, "tag": "example"}],
+ "overlays": [{"type": "label", "text": "MYOFIBRILS", "x": .62, "y": .55, "to": [.45, .5], "t0": 9, "t1": 13},
+              {"type": "stat", "big": "+109%", "small": "protein building at 24 h", "x": .5, "y": .62, "t0": 22, "t1": 26, "count": [0, 109]},
+              {"type": "cross", "x": .5, "y": .5, "t0": 5, "t1": 7},
+              {"type": "cite", "text": "MacDougall et al. 1995 · 6 men", "t0": 22, "t1": 30}],
+ "end": 48.0}
+Paths are relative to the repo root (or the set dir). Text: Inter, off-white; the spoken word sits in a lime box.
+"""
+import json, os, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
+W, H, FPS = 1080, 1920, 30
+BG, INK, MUTED, LIME, STROKE = (11, 12, 13), (245, 244, 240), (138, 142, 146), (198, 255, 61), (42, 45, 48)
+BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+SEMI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
+F = lambda p, s: ImageFont.truetype(p, s)
+
+
+def path(p, set_dir):
+    for base in (set_dir, ROOT):
+        q = os.path.join(base, p)
+        if os.path.exists(q): return q
+    return p
+
+
+def ease(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
+
+
+def scene_frame(img, sc, t):
+    k = ease((t - sc["t0"]) / max(0.01, sc["t1"] - sc["t0"]))
+    z0, z1 = sc.get("zoom", [1.0, 1.1]); z = z0 + (z1 - z0) * k
+    (x0, y0), (x1, y1) = sc.get("pan", [[.5, .5], [.5, .5]]); cx, cy = x0 + (x1 - x0) * k, y0 + (y1 - y0) * k
+    iw, ih = img.size; s = max(W / iw, H / ih) * z
+    cw, ch = W / s, H / s
+    left = min(max(cx * iw - cw / 2, 0), iw - cw); top = min(max(cy * ih - ch / 2, 0), ih - ch)
+    return img.resize((W, H), Image.BICUBIC, box=(left, top, left + cw, top + ch))
+
+
+def app_frame(sc, set_dir, cache):
+    if "app_img" not in cache:
+        base = Image.new("RGB", (W, H), BG)
+        shot = Image.open(path(sc["app"], set_dir)).convert("RGB")
+        sw = 700; sh = int(shot.height * sw / shot.width)
+        crop = shot.resize((sw, sh), Image.LANCZOS).crop((0, 0, sw, min(sh, 1000)))
+        m = Image.new("L", crop.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, *crop.size), 56, fill=255)
+        x, y = (W - sw) // 2, 430
+        base.paste(crop, (x, y), m)
+        d = ImageDraw.Draw(base); d.rounded_rectangle((x - 8, y - 8, x + sw + 8, y + crop.height + 8), 62, outline=STROKE, width=8)
+        if sc.get("tag"):
+            f = F(SEMI, 34); tw = d.textlength(sc["tag"], font=f)
+            d.rounded_rectangle((W / 2 - tw / 2 - 18, y - 70, W / 2 + tw / 2 + 18, y - 18), 26, fill=(28, 30, 32)); d.text((W / 2, y - 44), sc["tag"], font=f, fill=MUTED, anchor="mm")
+        card = Image.open(os.path.join(ROOT, "01-app/assets/app-store-card-dark.png")).convert("RGB")
+        cw = 820; card = card.resize((cw, int(card.height * cw / card.width)), Image.LANCZOS)
+        base.paste(card, ((W - cw) // 2, min(H - card.height - 330, y + crop.height + 60)))
+        cache["app_img"] = base
+    return cache["app_img"].copy()
+
+
+def captions(d, words, t):
+    # groups of up to 3 words, broken at punctuation; the group containing t is shown, the spoken word boxed
+    groups, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) == 3 or w[2].rstrip().endswith((".", ",", "?", "!", "...")): groups.append(cur); cur = []
+    if cur: groups.append(cur)
+    g = next((g for g in groups if g[0][0] - 0.05 <= t <= g[-1][1] + 0.25), None)
+    if not g: return
+    f = F(BOLD, 72); sp = 20
+    widths = [d.textlength(w[2].strip(), font=f) for w in g]; total = sum(widths) + sp * (len(g) - 1)
+    x = (W - total) / 2; y = 250
+    for w, wd in zip(g, widths):
+        active = w[0] <= t <= w[1] + 0.08
+        if active: d.rounded_rectangle((x - 12, y - 46, x + wd + 12, y + 40), 14, fill=LIME)
+        d.text((x, y), w[2].strip(), font=f, fill=(11, 12, 13) if active else INK, anchor="lm",
+               stroke_width=0 if active else 5, stroke_fill=(0, 0, 0))
+        x += wd + sp
+
+
+def overlay(img, d, o, t):
+    a = ease((t - o["t0"]) / 0.35) * ease((o["t1"] - t) / 0.3)
+    if a <= 0: return
+    if o["type"] == "label":
+        x, y = o["x"] * W, o["y"] * H; f = F(BOLD, 46)
+        if o.get("to"):
+            tx, ty = o["to"][0] * W, o["to"][1] * H; k = ease((t - o["t0"]) / 0.6)
+            d.line((x, y, x + (tx - x) * k, y + (ty - y) * k), fill=LIME, width=4); d.ellipse((tx - 9, ty - 9, tx + 9, ty + 9), fill=LIME) if k > 0.95 else None
+        tw = d.textlength(o["text"], font=f)
+        d.rounded_rectangle((x - tw / 2 - 20, y - 36, x + tw / 2 + 20, y + 36), 12, fill=(11, 12, 13), outline=LIME, width=3)
+        d.text((x, y), o["text"], font=f, fill=INK, anchor="mm")
+    elif o["type"] == "stat":
+        x, y = o["x"] * W, o["y"] * H; big = o["big"]
+        if o.get("count"):
+            c0, c1 = o["count"]; v = c0 + (c1 - c0) * ease((t - o["t0"]) / 1.2); big = o["big"].replace(str(c1), str(int(round(v))))
+        d.rounded_rectangle((x - 330, y - 150, x + 330, y + 120), 28, fill=(11, 12, 13, 230))
+        d.text((x, y - 40), big, font=F(BOLD, 150), fill=LIME, anchor="mm")
+        d.text((x, y + 70), o.get("small", ""), font=F(SEMI, 40), fill=INK, anchor="mm")
+    elif o["type"] == "cross":
+        x, y, r = o["x"] * W, o["y"] * H, 170
+        d.line((x - r, y - r, x + r, y + r), fill=(255, 77, 77), width=28); d.line((x - r, y + r, x + r, y - r), fill=(255, 77, 77), width=28)
+    elif o["type"] == "cite":
+        f = F(SEMI, 30); tw = d.textlength(o["text"], font=f)
+        d.rounded_rectangle((W / 2 - tw / 2 - 16, 1440, W / 2 + tw / 2 + 16, 1490), 12, fill=(11, 12, 13))
+        d.text((W / 2, 1465), o["text"], font=f, fill=MUTED, anchor="mm")
+    elif o["type"] == "steps":   # the number climbing: list of strings revealed one by one
+        f = F(BOLD, 60); n = len(o["items"])
+        for i, s in enumerate(o["items"]):
+            ti = o["t0"] + i * o.get("each", 0.8)
+            if t < ti: break
+            y = o.get("y", .55) * H + i * 96
+            d.rounded_rectangle((W / 2 - 300, y - 40, W / 2 + 300, y + 40), 16, fill=(11, 12, 13), outline=LIME if i == n - 1 else STROKE, width=4)
+            d.text((W / 2, y), s, font=f, fill=LIME if i == n - 1 else INK, anchor="mm")
+
+
+def main(set_dir):
+    sp = json.load(open(os.path.join(set_dir, "explainer.json")))
+    words = json.load(open(path(sp["words"], set_dir)))
+    imgs = {}
+    for sc in sp["scenes"]:
+        if sc.get("image") and sc["image"] not in imgs: imgs[sc["image"]] = Image.open(path(sc["image"], set_dir)).convert("RGB")
+    end = sp["end"]; n = int(end * FPS); cache = {}
+    tmp = os.path.join(set_dir, "_silent.mp4"); out = os.path.join(set_dir, sp["out"])
+    pr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "medium", tmp], stdin=subprocess.PIPE)
+    scenes = sp["scenes"]
+    for i in range(n):
+        t = i / FPS
+        cur = [s for s in scenes if s["t0"] <= t < s["t1"]] or [scenes[-1]]
+        sc = cur[-1]
+        fr = app_frame(sc, set_dir, cache) if sc.get("app") else scene_frame(imgs[sc["image"]], sc, t)
+        idx = scenes.index(sc)
+        if idx > 0 and t - sc["t0"] < 0.25 and not scenes[idx - 1].get("app"):   # short crossfade from the previous scene
+            prev = scenes[idx - 1]; pf = scene_frame(imgs[prev["image"]], prev, t) if prev.get("image") else app_frame(prev, set_dir, cache)
+            fr = Image.blend(pf, fr, (t - sc["t0"]) / 0.25)
+        if not sc.get("app"):   # darken the top for captions
+            grad = Image.new("L", (1, H)); [grad.putpixel((0, y), int(170 * max(0, 1 - y / 560))) for y in range(H)]
+            fr = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), fr, grad.resize((W, H)))
+        d = ImageDraw.Draw(fr, "RGBA")
+        for o in sp.get("overlays", []):
+            if o["t0"] <= t <= o["t1"]: overlay(fr, d, o, t)
+        captions(d, words, t)
+        pr.stdin.write(fr.tobytes())
+    pr.stdin.close(); pr.wait()
+    v = path(sp["voice"], set_dir); args = ["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", v]
+    if sp.get("music"):
+        args += ["-i", path(sp["music"], set_dir), "-filter_complex",
+                 f"[2:a]volume={sp.get('music_db', -20)}dB,afade=t=out:st={end - 1.5}:d=1.5[m];[1:a][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{end}[a]",
+                 "-map", "0:v", "-map", "[a]"]
+    else:
+        args += ["-map", "0:v", "-map", "1:a", "-af", f"apad,atrim=0:{end}"]
+    subprocess.run(args + ["-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(end), out], check=True)
+    os.remove(tmp); print("DONE", out, end, "s")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

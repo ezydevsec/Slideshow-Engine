@@ -22,3 +22,34 @@ swolotips and trobek_9 added to the daily scan's reference list (step 2b); the o
 4. **swolotips challenge hook** ("do X. tell me your Y don't burn 💀", "go halfway down. hold. how long?") → **@first12weeks** (beginners: a test they can do today). Needs narration + a 3D character: Watch list until a second account confirms it; first try as stills: "hold the bottom of a push-up. how long? week 1 vs week 12". No health claims.
 5. **bluebro "you only need these 3"** = @earndapp's "pick one" (posted today). **"how you actually compare"** strength standards: skip (numbers vary by source; risk of physique/standard claims).
 6. **trobek_9:** arm-day topics (spider curls, triceps) for Ryo rankings; nothing to recreate without filming.
+
+## @speedy_devv (Instagram) + the Keyframes "Full Visual" pack (founder link 11 Dec)
+
+Founder: "Instead of me paying for this, can u pull these guys reels, and recreate animated videos for our topics?"
+
+**What the pack is:** "Full Visual" (getkeyframes.com) is a folder you open in Claude Code or Codex: video formats, instructions and a local workspace. You give it a topic and the agent researches, scripts, voices (your own ElevenLabs / OpenAI key) and animates an explainer reel, with captions that follow each spoken word. $99 on sale ($199 list). It is the same kind of pipeline we already run here, so we built our own: `explainer_compose.py`.
+
+**@speedy_devv reels** (apify/instagram-scraper, 40 posts, median 248K plays):
+- 13.7M "How does the touchscreen really work?"
+- 10.2M "How does your phone's keyboard really work under the hood?"
+- 6.5M "Why does Elon Musk want to build the biggest building in human history?"
+- 5.0M processors explained
+- 2.6M "What if you left a server open to the whole internet?"
+- 2.1M "Does keeping your laptop plugged in wear your battery?"
+- 1.7M anti-noise
+
+Format:
+- **Hook:** a curiosity question ("How does X really work under the hood?").
+- **Length:** 60–150 s, narrated.
+- **Captions:** 1–4 words at the top, the spoken word boxed.
+- **Visuals:** dark cinematic 3D stills with slow camera moves, a new visual every 1–3 s, and code-drawn labels, leader lines and counters on the exact word.
+- **Look:** gold/glow accents; some reels add a cartoon host at the bottom.
+- **Ending:** a callback and "Follow for more".
+
+**Our version:** "What actually happens inside your muscle when you lift?" (@lift.studies, 65 s).
+- **Visuals:** 7 Higgsfield stills (gpt_image_2_6).
+- **Voice:** ElevenLabs Brooks narration.
+- **Captions:** word timings from whisper.
+- **On screen:** MacDougall 1995 (verified, PMID 8563679: +50% at 4 h, +109% at 24 h, ~+14% at 36 h, 6 young men, biceps), then example weights climbing, then the real app screen and App Store card.
+
+Next topics in this format (all verified before use): why 3 minutes of rest (what refills in the muscle), what "1 rep in reserve" means inside the fibre, why calves are stubborn, what a deload does, how double progression decides +2.5 kg.
