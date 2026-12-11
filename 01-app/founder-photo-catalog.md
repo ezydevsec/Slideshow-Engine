@@ -218,3 +218,4 @@ The old b-series files were lost in a container reset (the folder is git-ignored
 | p079.jpg / p092.jpg | Black tee with towel / black hoodie, under the stairs | End of session, rest day |
 | p090.jpg | White tee, close, white bathroom | Light theme |
 | p131.jpg | Dark tee, grey shorts, cable station (crop the sign at the top) | New outfit |
+| p140.jpg | Mirror selfie, navy compression tee, black joggers, plates left, 'DO NOT DROP WEIGHTS' sign; face pixelated by the founder (11 Dec) | none | B&W quote posts (format C). Moody, clean background | founder said 'use this photo' |
