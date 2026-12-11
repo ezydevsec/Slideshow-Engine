@@ -1,0 +1,97 @@
+{
+ "name": "quiet-same-squat",
+ "style": "toon",
+ "fps": 30,
+ "duration": 15.0,
+ "colors": {
+  "a": "#8A8E92",
+  "b": "#E8C88C"
+ },
+ "title": "Same squat.",
+ "subtitle": "Only one kept adding weight.",
+ "sides": [
+  {
+   "label": "Them",
+   "sub": "same weight since june",
+   "color": "a",
+   "exercise": "squat",
+   "params": {
+    "depth": 1.0,
+    "plates": "light"
+   },
+   "tempo": [
+    0.9,
+    0.05,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "label": "You",
+   "sub": "8 on every set → add weight",
+   "color": "b",
+   "exercise": "squat",
+   "params": {
+    "depth": 1.0,
+    "plates": "heavy"
+   },
+   "tempo": [
+    0.9,
+    0.05,
+    0.9,
+    0.3
+   ]
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.9,
+  "title_out": 2.0,
+  "verdict": 10.6,
+  "outro": 14.0
+ },
+ "weeks": {
+  "start": 2.0,
+  "each": 0.7,
+  "count": 12
+ },
+ "metrics": [
+  {
+   "name": "Weight",
+   "values": [
+    60,
+    85
+   ],
+   "labels": [
+    "60 kg",
+    "85 kg"
+   ],
+   "chip": "You",
+   "chip_color": "b",
+   "at": 10.9
+  }
+ ],
+ "verdict": {
+  "title": "Same gym.",
+  "lines": [
+   {
+    "text": "Same hours.",
+    "color": "a",
+    "at": 11.4
+   },
+   {
+    "text": "Only one wrote it down.",
+    "color": "b",
+    "at": 12.0
+   }
+  ]
+ },
+ "source": {
+  "text": "weights are an example · 2 hard sets, 4–8 reps · 8 on every set → add weight",
+  "at": 12.6
+ },
+ "cover_t": 1.4,
+ "music": {
+  "bpm": 92,
+  "seed": 4
+ }
+}
