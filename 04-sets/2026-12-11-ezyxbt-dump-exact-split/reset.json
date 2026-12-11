@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "4 days a week. this is my whole training week #upperlower #gymtok #gymtips #workoutroutine #photodump",
+ "hook_type": "H exact routine",
+ "cover_style": "photo dump list",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "4 days a week. this is my whole training week.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "upper · lower · rest · upper · lower · rest · rest",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "every set has a number.",
+    "i built it so i'd stop guessing"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p116.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p073.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "2 hard sets. 4–8 reps. 3 min rest. that's it.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "both sets hit 8 → add weight. 12 weeks. same exercises.",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-11-ezyxbt-dump-exact-split",
+ "account": "@ezyxbt",
+ "post_at": "15:20",
+ "status": "post Fri 11 Dec 15:20 UK",
+ "new_format_test": "gate pass 10 Dec: 'my exact split' (4 accounts)"
+}

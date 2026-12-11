@@ -1,0 +1,81 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "3 triceps heads. do you need 3 exercises? no #triceps #armday #gymtips #gymtok #hypertrophy",
+ "hook_type": "H comment question",
+ "cover_style": "notes question",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 22:40",
+   "title": "3 triceps heads. do you need 3 exercises?",
+   "lines": [
+    "no.",
+    "",
+    "you need 2. →"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 22:42",
+   "title": "the 2",
+   "lines": [
+    "1. pushdown",
+    "   all 3 heads, arm at your side",
+    "2. overhead extension",
+    "   arm overhead: the long head works",
+    "   in a stretch",
+    "",
+    "2 hard sets each. 4–8 reps."
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "both on upper day,",
+    "a target on",
+    "every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 22:47",
+   "title": "swapping skull crushers?",
+   "lines": [
+    "[x] overhead extension keeps the long head",
+    "    in a stretch",
+    "[x] pushdown covers the rest",
+    "[ ] 5 triceps exercises at 3 × 12"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 22:50",
+   "title": "save for arm day",
+   "lines": [
+    "pushdown + overhead extension.",
+    "both sets hit 8 → add weight.",
+    "",
+    "earn every kilo."
+   ]
+  }
+ ],
+ "set_id": "2026-12-11-earndapp-notes-triceps-heads",
+ "account": "@earndapp",
+ "post_at": "23:00",
+ "status": "post Fri 11 Dec 23:00 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): arrowfit 'ranking every triceps exercise' (16.3K) comment 'will I still hit all 3 heads?'"
+}

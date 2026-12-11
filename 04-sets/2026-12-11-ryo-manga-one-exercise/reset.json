@@ -1,0 +1,68 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "is one exercise enough for a muscle? ryo found out #anime #manga #gymtok #gymtips #hypertrophy",
+ "hook_type": "H comment question (story)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/pulldown-confused.png",
+   "title": [
+    "IS ONE EXERCISE",
+    "ENOUGH FOR",
+    "A MUSCLE?"
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/notebook.png",
+   "bubble": "5 for back...?",
+   "pos": "tr",
+   "box": "RYO'S BACK DAY: 5 EXERCISES. 3 EASY SETS EACH. NOTHING WENT UP.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "SO RYO KEPT ONE. AND GAVE EVERY SET A TARGET."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/press.png",
+   "bubble": "2 sets. hard.",
+   "pos": "tl",
+   "box": "ONE EXERCISE. 2 HARD SETS. 4–8 REPS. TWICE A WEEK.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/plate.png",
+   "box": "THE SAME EXERCISE FOR 12 WEEKS. NOW HE COULD SEE IT CLIMB.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-11-ryo-manga-one-exercise",
+ "account": "@ryo.lifts0",
+ "post_at": "15:40",
+ "status": "post Fri 11 Dec 15:40 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): bluebro 'the #1 exercise for every muscle' (19.6K) comment 'is only doing kelso shrugs good?'"
+}

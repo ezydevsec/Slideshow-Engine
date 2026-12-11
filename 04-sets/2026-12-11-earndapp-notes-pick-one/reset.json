@@ -1,0 +1,85 @@
+{
+ "style": "notes",
+ "canvas": "1080x1920",
+ "look": "iPhone Notes screenshots",
+ "account_type": "brand",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "ai_images": false,
+ "ai_note": "typed notes + real app screen, nothing generated",
+ "caption": "do they all work the same? pick one. #gymtips #workoutplan #gymtok #hypertrophy #upperlower",
+ "hook_type": "H comment question",
+ "cover_style": "notes checklist",
+ "slides": [
+  {
+   "type": "note",
+   "date": "Today 14:48",
+   "title": "do they all work the same? pick one.",
+   "lines": [
+    "chest: 6 exercises in the plan",
+    "back: 5",
+    "legs: 7",
+    "",
+    "you don't need all of them.",
+    "one per muscle. 2 hard sets. →"
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 14:50",
+   "title": "pick one per muscle",
+   "lines": [
+    "chest → machine chest press",
+    "back → lat pulldown + seated row",
+    "quads → pendulum squat or leg press",
+    "hamstrings → seated leg curl",
+    "shoulders → lateral raise",
+    "calves → calf raise (first)"
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "same exercise",
+    "every week,",
+    "a target on every set"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "note",
+   "date": "Today 14:55",
+   "title": "why one is enough",
+   "lines": [
+    "[x] same exercise → you can see it go up",
+    "[x] 2 hard sets, 4–8 reps",
+    "[x] ~1 rep left in the tank",
+    "[ ] 10 exercises × 3 easy sets",
+    "",
+    "fewer exercises. heavier ones."
+   ]
+  },
+  {
+   "type": "note",
+   "date": "Today 14:58",
+   "title": "save this",
+   "lines": [
+    "pick one. keep it 12 weeks.",
+    "every set hits 8 → add weight.",
+    "",
+    "beat last week. every week."
+   ]
+  }
+ ],
+ "set_id": "2026-12-11-earndapp-notes-pick-one",
+ "account": "@earndapp",
+ "post_at": "15:00",
+ "status": "post Fri 11 Dec 15:00 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): gymbratzzzz 114.8K ('you just pick one for each?') × bluebro 'you only need these 3' (8.8K, 338 saves)"
+}

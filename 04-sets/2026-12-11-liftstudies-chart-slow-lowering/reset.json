@@ -1,0 +1,82 @@
+{
+ "style": "chart",
+ "canvas": "1080x1350",
+ "look": "dark one-number chart slides",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "charts drawn by code from verified studies, nothing generated",
+ "topic_source": "Kojić et al. 2021, Biology of Sport (verified, study bank): 20 untrained students, 7 wk, curl 1 s vs 4 s lowering; muscle thickness equal; strength +6.0 kg slow vs +3.3 kg fast (p<0.01)",
+ "caption": "lower it slow or fast? same muscle, more strength going slow (Kojić 2021) #gymscience #biceps #gymtok #hypertrophy #tempo",
+ "hook_type": "H study A vs B",
+ "cover_style": "chart bars",
+ "slides": [
+  {
+   "type": "title",
+   "kicker": "7 WEEKS · 20 STUDENTS",
+   "title": [
+    "lower it slow",
+    "or fast?"
+   ],
+   "sub": "biceps curls with a 1-second or a 4-second lowering.",
+   "cite": "Kojić et al. 2021 · Biology of Sport"
+  },
+  {
+   "type": "bars",
+   "title": "curl strength, 7 weeks",
+   "bars": [
+    [
+     "4 s lowering",
+     6.0,
+     "+6.0 kg"
+    ],
+    [
+     "1 s lowering",
+     3.3,
+     "+3.3 kg"
+    ]
+   ],
+   "hl": 0,
+   "note": "muscle size: grew the same in both.",
+   "cite": "Kojić et al. 2021"
+  },
+  {
+   "type": "app",
+   "title": [
+    "controlled reps,",
+    "the kilos",
+    "written down"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "title",
+   "title": [
+    "the catch:",
+    "beginners."
+   ],
+   "sub": "20 untrained students, one exercise, 7 weeks. size was a tie.",
+   "cite": "Kojić et al. 2021"
+  },
+  {
+   "type": "title",
+   "title": [
+    "what we'd do:",
+    "control the way down."
+   ],
+   "sub": "don't drop it. 2 hard sets, 4–8 reps. send this to whoever lets the bar fall."
+  }
+ ],
+ "set_id": "2026-12-11-liftstudies-chart-slow-lowering",
+ "account": "@lift.studies",
+ "post_at": "19:30",
+ "status": "post Fri 11 Dec 19:30 UK",
+ "new_format_test": "recreation: dialed.lift 'lifting vs lowering' (IG 65K) angle with a verified study"
+}

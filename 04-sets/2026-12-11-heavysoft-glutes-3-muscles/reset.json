@@ -1,0 +1,64 @@
+{
+ "style": "score",
+ "canvas": "1080x1350",
+ "look": "score /10 over soft-light photos",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "photos generated with Higgsfield: AI label ON",
+ "caption": "your glutes are 3 muscles. most plans only train one #glutes #girlswholift #gymtok #glutegrowth #womenwholift",
+ "hook_type": "H anatomy (gymbratzzzz 9.6×)",
+ "cover_style": "score cover",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "title": [
+    "your glutes are 3 muscles.",
+    "most plans train one."
+   ]
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-08/heavy/hipthrust.png",
+   "name": "glute max → hip thrust",
+   "score": "10/10",
+   "line": "the big one. 2 hard sets, 4–8 reps."
+  },
+  {
+   "type": "app",
+   "title": [
+    "one per muscle,",
+    "a number to beat",
+    "every session"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-11/heavy/abduction.png",
+   "name": "glute med + min → hip abduction",
+   "score": "9/10",
+   "line": "the sides. lean forward a little, push out, control it back."
+  },
+  {
+   "type": "score",
+   "image": "01-app/brand/reset-2026-12-09/heavy/thrust-stuck.png",
+   "name": "10 glute exercises a day",
+   "score": "3/10",
+   "line": "pick 1 for each. beat it next week."
+  }
+ ],
+ "set_id": "2026-12-11-heavysoft-glutes-3-muscles",
+ "account": "@heavy.and.soft",
+ "post_at": "15:10",
+ "status": "post Fri 11 Dec 15:10 UK",
+ "new_format_test": "recreation: gymbratzzzz glute slideshow (114.8K / 3,796 saves; 28.2K 9.6×) in our score look, no shape promise"
+}

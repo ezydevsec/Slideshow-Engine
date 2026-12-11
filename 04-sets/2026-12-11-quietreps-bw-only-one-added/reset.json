@@ -1,0 +1,108 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "same bench. only one kept adding weight. #progressiveoverload #discipline #gymtok #consistency #gymmotivation",
+ "hook_type": "H same X, only one (stickmaxx 2.8M / 2.1M / 3.1M)",
+ "cover_style": "b&w photo",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/bench.png",
+   "lines": [
+    [
+     "same bench.",
+     96,
+     "white"
+    ],
+    [
+     "only one kept adding weight.",
+     56,
+     "accent"
+    ]
+   ],
+   "y": 0.34
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/plates.png",
+   "lines": [
+    [
+     "week 1: 60 kg. (example)",
+     54,
+     "white"
+    ],
+    [
+     "week 12: they're still 60. you're not.",
+     52,
+     "accent"
+    ]
+   ],
+   "y": 0.4
+  },
+  {
+   "type": "app",
+   "title": [
+    "the one who adds weight",
+    "is the one who wrote it down."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/seated.png",
+   "lines": [
+    [
+     "same gym. same hours.",
+     56,
+     "white"
+    ],
+    [
+     "different notebook.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-09/quiet/between-sets.png",
+   "lines": [
+    [
+     "progress needs",
+     56,
+     "grey"
+    ],
+    [
+     "a number to beat.",
+     62,
+     "white"
+    ]
+   ],
+   "y": 0.16
+  }
+ ],
+ "set_id": "2026-12-11-quietreps-bw-only-one-added",
+ "account": "@quiet.reps4",
+ "post_at": "22:30",
+ "status": "post Fri 11 Dec 22:30 UK",
+ "new_format_test": "recreation: stickmaxx 'Same bench. Only one progressively loaded.' (IG 2.8M) skeleton in our B&W look"
+}

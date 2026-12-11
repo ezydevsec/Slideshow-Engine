@@ -1,0 +1,68 @@
+{
+ "style": "manga",
+ "canvas": "1080x1350",
+ "look": "colour manga pages, story",
+ "account_type": "theme",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "manga panels generated with Higgsfield: AI label ON",
+ "caption": "ryo's exact upper day. screenshot it #anime #manga #gymtok #upperbody #workoutplan",
+ "hook_type": "H exact routine (story)",
+ "cover_style": "manga page",
+ "slides": [
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/calendar.png",
+   "title": [
+    "RYO'S EXACT",
+    "UPPER DAY.",
+    "SCREENSHOT IT."
+   ]
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-09/ryo/notebook.png",
+   "bubble": "six. that's all.",
+   "pos": "tr",
+   "box": "CHEST PRESS · PULLDOWN · SHOULDER PRESS · ROW · LATERAL RAISE · CURL",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "app",
+   "title": [
+    "",
+    "",
+    ""
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "panel": "01-app/brand/reset-2026-12-08/ryo/phone.png",
+   "box": "EVERY ONE HAS A NUMBER TO BEAT."
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/curl.png",
+   "bubble": "8. both sets.",
+   "pos": "tl",
+   "box": "2 HARD SETS EACH. 4–8 REPS. 3 MIN REST. BOTH SETS HIT 8 → +2.5 KG.",
+   "box_pos": "bottom"
+  },
+  {
+   "type": "panel",
+   "image": "01-app/brand/reset-2026-12-08/ryo/walkout.png",
+   "box": "TWICE A WEEK. SAME LIST. HEAVIER EVERY TIME HE EARNS IT.",
+   "box_pos": "top"
+  }
+ ],
+ "set_id": "2026-12-11-ryo-manga-exact-upper",
+ "account": "@ryo.lifts0",
+ "post_at": "23:40",
+ "status": "post Fri 11 Dec 23:40 UK",
+ "new_format_test": "gate pass 10 Dec: 'my exact split / exact routine'"
+}

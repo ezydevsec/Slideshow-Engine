@@ -1,0 +1,85 @@
+{
+ "style": "dump",
+ "canvas": "1080x1920",
+ "look": "founder photo dump, one plain line per photo",
+ "account_type": "founder",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "ai_images": false,
+ "ai_note": "real founder photos and a real app screen, nothing generated",
+ "caption": "how many exercises per muscle? i do one #gymtips #gymtok #hypertrophy #workoutplan #photodump",
+ "hook_type": "H comment question",
+ "cover_style": "photo dump question",
+ "slides": [
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p030.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "how many exercises per muscle? i do one. sometimes two.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "i used to do 5 for chest. none of them went up.",
+   "y": 0.14
+  },
+  {
+   "type": "app",
+   "title": [
+    "now one exercise, a target",
+    "on every set. i built that"
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "photo": {
+    "file": "p114.jpg"
+   }
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p111.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "same exercise for 12 weeks. you can see it climb.",
+   "y": 0.14
+  },
+  {
+   "type": "photo",
+   "photo": {
+    "file": "p045.jpg",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "text": "fewer exercises. heavier ones.",
+   "y": 0.14
+  }
+ ],
+ "set_id": "2026-12-11-ezyxbt-dump-how-many-exercises",
+ "account": "@ezyxbt",
+ "post_at": "23:20",
+ "status": "post Fri 11 Dec 23:20 UK",
+ "new_format_test": "comment question → hook (founder 11 Dec): bluebro #1 exercise per muscle (19.6K) / gymbratzzzz ('how many exercises a day?')"
+}
