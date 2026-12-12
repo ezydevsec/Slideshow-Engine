@@ -296,3 +296,8 @@ Bank:
 > {one-line lesson}
 > 
 > {closing line}
+- Hormozi additions (Ezy re-sent the slides on 12 Dec):
+  - **Core four:** pick one channel and get it working. On X that's free content plus warm outreach. No cold DMs, no ads.
+  - **Warm DMs:** each week, DM up to 5 builders who replied to Ezy twice or more. Keep it about them: a question about their build or an offer to swap notes. Never pitch or name the app.
+  - **Follow up, don't post and leave:** every brief opens with the reply-back list.
+  - **Track actions:** each brief ends with an action count (posts, replies, reply-backs, DMs) against the target of about 50 a day by the end of December.
