@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-13-earndapp-explainer-random-workouts
 
-**Status: APPROVED (founder 11 Dec: "test explainers on earndapp too"); Sun 13 Dec 23:00 UK (@earndapp, 3rd slot; 7-day explainer test, verdict Fri 18 Dec).**
+**Status: APPROVED (founder 11 Dec: "test explainers on earndapp too"); **moved to Tue 15 Dec 23:00 UK** (founder approved the swolotips calves-first explainer for Sun 13 Dec 23:00, 12 Dec) (@earndapp, 3rd slot; 7-day explainer test, verdict Fri 18 Dec).**
 
 - **Account:** @earndapp
 - **Upload:** `random-workouts.mp4` (voice + music baked in)
