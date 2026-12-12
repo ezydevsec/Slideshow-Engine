@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-13-earndapp-swolo-calves-first
 
-**Status: draft (needs founder OK). Founder link 12 Dec: "copy this format" (@swolotips). Slot: proposed @earndapp 23:00 in place of one explainer test day, or as an extra post.**
+**Status: APPROVED by founder 12 Dec, Sun 13 Dec 23:00 UK (@earndapp explainer-test slot).**
 
 - **Account:** @earndapp
 - **Upload:** `calves-first.mp4` (41.8 s, voice + music baked in)

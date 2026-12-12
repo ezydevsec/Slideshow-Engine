@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-17-liftstudies-stickfit-curl-halves
 
-**Status: draft, needs founder OK. Proposed slot Fri 18 Dec 19:30 UK.**
+**Status: APPROVED by founder 12 Dec, Fri 18 Dec 19:30 UK (ships once the full render passes the frame check).**
 
 - **Account:** @lift.studies
 - **Upload:** `video-endcard.mp4` (15 s comparison + 2.5 s App Store end card)
