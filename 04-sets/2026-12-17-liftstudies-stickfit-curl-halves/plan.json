@@ -1,0 +1,126 @@
+{
+ "style": "toon",
+ "fps": 30,
+ "colors": {
+  "a": "#2F5BEA",
+  "b": "#5C6165",
+  "w": "#111111",
+  "g": "#5C6165",
+  "dim": "#5C6165",
+  "track": "#E9EAEC",
+  "bg0": "#FFFFFF",
+  "bg1": "#FFFFFF",
+  "chipdark": "#FFFFFF"
+ },
+ "render": {
+  "outline": "#111111",
+  "plate_outline": "#111111"
+ },
+ "cover_t": 1.4,
+ "name": "liftstudies-curl-halves",
+ "duration": 15.0,
+ "title": "{a:Bottom half} vs {b:top half}.",
+ "subtitle": "Which grows more biceps?",
+ "sides": [
+  {
+   "label": "Bottom half",
+   "sub": "arm straight to 90\u00b0",
+   "color": "a",
+   "exercise": "curl",
+   "params": {
+    "dumbbell": 0.07
+   },
+   "range": [
+    0.0,
+    0.45
+   ],
+   "tempo": [
+    0.8,
+    0.1,
+    0.8,
+    0.25
+   ]
+  },
+  {
+   "label": "Top half",
+   "sub": "90\u00b0 to the top",
+   "color": "b",
+   "exercise": "curl",
+   "params": {
+    "dumbbell": 0.07
+   },
+   "range": [
+    0.45,
+    1.0
+   ],
+   "tempo": [
+    0.8,
+    0.1,
+    0.8,
+    0.25
+   ]
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.9,
+  "title_out": 2.0,
+  "verdict": 8.2,
+  "outro": 13.6
+ },
+ "weeks": {
+  "start": 2.0,
+  "each": 0.75,
+  "count": 8
+ },
+ "verdict": {
+  "title": "Bottom half won.",
+  "lines": [
+   {
+    "text": "More biceps near the elbow.",
+    "color": "a",
+    "at": 9.3
+   },
+   {
+    "text": "And more strength.",
+    "color": "a",
+    "at": 10.6
+   }
+  ]
+ },
+ "glow": [
+  {
+   "side": 0,
+   "muscles": [
+    "biceps"
+   ],
+   "from": 8.2,
+   "to": 13.6
+  }
+ ],
+ "source": {
+  "text": "Pedrosa et al., 2023 \u00b7 8 weeks \u00b7 19 untrained women \u00b7 one arm each \u00b7 ultrasound",
+  "at": 10.6
+ },
+ "music": {
+  "bpm": 96,
+  "seed": 11
+ },
+ "camera": {
+  "px_per_m": 330,
+  "target_z": 1.12,
+  "height": 1.12
+ },
+ "stage": {
+  "border": [
+   0,
+   560,
+   1080,
+   1560
+  ],
+  "spacing": 1.45
+ },
+ "layout": {
+  "title_size": 96,
+  "title_w": 960
+ }
+}
