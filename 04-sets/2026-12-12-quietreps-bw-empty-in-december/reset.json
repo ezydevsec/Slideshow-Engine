@@ -1,0 +1,108 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app \ud83d\udd0e Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "december. the gym is empty. good. same two sets. heavier than july. #discipline #gymtok #consistency #gymmotivation #progressiveoverload",
+ "hook_type": "H contrarian season (everyone stops in december)",
+ "cover_style": "b&w photo, street",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/street.png",
+   "lines": [
+    [
+     "december.",
+     120,
+     "white"
+    ],
+    [
+     "the gym is empty. good.",
+     64,
+     "accent"
+    ]
+   ],
+   "y": 0.34
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/row.png",
+   "lines": [
+    [
+     "same two sets as july.",
+     58,
+     "white"
+    ],
+    [
+     "heavier.",
+     72,
+     "accent"
+    ]
+   ],
+   "y": 0.68
+  },
+  {
+   "type": "app",
+   "title": [
+    "no one sees the numbers.",
+    "except you."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/seated.png",
+   "lines": [
+    [
+     "everyone starts in january.",
+     54,
+     "white"
+    ],
+    [
+     "you never stopped.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.16
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/door.png",
+   "lines": [
+    [
+     "go home.",
+     60,
+     "grey"
+    ],
+    [
+     "come back thursday.",
+     56,
+     "white"
+    ]
+   ],
+   "y": 0.16
+  }
+ ],
+ "set_id": "2026-12-12-quietreps-bw-empty-in-december",
+ "account": "@quiet.reps4",
+ "post_at": "22:30",
+ "status": "post Sat 12 Dec 22:30 UK",
+ "new_format_test": "season hook: december empty gym (new hook on the go-quiet B&W skeleton)"
+}
