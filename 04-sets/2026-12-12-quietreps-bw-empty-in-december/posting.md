@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-12-quietreps-bw-empty-in-december
 
-**Status: draft for Sat 12 Dec 22:30 UK (needs founder OK).**
+**Status: APPROVED (founder 12 Dec: keep the slideshow), Sat 12 Dec 22:30 UK.**
 
 - **Account:** @quiet.reps4
 - **Upload:** `final/preview/slide-01.jpg … slide-05.jpg`
