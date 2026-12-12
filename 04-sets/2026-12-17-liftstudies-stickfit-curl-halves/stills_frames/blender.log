@@ -1,0 +1,25 @@
+built scene in 0.1s
+Blender 4.2.9 LTS (hash a10f621e649a built 2025-04-15 01:46:41)
+Fra:1 Mem:76.46M (Peak 79.55M) | Time:00:02.31 | Rendering 1 / 24 samples
+Fra:1 Mem:76.46M (Peak 79.55M) | Time:00:08.90 | Rendering 24 / 24 samples
+Saved: '/home/user/Slideshow-Engine/04-sets/2026-12-17-liftstudies-stickfit-curl-halves/stills_frames/f_0001.png'
+Time: 00:09.13 (Saving: 00:00.20)
+
+Fra:2 Mem:76.46M (Peak 76.46M) | Time:00:01.46 | Rendering 1 / 24 samples
+Fra:2 Mem:76.46M (Peak 76.46M) | Time:00:07.47 | Rendering 24 / 24 samples
+Saved: '/home/user/Slideshow-Engine/04-sets/2026-12-17-liftstudies-stickfit-curl-halves/stills_frames/f_0002.png'
+Time: 00:07.75 (Saving: 00:00.23)
+
+Fra:3 Mem:76.46M (Peak 76.46M) | Time:00:01.33 | Rendering 1 / 24 samples
+Fra:3 Mem:76.46M (Peak 76.46M) | Time:00:07.36 | Rendering 24 / 24 samples
+Saved: '/home/user/Slideshow-Engine/04-sets/2026-12-17-liftstudies-stickfit-curl-halves/stills_frames/f_0003.png'
+Time: 00:07.60 (Saving: 00:00.19)
+
+Fra:4 Mem:76.46M (Peak 76.46M) | Time:00:01.43 | Rendering 1 / 24 samples
+Fra:4 Mem:76.46M (Peak 76.46M) | Time:00:07.50 | Rendering 24 / 24 samples
+Saved: '/home/user/Slideshow-Engine/04-sets/2026-12-17-liftstudies-stickfit-curl-halves/stills_frames/f_0004.png'
+Time: 00:07.77 (Saving: 00:00.19)
+
+
+Blender quit
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
