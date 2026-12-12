@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-12 (founder: "ryos format, visuals seems ass" → picked "Ranking cards, skip today"): **Ryo's manga look is dropped** (8–11 Dec, 575–624, never 1.5×). Ryo posts **ranking cards** (`rank_render.py`: white, colour Ryo cutouts, yellow #FFD60A only), the @arrowfitnessapp "ranking every X exercise. sorry, Y fans." series, from Sun 13 Dec; 7-day check Sat 19 Dec. Ryo skipped Sat 12 Dec.
+
 - 2026-12-12 (founder: "i dont feel like its good posting slideshows in that format for dale, videos are cool but not slideshows"): **@whatif.overload posts no stickfit-stills slideshows.** Dale's stickfit look is video only (`stickfit-reel` make.py, ~33 min per 16 s render here, + 2.5 s App Store end card). The two Sat 12 Dec Dale slideshows (half reps, never wrote it down) were re-made as videos. Dale's other 1–2 daily slots get a different format until one is chosen (no stickfit stills).
 
 - 2026-12-11 (founder: "lets do 3 accounts per phone", then "scrap heavy and soft and first12weeks"; log out, don't delete): **@heavy.and.soft and @first12weeks are scrapped** (median 83 and 188 views vs ~550 on the older accounts): logged out on the phone, accounts kept (not deleted), no new sets; their unposted sets are parked. **6 accounts on 2 phones, 3 each:** main phone (oldest accounts) **@earndapp, @ezyxbt, @ryo.lifts0**; phone 2 **@quiet.reps4, @whatif.overload, @lift.studies**. Moved accounts: log out on the main phone, log in once on phone 2, 10–15 min of scrolling in that niche before the next post. The 15 Dec check compares views before and after the move.

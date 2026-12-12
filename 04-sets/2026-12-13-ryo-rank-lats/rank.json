@@ -1,0 +1,105 @@
+{
+ "set_id": "2026-12-13-ryo-rank-lats",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "19:40",
+ "status": "draft for Sun 13 Dec 19:40 UK (needs founder OK)",
+ "caption": "ranking every lat exercise. sorry, pull-up fans. agree? 👇 #backday #lats #gymtok #gymtips #tierlist",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series 14–18K, 4–5.6x)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 1 (manga look dropped 12 Dec; 7-day check Sat 19 Dec)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "lat exercise.",
+   "sorry": "sorry, pull-up fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "lat pulldown",
+       "pulldown"
+      ],
+      [
+       "single-arm row",
+       "single-arm-row"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "straight-arm pulldown",
+       "straight-arm-pulldown"
+      ],
+      [
+       "pull-up",
+       "pull-up"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "barbell row",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "deadlift",
+       "deadlift"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "S tier only counts",
+    "if the weight goes up."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "lat pulldown",
+   "pose": "pulldown",
+   "line": "pick the load. 8 clean reps. then add weight. no swinging.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "single-arm row",
+   "pose": "single-arm-row",
+   "line": "one side at a time. long pull, elbow to the hip.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "pull-up",
+   "pose": "pull-up",
+   "line": "great. until you can't add weight in small steps. sorry.",
+   "n": "A tier"
+  }
+ ]
+}

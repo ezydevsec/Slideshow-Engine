@@ -1,0 +1,100 @@
+{
+ "set_id": "2026-12-13-ryo-rank-shoulders",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "23:40",
+ "status": "draft for Sun 13 Dec 23:40 UK (needs founder OK)",
+ "caption": "ranking every shoulder exercise. sorry, front raise fans. where's yours? 👇 #shoulderday #delts #gymtok #gymtips #tierlist",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series 14–18K, 4–5.6x)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 1 (manga look dropped 12 Dec; 7-day check Sat 19 Dec)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "shoulder exercise.",
+   "sorry": "sorry, front raise fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "lateral raise",
+       "lateral-raise"
+      ],
+      [
+       "reverse fly",
+       "reverse-fly"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "machine shoulder press",
+       "shoulder-press"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "barbell overhead press",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "front raise",
+       "front-raise"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "log every set",
+    "without unlocking your phone."
+   ],
+   "shot": "01-app/assets/demos/lock-screen-frame0.png"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "lateral raise",
+   "pose": "lateral-raise",
+   "line": "the side delt. pressing doesn't do much for it.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "reverse fly",
+   "pose": "reverse-fly",
+   "line": "rear delts. the part almost nobody trains.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "front raise",
+   "pose": "front-raise",
+   "line": "your presses already hit the front. skip it.",
+   "n": "C tier"
+  }
+ ]
+}
