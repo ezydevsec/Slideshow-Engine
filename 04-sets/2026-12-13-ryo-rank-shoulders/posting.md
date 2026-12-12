@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-13-ryo-rank-shoulders
 
-**Status: draft for Sun 13 Dec 23:40 UK (needs founder OK).**
+**Status: APPROVED (founder 12 Dec: "ill post it today"). Posting Sat 12 Dec 23:40 UK (moved up from Sun 13 Dec; Ryo's 12 Dec skip cancelled).**
 
 - **Account:** @ryo.lifts0
 - **Upload:** `final/preview/slide-01.jpg … slide-06.jpg`
