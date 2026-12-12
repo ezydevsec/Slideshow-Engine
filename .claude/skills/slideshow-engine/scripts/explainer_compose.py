@@ -69,6 +69,21 @@ def app_frame(sc, set_dir, cache):
     return cache["app_img"].copy()
 
 
+def card_frame(sc):
+    """Full-screen title card (swolotips 'Week One'): first line ink, second line accent."""
+    img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img); lines = sc["card"].split("\n"); f = F(BOLD, 190)
+    y0 = H / 2 - (len(lines) - 1) * 110
+    for i, ln in enumerate(lines): d.text((W / 2, y0 + i * 220), ln, font=f, fill=LIME if i == len(lines) - 1 else INK, anchor="mm")
+    return img
+
+
+def captions_word(d, words, t):
+    """One word at a time, big, top centre (swolotips)."""
+    w = next((w for w in words if w[0] - 0.02 <= t < w[1] + 0.12), None)
+    if not w: return
+    f = F(BOLD, 96); d.text((W / 2, 270), w[2].strip(), font=f, fill=INK, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+
+
 def captions(d, words, t):
     # groups of up to 3 words, broken at punctuation; the group containing t is shown, the spoken word boxed
     groups, cur = [], []
@@ -143,18 +158,18 @@ def main(set_dir):
         t = i / FPS
         cur = [s for s in scenes if s["t0"] <= t < s["t1"]] or [scenes[-1]]
         sc = cur[-1]
-        fr = app_frame(sc, set_dir, cache) if sc.get("app") else scene_frame(imgs[sc["image"]], sc, t)
+        fr = app_frame(sc, set_dir, cache) if sc.get("app") else card_frame(sc) if sc.get("card") else scene_frame(imgs[sc["image"]], sc, t)
         idx = scenes.index(sc)
-        if idx > 0 and t - sc["t0"] < 0.25 and not scenes[idx - 1].get("app"):   # short crossfade from the previous scene
+        if idx > 0 and t - sc["t0"] < 0.25 and not scenes[idx - 1].get("app") and not scenes[idx - 1].get("card") and not sc.get("card"):   # short crossfade from the previous scene
             prev = scenes[idx - 1]; pf = scene_frame(imgs[prev["image"]], prev, t) if prev.get("image") else app_frame(prev, set_dir, cache)
             fr = Image.blend(pf, fr, (t - sc["t0"]) / 0.25)
-        if not sc.get("app"):   # darken the top for captions
+        if not sc.get("app") and not sc.get("card"):   # darken the top for captions
             grad = Image.new("L", (1, H)); [grad.putpixel((0, y), int(170 * max(0, 1 - y / 560))) for y in range(H)]
             fr = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), fr, grad.resize((W, H)))
         d = ImageDraw.Draw(fr, "RGBA")
         for o in sp.get("overlays", []):
             if o["t0"] <= t <= o["t1"]: overlay(fr, d, o, t)
-        captions(d, words, t)
+        if not sc.get("card") and not sc.get("no_caps"): (captions_word if sp.get("caption_mode") == "word" else captions)(d, words, t)
         pr.stdin.write(fr.tobytes())
     pr.stdin.close(); pr.wait()
     v = path(sp["voice"], set_dir); args = ["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", v]
