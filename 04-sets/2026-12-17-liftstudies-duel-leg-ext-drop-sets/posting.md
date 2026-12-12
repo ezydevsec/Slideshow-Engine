@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-17-liftstudies-duel-leg-ext-drop-sets
 
-**Status: draft, needs founder OK. Proposed slot Thu 17 Dec 19:30 UK** (13–16 Dec are the approved explainers).
+**Status: APPROVED by founder 12 Dec, Thu 17 Dec 19:30 UK.** (13–16 Dec are the approved explainers).
 
 - **Account:** @lift.studies
 - **Upload:** `leg-ext-drop-sets.mp4` (45 s, narrated, App Store end card)
