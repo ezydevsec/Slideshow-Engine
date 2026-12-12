@@ -1,6 +1,6 @@
 # IG reel — "It's a gym, not school." animated gym mini-drama #2 (@earnd_app, Instagram)
 
-status: draft, needs founder OK
+status: posted on IG by founder Fri 11 Dec
 post: Fri 11 Dec 19:00 UK, Instagram Reels, @earnd_app
 format: same skeleton as #1 "Two sets." (28.3K on IG vs 610 on TikTok): mocked → calm reply → 12 weeks later → mocker humbled → his own line comes back
 file: `ep2-notes.mp4` (33 s: 30 s episode with voiced dialogue + 3 s end card)

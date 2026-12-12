@@ -1,6 +1,6 @@
 # IG reel — "Scrolling between sets?" animated gym mini-drama #3 (@earnd_app, Instagram)
 
-status: draft, needs founder OK
+status: IG Sat 12 Dec 19:00 (zip "earnd_app IG 12 Dec"); same file on @earndapp TikTok 19:00
 post: Fri 11 Dec 21:00 UK, Instagram Reels, @earnd_app
 format: same skeleton as #1 "Two sets." (28.3K on IG vs 610 on TikTok): mocked → calm reply → 12 weeks later → mocker humbled → his own line comes back
 file: `ep3-rest.mp4` (33 s: 30 s episode with voiced dialogue + 3 s end card)
