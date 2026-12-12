@@ -9,4 +9,4 @@
 - **Caption:** bottom half or top half of the curl? 19 women, 8 weeks, one arm each. the bottom half grew more biceps near the elbow and got stronger. mid-biceps: about the same. source: Pedrosa et al. 2023 #biceps #armday #curls #exercisescience #gymtok
 - **REPLY:** Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 - **AI-generated content label:** OFF (figures posed by code and rendered in Blender, words drawn by code, generated beat by code)
-- **Frame check:** pending full render.
+- **Frame check (2 fps, 12 Dec):** passed. The bottom-half figure goes from a straight arm to about 90° and never higher; the top-half figure stays between 90° and the top the whole clip; only the bottom-half biceps glows at the verdict.
