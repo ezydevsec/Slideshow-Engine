@@ -10,6 +10,7 @@ duel.json: {"out": "x.mp4", "clip": "hf/clip.mp4", "voice": "voice/vo.mp3", "voi
   "week": [3.5, 9.0, 8],                         # counter "WEEK n" from t0 to t1 up to n
   "scan": [11.5, 13.5],                           # horizontal scan sweep over the figures
   "bars": {"t": [15.0, 17.5], "x": [300, 780], "base": 1500, "h": 260, "values": [6.9, 12.4], "cols": ["grey", "acc"], "badge": "×2"},
+  "accent": "#2F5BEA",                           # optional: replaces the orange accent with the account colour
   "cite": "Schoenfeld et al. 2018, Eur J Sport Sci · 30 men new to lifting · 8 weeks"}
 Captions are 1–3 words from faster-whisper, condensed bold caps (Oswald) at the top. Real study numbers only; the end card carries the App Store card.
 """
@@ -37,7 +38,8 @@ def osw(size, bold=True):
 def boxed(d, text, cx, y, size, col, filled=False):
     f = osw(size); tw = d.textlength(text, font=f); x = cx - tw / 2
     c = COL.get(col, col)
-    if filled: d.rectangle([x - 10, y - 4, x + tw + 10, y + size * 1.18], fill=c); d.text((x, y - size * 0.08), text, font=f, fill=(10, 10, 12))
+    ink = (10, 10, 12) if (0.3 * c[0] + 0.59 * c[1] + 0.11 * c[2]) > 140 else (245, 246, 250)
+    if filled: d.rectangle([x - 10, y - 4, x + tw + 10, y + size * 1.18], fill=c); d.text((x, y - size * 0.08), text, font=f, fill=ink)
     else: d.rectangle([x - 10, y - 4, x + tw + 10, y + size * 1.18], outline=c, width=4); d.text((x, y - size * 0.08), text, font=f, fill=c)
 
 
@@ -59,10 +61,16 @@ def caption(d, text, hl):
 
 def render(set_dir):
     sp = json.load(open(os.path.join(set_dir, "duel.json")))
+    if sp.get("accent"):  # account palette (e.g. @lift.studies study blue #2F5BEA)
+        h = sp["accent"].lstrip("#"); COL["acc"] = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+    if sp.get("accent2"):  # replaces the yellow highlight / week / badge colour, so the video stays in one palette
+        h = sp["accent2"].lstrip("#"); COL["yellow"] = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
     vo = os.path.join(set_dir, sp["voice"]); v0 = sp.get("voice_start", 0.2)
     vdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vo], capture_output=True, text=True).stdout)
     body = v0 + vdur + 0.4; T = body + sp.get("tail", 2.5); n = int(T * FPS)
     caps = words_for(vo, v0)
+    fixes = sp.get("caption_fix", {})  # e.g. {"3 .7%": "3.7%"}: whisper splits decimals
+    caps = [(a, b, next((txt.replace(k, v) for k, v in fixes.items() if k in txt), txt)) for a, b, txt in caps]
     out = os.path.join(set_dir, sp["out"]); tmpv = out + ".video.mp4"
     pr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", tmpv], stdin=subprocess.PIPE)
@@ -76,7 +84,7 @@ def render(set_dir):
         t = k / FPS
         if t >= body: pr.stdin.write(end.tobytes()); continue
         img = next(it).copy(); d = ImageDraw.Draw(img)
-        d.rounded_rectangle([W - 190, 40, W - 50, 84], 22, fill=COL["acc"]); f = osw(30); d.text((W - 120 - d.textlength("SCIENCE", font=f) / 2, 42), "SCIENCE", font=f, fill=(10, 10, 12))
+        d.rounded_rectangle([W - 190, 40, W - 50, 84], 22, fill=COL["acc"]); f = osw(30); d.text((W - 120 - d.textlength("SCIENCE", font=f) / 2, 42), "SCIENCE", font=f, fill=(245, 246, 250) if sum(COL["acc"]) < 420 else (10, 10, 12))
         for txt, x, y, c in sp.get("labels", []): boxed(d, txt, x, y, 40, c)
         if wk and wk[0] <= t <= wk[1] + 0.8:
             nwk = min(wk[2], 1 + int((t - wk[0]) / max(1e-3, (wk[1] - wk[0])) * (wk[2] - 1)))
@@ -95,7 +103,8 @@ def render(set_dir):
                 d.rectangle([x - bw, base - h, x + bw, base], fill=COL[c])
                 boxed(d, f"+{v * p:.1f}{bars.get('unit', '%')}", x, base - h - 90, 50 if len(bars["x"]) > 2 else 56, c, filled=(c != "grey"))
             if bars.get("badge") and t >= bars["t"][-1] + 1.2:
-                boxed(d, bars["badge"], min(bars["x"][-1] + 150, W - 70), bars["base"] - bars["h"] - 40, 60, "yellow", filled=True)
+                bx, by = bars.get("badge_xy", (min(bars["x"][-1] + 150, W - 70), bars["base"] - bars["h"] - 40))
+                boxed(d, bars["badge"], bx, by, 60, "yellow", filled=True)
         for a, b, txt in caps:
             if a <= t < b: caption(d, txt, sp.get("highlight", {}))
         if sp.get("cite"):

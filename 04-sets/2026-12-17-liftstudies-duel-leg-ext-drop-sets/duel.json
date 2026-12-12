@@ -1,0 +1,80 @@
+{
+ "account": "@lift.studies",
+ "status": "draft, for approval",
+ "ai_images": true,
+ "ai_note": "figures Higgsfield GPT Image (still, slow zoom by code, no AI motion), narration ElevenLabs (Brooks): AI label ON",
+ "out": "leg-ext-drop-sets.mp4",
+ "clip": "hf/clip.mp4",
+ "voice": "voice/vo.mp3",
+ "voice_start": 0.2,
+ "music": "audio/music.mp3",
+ "music_db": -16,
+ "tail": 2.8,
+ "accent": "#2F5BEA",
+ "accent2": "#8FB0FF",
+ "format": "narrated study duel (@dialedlift layout; their 'normal sets or drop sets on leg extensions' 344K, 9 Dec), recreated with the study re-verified from the full text",
+ "topic_source": "Varović et al. 2021, Sports 9(9):119 (PMID 34564324, PMC8473065, verified 12 Dec): 16 recreationally active men, 8 weeks, one leg drop sets vs one leg traditional sets on leg extensions, ultrasound; rectus femoris CSA at 30% of length +17.7% vs +3.7%, at 50% +8.3% vs +3.6%, no difference at 70% or in the vastus lateralis",
+ "highlight": {
+  "drop sets": "acc",
+  "failure": "yellow",
+  "top of the quad": "acc",
+  "five times": "yellow",
+  "hip": "acc",
+  "no difference": "yellow",
+  "easy": "yellow"
+ },
+ "labels": [
+  [
+   "NORMAL SETS",
+   270,
+   555,
+   "white"
+  ],
+  [
+   "DROP SETS",
+   810,
+   555,
+   "acc"
+  ]
+ ],
+ "week": [
+  5.3,
+  7.4,
+  8
+ ],
+ "scan": [
+  18.9,
+  20.5
+ ],
+ "bars": {
+  "t": [
+   21.8,
+   26.0
+  ],
+  "x": [
+   270,
+   810
+  ],
+  "base": 1500,
+  "h": 260,
+  "values": [
+   3.7,
+   17.7
+  ],
+  "cols": [
+   "grey",
+   "acc"
+  ],
+  "badge": "×4.8",
+  "badge_xy": [
+   540,
+   1330
+  ]
+ },
+ "cite": "Varović et al. 2021, Sports · 16 men · 8 weeks · one leg each · ultrasound, upper quad",
+ "caption_fix": {
+  "3 .7%": "3.7%",
+  "17 .7.": "17.7%",
+  "17 .7": "17.7%"
+ }
+}
