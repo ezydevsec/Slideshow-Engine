@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-12 (founder, screenshot of Ryo's reverse-fly card: "make sure u don't do this with the shirt on future posts"): **clothing must be complete and consistent in every character image.** The reverse-fly pose drew Ryo's white tank top only at the front and sides with a bare back between the straps. The pose check now covers clothing as well as form: the outfit matches the character sheet from every angle (Ryo: white tank top covers the whole back, black shorts, wrist wraps), no missing or see-through fabric, no garment that changes between slides. Back views get the closest look. A pose that fails is redrawn before it's used (reverse-fly redrawn 12 Dec).
+
 - 2026-12-12 (founder: "ryos format, visuals seems ass" → picked "Ranking cards, skip today"): **Ryo's manga look is dropped** (8–11 Dec, 575–624, never 1.5×). Ryo posts **ranking cards** (`rank_render.py`: white, colour Ryo cutouts, yellow #FFD60A only), the @arrowfitnessapp "ranking every X exercise. sorry, Y fans." series, from Sat 12 Dec (founder posted the first 3 that evening, 17:40 / 19:40 / 23:40); 7-day check Fri 18 Dec.
 
 - 2026-12-12 (founder: "i dont feel like its good posting slideshows in that format for dale, videos are cool but not slideshows"): **@whatif.overload posts no stickfit-stills slideshows.** Dale's stickfit look is video only (`stickfit-reel` make.py, ~33 min per 16 s render here, + 2.5 s App Store end card). The two Sat 12 Dec Dale slideshows (half reps, never wrote it down) were re-made as videos. Dale's other 1–2 daily slots get a different format until one is chosen (no stickfit stills).
