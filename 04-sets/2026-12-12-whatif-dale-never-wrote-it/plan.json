@@ -1,0 +1,108 @@
+{
+ "name": "dale-never-wrote-it",
+ "style": "toon",
+ "fps": 30,
+ "duration": 16.0,
+ "colors": {
+  "a": "#85D3FA",
+  "b": "#E5484D"
+ },
+ "title": "{a:You} vs {b:Dale}.",
+ "subtitle": "What if you never wrote it down?",
+ "sides": [
+  {
+   "label": "You",
+   "sub": "writes it down",
+   "color": "a",
+   "exercise": "squat",
+   "params": {
+    "depth": 0.9,
+    "plates": "heavy"
+   },
+   "tempo": [
+    1.0,
+    0.1,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "label": "Dale",
+   "sub": "guesses",
+   "color": "b",
+   "exercise": "squat",
+   "params": {
+    "depth": 0.9,
+    "plates": "light"
+   },
+   "tempo": [
+    1.0,
+    0.1,
+    0.9,
+    0.3
+   ],
+   "offset": 0.4
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.9,
+  "title_out": 2.0,
+  "verdict": 10.6,
+  "outro": 15.0
+ },
+ "weeks": {
+  "start": 2.0,
+  "each": 1.0,
+  "count": 8
+ },
+ "verdict": {
+  "title": "Dale: still 40 kg.",
+  "lines": [
+   {
+    "text": "Dale: 16 guesses.",
+    "color": "b",
+    "at": 11.6
+   },
+   {
+    "text": "You: every set written down.",
+    "color": "a",
+    "at": 12.6
+   }
+  ]
+ },
+ "cover_t": 1.4,
+ "music": {
+  "bpm": 100,
+  "seed": 17
+ },
+ "metrics": [
+  {
+   "name": "Guesses",
+   "values": [
+    1,
+    16
+   ],
+   "labels": [
+    "0",
+    "16"
+   ],
+   "chip": "Dale wins",
+   "chip_color": "b",
+   "at": 10.9
+  },
+  {
+   "name": "Weight added",
+   "values": [
+    70,
+    2
+   ],
+   "labels": [
+    "earned",
+    "+0 kg"
+   ],
+   "chip": "You win",
+   "chip_color": "a",
+   "at": 11.6
+  }
+ ]
+}
