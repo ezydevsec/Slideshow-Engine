@@ -58,3 +58,11 @@
 ## 10 Dec 2026: @whatif.overload pixel Dale dropped (7-day rule)
 - Ran 4–10 Dec: 9 pixel posts, median 532 (0.91× the account median), range 490–597, vs the 3D Dale median 580–645. The pixel remake of the 1,432 "sweat" post got 490.
 - Replaced with a new look (founder, option A): stickfit toon "You vs Dale." mannequins (Blender, code-posed), from Fri 11 Dec. 7-day check Thu 17 Dec.
+
+## 12 Dec 2026: Ryo manga look dropped (founder: "ryos format, visuals seems ass")
+- Ran 8–11 Dec: manga story pages, views 575–624 (old man 591, pulldown 624, bench 584, swing curl 621, arnold split 578, exact upper 575, machines cheating 594; "stopped failure" removed from the profile). Never beat the 1.5× bar; Ryo's best posts are still the colour tier lists (lats 1,082, biceps 1,047).
+- The 2 unposted manga sets (abs ranked, one exercise) are parked. Ryo skipped Sat 12 Dec.
+- Replaced with **ranking cards** (founder pick): `rank_render.py`, white cards, colour Ryo cutouts, yellow #FFD60A only, @arrowfitnessapp "ranking every X exercise. sorry, Y fans." series. Day 1 Sun 13 Dec (chest / lats / shoulders); 7-day check Sat 19 Dec.
+
+## 12 Dec 2026: Dale stickfit-stills slideshows dropped (founder: "videos are cool but not slideshows")
+- Posted 11 Dec: Dale leg day (stills) 517 (0.91×). Half reps + never wrote it down re-made as videos before posting. Dale's stickfit look is video only.

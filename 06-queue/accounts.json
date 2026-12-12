@@ -1,419 +1,419 @@
 {
-  "_readme": "Account settings for every posting account. Every set's slides.json names exactly one account by handle. Use that account's voice and visual template, and end with its CTA for the current phase. Readiness is checked per account (scripts/account_status.py): a field in an account's `required` list that is null or contains 'TO CONFIRM' blocks only that account's content. `bio` is advisory: unconfirmed bios produce a warning, not a block.",
-  "phase": "launched",
-  "launch": {
-    "download_url": "https://apps.apple.com/app/id6838016180",
-    "note": "Live on the App Store since 25 Nov 2026 (content brief 29 Nov): UK, US, Canada, Australia and more; NOT in the EU yet (Apple trader check) — don't target EU audiences. Say 'search EARND Hypertrophy'.",
-    "app_store_name": "EARND: Hypertrophy Tracker"
+ "_readme": "Account settings for every posting account. Every set's slides.json names exactly one account by handle. Use that account's voice and visual template, and end with its CTA for the current phase. Readiness is checked per account (scripts/account_status.py): a field in an account's `required` list that is null or contains 'TO CONFIRM' blocks only that account's content. `bio` is advisory: unconfirmed bios produce a warning, not a block.",
+ "phase": "launched",
+ "launch": {
+  "download_url": "https://apps.apple.com/app/id6838016180",
+  "note": "Live on the App Store since 25 Nov 2026 (content brief 29 Nov): UK, US, Canada, Australia and more; NOT in the EU yet (Apple trader check) — don't target EU audiences. Say 'search EARND Hypertrophy'.",
+  "app_store_name": "EARND: Hypertrophy Tracker"
+ },
+ "palette": {
+  "black": "#0B0C0D",
+  "lime": "#C6FF3D",
+  "white": "#F5F4F0",
+  "secondary": "#8A8E92",
+  "tertiary": "#5C6165",
+  "card": "#1C1E20",
+  "stroke": "#2A2D30",
+  "status": "content brief, founder 2026-11-24 (was #0B0B0B / #C6FF00 / #FFFFFF)"
+ },
+ "global_rules": [
+  "Never invent user experiences, testimonials, or independent endorsements, on any account.",
+  "Never present our own promotional pages as independent recommendations. Every account owned or run by us discloses that tie.",
+  "Every post needs approval in chat before it is queued, and approval before it publishes.",
+  "Our accounts never comment on, like, or reply to each other's posts.",
+  "@earndapp and @ezyxbt run in parallel (approved 2026-10-24). Don't add theme pages or more posting workload until a format shows repeatable results."
+ ],
+ "types": {
+  "brand": "The official EARND account. Speaks as EARND: direct product language.",
+  "founder": "The founder's personal account. First person as the person building EARND. Only real experiences the founder has confirmed.",
+  "theme": "A topic page run by the EARND team. Useful content first; any EARND mention is clearly our own product, never a neutral recommendation."
+ },
+ "accounts": [
+  {
+   "handle": "@earndapp",
+   "type": "brand",
+   "status": "active",
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "inactive_platforms": [
+    "instagram (inactive until confirmed)"
+   ],
+   "posting_tool_ids": {},
+   "required": [
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "voice": "Lowercase hooks in the audience's language; the app slide onward in direct EARND product language (\"EARND shows...\", \"EARND puts...\"). No first-person user claims. Content brief 2026-11-24: direct, confident, a bit blunt, short sentences, numbers over adjectives, no hype words.",
+   "visual_template": {
+    "name": "black-and-lime",
+    "canvas": "1080x1920",
+    "bg": "#0B0C0D",
+    "hook_and_cta_text": "#C6FF3D",
+    "middle_text": "#F5F4F0",
+    "app_slide": "real current app screen in a stroked phone frame (#2A2D30), one lime #C6FF3D highlight",
+    "text_mode": "plain (app slide: background)",
+    "account_mark": "none: no handle/logo tag on slides (founder, 2026-10-30)",
+    "mascot_note": "No mascot on @earndapp (content brief, founder 2026-11-24).",
+    "palette": "bg #0B0C0D, text #F5F4F0, grey #8A8E92, ONE accent: lime #C6FF3D (hook word, checkmarks, active caption word, 'example' pill). Lime is @earndapp's only: no other account uses it except inside real app screens and the App Store card.",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "cta": {
+    "prelaunch": "Coming soon to iPhone. Follow for the launch.",
+    "launched": "EARND is on the App Store. Search EARND Hypertrophy or tap the link in bio.",
+    "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
+   },
+   "disclosure": "The account is EARND itself.",
+   "bio": "The 4-day upper/lower app. See what to beat every set. Launching soon.",
+   "personas": [
+    "Persona 1: The inconsistent tracker",
+    "Persona 2: The busy returning lifter"
+   ],
+   "bio_note": "set on TikTok by the founder 2026-10-29",
+   "content_mix": "Mixed content (founder, 2026-11-04): mascot edu slideshows (edu_render.py) plus mascot videos: Earnie demonstrating exercises (Kling image-to-video from 01-app/brand/poses/, wrong vs right, captions, real app screen at the end) or approved slideshows turned into videos (ffmpeg, 0 credits). Daily volume (founder, 2026-11-06): 3–5 posts: 2–4 slideshows + exactly 1 video a day, at least one post a new-format test.",
+   "volume": "1 video + 2 slideshows a day (founder, 2026-11-14)",
+   "bio_proposal": "The 4-day upper/lower app. Gym science, simulated. Launching soon.",
+   "daily_video": "study race A vs B (founder 2026-11-15: copy @appforthegym's format straight away; our own studies and look)",
+   "persona": "Persona (founder 2026-12-01, Duolingo lesson: one running trait, every post): the blunt coach who only trusts numbers. Short, flat statements; never hypes, never jokes at the viewer; every post lands on one number in lime."
   },
-  "palette": {
-    "black": "#0B0C0D",
-    "lime": "#C6FF3D",
-    "white": "#F5F4F0",
-    "secondary": "#8A8E92",
-    "tertiary": "#5C6165",
-    "card": "#1C1E20",
-    "stroke": "#2A2D30",
-    "status": "content brief, founder 2026-11-24 (was #0B0B0B / #C6FF00 / #FFFFFF)"
+  {
+   "handle": "@ezyxbt",
+   "type": "founder",
+   "status": "active",
+   "platforms": [
+    "tiktok"
+   ],
+   "inactive_platforms": [
+    "instagram (inactive until confirmed)"
+   ],
+   "posting_tool_ids": {},
+   "required": [
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "voice": "Direct, casual, first person, as EARND's founder. Only experiences the founder has confirmed as real.",
+   "visual_template": {
+    "name": "native-tip-9x16",
+    "canvas": "1080x1920",
+    "renderer": ".claude/skills/slideshow-engine/scripts/native_render.py (native.json)",
+    "reference": "02-research/formats/native-tip-slideshow.md (@gymbratzzzz / @mayaviefit)",
+    "images": "Cover and backgrounds: the founder's real photos (closed library, 01-app/founder-photo-catalog.md; minor edits only, never the face). Exercise slides: generated anatomy diagrams from 01-app/brand/anatomy/ (AI label on).",
+    "text": "TikTok-native: white centred text with soft shadow, white pill labels. Lowercase, casual, first person.",
+    "slide_count_labels": false,
+    "earnd_promotion": "Second-to-last slide only: 'real tip' slide with a real EARND screenshot, disclosed as the founder's app. Earlier slides don't mention EARND.",
+    "account_mark": "none",
+    "note": "Approved by the founder 2026-11-01, replacing founder-photo-edu-3x4 (1080x1350).",
+    "palette": "founder's real photos (or his character's scenes), white text with soft shadow, white 'example' pill with black text. No lime, gold or any colour accent in our text.",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "cta": {
+    "prelaunch": "i'm building EARND. coming soon to iPhone.",
+    "launched": "i built EARND. search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
+   },
+   "disclosure": "Founder account: first person, he says he's building EARND.",
+   "bio": "Building EARND\nThe app that plans every set\n🔎 Search EARND Hypertrophy",
+   "bio_proposed": "Training + building EARND (@earndapp). The splits and rules I actually use.",
+   "personas": "Not set. Founder content follows the founder's real training, not a persona.",
+   "bio_note": "Founder confirmed 2026-11-04 that the @EARND bio link is correct.",
+   "content_mix": "Photo posts only (founder, 2026-11-04). Daily (founder, 2026-11-06): 3–5 posts: 2–4 native-tip slideshows (half of them 5-slide length tests) + 1 one-liner photo (single image, one line, no app slide, no CTA, no caption; founder, 2026-11-05; 02-research/formats/oneliner-photo.md).",
+   "caption_style": "Slideshows: first-person caption line (the hook in his words) + 3–5 hashtags. Never hashtags only (founder, 2026-11-04). One-liner photos: no caption at all (founder, 2026-11-05).",
+   "volume": "3 photo posts a day, at least 1 a new-format test every day (founder, 2026-11-14)",
+   "persona": "Persona (founder 2026-12-01): the lifter who got tired of guessing and built the fix. Honest, a bit self-deprecating about his own old mistakes, always building in public (\"shipped this week\")."
   },
-  "global_rules": [
-    "Never invent user experiences, testimonials, or independent endorsements, on any account.",
-    "Never present our own promotional pages as independent recommendations. Every account owned or run by us discloses that tie.",
-    "Every post needs approval in chat before it is queued, and approval before it publishes.",
-    "Our accounts never comment on, like, or reply to each other's posts.",
-    "@earndapp and @ezyxbt run in parallel (approved 2026-10-24). Don't add theme pages or more posting workload until a format shows repeatable results."
-  ],
-  "types": {
-    "brand": "The official EARND account. Speaks as EARND: direct product language.",
-    "founder": "The founder's personal account. First person as the person building EARND. Only real experiences the founder has confirmed.",
-    "theme": "A topic page run by the EARND team. Useful content first; any EARND mention is clearly our own product, never a neutral recommendation."
+  {
+   "handle": "@ryo.lifts0",
+   "type": "theme",
+   "status": "active",
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "inactive_platforms": [],
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "voice": "lowercase, deadpan, relatable gym moments from the pain bank (can't remember last week's weight, guessing, same reps for months, notes app chaos). One joke per slide, under 25 words. No physique promises; payoff is about tracking, never looks.",
+   "visual_template": {
+    "look": "ranking cards (founder 2026-12-12, manga dropped): white cards, colour Ryo cutouts from 01-app/brand/earnie-v3, rank_render.py; 'ranking every X exercise. sorry, Y fans.' (@arrowfitnessapp series). 3 slideshows a day.",
+    "palette": "white #FFFFFF, ink #111113, grey #787A80, card #F6F6F7; ONE accent: Ryo yellow #FFD60A (S-tier badge, S-card border, highlighter under the cover's 'sorry' line and slide 3's last line); black 'example' pill.",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "cta": {
+    "prelaunch": "ryo trains on EARND. get the EARND app: coming soon to iPhone.",
+    "launched": "ryo trains on EARND. get the EARND app: search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
+   },
+   "disclosure": "Brand-voice CTA ('Get the EARND app'), like an app's own theme page (founder 2026-11-26). Never pose as an independent user ('the app I use/recommend').",
+   "bio": "earnie lifts so you know what to lift. by @EARND",
+   "bio_note": "Founder confirmed 2026-11-04 that the @EARND bio link is correct.",
+   "personas": "Persona 1: The inconsistent tracker",
+   "created": "2026-10-30 by the founder (exception to the 'no new theme pages until a format repeats' rule)",
+   "settings_confirmed": "2026-10-30 by the founder (approved the first Earnie sets)",
+   "paused": "2026-10-31 by the founder: 2 posts (legs, back) at 0 views, 0 followers (Apify 2026-10-31). Account created 2026-10-30. | Resumed 2026-11-04 with the meme format.",
+   "format": "Relatable gym meme slideshows starring Earnie (white caption band over an Earnie scene). Chosen by the founder 2026-11-04 over 3D anatomy demos because @earndapp already does mascot anatomy education.",
+   "differentiation": "vs @earndapp: jokes, not education. vs @gymbro.skits: still meme slideshows with one character (Earnie), not 3D video skits with two gym bros.",
+   "content_mix": "Mixed content (founder, 2026-11-04): meme slideshows (meme_render.py) plus short meme videos: one Earnie scene from 01-app/brand/memes/ animated (Kling image-to-video, 5–10 s) with the meme caption burned in. Daily volume (founder, 2026-11-06): 3–5 posts: 2–4 slideshows + exactly 1 video a day, at least one post a new-format test.",
+   "volume": "1 video + 2 slideshows a day, all stories (founder, 2026-11-14)",
+   "bio_proposal": "Ryo · every exercise, ranked. argue with me 👊",
+   "avatar": "01-app/brand/avatars/ryo.png",
+   "character": "Ryo (renamed from Earnie, founder 2026-11-15): original gritty anime lifter, spiky black hair, white sleeveless shirt, black shorts, black wrist wraps; full colour, no muscle glow. Poses: 01-app/brand/earnie-v3/.",
+   "persona": "Persona (founder 2026-12-01): Ryo is quietly obsessed with doing it right. Calm, precise, slightly intense; ranks everything, never shouts, judges an exercise by whether you can add weight to it.",
+   "handle_old": "@earnie.lifts (renamed by the founder 1 Dec 2026)"
   },
-  "accounts": [
-    {
-      "handle": "@earndapp",
-      "type": "brand",
-      "status": "active",
-      "platforms": [
-        "tiktok",
-        "instagram"
-      ],
-      "inactive_platforms": [
-        "instagram (inactive until confirmed)"
-      ],
-      "posting_tool_ids": {},
-      "required": [
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "voice": "Lowercase hooks in the audience's language; the app slide onward in direct EARND product language (\"EARND shows...\", \"EARND puts...\"). No first-person user claims. Content brief 2026-11-24: direct, confident, a bit blunt, short sentences, numbers over adjectives, no hype words.",
-      "visual_template": {
-        "name": "black-and-lime",
-        "canvas": "1080x1920",
-        "bg": "#0B0C0D",
-        "hook_and_cta_text": "#C6FF3D",
-        "middle_text": "#F5F4F0",
-        "app_slide": "real current app screen in a stroked phone frame (#2A2D30), one lime #C6FF3D highlight",
-        "text_mode": "plain (app slide: background)",
-        "account_mark": "none: no handle/logo tag on slides (founder, 2026-10-30)",
-        "mascot_note": "No mascot on @earndapp (content brief, founder 2026-11-24).",
-        "palette": "bg #0B0C0D, text #F5F4F0, grey #8A8E92, ONE accent: lime #C6FF3D (hook word, checkmarks, active caption word, 'example' pill). Lime is @earndapp's only: no other account uses it except inside real app screens and the App Store card.",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "cta": {
-        "prelaunch": "Coming soon to iPhone. Follow for the launch.",
-        "launched": "EARND is on the App Store. Search EARND Hypertrophy or tap the link in bio.",
-        "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
-      },
-      "disclosure": "The account is EARND itself.",
-      "bio": "The 4-day upper/lower app. See what to beat every set. Launching soon.",
-      "personas": [
-        "Persona 1: The inconsistent tracker",
-        "Persona 2: The busy returning lifter"
-      ],
-      "bio_note": "set on TikTok by the founder 2026-10-29",
-      "content_mix": "Mixed content (founder, 2026-11-04): mascot edu slideshows (edu_render.py) plus mascot videos: Earnie demonstrating exercises (Kling image-to-video from 01-app/brand/poses/, wrong vs right, captions, real app screen at the end) or approved slideshows turned into videos (ffmpeg, 0 credits). Daily volume (founder, 2026-11-06): 3–5 posts: 2–4 slideshows + exactly 1 video a day, at least one post a new-format test.",
-      "volume": "1 video + 2 slideshows a day (founder, 2026-11-14)",
-      "bio_proposal": "The 4-day upper/lower app. Gym science, simulated. Launching soon.",
-      "daily_video": "study race A vs B (founder 2026-11-15: copy @appforthegym's format straight away; our own studies and look)",
-      "persona": "Persona (founder 2026-12-01, Duolingo lesson: one running trait, every post): the blunt coach who only trusts numbers. Short, flat statements; never hypes, never jokes at the viewer; every post lands on one number in lime."
-    },
-    {
-      "handle": "@ezyxbt",
-      "type": "founder",
-      "status": "active",
-      "platforms": [
-        "tiktok"
-      ],
-      "inactive_platforms": [
-        "instagram (inactive until confirmed)"
-      ],
-      "posting_tool_ids": {},
-      "required": [
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "voice": "Direct, casual, first person, as EARND's founder. Only experiences the founder has confirmed as real.",
-      "visual_template": {
-        "name": "native-tip-9x16",
-        "canvas": "1080x1920",
-        "renderer": ".claude/skills/slideshow-engine/scripts/native_render.py (native.json)",
-        "reference": "02-research/formats/native-tip-slideshow.md (@gymbratzzzz / @mayaviefit)",
-        "images": "Cover and backgrounds: the founder's real photos (closed library, 01-app/founder-photo-catalog.md; minor edits only, never the face). Exercise slides: generated anatomy diagrams from 01-app/brand/anatomy/ (AI label on).",
-        "text": "TikTok-native: white centred text with soft shadow, white pill labels. Lowercase, casual, first person.",
-        "slide_count_labels": false,
-        "earnd_promotion": "Second-to-last slide only: 'real tip' slide with a real EARND screenshot, disclosed as the founder's app. Earlier slides don't mention EARND.",
-        "account_mark": "none",
-        "note": "Approved by the founder 2026-11-01, replacing founder-photo-edu-3x4 (1080x1350).",
-        "palette": "founder's real photos (or his character's scenes), white text with soft shadow, white 'example' pill with black text. No lime, gold or any colour accent in our text.",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "cta": {
-        "prelaunch": "i'm building EARND. coming soon to iPhone.",
-        "launched": "i built EARND. search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
-      },
-      "disclosure": "Founder account: first person, he says he's building EARND.",
-      "bio": "Building EARND\nThe app that plans every set\n🔎 Search EARND Hypertrophy",
-      "bio_proposed": "Training + building EARND (@earndapp). The splits and rules I actually use.",
-      "personas": "Not set. Founder content follows the founder's real training, not a persona.",
-      "bio_note": "Founder confirmed 2026-11-04 that the @EARND bio link is correct.",
-      "content_mix": "Photo posts only (founder, 2026-11-04). Daily (founder, 2026-11-06): 3–5 posts: 2–4 native-tip slideshows (half of them 5-slide length tests) + 1 one-liner photo (single image, one line, no app slide, no CTA, no caption; founder, 2026-11-05; 02-research/formats/oneliner-photo.md).",
-      "caption_style": "Slideshows: first-person caption line (the hook in his words) + 3–5 hashtags. Never hashtags only (founder, 2026-11-04). One-liner photos: no caption at all (founder, 2026-11-05).",
-      "volume": "3 photo posts a day, at least 1 a new-format test every day (founder, 2026-11-14)",
-      "persona": "Persona (founder 2026-12-01): the lifter who got tired of guessing and built the fix. Honest, a bit self-deprecating about his own old mistakes, always building in public (\"shipped this week\")."
-    },
-    {
-      "handle": "@ryo.lifts0",
-      "type": "theme",
-      "status": "active",
-      "platforms": [
-        "tiktok",
-        "instagram"
-      ],
-      "inactive_platforms": [],
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "voice": "lowercase, deadpan, relatable gym moments from the pain bank (can't remember last week's weight, guessing, same reps for months, notes app chaos). One joke per slide, under 25 words. No physique promises; payoff is about tracking, never looks.",
-      "visual_template": {
-        "look": "bluebro-style tier lists and rankings on white with gritty anime Ryo (tier_render.py); 3 slideshows a day, no videos (founder, 2026-11-15).",
-        "palette": "manga pages: black panel borders on white, black narration boxes with white caps, white speech bubbles, ONE accent: warm yellow #FFD60A on the cover's last hook line; black 'example' pill.",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "cta": {
-        "prelaunch": "ryo trains on EARND. get the EARND app: coming soon to iPhone.",
-        "launched": "ryo trains on EARND. get the EARND app: search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
-      },
-      "disclosure": "Brand-voice CTA ('Get the EARND app'), like an app's own theme page (founder 2026-11-26). Never pose as an independent user ('the app I use/recommend').",
-      "bio": "earnie lifts so you know what to lift. by @EARND",
-      "bio_note": "Founder confirmed 2026-11-04 that the @EARND bio link is correct.",
-      "personas": "Persona 1: The inconsistent tracker",
-      "created": "2026-10-30 by the founder (exception to the 'no new theme pages until a format repeats' rule)",
-      "settings_confirmed": "2026-10-30 by the founder (approved the first Earnie sets)",
-      "paused": "2026-10-31 by the founder: 2 posts (legs, back) at 0 views, 0 followers (Apify 2026-10-31). Account created 2026-10-30. | Resumed 2026-11-04 with the meme format.",
-      "format": "Relatable gym meme slideshows starring Earnie (white caption band over an Earnie scene). Chosen by the founder 2026-11-04 over 3D anatomy demos because @earndapp already does mascot anatomy education.",
-      "differentiation": "vs @earndapp: jokes, not education. vs @gymbro.skits: still meme slideshows with one character (Earnie), not 3D video skits with two gym bros.",
-      "content_mix": "Mixed content (founder, 2026-11-04): meme slideshows (meme_render.py) plus short meme videos: one Earnie scene from 01-app/brand/memes/ animated (Kling image-to-video, 5–10 s) with the meme caption burned in. Daily volume (founder, 2026-11-06): 3–5 posts: 2–4 slideshows + exactly 1 video a day, at least one post a new-format test.",
-      "volume": "1 video + 2 slideshows a day, all stories (founder, 2026-11-14)",
-      "bio_proposal": "Ryo · every exercise, ranked. argue with me 👊",
-      "avatar": "01-app/brand/avatars/ryo.png",
-      "character": "Ryo (renamed from Earnie, founder 2026-11-15): original gritty anime lifter, spiky black hair, white sleeveless shirt, black shorts, black wrist wraps; full colour, no muscle glow. Poses: 01-app/brand/earnie-v3/.",
-      "persona": "Persona (founder 2026-12-01): Ryo is quietly obsessed with doing it right. Calm, precise, slightly intense; ranks everything, never shouts, judges an exercise by whether you can add weight to it.",
-      "handle_old": "@earnie.lifts (renamed by the founder 1 Dec 2026)"
-    },
-    {
-      "type": "theme",
-      "platforms": [
-        "tiktok",
-        "instagram"
-      ],
-      "inactive_platforms": [],
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "cta": {
-        "prelaunch": "Get the EARND app. Coming soon to iPhone.",
-        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
-      },
-      "personas": [
-        "Persona 1: The inconsistent tracker",
-        "Persona 2: The busy returning lifter"
-      ],
-      "handle": "@quiet.reps4",
-      "status": "active",
-      "format": "Narrated line-art gym mindset videos: manifesto, paradox essay, 'imagine a man' parable, named concept (02-research/formats/line-art-manifesto.md, paradox-essay-animation.md, imagine-a-man-parable.md, named-concept-diagram.md). AI narrator (founder 2026-11-11). 2 videos a day.",
-      "character": "TO CONFIRM: two original recurring 3D gym bros. Not the lockin skeletons, Bob or Zack D. Films style.",
-      "voice": "Calm, intense second-person narration (AI narrator, founder 2026-11-11). Our own scripts; never other creators' audio. No swearing, no physique promises.",
-      "visual_template": {
-        "look": "Minimal Line (founder 2026-11-19, from the '10 animation styles' reel): thin warm-gold glowing single-line faceless figures on pure black (option B, founder 2026-11-19; reference 01-app/brand/quietreps/minimal-line-gold.png), minimal, lots of empty space, made with Higgsfield (Nano Banana start frames + Kling motion), our text and EARND end card baked on with hf_compose.py. AI label ON. Was: gold glow line art, code-drawn (anim_gold.py) and Blender stick figures.",
-        "palette": "pure black + warm gold #E8C88C (serif line accents, 'You' in comparisons); everything else white/grey or black-and-white photography. Gold is @quiet.reps4's only.",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "disclosure": "Brand-voice CTA on every end card ('Get the EARND app'), replaces 'this page is made by EARND' (founder 2026-11-26). Never pose as an independent user.",
-      "bio": "small reps. every day. it adds up.",
-      "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts). | 2026-11-11: founder chose a line-art account instead of 3D skits; launching weekend 14-15 Nov.",
-      "avatar": "01-app/brand/avatars/quiet-reps.png",
-      "name": "Quiet Reps",
-      "volume": "3 posts a day (founder 2026-12-01): 1 video + 2 slideshows in the account's own look",
-      "persona": "Persona (founder 2026-12-01): the gold figure is the one who never talks about it and just keeps going. Slow, minimal, every line a quiet dare to the viewer."
-    },
-    {
-      "type": "theme",
-      "platforms": [
-        "tiktok",
-        "instagram"
-      ],
-      "inactive_platforms": [],
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "cta": {
-        "prelaunch": "Get the EARND app. Coming soon to iPhone.",
-        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
-      },
-      "personas": [
-        "Persona 1: The inconsistent tracker",
-        "Persona 2: The busy returning lifter"
-      ],
-      "handle": "@whatif.overload",
-      "status": "active",
-      "format": "F. What-if escalation (02-research/swipe/2026-11-04-3d-character-accounts.md).",
-      "character": "Dale (founder 2026-12-10, from Fri 11 Dec: stickfit look): a toon mannequin labelled 'Dale' in red (#E5484D) next to 'You' in blue (#85D3FA), rendered in Blender by the stickfit-reel skill (code-posed, nothing generated). Pixel Dale (4–10 Dec, median 532) dropped under the 7-day rule. Earlier looks: Explainer 3D (19 Nov – 4 Dec), pixel art.",
-      "voice": "Deadpan, played straight. One rule repeated each step (+2.5 kg/week) until real objects turn absurd. Payoff is a joke, never a physique promise. No \"example\" tags on the escalation numbers (founder, 2026-11-04).",
-      "visual_template": {
-        "look": "Stickfit toon (founder 2026-12-10, option A): dark stage, two spotlit mannequins, 'You vs Dale.' title, WEEK n of 8 counter, joke bars with Dale/You chips, verdict lines, App Store end card. Videos: ~/.claude/skills/stickfit-reel (make.py plan.json); slideshows: the same scenes as stills (make.py --stills) as cover / payoff / app slide / end. Dale's escalation numbers are jokes (no 'example' tag); never fake study numbers or sources. AI label OFF (nothing generated; music made in code). 7-day check Thu 17 Dec.",
-        "palette": "dark stage #16171A–#0B0C0D, white figures, You = sky blue #85D3FA, Dale = red #F05252 (titles, chips, bars, slide-3 accent line).",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "disclosure": "Brand-voice CTA on every end card ('Get the EARND app'), replaces 'this page is made by EARND' (founder 2026-11-26). Never pose as an independent user.",
-      "bio": "what if dale never missed a week? 📈 +2.5 kg at a time.",
-      "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts).",
-      "avatar": "01-app/brand/avatars/whatif-overload.png",
-      "name": "What If Overload",
-      "volume": "3 posts a day (founder 2026-12-01): 1 video + 2 slideshows in the account's own look",
-      "persona": "Persona (founder 2026-12-01): Dale is confidently wrong, every time. Fully committed to the rule, never notices the absurdity, never learns; the narrator stays deadpan."
-    },
-    {
-      "handle": "@heavy.and.soft",
-      "name": "women's strength",
-      "type": "theme",
-      "status": "paused 2026-12-11 (founder: scrapped, logged out, not deleted; median 83 / 188 views vs ~550 on the older accounts). Make no sets.",
-      "platforms": [
-        "tiktok"
-      ],
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "format": "'swap this for this' cards (\"swap 45 min of cardio for these 4 lifts\"), 'your first leg day' lists, pilates-girl-to-lifting story carousels. Never tier lists (Ryo's format).",
-      "character": "an original illustrated woman lifter (name TBD), drawn in Higgsfield in one locked soft-illustration style; no real person, no photoreal 'normal girl' who could pass as real",
-      "voice": "warm, direct, a bit funny, second person; hates the word 'toning'; no body-shaming, no weight-loss or physique promises",
-      "persona": "the friend who got you into lifting and won't let you go back to 2 kg dumbbells",
-      "visual_template": {
-        "look": "cream #F6F1EA background, terracotta/rose accent #C8614A, ink #2A2522; Inter; illustrated character on cover and app slide; App Store card light theme on slide 3",
-        "palette": "cream #F6F1EA cards / slide-3 page, ink #2A2522, ONE accent: terracotta #C8614A (scores, slide-3 last line, 'example' pill).",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "cta": {
-        "prelaunch": "n/a (app is live)",
-        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "n/a",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
-      },
-      "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
-      "bio": "lift heavy. stay soft. track it.",
-      "volume": "3 slideshows a day after warm-up",
-      "display_name": "Heavy & Soft",
-      "avatar": "01-app/brand/new-accounts/women-pfp.png",
-      "character_ref": "01-app/brand/new-accounts/women-character-sheet.png (hip-thrust pose on the sheet is wrong: she sits with the bar on her lap; redraw that pose before using it)",
-      "warmup": "created 1 Dec 2026. Day 1 (Tue 1 Dec): 30 min scrolling/liking in the niche, no posts. Wed 2 – Sun 6 Dec: 1–2 posts a day (posts 1–10, by hand). From Mon 7 Dec: 3 a day at the account's times."
-    },
-    {
-      "handle": "@lift.studies",
-      "name": "science / studies",
-      "type": "theme",
-      "status": "active",
-      "platforms": [
-        "tiktok"
-      ],
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "format": "one verified study per post: cover question → the answer as one big number (slide 2) → app slide 3 → method → what it means. Studies re-verified from the paper (author, journal, year on the slide). Paul Carter topics allowed in our words, never his name.",
-      "character": null,
-      "voice": "dry, exact, cites everything, never overclaims ('in this study', 'on average'); no medical claims",
-      "persona": "the lab notebook: reads the paper so you don't have to",
-      "visual_template": {
-        "look": "white paper cards #FFFFFF, black serif-style headline (Inter Bold is fine), one highlighted number in blue #2F5BEA, citation line in grey at the bottom; App Store card light theme on slide 3",
-        "palette": "one accent: study blue #2F5BEA (highlight number, bars, active caption word with white text, labels), on white paper (#FFFFFF stickfit / cards) or near-black #0A0C10 (charts, narrated explainers); grey citation line. No lime.",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "cta": {
-        "prelaunch": "n/a (app is live)",
-        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "n/a",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
-      },
-      "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
-      "bio": "one study. one number. what it means for your sets.",
-      "volume": "3 slideshows a day after warm-up",
-      "display_name": "Lift Studies",
-      "avatar": "01-app/brand/new-accounts/science-pfp.png",
-      "warmup": "created 1 Dec 2026. Day 1 (Tue 1 Dec): 30 min scrolling/liking in the niche, no posts. Wed 2 – Sun 6 Dec: 1–2 posts a day (posts 1–10, by hand). From Mon 7 Dec: 3 a day at the account's times."
-    },
-    {
-      "handle": "@first12weeks",
-      "name": "beginners",
-      "type": "theme",
-      "status": "paused 2026-12-11 (founder: scrapped, logged out, not deleted; median 83 / 188 views vs ~550 on the older accounts). Make no sets.",
-      "platforms": [
-        "tiktok"
-      ],
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "format": "numbered checklists on lined notebook paper: 'day 1 in the gym: do this', 'gym words nobody explains', 'what to do when your machine's taken', 'your first 12 weeks'. Week 0 and starting weights are the app bridge. January rush from late December.",
-      "character": "a hand-drawn doodle beginner in the notebook margins (original)",
-      "voice": "kind, plain, zero jargon (or jargon explained), second person; makes the gym feel less scary",
-      "persona": "the older gym friend who remembers being scared",
-      "visual_template": {
-        "look": "lined notebook paper #FBF8F0 with a red margin line, blue ballpoint-style headings, doodles in the margin; App Store card light theme on slide 3",
-        "palette": "notebook paper #FBF8F0 with blue rules #B2CDE8 and a red margin line #D64C46; handwritten (Caveat) text in ink #242630 with blue ballpoint #1F3FA0 for the accent line; over photos the text sits on a torn-out notebook strip. No gold.",
-        "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
-      },
-      "cta": {
-        "prelaunch": "n/a (app is live)",
-        "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
-        "destination_prelaunch": "n/a",
-        "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
-      },
-      "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
-      "bio": "your first 12 weeks, sorted. no jargon.",
-      "volume": "3 slideshows a day after warm-up",
-      "display_name": "First 12 Weeks",
-      "avatar": "01-app/brand/new-accounts/beginners-pfp.png",
-      "warmup": "created 1 Dec 2026. Day 1 (Tue 1 Dec): 30 min scrolling/liking in the niche, no posts. Wed 2 – Sun 6 Dec: 1–2 posts a day (posts 1–10, by hand). From Mon 7 Dec: 3 a day at the account's times."
-    }
-  ],
-  "planned_accounts": {
-    "_note": "Future theme pages. Inactive until confirmed. Add one only after a format shows repeatable results. Each needs its own hooks and visuals, adapted from scratch, not copies of other accounts' sets.",
-    "template": {
-      "handle": "TO CONFIRM",
-      "type": "theme",
-      "status": "planned",
-      "platforms": "TO CONFIRM",
-      "posting_tool_ids": {},
-      "required": [
-        "handle",
-        "platforms",
-        "voice",
-        "visual_template",
-        "cta.prelaunch",
-        "disclosure"
-      ],
-      "voice": "TO CONFIRM, from the matching persona's voice.",
-      "visual_template": "TO CONFIRM. Must be distinct from the brand and founder templates.",
-      "cta": {
-        "prelaunch": "TO CONFIRM. Must name EARND as our own product (e.g. \"we're building EARND. follow @earndapp for the launch.\").",
-        "launched": "TO CONFIRM at launch",
-        "destination_prelaunch": "follow @earndapp",
-        "destination_launched": "launch.download_url"
-      },
-      "disclosure": "Bio states the page is run by the EARND team (e.g. \"by @earndapp\"). Any EARND mention says it's ours.",
-      "bio": null,
-      "personas": "one persona per theme page"
-    }
+  {
+   "type": "theme",
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "inactive_platforms": [],
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "cta": {
+    "prelaunch": "Get the EARND app. Coming soon to iPhone.",
+    "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
+   },
+   "personas": [
+    "Persona 1: The inconsistent tracker",
+    "Persona 2: The busy returning lifter"
+   ],
+   "handle": "@quiet.reps4",
+   "status": "active",
+   "format": "Narrated line-art gym mindset videos: manifesto, paradox essay, 'imagine a man' parable, named concept (02-research/formats/line-art-manifesto.md, paradox-essay-animation.md, imagine-a-man-parable.md, named-concept-diagram.md). AI narrator (founder 2026-11-11). 2 videos a day.",
+   "character": "TO CONFIRM: two original recurring 3D gym bros. Not the lockin skeletons, Bob or Zack D. Films style.",
+   "voice": "Calm, intense second-person narration (AI narrator, founder 2026-11-11). Our own scripts; never other creators' audio. No swearing, no physique promises.",
+   "visual_template": {
+    "look": "Minimal Line (founder 2026-11-19, from the '10 animation styles' reel): thin warm-gold glowing single-line faceless figures on pure black (option B, founder 2026-11-19; reference 01-app/brand/quietreps/minimal-line-gold.png), minimal, lots of empty space, made with Higgsfield (Nano Banana start frames + Kling motion), our text and EARND end card baked on with hf_compose.py. AI label ON. Was: gold glow line art, code-drawn (anim_gold.py) and Blender stick figures.",
+    "palette": "pure black + warm gold #E8C88C (serif line accents, 'You' in comparisons); everything else white/grey or black-and-white photography. Gold is @quiet.reps4's only.",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "disclosure": "Brand-voice CTA on every end card ('Get the EARND app'), replaces 'this page is made by EARND' (founder 2026-11-26). Never pose as an independent user.",
+   "bio": "small reps. every day. it adds up.",
+   "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts). | 2026-11-11: founder chose a line-art account instead of 3D skits; launching weekend 14-15 Nov.",
+   "avatar": "01-app/brand/avatars/quiet-reps.png",
+   "name": "Quiet Reps",
+   "volume": "3 posts a day (founder 2026-12-01): 1 video + 2 slideshows in the account's own look",
+   "persona": "Persona (founder 2026-12-01): the gold figure is the one who never talks about it and just keeps going. Slow, minimal, every line a quiet dare to the viewer."
   },
-  "weekly_stats": "Sunday 08:35 London: scheduled task 'Weekly EARND stats pull (Sunday)' (trig_01JaYrXCmiMa7z7V4dAjzggE) scrapes @earndapp + @ezyxbt via Apify (cap $0.50), updates 07-results/performance.csv, drafts the weekly review for gate 4.",
-  "weekly_trend_scan": "Monday 08:47 London: scheduled task 'Weekly EARND trend scan (Monday)' (trig_01FV2ZR4sTBmeUeZJowwL7om), one Apify run max (cap $0.50) + free web sources; output 02-research/trends/YYYY-MM-DD.md reused by daily runs Tue–Sun.",
-  "distribution_plan": "03-ideas/distribution-plan-2026-11-04.md (merged 2026-11-04). TikTok 5: @earndapp, @ezyxbt, @earnie.lifts, @gymbro.skits, @whatif.overload. Instagram 4: @earndapp, @earnie.lifts, @gymbro.skits, @whatif.overload (same brand as TikTok; @ezyxbt TikTok only)."
+  {
+   "type": "theme",
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "inactive_platforms": [],
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "cta": {
+    "prelaunch": "Get the EARND app. Coming soon to iPhone.",
+    "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "App Store search + link in bio (founder 2026-11-26)",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND on the App Store'"
+   },
+   "personas": [
+    "Persona 1: The inconsistent tracker",
+    "Persona 2: The busy returning lifter"
+   ],
+   "handle": "@whatif.overload",
+   "status": "active",
+   "format": "F. What-if escalation (02-research/swipe/2026-11-04-3d-character-accounts.md).",
+   "character": "Dale (founder 2026-12-10, from Fri 11 Dec: stickfit look): a toon mannequin labelled 'Dale' in red (#E5484D) next to 'You' in blue (#85D3FA), rendered in Blender by the stickfit-reel skill (code-posed, nothing generated). Pixel Dale (4–10 Dec, median 532) dropped under the 7-day rule. Earlier looks: Explainer 3D (19 Nov – 4 Dec), pixel art.",
+   "voice": "Deadpan, played straight. One rule repeated each step (+2.5 kg/week) until real objects turn absurd. Payoff is a joke, never a physique promise. No \"example\" tags on the escalation numbers (founder, 2026-11-04).",
+   "visual_template": {
+    "look": "Stickfit toon (founder 2026-12-10, option A): dark stage, two spotlit mannequins, 'You vs Dale.' title, WEEK n of 8 counter, joke bars with Dale/You chips, verdict lines, App Store end card. Videos: ~/.claude/skills/stickfit-reel (make.py plan.json); slideshows: the same scenes as stills (make.py --stills) as cover / payoff / app slide / end. Dale's escalation numbers are jokes (no 'example' tag); never fake study numbers or sources. AI label OFF (nothing generated; music made in code). 7-day check Thu 17 Dec.",
+    "palette": "dark stage #16171A–#0B0C0D, white figures, You = sky blue #85D3FA, Dale = red #F05252 (titles, chips, bars, slide-3 accent line).",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "disclosure": "Brand-voice CTA on every end card ('Get the EARND app'), replaces 'this page is made by EARND' (founder 2026-11-26). Never pose as an independent user.",
+   "bio": "what if dale never missed a week? 📈 +2.5 kg at a time.",
+   "note": "Merged 2026-11-04 from session 'Replicate X post' (branch claude/zen-babbage-c72m2o). Founder confirmed keeping this account on 2026-11-04; handle and fields marked TO CONFIRM still need confirming once created. Instagram twin of the same brand (founder: 4 IG accounts).",
+   "avatar": "01-app/brand/avatars/whatif-overload.png",
+   "name": "What If Overload",
+   "volume": "3 posts a day (founder 2026-12-01): 1 video + 2 slideshows in the account's own look",
+   "persona": "Persona (founder 2026-12-01): Dale is confidently wrong, every time. Fully committed to the rule, never notices the absurdity, never learns; the narrator stays deadpan."
+  },
+  {
+   "handle": "@heavy.and.soft",
+   "name": "women's strength",
+   "type": "theme",
+   "status": "paused 2026-12-11 (founder: scrapped, logged out, not deleted; median 83 / 188 views vs ~550 on the older accounts). Make no sets.",
+   "platforms": [
+    "tiktok"
+   ],
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "format": "'swap this for this' cards (\"swap 45 min of cardio for these 4 lifts\"), 'your first leg day' lists, pilates-girl-to-lifting story carousels. Never tier lists (Ryo's format).",
+   "character": "an original illustrated woman lifter (name TBD), drawn in Higgsfield in one locked soft-illustration style; no real person, no photoreal 'normal girl' who could pass as real",
+   "voice": "warm, direct, a bit funny, second person; hates the word 'toning'; no body-shaming, no weight-loss or physique promises",
+   "persona": "the friend who got you into lifting and won't let you go back to 2 kg dumbbells",
+   "visual_template": {
+    "look": "cream #F6F1EA background, terracotta/rose accent #C8614A, ink #2A2522; Inter; illustrated character on cover and app slide; App Store card light theme on slide 3",
+    "palette": "cream #F6F1EA cards / slide-3 page, ink #2A2522, ONE accent: terracotta #C8614A (scores, slide-3 last line, 'example' pill).",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "cta": {
+    "prelaunch": "n/a (app is live)",
+    "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "n/a",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
+   },
+   "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
+   "bio": "lift heavy. stay soft. track it.",
+   "volume": "3 slideshows a day after warm-up",
+   "display_name": "Heavy & Soft",
+   "avatar": "01-app/brand/new-accounts/women-pfp.png",
+   "character_ref": "01-app/brand/new-accounts/women-character-sheet.png (hip-thrust pose on the sheet is wrong: she sits with the bar on her lap; redraw that pose before using it)",
+   "warmup": "created 1 Dec 2026. Day 1 (Tue 1 Dec): 30 min scrolling/liking in the niche, no posts. Wed 2 – Sun 6 Dec: 1–2 posts a day (posts 1–10, by hand). From Mon 7 Dec: 3 a day at the account's times."
+  },
+  {
+   "handle": "@lift.studies",
+   "name": "science / studies",
+   "type": "theme",
+   "status": "active",
+   "platforms": [
+    "tiktok"
+   ],
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "format": "one verified study per post: cover question → the answer as one big number (slide 2) → app slide 3 → method → what it means. Studies re-verified from the paper (author, journal, year on the slide). Paul Carter topics allowed in our words, never his name.",
+   "character": null,
+   "voice": "dry, exact, cites everything, never overclaims ('in this study', 'on average'); no medical claims",
+   "persona": "the lab notebook: reads the paper so you don't have to",
+   "visual_template": {
+    "look": "white paper cards #FFFFFF, black serif-style headline (Inter Bold is fine), one highlighted number in blue #2F5BEA, citation line in grey at the bottom; App Store card light theme on slide 3",
+    "palette": "one accent: study blue #2F5BEA (highlight number, bars, active caption word with white text, labels), on white paper (#FFFFFF stickfit / cards) or near-black #0A0C10 (charts, narrated explainers); grey citation line. No lime.",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "cta": {
+    "prelaunch": "n/a (app is live)",
+    "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "n/a",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
+   },
+   "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
+   "bio": "one study. one number. what it means for your sets.",
+   "volume": "3 slideshows a day after warm-up",
+   "display_name": "Lift Studies",
+   "avatar": "01-app/brand/new-accounts/science-pfp.png",
+   "warmup": "created 1 Dec 2026. Day 1 (Tue 1 Dec): 30 min scrolling/liking in the niche, no posts. Wed 2 – Sun 6 Dec: 1–2 posts a day (posts 1–10, by hand). From Mon 7 Dec: 3 a day at the account's times."
+  },
+  {
+   "handle": "@first12weeks",
+   "name": "beginners",
+   "type": "theme",
+   "status": "paused 2026-12-11 (founder: scrapped, logged out, not deleted; median 83 / 188 views vs ~550 on the older accounts). Make no sets.",
+   "platforms": [
+    "tiktok"
+   ],
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "format": "numbered checklists on lined notebook paper: 'day 1 in the gym: do this', 'gym words nobody explains', 'what to do when your machine's taken', 'your first 12 weeks'. Week 0 and starting weights are the app bridge. January rush from late December.",
+   "character": "a hand-drawn doodle beginner in the notebook margins (original)",
+   "voice": "kind, plain, zero jargon (or jargon explained), second person; makes the gym feel less scary",
+   "persona": "the older gym friend who remembers being scared",
+   "visual_template": {
+    "look": "lined notebook paper #FBF8F0 with a red margin line, blue ballpoint-style headings, doodles in the margin; App Store card light theme on slide 3",
+    "palette": "notebook paper #FBF8F0 with blue rules #B2CDE8 and a red margin line #D64C46; handwritten (Caveat) text in ink #242630 with blue ballpoint #1F3FA0 for the accent line; over photos the text sits on a torn-out notebook strip. No gold.",
+    "palette_rule": "founder 2026-12-11: every post matches this palette; check the cover, slide 3 and any video frames against it before zipping."
+   },
+   "cta": {
+    "prelaunch": "n/a (app is live)",
+    "launched": "Get the EARND app. Search EARND Hypertrophy on the App Store.",
+    "destination_prelaunch": "n/a",
+    "destination_launched": "launch.download_url (link in bio) + 'Search EARND Hypertrophy on the App Store'"
+   },
+   "disclosure": "Brand-voice CTA ('Get the EARND app'), never pose as an independent user (founder 2026-11-26).",
+   "bio": "your first 12 weeks, sorted. no jargon.",
+   "volume": "3 slideshows a day after warm-up",
+   "display_name": "First 12 Weeks",
+   "avatar": "01-app/brand/new-accounts/beginners-pfp.png",
+   "warmup": "created 1 Dec 2026. Day 1 (Tue 1 Dec): 30 min scrolling/liking in the niche, no posts. Wed 2 – Sun 6 Dec: 1–2 posts a day (posts 1–10, by hand). From Mon 7 Dec: 3 a day at the account's times."
+  }
+ ],
+ "planned_accounts": {
+  "_note": "Future theme pages. Inactive until confirmed. Add one only after a format shows repeatable results. Each needs its own hooks and visuals, adapted from scratch, not copies of other accounts' sets.",
+  "template": {
+   "handle": "TO CONFIRM",
+   "type": "theme",
+   "status": "planned",
+   "platforms": "TO CONFIRM",
+   "posting_tool_ids": {},
+   "required": [
+    "handle",
+    "platforms",
+    "voice",
+    "visual_template",
+    "cta.prelaunch",
+    "disclosure"
+   ],
+   "voice": "TO CONFIRM, from the matching persona's voice.",
+   "visual_template": "TO CONFIRM. Must be distinct from the brand and founder templates.",
+   "cta": {
+    "prelaunch": "TO CONFIRM. Must name EARND as our own product (e.g. \"we're building EARND. follow @earndapp for the launch.\").",
+    "launched": "TO CONFIRM at launch",
+    "destination_prelaunch": "follow @earndapp",
+    "destination_launched": "launch.download_url"
+   },
+   "disclosure": "Bio states the page is run by the EARND team (e.g. \"by @earndapp\"). Any EARND mention says it's ours.",
+   "bio": null,
+   "personas": "one persona per theme page"
+  }
+ },
+ "weekly_stats": "Sunday 08:35 London: scheduled task 'Weekly EARND stats pull (Sunday)' (trig_01JaYrXCmiMa7z7V4dAjzggE) scrapes @earndapp + @ezyxbt via Apify (cap $0.50), updates 07-results/performance.csv, drafts the weekly review for gate 4.",
+ "weekly_trend_scan": "Monday 08:47 London: scheduled task 'Weekly EARND trend scan (Monday)' (trig_01FV2ZR4sTBmeUeZJowwL7om), one Apify run max (cap $0.50) + free web sources; output 02-research/trends/YYYY-MM-DD.md reused by daily runs Tue–Sun.",
+ "distribution_plan": "03-ideas/distribution-plan-2026-11-04.md (merged 2026-11-04). TikTok 5: @earndapp, @ezyxbt, @earnie.lifts, @gymbro.skits, @whatif.overload. Instagram 4: @earndapp, @earnie.lifts, @gymbro.skits, @whatif.overload (same brand as TikTok; @ezyxbt TikTok only)."
 }

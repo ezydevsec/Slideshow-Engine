@@ -1,0 +1,115 @@
+{
+ "set_id": "2026-12-13-ryo-rank-chest",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "15:40",
+ "status": "draft for Sun 13 Dec 15:40 UK (needs founder OK)",
+ "caption": "ranking every chest exercise. sorry, bench fans. where would you put it? 👇 #chestday #gymtok #gymtips #tierlist #hypertrophy",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series 14–18K, 4–5.6x)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 1 (manga look dropped 12 Dec; 7-day check Sat 19 Dec)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "chest exercise.",
+   "sorry": "sorry, bench fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "machine chest press",
+       "chest-press"
+      ],
+      [
+       "pec deck",
+       "pec-deck"
+      ],
+      [
+       "incline db press",
+       null
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "barbell bench press",
+       null
+      ],
+      [
+       "machine dip",
+       "machine-dip"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "push-up",
+       "push-up"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "decline bench",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "the ranking means nothing",
+    "if the weight never moves."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "machine chest press",
+   "pose": "chest-press",
+   "line": "stable seat, fixed path. push hard, add 2.5 kg, repeat.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "pec deck",
+   "pose": "pec-deck",
+   "line": "big stretch, no balancing. easy to take close to failure.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "machine dip",
+   "pose": "machine-dip",
+   "line": "good chest work if your shoulders like it. lean forward.",
+   "n": "A tier"
+  }
+ ]
+}
