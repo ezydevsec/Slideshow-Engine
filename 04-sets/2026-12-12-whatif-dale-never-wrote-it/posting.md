@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-12-whatif-dale-never-wrote-it
 
-**Status: draft for Sat 12 Dec 22:50 UK (needs founder OK).**
+**Status: ready for Sat 12 Dec 22:50 UK (frame check passed 12 Dec: both back squat, You heavy plates, Dale light).**
 
 - **Account:** @whatif.overload
 - **Upload:** `video-endcard.mp4` (16 s comparison + 2.5 s App Store end card). Stickfit slideshow version dropped (founder 12 Dec: Dale = videos only)
