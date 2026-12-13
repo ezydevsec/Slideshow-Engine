@@ -1,6 +1,6 @@
 # @ezyxbt · Sun 13 Dec · 23:20 · "no winter arc" quote over his photos (founder link 12 Dec, "Ezy inspo")
 
-Status: **founder 12 Dec: "make it just one pic not a slideshow" → single image (slide-01, p021). Waiting for OK on the line.**
+Status: **APPROVED (founder 13 Dec: "no winter arc line is fine, post it"). Sun 13 Dec 23:20 UK, single image (slide-01, p021).**
 Reference: @viniiiiyyyii (108K followers) 11 Dec, 18.7K views / 4.4K likes / 773 saves in a day: a 60 s dark, desaturated edit with ONE small centred quote held on screen the whole time ("- No winter arc. - No New Year's promises. - No 'New Year, New Me.' I'm grinding the whole f*cking year."). Swipe note: `02-research/swipe/2026-12-12-founder-link-ezy-no-winter-arc.md`.
 Ours: one photo (founder 12 Dec), black and white, crushed blacks, vignette, the small centred quote in the middle. Our words, no swearing, in his voice.
 
