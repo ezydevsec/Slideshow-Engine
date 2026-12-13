@@ -1,0 +1,97 @@
+{
+ "set_id": "2026-12-13-ryo-rank-triceps",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "23:40",
+ "status": "post Sun 13 Dec 23:40 UK (founder 13 Dec: build all 3 for tonight)",
+ "caption": "ranking every tricep exercise. sorry, bench dip fans. agree? \ud83d\udc47 #armday #triceps #gymtok #gymtips #tierlist",
+ "reply": "Get the EARND app \ud83d\udd0e Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series 14\u201318K, 4\u20135.6x)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 2 (arms, after the biceps winner of 29 Nov)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "tricep exercise.",
+   "sorry": "sorry, bench dip fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "overhead cable extension",
+       "overhead-extension"
+      ],
+      [
+       "machine dip",
+       "machine-dip"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "cable pushdown",
+       null
+      ],
+      [
+       "skull crusher",
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "close-grip bench",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "bench dips",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "S tier only counts",
+    "if the weight goes up."
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "overhead cable extension",
+   "pose": "overhead-extension",
+   "line": "arms overhead. the long head gets the full stretch. elbows in.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "machine dip",
+   "pose": "machine-dip",
+   "line": "heavy, stable, easy to add weight in small steps. lock out every rep.",
+   "n": "S tier"
+  }
+ ]
+}

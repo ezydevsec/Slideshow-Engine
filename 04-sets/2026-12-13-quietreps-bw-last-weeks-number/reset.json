@@ -1,0 +1,111 @@
+{
+ "style": "photoline",
+ "canvas": "1080x1920",
+ "font": "serif",
+ "accent": [
+  230,
+  200,
+  140
+ ],
+ "look": "black-and-white cinematic photography, serif lines",
+ "account_type": "theme",
+ "reply": "Get the EARND app \ud83d\udd0e Search EARND Hypertrophy on the App Store",
+ "ai_images": true,
+ "ai_note": "black-and-white photos generated with Higgsfield: AI label ON",
+ "caption": "you don't need motivation. you need last week's number. #discipline #gymtok #progressiveoverload #consistency #gymmotivation",
+ "hook_type": "contrarian (motivation vs a number)",
+ "cover_style": "b&w photo, chalk hands",
+ "slides": [
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/chalk.png",
+   "lines": [
+    [
+     "you don't need motivation.",
+     64,
+     "white"
+    ],
+    [
+     "you need last week's number.",
+     58,
+     "accent"
+    ]
+   ],
+   "y": 0.1,
+   "dim": 0.25
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/bench.png",
+   "lines": [
+    [
+     "two hard sets. 4\u20138 reps.",
+     58,
+     "white"
+    ],
+    [
+     "beat last week by one rep.",
+     58,
+     "accent"
+    ]
+   ],
+   "y": 0.045,
+   "dim": 0.15
+  },
+  {
+   "type": "app",
+   "title": [
+    "last week's number.",
+    "on every set."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/plates.png",
+   "lines": [
+    [
+     "8 on both sets?",
+     64,
+     "white"
+    ],
+    [
+     "the weight goes up.",
+     60,
+     "accent"
+    ]
+   ],
+   "y": 0.1,
+   "dim": 0.45
+  },
+  {
+   "type": "photo",
+   "image": "01-app/brand/reset-2026-12-08/quiet/rack.png",
+   "lines": [
+    [
+     "no speech.",
+     60,
+     "grey"
+    ],
+    [
+     "just the number.",
+     60,
+     "white"
+    ]
+   ],
+   "y": 0.16
+  }
+ ],
+ "set_id": "2026-12-13-quietreps-bw-last-weeks-number",
+ "account": "@quiet.reps4",
+ "post_at": "22:30",
+ "status": "post Sun 13 Dec 22:30 UK",
+ "new_format_test": "motivation-vs-number hook on the go-quiet B&W skeleton"
+}
