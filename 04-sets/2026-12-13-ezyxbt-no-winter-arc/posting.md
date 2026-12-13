@@ -11,3 +11,9 @@ Ours: one photo (founder 12 Dec), black and white, crushed blacks, vignette, the
 - REPLY (if someone asks how he tracks): "i built it. search EARND Hypertrophy on the App Store"
 - Sound: your pick (the reference uses a slow, dark motivational sound).
 - Format test: "anti-trend quote over a moody montage", December-timed (winter arc / new year). Single-account outlier → Watch list until 2 more accounts confirm it.
+
+## Caption
+it's always beat last week season. #gymtok #discipline #gymmotivation #progressiveoverload #winterarc
+
+## REPLY
+i built it. search EARND Hypertrophy on the App Store
