@@ -8,6 +8,16 @@
 - Every set logs `"hook_type"` and `"cover_style"` in its spec and in `posting.md` → **Cover test**. The Sunday review ranks combos per account (views, saves ÷ views, 2nd-slide swipe-through when TikTok Studio shows it) and lists the winner + the next 2 to try.
 - Before showing a day's sets: check no account repeats yesterday's cover style, and every cover passes jul's slide-1 test (would it stop *your* scroll?).
 
+## Slide-1-only test (founder 13 Dec, from Mon 14 Dec)
+- @earndapp 15:00: one body × 3 hooks (Mon/Tue/Wed), new body Thu/Fri/Sat. Slides 2–5, the cover image and the cover style stay identical; only the slide-1 text changes. Rule 10 is paused for this slot only.
+- Log: `hook_test` = body id · A/B/C. Winner = day-1 views (tiebreak saves ÷ views).
+- All three within ±15% → extend to Ryo's ranking cards and @quiet.reps4. Stop if a repeat gets under half the median.
+
+| Body | Hook A | Hook B | Hook C | Views A / B / C | Winner |
+|---|---|---|---|---|---|
+| (Mon–Wed) | | | | | |
+| (Thu–Sat) | | | | | |
+
 ## Hook types (rotate; write 10+ per post, keep the best 1)
 | # | Hook type | Example (gym) | Seen working |
 |---|---|---|---|
