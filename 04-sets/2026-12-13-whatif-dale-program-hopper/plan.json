@@ -1,0 +1,106 @@
+{
+ "name": "dale-program-hopper",
+ "style": "toon",
+ "fps": 30,
+ "duration": 16.0,
+ "colors": {
+  "a": "#85D3FA",
+  "b": "#E5484D"
+ },
+ "title": "{a:You} vs {b:Dale}.",
+ "subtitle": "What if you changed your program every week?",
+ "sides": [
+  {
+   "label": "You",
+   "sub": "same plan",
+   "color": "a",
+   "exercise": "curl",
+   "params": {
+    "dumbbell": 0.12
+   },
+   "tempo": [
+    0.9,
+    0.05,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "label": "Dale",
+   "sub": "new plan every week",
+   "color": "b",
+   "exercise": "curl",
+   "params": {
+    "dumbbell": 0.06
+   },
+   "tempo": [
+    0.9,
+    0.05,
+    0.9,
+    0.3
+   ],
+   "offset": 0.4
+  }
+ ],
+ "timeline": {
+  "subtitle_at": 0.9,
+  "title_out": 2.0,
+  "verdict": 10.6,
+  "outro": 15.0
+ },
+ "weeks": {
+  "start": 2.0,
+  "each": 1.0,
+  "count": 8
+ },
+ "verdict": {
+  "title": "Dale: 8 programs.",
+  "lines": [
+   {
+    "text": "Dale: still 10 kg curls.",
+    "color": "b",
+    "at": 11.6
+   },
+   {
+    "text": "You: one plan, more weight.",
+    "color": "a",
+    "at": 12.6
+   }
+  ]
+ },
+ "cover_t": 1.4,
+ "music": {
+  "bpm": 100,
+  "seed": 23
+ },
+ "metrics": [
+  {
+   "name": "Programs",
+   "values": [
+    1,
+    8
+   ],
+   "labels": [
+    "1",
+    "8"
+   ],
+   "chip": "Dale wins",
+   "chip_color": "b",
+   "at": 10.9
+  },
+  {
+   "name": "Weight added",
+   "values": [
+    70,
+    2
+   ],
+   "labels": [
+    "earned",
+    "+0 kg"
+   ],
+   "chip": "You win",
+   "chip_color": "a",
+   "at": 11.6
+  }
+ ]
+}
