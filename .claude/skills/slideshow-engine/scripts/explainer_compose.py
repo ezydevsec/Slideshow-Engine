@@ -84,6 +84,28 @@ def captions_word(d, words, t):
     f = F(BOLD, 96); d.text((W / 2, 270), w[2].strip(), font=f, fill=INK, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
 
 
+def captions_caps(d, words, t, keys=(), y=1180):
+    """@aestheticguyofficial style (founder link 13 Dec): all caps, lower middle, words appear as they are spoken,
+    key words in the account accent, heavy black outline. Groups of up to 4 words, broken at punctuation."""
+    groups, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) == 4 or w[2].rstrip().endswith((".", ",", "?", "!", ":")): groups.append(cur); cur = []
+    if cur: groups.append(cur)
+    g = next((g for g in groups if g[0][0] - 0.05 <= t <= g[-1][1] + 0.3), None)
+    if not g: return
+    f = F(BOLD, 82); sp = 22
+    toks = [w[2].strip().strip(".,!?:").upper() for w in g]
+    widths = [d.textlength(x, font=f) for x in toks]; total = sum(widths) + sp * (len(g) - 1)
+    if total > W - 120: f = F(BOLD, int(82 * (W - 120) / total)); widths = [d.textlength(x, font=f) for x in toks]; total = sum(widths) + sp * (len(g) - 1)
+    x = (W - total) / 2
+    for w, tok, wd in zip(g, toks, widths):
+        if t >= w[0] - 0.03:
+            col = LIME if tok.lower().strip("'") in keys else INK
+            d.text((x, y), tok, font=f, fill=col, anchor="lm", stroke_width=8, stroke_fill=(0, 0, 0))
+        x += wd + sp
+
+
 def captions(d, words, t):
     # groups of up to 3 words, broken at punctuation; the group containing t is shown, the spoken word boxed
     groups, cur = [], []
@@ -130,6 +152,17 @@ def overlay(img, d, o, t):
         f = F(SEMI, 30); tw = d.textlength(o["text"], font=f)
         d.rounded_rectangle((W / 2 - tw / 2 - 16, 1440, W / 2 + tw / 2 + 16, 1490), 12, fill=(11, 12, 13))
         d.text((W / 2, 1465), o["text"], font=f, fill=MUTED, anchor="mm")
+    elif o["type"] == "chips":   # numbered progress chips at the top: states = [[t, done]], current = done+1 glows
+        n = o.get("n", 3); done = 0
+        for ts, k in o["states"]:
+            if t >= ts: done = k
+        sz, gap = 96, 26; x0 = W / 2 - (n * sz + (n - 1) * gap) / 2; y = o.get("y", 190); f = F(BOLD, 58)
+        for i in range(n):
+            x = x0 + i * (sz + gap); box = (x, y, x + sz, y + sz)
+            if i < done:
+                d.rounded_rectangle(box, 20, fill=LIME); d.text((x + sz / 2, y + sz / 2), str(i + 1), font=f, fill=ACTIVE_INK, anchor="mm")
+            else:
+                d.rounded_rectangle(box, 20, fill=(28, 30, 38), outline=(70, 74, 86), width=3); d.text((x + sz / 2, y + sz / 2), "?", font=f, fill=(120, 124, 136), anchor="mm")
     elif o["type"] == "steps":   # the number climbing: list of strings revealed one by one
         f = F(BOLD, 60); n = len(o["items"])
         for i, s in enumerate(o["items"]):
@@ -169,7 +202,9 @@ def main(set_dir):
         d = ImageDraw.Draw(fr, "RGBA")
         for o in sp.get("overlays", []):
             if o["t0"] <= t <= o["t1"]: overlay(fr, d, o, t)
-        if not sc.get("card") and not sc.get("no_caps"): (captions_word if sp.get("caption_mode") == "word" else captions)(d, words, t)
+        if not sc.get("card") and not sc.get("no_caps"): 
+            if sp.get("caption_mode") == "caps": captions_caps(d, words, t, set(sp.get("caption_keys", [])), sc.get("caps_y", sp.get("caption_y", 1180)))
+            else: (captions_word if sp.get("caption_mode") == "word" else captions)(d, words, t)
         pr.stdin.write(fr.tobytes())
     pr.stdin.close(); pr.wait()
     v = path(sp["voice"], set_dir); args = ["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", v]
