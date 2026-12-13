@@ -1,8 +1,8 @@
 # Ryo · narrated anatomy explainer: "your shoulder is three muscles" (@aestheticguyofficial recreation)
 
 - **Account:** @ryo.lifts0 (TikTok) · Instagram @earnie.lifts if the founder wants it there too
-- **Status:** WAITING FOR APPROVAL (built 13 Dec from founder link "copy this profile")
-- **Proposed slot:** Mon 14 Dec 19:40 (takes 1 of Ryo's 3 ranking-card slots; the 17:40 / 23:40 ranking cards stay, so the Fri 18 Dec ranking-card check still has 2 a day)
+- **Status:** APPROVED by the founder 13 Dec ("video is dope, approve it for ryo, put it in todays sets") — post Sun 13 Dec 19:40
+- **Slot:** Sun 13 Dec 19:40 UK (Ryo)
 - **Format test:** narrated anime anatomy explainer (new format on Ryo; first video on the account). 7-day check vs Ryo's median (584).
 - **Upload:** `shoulder-3-heads.mp4` (47.5 s, 1080×1920, voice + music baked in)
 - **AI label:** ON (generated images, generated voice + music)
@@ -11,7 +11,8 @@
 ## Caption
 your shoulder is three muscles. most people train one. 🟡 front, side, rear: what each does and the one exercise for it. #shoulders #gymtok #shoulderworkout #lateralraise #hypertrophy
 
-REPLY: Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
+## REPLY
+Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 
 ## Script (voice Julian, ElevenLabs; our words)
 Your shoulder isn't one muscle. It's three. And most people only train one of them. The round cap of your shoulder is the deltoid. It has three heads: front, side, and rear. Number one, the front delt. It lifts your arm forward, so every bench and overhead press already trains it. It doesn't need extra work. Number two, the side delt. It lifts your arm out to the side, and it gives your shoulders their width. Give it lateral raises. Light dumbbells, lead with your elbows. Number three, the rear delt. It pulls your arm back, and it's the one people forget. Add reverse flyes. Two hard sets each, four to eight reps. When every set hits eight, add weight. The EARND app tells you the exact weight on every set, so you always know when you've earned it.
