@@ -1,0 +1,97 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "format": "identity format (rule 5), small native caption cover (C3), app + App Store card on slide 3",
+ "pain_cover": false,
+ "new_format_test": "identity format (rule 5, Mon) \u00d7 big top-third hook",
+ "topic_source": "identity format; EARND method",
+ "caption": "be the guy who writes the number down. every set. #gymmotivation #discipline #gymtok #consistency #progressiveoverload",
+ "hook_type": "H12 identity",
+ "cover_style": "C1 big hook top third over photo",
+ "post_at": "15:20",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "be the guy who writes the number down.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p081.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "he doesn't",
+   "lines": [
+    "guess his weights",
+    "trust how it felt",
+    "start over every january"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "he knows the number to beat",
+   "text": "last time and today's target, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p056.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "one more rep",
+   "lines": [],
+   "text": "or 2.5 kg more. that's the whole game."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p092.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "text": "write it down. beat it.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ],
+ "set_id": "2026-12-14-ezyxbt-identity-writes-it-down",
+ "status": "proposed Mon 14 Dec 15:20 UK"
+}

@@ -1,0 +1,95 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "set_id": "2026-12-14-earndapp-sets-test-hook-a",
+ "post_at": "15:00",
+ "status": "proposed Mon 14 Dec 15:00 UK",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose (generated art): AI label ON",
+ "format": "mascot gym-tips, 5 slides, app + App Store card on slide 3",
+ "hook_test": "B1 (how many sets) \u00b7 hook A",
+ "hook_type": "H1 pain",
+ "cover_style": "C1 mascot cover (held fixed for the 3-day hook test)",
+ "pain_cover": true,
+ "topic_source": "EARND method: 2 hard sets, 4\u20138 reps, double progression",
+ "caption": "5 sets per exercise and still stuck? try 2 you can actually beat. save this #gymtips #hypertrophy #progressiveoverload #gymtok #workoutsplit",
+ "reply": "EARND is on the App Store \ud83d\udd0e Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "5 sets per exercise",
+     false
+    ],
+    [
+     "and still not growing?",
+     true
+    ]
+   ],
+   "sub": "(read this before your next session)",
+   "pose": "thinking"
+  },
+  {
+   "type": "structure",
+   "title": "do this instead",
+   "sub": "every exercise.",
+   "items": [
+    "2 hard sets",
+    "4\u20138 reps",
+    "1 rep short of failure",
+    "rest 3 min"
+   ],
+   "note": "that's the whole rule."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the number to beat",
+     false
+    ],
+    [
+     "on every set,",
+     false
+    ],
+    [
+     "already written",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "why 2 beats 5",
+   "sub": "sets 3, 4 and 5 are mostly tired reps.",
+   "items": [
+    "2 hard sets",
+    "one number to beat",
+    "beat it next week"
+   ],
+   "note": "5 coasting sets = the same weight for months."
+  },
+  {
+   "type": "structure",
+   "title": "the 8-rep rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on both sets",
+    "\u2192 add weight",
+    "back to 4\u20135, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ]
+}

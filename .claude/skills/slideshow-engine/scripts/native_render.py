@@ -86,7 +86,7 @@ def pill(img, text, size, cy, fg="black", bg="white", pad=(30, 16), font=BOLD):
 def example_tag(img, cx, y):
     d = ImageDraw.Draw(img); f = F(BOLD, 30); t = "example"
     tw = d.textlength(t, font=f); x = cx - tw / 2 - 16
-    d.rounded_rectangle((x, y, x + tw + 32, y + 50), radius=25, fill=(198, 255, 0))
+    d.rounded_rectangle((x, y, x + tw + 32, y + 50), radius=25, fill="white")   # @ezyxbt palette is white only (founder 11 Dec); lime stays inside app screens
     d.text((x + 16, y + 7), t, font=f, fill="black")
     return y + 50
 

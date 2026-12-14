@@ -74,3 +74,8 @@ The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @e
 | 6 | @first12weeks | H16 "5 things i wish i knew in week 1" (page voice: "nobody told me…") | C2 ticked checklist |
 | 7 | @lift.studies | H19 "you NEED to see this calf study" | C2 giant result number "+15%" |
 | 8 | @quiet.reps4 | H18 "he never skipped these 2 sets." | C3 single huge word |
+
+### 14 Dec log
+- @earndapp 15:00 · slide-1 test **B1 · hook A** "5 sets per exercise / and still not growing?" (H1 pain, mascot cover held fixed) · `2026-12-14-earndapp-sets-test-hook-a`. Tue 15 = hook B on the same body, Wed 16 = hook C.
+- @ezyxbt 15:20 · H12 identity × big top-third hook ("be the guy who writes the number down.")
+- Ryo 15:40 / 19:40 / 23:40 · ranking cards "sorry, squat / RDL / hip thrust fans."

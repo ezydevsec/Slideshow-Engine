@@ -1,0 +1,103 @@
+{
+ "set_id": "2026-12-14-ryo-rank-hamstrings",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "19:40",
+ "status": "proposed Mon 14 Dec 19:40 UK",
+ "caption": "ranking every hamstring exercise. sorry, RDL fans. where would you put it? \ud83d\udc47 #legday #hamstrings #gymtok #tierlist #hypertrophy",
+ "reply": "Get the EARND app \ud83d\udd0e Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 3 (7-day check Fri 18 Dec)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "hamstring exercise.",
+   "sorry": "sorry, RDL fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "seated leg curl",
+       null
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "lying leg curl",
+       "lying-leg-curl"
+      ],
+      [
+       "romanian deadlift",
+       "romanian-deadlift"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "stiff-leg deadlift",
+       "stiff-leg-deadlift"
+      ],
+      [
+       "good morning",
+       "good-morning"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "kettlebell swing",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "the ranking means nothing",
+    "if the weight never moves."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "romanian deadlift",
+   "pose": "romanian-deadlift",
+   "line": "great stretch, but your lower back tires before your hamstrings do.",
+   "n": "A tier"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "lying leg curl",
+   "pose": "lying-leg-curl",
+   "line": "solid. the seated one wins: it trains the hamstrings at a longer length.",
+   "n": "A tier"
+  }
+ ]
+}

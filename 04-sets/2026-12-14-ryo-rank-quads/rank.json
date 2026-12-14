@@ -1,0 +1,111 @@
+{
+ "set_id": "2026-12-14-ryo-rank-quads",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "15:40",
+ "status": "proposed Mon 14 Dec 15:40 UK",
+ "caption": "ranking every quad exercise. sorry, squat fans. where would you put it? \ud83d\udc47 #legday #quads #gymtok #tierlist #hypertrophy",
+ "reply": "Get the EARND app \ud83d\udd0e Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 3 (7-day check Fri 18 Dec)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "quad exercise.",
+   "sorry": "sorry, squat fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "hack squat",
+       null
+      ],
+      [
+       "pendulum squat",
+       null
+      ],
+      [
+       "leg extension",
+       "leg-extension"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "leg press",
+       "leg-press"
+      ],
+      [
+       "bulgarian split squat",
+       null
+      ],
+      [
+       "back squat",
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "walking lunge",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "box jumps",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "the ranking means nothing",
+    "if the weight never moves."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "leg extension",
+   "pose": "leg-extension",
+   "line": "hits the quad muscle that crosses the hip, the one squats barely grow. pause at the top.",
+   "n": "S tier"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "leg press",
+   "pose": "leg-press",
+   "line": "easy to load, easy to beat next week. go deep, keep your hips down.",
+   "n": "A tier"
+  }
+ ]
+}

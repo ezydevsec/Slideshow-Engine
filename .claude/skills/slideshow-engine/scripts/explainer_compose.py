@@ -163,6 +163,42 @@ def overlay(img, d, o, t):
                 d.rounded_rectangle(box, 20, fill=LIME); d.text((x + sz / 2, y + sz / 2), str(i + 1), font=f, fill=ACTIVE_INK, anchor="mm")
             else:
                 d.rounded_rectangle(box, 20, fill=(28, 30, 38), outline=(70, 74, 86), width=3); d.text((x + sz / 2, y + sz / 2), "?", font=f, fill=(120, 124, 136), anchor="mm")
+    elif o["type"] == "header":   # @ab.maxx.app routine (founder link 14 Dec): small accent kicker + big white name, top
+        y = o.get("y", .14) * H
+        if o.get("kicker"):
+            fk = F(BOLD, 40); kt = " ".join(o["kicker"]); d.text((W / 2, y - 70), kt, font=fk, fill=LIME, anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+        if o.get("text") and t >= o.get("t_text", o["t0"]):
+            fb = F(BOLD, o.get("size", 96)); d.text((W / 2, y + 10), o["text"], font=fb, fill=INK, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+    elif o["type"] == "reps":   # big number + small accent unit
+        x, y = o.get("x", .5) * W, o.get("y", .2) * H; fb = F(BOLD, o.get("size", 130)); fs = F(BOLD, 46)
+        bw = d.textlength(o["big"], font=fb); sw = d.textlength(o["small"], font=fs); x0 = x - (bw + 18 + sw) / 2
+        d.text((x0, y), o["big"], font=fb, fill=INK, anchor="ls", stroke_width=6, stroke_fill=(0, 0, 0))
+        d.text((x0 + bw + 18, y), o["small"], font=fs, fill=LIME, anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0))
+    elif o["type"] == "bigword":
+        x, y = o.get("x", .5) * W, o.get("y", .2) * H; sc_ = 1 + 0.25 * (1 - ease((t - o["t0"]) / 0.25))
+        f = F(BOLD, int(o.get("size", 150) * sc_)); d.text((x, y), o["text"], font=f, fill=LIME if o.get("accent") else INK, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
+    elif o["type"] == "arrows":   # accent arrows showing the direction of the movement, drifting along it
+        dy = -1 if o.get("dir", "up") == "up" else 1; ph = ((t - o["t0"]) * 1.6) % 1.0
+        for (ax, ay) in o["at"]:
+            x, y = ax * W, ay * H + dy * (ph - .5) * 80; L = 120
+            al = int(255 * (1 - abs(ph - .5) * 1.6))
+            d.line((x, y - dy * L / 2, x, y + dy * L / 2), fill=LIME + (al,), width=22)
+            d.polygon([(x - 44, y + dy * (L / 2 - 4)), (x + 44, y + dy * (L / 2 - 4)), (x, y + dy * (L / 2 + 52))], fill=LIME + (al,))
+    elif o["type"] == "ring":   # circle on the detail that matters
+        x, y, r = o["x"] * W, o["y"] * H, o.get("r", 90); k = ease((t - o["t0"]) / 0.3); r2 = r * (1.4 - .4 * k)
+        d.ellipse((x - r2, y - r2, x + r2, y + r2), outline=INK, width=8)
+    elif o["type"] == "timer":   # ring that fills, number + unit inside
+        x, y, r = o.get("x", .5) * W, o.get("y", .2) * H, o.get("r", 120); k = ease((t - o["t0"]) / max(.1, o.get("fill", 1.2)))
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(11, 12, 13, 220), outline=STROKE, width=12)
+        d.arc((x - r, y - r, x + r, y + r), -90, -90 + 360 * k, fill=LIME, width=12)
+        d.text((x, y - 12), o["big"], font=F(BOLD, 100), fill=INK, anchor="mm"); d.text((x, y + 62), o["small"], font=F(BOLD, 30), fill=LIME, anchor="mm")
+    elif o["type"] == "week":   # M T W T F S S dots, the training days lit, a label under each lit day
+        days = "MTWTFSS"; y = o.get("y", .22) * H; gap = 120; x0 = W / 2 - 3 * gap
+        for i, ch in enumerate(days):
+            x = x0 + i * gap; on = i in o["on"] and t >= o["t0"] + 0.25 * o["on"].index(i)
+            d.ellipse((x - 34, y - 34, x + 34, y + 34), fill=LIME if on else (28, 30, 32), outline=None if on else STROKE, width=4)
+            d.text((x, y + 70), ch, font=F(BOLD, 36), fill=INK if on else MUTED, anchor="mm")
+            if on and o.get("labels"): d.text((x, y + 120), o["labels"][o["on"].index(i)], font=F(SEMI, 30), fill=LIME, anchor="mm")
     elif o["type"] == "steps":   # the number climbing: list of strings revealed one by one
         f = F(BOLD, 60); n = len(o["items"])
         for i, s in enumerate(o["items"]):
@@ -202,7 +238,7 @@ def main(set_dir):
         d = ImageDraw.Draw(fr, "RGBA")
         for o in sp.get("overlays", []):
             if o["t0"] <= t <= o["t1"]: overlay(fr, d, o, t)
-        if not sc.get("card") and not sc.get("no_caps"): 
+        if not sc.get("card") and not sc.get("no_caps") and sp.get("caption_mode") != "none": 
             if sp.get("caption_mode") == "caps": captions_caps(d, words, t, set(sp.get("caption_keys", [])), sc.get("caps_y", sp.get("caption_y", 1180)))
             else: (captions_word if sp.get("caption_mode") == "word" else captions)(d, words, t)
         pr.stdin.write(fr.tobytes())
