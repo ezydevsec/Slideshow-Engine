@@ -34,3 +34,9 @@ Hook with the outcome → one-line rule → "three muscles get you there" → nu
 - **Phone held in the hand showing the app:** a generated phone would mean generated UI (never). We cut to the real screen + App Store card instead.
 - **"Free app":** banned. EARND has a hard paywall.
 - **Long horizontal 5–7 min versions** (their real reach): not built yet. Next step if the short works or the founder wants to go straight to long form: "every muscle group explained" ≈ 11 sections × 30 s, ~35 stills.
+
+## Update 14 Dec (re-scrape, 23 posts)
+- Correction: the long reels are mostly **vertical** 360×640, not horizontal.
+- Long 4–7 min reels carry the reach: every muscle group explained 10.4M (9 Dec), hidden arm muscle 6.9M, isometrics 2.6M, lats from the front 2.1M, skinny arms 2.0M, chest 1.08M, forearms 1.06M. Shorts (43–74 s) sit at 30–100K.
+- Our short copy (Ryo shoulder, 47.5 s, 13 Dec) got 529 on day 1 (0.89× Ryo median).
+- Next: the long version. Built `04-sets/2026-12-15-ryo-long-every-muscle` (~2 min, 12 muscles, proposed Tue 15 Dec 19:40). If it beats the median, go longer (3–4 min) on his other top topics (hidden arm muscle, lats from the front).

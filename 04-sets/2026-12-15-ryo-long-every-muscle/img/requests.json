@@ -1,0 +1,332 @@
+[
+ {
+  "index": 0,
+  "name": "a-chest",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up from the front of his chest and shoulders, standing relaxed. Both pectoral muscles under the tank top glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 1,
+  "name": "a-sidedelt",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up from the front of his shoulders and upper arms, standing. Only the SIDE (middle) part of each shoulder cap glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 2,
+  "name": "a-reardelt",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up from BEHIND of his shoulders and upper back, tank top covering the whole back. Only the REAR part of each shoulder cap glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 3,
+  "name": "a-lats",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Full upper body from BEHIND, arms slightly out, tank top covering the whole back. The large wing-shaped lat muscles down both sides of his back, visible through the fabric glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 4,
+  "name": "a-upperback",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Upper body from BEHIND, tank top covering the whole back. The muscles between and above the shoulder blades (traps and rhomboids), visible through the fabric, glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 5,
+  "name": "a-biceps",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up from the front of one upper arm, elbow bent at 90 degrees, palm up. The biceps on the front of the upper arm glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 6,
+  "name": "a-triceps",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up from BEHIND of one upper arm hanging straight down. The horseshoe-shaped triceps on the back of the upper arm glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 7,
+  "name": "a-forearms",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up of one forearm and hand holding a dumbbell with thumb up (neutral grip), elbow bent. The muscle on the top of the forearm near the elbow (brachioradialis) glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 8,
+  "name": "a-quads",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up of his thighs from the front, standing. The quadriceps on the front of both thighs glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 9,
+  "name": "a-hamstrings",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up of his thighs from BEHIND, standing, black shorts. The hamstrings on the back of both thighs below the shorts glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 10,
+  "name": "a-glutes",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Lower body from BEHIND, standing, black shorts on. The glute area of the hips, shown through the shorts, glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 11,
+  "name": "a-calves",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Close-up of his lower legs from BEHIND, standing. Both calf muscles glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 12,
+  "name": "b-chest",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Seated on a machine chest press, side view, pushing the handles forward at chest height, arms almost straight. His chest muscles glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 13,
+  "name": "b-lats",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Seated at a lat pulldown machine, seen from behind and slightly to the side, pulling the wide bar down to his upper chest, elbows driving down to his sides. His lat muscles down the sides of his back, through the tank top, glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 14,
+  "name": "b-upperback",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Chest-supported row machine, side view: chest against the pad, pulling the handles back, elbows behind his torso, shoulder blades squeezed. His upper back glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 15,
+  "name": "b-biceps",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Seated at a preacher curl bench, side view, back of the upper arm flat on the angled pad, curling one dumbbell up with palm facing up. His biceps glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 16,
+  "name": "b-triceps",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Overhead cable triceps extension, side view: standing in a split stance facing AWAY from the cable tower, rope behind his head, elbows up next to his ears. His triceps glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 17,
+  "name": "b-forearms",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Standing hammer curl, front three-quarter view: one dumbbell curled up held vertically like a hammer, thumb on top, elbow by his side. The top of his forearm glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 18,
+  "name": "b-quads",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Seated on a leg extension machine, side view, shins under the pad, knees fully straightened. His quadriceps glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 19,
+  "name": "b-hamstrings",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Seated leg curl machine, side view: sitting upright, thigh pad holding his thighs down, legs bent with the lower-leg pad pushed down and back under the seat. His hamstrings glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 20,
+  "name": "b-glutes",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Barbell hip thrust, side view: upper back on a flat bench, padded barbell across his hips, hips raised so his body is a straight line from knees to shoulders, feet flat. His glutes glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ },
+ {
+  "index": 21,
+  "name": "b-calves",
+  "params": {
+   "model": "auto",
+   "aspect_ratio": "9:16",
+   "prompt": "Same character as the reference (Ryo: original anime lifter, spiky messy black hair, white sleeveless tank top that fully covers his chest and back, black athletic shorts, black wrist wraps, white socks, black training shoes), greyscale manga illustration: skin in clean white and soft grey ink shading, crisp black linework, muscular but natural build. Dark navy blue studio background, soft circular spotlight, heavy dark vignette, subtle floor reflection. No text, no labels, no logos. Seated on a 45-degree leg press used as a calf press, side view: only the balls of his feet on the bottom edge of the platform, heels dropped low below it in a deep stretch, legs straight. His calves glows with a translucent bright yellow (#FFD60A) colour overlay, the only colour in the image.",
+   "medias": [
+    {
+     "value": "76d00607-f617-4216-adb5-c33d6abb6b0f",
+     "role": "image_references"
+    }
+   ]
+  }
+ }
+]
