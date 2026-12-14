@@ -1,7 +1,7 @@
 # Ryo · long narrated explainer: "every muscle you train, explained" (@aestheticguyofficial long-format recreation)
 
 - **Account:** @ryo.lifts0 (TikTok) · Instagram @earnie.lifts if the founder wants it there too (his reach is on IG)
-- **Status:** PROPOSED (needs founder OK)
+- **Status:** APPROVED by the founder 14 Dec ("its ok") — post Tue 15 Dec 19:40 on TikTok; goes in the Tue Ryo zip
 - **Slot:** Tue 15 Dec 19:40 UK (Ryo), replacing that day's 19:40 ranking card
 - **Why:** @aestheticguyofficial's long reels (4–7 min, vertical) get 0.6–10.4M views; "every muscle group explained" is his top post (10.4M, 9 Dec). His 43–74 s shorts get only 30–100K, and our 47 s copy (shoulder, 13 Dec) got 529 = 0.89× Ryo's median. This tests the long version (~2 min) in Ryo's look. 7-day check vs Ryo's median (584).
 - **Format test:** long narrated anatomy explainer (12 numbered muscles, MUSCLE NN / 12 header, yellow glow on the muscle, then the exercise)
