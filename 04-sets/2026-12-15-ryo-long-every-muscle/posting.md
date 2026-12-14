@@ -25,4 +25,4 @@ Every muscle you train, explained… 12 muscles (chest → machine chest press; 
 - Captions: whisper mis-hearings fixed (Adderall → Lateral, overlying → over lying, earned app → EARND app, in reps → and reps).
 - Palette: Ryo yellow #FFD60A only (lime only inside the real app screen and App Store card).
 - App: real screen `demos/one-tap-frame0.png` tagged "example" + the real App Store card.
-- Frame check: see `framecheck.jpg`.
+- Frame check (1 frame / 2 s, `framecheck.jpg`, + 1 fps on the rule section): PASS. Every header and label matches the lit muscle; the rule text moved off his face after the first two renders.
