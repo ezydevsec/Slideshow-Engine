@@ -474,3 +474,20 @@ One real photo + one sincere line, native white text. Founder approves each line
 - **A. Routine word dump** (annaaaa.66 299K): up. / train. / log. (real Lock Screen widget) / rest. / build. (laptop at night) / repeat. / patience. Needs his alarm screenshot + a laptop/desk photo.
 - **B. "Why I started"** (dadomiiii 57K on 221 followers): cover "when i want to quit building this, i remember why i started" → his old Notes log → a real EARND screen; true story in a long caption.
 - **C. Quote over B&W photo** (joshharrisonfit 2.5% saves): lines — "the weight you're scared to write down is the one you need to beat." · "4 years of guessing. i'd rather be bored and stronger." · "discipline is just doing the boring set again." · "you don't need a new program. you need to remember the last one."
+
+## 14 Dec scan (02-research/trends/2026-12-14.md; daily stats 07-results/daily/2026-12-14.md)
+Today (Mon 14 Dec):
+- [ ] @earndapp 15:00 | **slide-1 test body 1** (Mon/Tue/Wed): mascot gym-tips, 5 slides. Slide 2: "2 hard sets. 4–8 reps. every exercise." Slide 3: the real target screen + App Store card. Slides 4–5: why 2 beats 5, then the 8-reps rule. Hooks: **A (Mon) H1 pain** "doing 5 sets per exercise and still not growing?" · **B (Tue) H4** "you're probably doing too many sets per exercise" · **C (Wed) comment question** "how many sets per exercise? (the real answer)". Same cover image and style all 3 days.
+- [ ] @earndapp 19:00 drama ep. 5 (same file as IG @earnd_app) · 23:00 narrated explainer (test until 18 Dec): "what weight should you use? the one you can do 8 times."
+- [ ] @ezyxbt | flat-cartoon character ep. 5 (if the founder confirms the flat verdict) · identity post (rule 5, Mon) "the guy who writes the number down" · B&W quote: "4 years of guessing. i'd rather be bored and stronger." Covers: character frame / B&W photo / single photo with one line.
+- [ ] Ryo | ranking cards: "ranking every quad exercise. sorry, squat fans." (poses leg-extension, hack-squat, leg-press, split-squat: pose + clothing check) · "ranking every hamstring exercise. sorry, RDL fans." (seated / lying leg curl, RDL) · narrated explainer from the comment question: "can't feel your chest on bench? it's not the bench." **Biceps ranking parked until hammer-curl, bayesian-curl and barbell-curl poses are redrawn** (failed pose check 13 Dec).
+- [ ] @quiet.reps4 | gold-line A-vs-B metaphor (smarterchoicevs recreation): "Same gym. Same weight. One stopped to film it." · B&W slideshow, new hook type (the 13 Dec "motivation" hook flopped): H18 "he never skipped these 2 sets." (C3 single huge word) · stickfit comparison of the week: "warm-up: 20 minutes or one light set?"
+- [ ] @whatif.overload | Dale stickfit video: "What if you only trained legs once a week?" (comment question, 258 likes). The other 2 Dale slots: no stillsfit slideshows; the format is the founder's call (see summary).
+- [ ] @lift.studies 19:30 | narrated explainer: Kinoshita/Maeo leg press vs leg extension (after the abstract check) or Fink 2018 drop set "the catch: the 3 sets weren't to failure".
+This week:
+- [ ] @earndapp | "who goes first? the right order for your workout" (skincare structure, 2M): calves first, then compounds, then isolation.
+- [ ] @earndapp | "you're winning if you've done these 5 things by week 12" (finance structure).
+- [ ] @earndapp | "one cable stack. your whole arm day." (workitapp 5.9×)
+- [ ] Ryo | "the EXACT amount of sets per muscle" (gate pass: 3 accounts) as a ranking card + numbers slide.
+- [ ] Dale | "Same lifter. Two different programs." (sticktoit16 structure; remakes the 663 program hopper)
+- [ ] @lift.studies | "4 muscles, 4 studies: the stretched version grew more" (verified rows only)

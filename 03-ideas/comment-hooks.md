@@ -16,3 +16,17 @@ Founder method (11 Dec): open a viral slideshow in the niche, read the comments,
 | "shoulder next pls" / "Sumo squat??" | arrowfit chest (13.4K) / gymbratzzzz (22.5K) | ranking requests: "every shoulder exercise, scored" | @heavy.and.soft / Ryo | Sat |
 | "One for at home workouts please" | workitapp 4-day plan (31.3K) | no bridge (EARND is machine/gym-based) | none | none |
 | "What app is that" | gymbratzzzz (114.8K) | confirms: the app screen on a list slideshow gets asked about | none | none |
+
+## Pulled 14 Dec 2026 (clockworks/tiktok-comments-scraper, 14 of 15 top gym posts, 472 comments)
+| Question (verbatim, shortened) | Source (views) | Our hook | Account | Used |
+|---|---|---|---|---|
+| "How many set per exercise?" (105 likes) / "How many sets and reps per exercise?" | getfitwfola split (2.4M) | "how many sets per exercise? 2. here's why." | @earndapp (slide-1 test body, Mon–Wed) | |
+| "why are you doing legs once a week?" (258 likes) | getfitwfola (2.4M) | "What if you only trained legs once a week?" | Dale video | |
+| "how do I feel it in my chest when I bench?" (326 likes) | rajandroh maximize chest (2.2M) | "can't feel your chest on bench? it's not the bench." | Ryo narrated explainer | |
+| "What weight do I use? Heavy or slightly lighter?" | masonflying dumbbells (869K) | "what weight should you use? the one you can do 8 times." | @earndapp | |
+| "Was 3x12 done to failure? If not, the drop sets are superior" / "what does keep going mean?" | dialedlift drop set (131K) | "drop sets vs 3 sets: the catch nobody read" (Fink 2018) | @lift.studies | |
+| "I can't seem to get any muscle" (3-day split + pilates) | liftwsarah upper/lower (138K) | "training 3 days and not growing? check this first" | @earndapp pain cover | |
+| "should I workout 3 muscle groups every time I go?" | johns.workout (236K) | "how many muscles per session? upper or lower. that's it." | Ryo | |
+| "Lower day next? 🔜" | masonflying (869K) | series cover: "your lower day. next." | Ryo (ranking card follow-up) | |
+| "can i ask which program are you using, guys?" | trobek_9 (202K) | confirms the "what app is this?" signal on filmed lifting | none | |
+| "would this work in a British gym?" (4,297 likes) | neurolab_ (1.4M) | UK joke hook: "does progressive overload work in a British gym? (yes)" | Dale video | |
