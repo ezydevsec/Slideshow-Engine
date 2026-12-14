@@ -492,4 +492,6 @@ This week:
 - [ ] Dale | "Same lifter. Two different programs." (sticktoit16 structure; remakes the 663 program hopper)
 - [ ] @lift.studies | "4 muscles, 4 studies: the stretched version grew more" (verified rows only)
 
+**Built 14 Dec (zips-2026-12-14):** @earndapp 15:00 slide-1 test hook A · 19:00 arm routine (founder link @ab.maxx.app recreation; drama ep. 5 moves to Tue) · 23:00 cant-tell-stronger. @ezyxbt 15:20 identity "writes the number down" · 19:20 3D ep. 5 "earned" (first narrated, Dylan) · 23:20 B&W quote "bored and stronger". Ryo 15:40 quads · 19:40 hamstrings · 23:40 glutes (chest-on-bench explainer moved to the backlog). Tue–Thu 23:00 @earndapp: the 3 explainers moved from the @lift.studies queue.
+
 **Founder 14 Dec:** @ezyxbt character = 3D (not flat). @whatif.overload, @quiet.reps4 and @lift.studies are **paused**. Their items above are **parked** until they're unpaused.

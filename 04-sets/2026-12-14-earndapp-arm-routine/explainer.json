@@ -1,0 +1,616 @@
+{
+ "out": "arm-routine.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "caption_mode": "none",
+ "scenes": [
+  {
+   "image": "img/hook.png",
+   "t0": 0,
+   "t1": 3.4,
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "image": "img/wasted.png",
+   "t0": 3.4,
+   "t1": 6.6,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/zone-triceps.png",
+   "t0": 6.6,
+   "t1": 10.3,
+   "zoom": [
+    1.05,
+    1.0
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "image": "img/pointing.png",
+   "t0": 10.3,
+   "t1": 14.6,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ]
+  },
+  {
+   "image": "img/preacher-top.png",
+   "t0": 14.6,
+   "t1": 18.2,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/preacher-bottom.png",
+   "t0": 18.2,
+   "t1": 19.6,
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/preacher-top.png",
+   "t0": 19.6,
+   "t1": 20.8,
+   "zoom": [
+    1.08,
+    1.1
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/zone-biceps.png",
+   "t0": 20.8,
+   "t1": 23.3,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ]
+  },
+  {
+   "image": "img/ohe-straight.png",
+   "t0": 23.3,
+   "t1": 26.7,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/ohe-stretch.png",
+   "t0": 26.7,
+   "t1": 29.2,
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/ohe-straight.png",
+   "t0": 29.2,
+   "t1": 30.8,
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/zone-triceps.png",
+   "t0": 30.8,
+   "t1": 34.4,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.35
+    ]
+   ]
+  },
+  {
+   "image": "img/hammer-top.png",
+   "t0": 34.4,
+   "t1": 41.66,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.42,
+     0.4
+    ]
+   ]
+  },
+  {
+   "image": "img/wasted.png",
+   "t0": 41.66,
+   "t1": 45.4,
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "t0": 45.4,
+   "t1": 51.4,
+   "tag": "example"
+  },
+  {
+   "image": "img/push-top.png",
+   "t0": 51.4,
+   "t1": 55.36,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "image": "img/push-bottom.png",
+   "t0": 55.36,
+   "t1": 57.3,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "image": "img/hook.png",
+   "t0": 57.3,
+   "t1": 64.5,
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/preacher-top.png",
+   "t0": 64.5,
+   "t1": 69.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "bigword",
+   "text": "SAME WEIGHTS.",
+   "y": 0.2,
+   "size": 110,
+   "t0": 2.44,
+   "t1": 3.4
+  },
+  {
+   "type": "bigword",
+   "text": "WASTED",
+   "y": 0.2,
+   "size": 170,
+   "t0": 5.86,
+   "t1": 6.6
+  },
+  {
+   "type": "chips",
+   "n": 4,
+   "y": 150,
+   "states": [
+    [
+     6.64,
+     0
+    ]
+   ],
+   "t0": 6.64,
+   "t1": 10.3
+  },
+  {
+   "type": "reps",
+   "big": "2",
+   "small": "HARD SETS EACH",
+   "y": 0.62,
+   "t0": 7.66,
+   "t1": 9.0
+  },
+  {
+   "type": "reps",
+   "big": "4\u20138",
+   "small": "REPS",
+   "y": 0.62,
+   "t0": 9.0,
+   "t1": 10.3
+  },
+  {
+   "type": "bigword",
+   "text": "YOUR CALL.",
+   "y": 0.2,
+   "size": 120,
+   "t0": 10.34,
+   "t1": 14.6
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 01",
+   "text": "PREACHER CURL",
+   "t_text": 15.64,
+   "t0": 14.64,
+   "t1": 23.3
+  },
+  {
+   "type": "arrows",
+   "dir": "down",
+   "at": [
+    [
+     0.62,
+     0.55
+    ]
+   ],
+   "t0": 18.24,
+   "t1": 19.5
+  },
+  {
+   "type": "arrows",
+   "dir": "up",
+   "at": [
+    [
+     0.62,
+     0.45
+    ]
+   ],
+   "t0": 19.6,
+   "t1": 20.75
+  },
+  {
+   "type": "label",
+   "text": "BICEPS",
+   "x": 0.5,
+   "y": 0.62,
+   "t0": 21.0,
+   "t1": 23.3
+  },
+  {
+   "type": "reps",
+   "big": "4\u20138",
+   "small": "REPS",
+   "y": 0.8,
+   "t0": 22.14,
+   "t1": 23.3
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 02",
+   "text": "OVERHEAD EXTENSION",
+   "size": 84,
+   "t_text": 24.04,
+   "t0": 23.34,
+   "t1": 34.4
+  },
+  {
+   "type": "arrows",
+   "dir": "down",
+   "at": [
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "t0": 26.74,
+   "t1": 29.1
+  },
+  {
+   "type": "label",
+   "text": "TRICEPS \u00b7 LONG HEAD",
+   "x": 0.5,
+   "y": 0.62,
+   "t0": 31.3,
+   "t1": 34.4
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 03",
+   "text": "HAMMER CURL",
+   "t_text": 34.96,
+   "t0": 34.4,
+   "t1": 41.66
+  },
+  {
+   "type": "label",
+   "text": "THUMBS UP",
+   "x": 0.5,
+   "y": 0.62,
+   "t0": 35.74,
+   "t1": 37.7
+  },
+  {
+   "type": "label",
+   "text": "UNDER THE BICEPS + FOREARMS",
+   "x": 0.5,
+   "y": 0.62,
+   "t0": 38.0,
+   "t1": 41.6
+  },
+  {
+   "type": "steps",
+   "items": [
+    "week 1: 20 kg \u00d7 8",
+    "week 6: 20 kg \u00d7 8",
+    "week 12: 20 kg \u00d7 8"
+   ],
+   "y": 0.34,
+   "each": 0.6,
+   "t0": 41.8,
+   "t1": 45.35
+  },
+  {
+   "type": "cross",
+   "x": 0.5,
+   "y": 0.46,
+   "t0": 44.28,
+   "t1": 45.35
+  },
+  {
+   "type": "cite",
+   "text": "example weights",
+   "t0": 41.8,
+   "t1": 45.35
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 04 \u00b7 THE FINISHER",
+   "text": "TRICEPS PUSHDOWN",
+   "size": 90,
+   "t_text": 53.04,
+   "t0": 51.4,
+   "t1": 57.3
+  },
+  {
+   "type": "ring",
+   "x": 0.33,
+   "y": 0.37,
+   "r": 80,
+   "t0": 54.46,
+   "t1": 55.36
+  },
+  {
+   "type": "arrows",
+   "dir": "down",
+   "at": [
+    [
+     0.62,
+     0.5
+    ]
+   ],
+   "t0": 55.36,
+   "t1": 57.0
+  },
+  {
+   "type": "reps",
+   "big": "2",
+   "small": "HARD SETS EACH",
+   "y": 0.7,
+   "t0": 57.32,
+   "t1": 59.25
+  },
+  {
+   "type": "timer",
+   "big": "3",
+   "small": "MIN REST",
+   "y": 0.66,
+   "t0": 59.3,
+   "t1": 60.6
+  },
+  {
+   "type": "label",
+   "text": "1 REP SHORT OF FAILURE",
+   "x": 0.5,
+   "y": 0.66,
+   "t0": 60.68,
+   "t1": 62.4
+  },
+  {
+   "type": "week",
+   "on": [
+    0,
+    3
+   ],
+   "labels": [
+    "Upper A",
+    "Upper B"
+   ],
+   "y": 0.66,
+   "t0": 62.46,
+   "t1": 64.5
+  },
+  {
+   "type": "bigword",
+   "text": "BEAT LAST WEEK.",
+   "y": 0.2,
+   "size": 96,
+   "accent": true,
+   "t0": 66.46,
+   "t1": 69.5
+  }
+ ],
+ "end": 69.5
+}

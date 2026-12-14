@@ -1,0 +1,108 @@
+{
+ "set_id": "2026-12-14-ryo-rank-glutes",
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "post_at": "23:40",
+ "status": "proposed Mon 14 Dec 23:40 UK",
+ "caption": "ranking every glute exercise. sorry, hip thrust fans. where would you put it? \ud83d\udc47 #gluteworkout #legday #gymtok #tierlist #hypertrophy",
+ "reply": "Get the EARND app \ud83d\udd0e Search EARND Hypertrophy on the App Store",
+ "hook_type": "H sorry, X fans (arrowfitnessapp series)",
+ "cover_style": "ranking card, white + Ryo cutout",
+ "new_format_test": "Ryo ranking cards day 3 (7-day check Fri 18 Dec)",
+ "source": "Plotkin et al. 2023 (PeerJ 11:e16348): hip thrust vs back squat, 9 weeks, untrained adults; similar glute growth",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "glute exercise.",
+   "sorry": "sorry, hip thrust fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "bulgarian split squat",
+       null
+      ],
+      [
+       "deep squat",
+       null
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "hip thrust",
+       "hip-thrust"
+      ],
+      [
+       "45\u00b0 back extension",
+       "back-extension-45"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "abductor machine",
+       null
+      ],
+      [
+       "cable kickback",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "donkey kicks",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "the ranking means nothing",
+    "if the weight never moves."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "hip thrust",
+   "pose": "hip-thrust",
+   "line": "great squeeze at the top. but in a 2023 study, squats grew glutes just as much.",
+   "n": "A tier"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "45\u00b0 back extension",
+   "pose": "back-extension-45",
+   "line": "round less, squeeze the glutes at the top, hold a plate when 8 gets easy.",
+   "n": "A tier"
+  }
+ ]
+}
