@@ -301,3 +301,13 @@ Bank:
   - **Warm DMs:** each week, DM up to 5 builders who replied to Ezy twice or more. Keep it about them: a question about their build or an offer to swap notes. Never pitch or name the app.
   - **Follow up, don't post and leave:** every brief opens with the reply-back list.
   - **Track actions:** each brief ends with an action count (posts, replies, reply-backs, DMs) against the target of about 50 a day by the end of December.
+
+## Week 3 review (8–14 Dec 2026)
+- **Engagement up 4–6x:** engagements 78 (+358%), likes 28 (+600%), replies received 41 (+485%). Profile visits doubled to 8. Followers went from 59 to 69. Impressions only grew 14%, to 944.
+- **Follows came from people, not posts.** Most follows landed on 8–9 Dec (the intro post, the question post, and replies to the circle). Strict idea posts on 12–14 Dec got 2–13 views and almost no follows.
+- **Replies are the engine.** The days with about 25 replies (10–11 Dec) drove the engagement jump. The circle (@marlbuilds, @kylekane, @iamnataleia, @TheXSami, @buildwtim, @vovalukashov) replies back.
+- **Next week:**
+  - Replies at 25+ a day, every day, in 3 blocks.
+  - One proof post a day with a screenshot and a number (@kylekane's 681 vs 142 views).
+  - Keep strict Dan Koe form, but at least one post a day is personal (the eight-accounts series, a real moment).
+  - Send the 5 warm DMs.
