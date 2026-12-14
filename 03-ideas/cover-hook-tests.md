@@ -57,6 +57,9 @@
 ## Log
 | Date | Account | Post | Hook | Cover | Views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
+| 13 Dec | @quiet.reps4 | last week's number | contrarian (motivation vs a number) | b&w photo, chalk hands | 216 | 0 | FLOP 0.36× (daily 14 Dec): hook dropped |
+| 13 Dec | Ryo | rank triceps | H sorry, X fans | ranking card | 627 | 0 | 1.06× |
+| 13 Dec | @ezyxbt | no winter arc | season contrarian | single B&W photo | 598 | 2 | 1.19× |
 
 ## @julscales "5 hooks i wish i knew sooner" (founder 3 Dec: "test these hooks") — how each one runs without breaking our rules
 The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @ezyxbt ("i built it"); theme pages never present EARND as an independent pick (CLAUDE.md: no "the app I use / the tracker I recommend"). On theme pages the same hook shapes run on exercises / rules instead of apps.
