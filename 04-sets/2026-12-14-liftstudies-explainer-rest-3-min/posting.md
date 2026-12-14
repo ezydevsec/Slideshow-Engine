@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-14-liftstudies-explainer-rest-3-min
 
-**Status: APPROVED by founder 11 Dec; Proposed Mon 14 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: MOVED to @earndapp 14 Dec (`2026-12-15-earndapp-explainer-rest-3-min`); @lift.studies paused, do NOT post here. Was: APPROVED by founder 11 Dec; Proposed Mon 14 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `rest-3-min.mp4` (voice + music baked in)

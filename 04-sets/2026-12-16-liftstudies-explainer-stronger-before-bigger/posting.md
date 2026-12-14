@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-16-liftstudies-explainer-stronger-before-bigger
 
-**Status: APPROVED by founder 11 Dec; Proposed Wed 16 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: MOVED to @earndapp 14 Dec (`2026-12-17-earndapp-explainer-stronger-before-bigger`); @lift.studies paused, do NOT post here. Was: APPROVED by founder 11 Dec; Proposed Wed 16 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `stronger-before-bigger.mp4` (voice + music baked in)

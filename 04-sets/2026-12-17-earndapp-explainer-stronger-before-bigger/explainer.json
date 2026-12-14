@@ -1,0 +1,231 @@
+{
+ "out": "stronger-before-bigger.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "scenes": [
+  {
+   "image": "img/s0.png",
+   "t0": 0.0,
+   "t1": 7.22,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     0.55
+    ]
+   ]
+  },
+  {
+   "image": "img/s1.png",
+   "t0": 7.22,
+   "t1": 11.74,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "image": "img/s2.png",
+   "t0": 11.74,
+   "t1": 14.59,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.5,
+     0.3
+    ]
+   ]
+  },
+  {
+   "image": "img/s3.png",
+   "t0": 14.59,
+   "t1": 20.62,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/s4.png",
+   "t0": 20.62,
+   "t1": 35.4,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "image": "img/s1.png",
+   "t0": 35.4,
+   "t1": 41.03,
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "pan": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "image": "img/s5.png",
+   "t0": 41.03,
+   "t1": 44.54,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/earned-card.png",
+   "t0": 44.54,
+   "t1": 53.05,
+   "tag": "example"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "SQUAT \u2191",
+   "x": 0.5,
+   "y": 0.72,
+   "t0": 2.52,
+   "t1": 5.09
+  },
+  {
+   "type": "label",
+   "text": "LEGS =",
+   "x": 0.5,
+   "y": 0.8,
+   "t0": 3.87,
+   "t1": 5.09
+  },
+  {
+   "type": "label",
+   "text": "MUSCLE",
+   "x": 0.78,
+   "y": 0.42,
+   "to": [
+    0.55,
+    0.42
+   ],
+   "t0": 9.31,
+   "t1": 11.69
+  },
+  {
+   "type": "label",
+   "text": "NERVES",
+   "x": 0.78,
+   "y": 0.26,
+   "to": [
+    0.5,
+    0.22
+   ],
+   "t0": 10.35,
+   "t1": 11.69
+  },
+  {
+   "type": "label",
+   "text": "BETTER WIRING",
+   "x": 0.5,
+   "y": 0.8,
+   "t0": 19.53,
+   "t1": 20.56
+  },
+  {
+   "type": "cite",
+   "text": "Moritani & deVries 1979 \u00b7 7 men, 8 women \u00b7 8 weeks",
+   "t0": 20.72,
+   "t1": 35.34
+  },
+  {
+   "type": "stat",
+   "big": "EARLY",
+   "small": "strength gains: mostly nerves",
+   "x": 0.5,
+   "y": 0.4,
+   "t0": 26.81,
+   "t1": 30.35
+  },
+  {
+   "type": "stat",
+   "big": "WEEK 3\u20135",
+   "small": "muscle growth takes over",
+   "x": 0.5,
+   "y": 0.4,
+   "size": 130,
+   "t0": 30.42,
+   "t1": 35.34
+  },
+  {
+   "type": "cross",
+   "x": 0.5,
+   "y": 0.55,
+   "t0": 41.82,
+   "t1": 44.51
+  }
+ ],
+ "end": 53.05
+}

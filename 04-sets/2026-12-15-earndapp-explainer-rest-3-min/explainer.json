@@ -1,0 +1,253 @@
+{
+ "out": "rest-3-min.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "scenes": [
+  {
+   "image": "img/s0.png",
+   "t0": 0.0,
+   "t1": 7.71,
+   "zoom": [
+    1.0,
+    1.22
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "image": "img/s1.png",
+   "t0": 7.71,
+   "t1": 12.62,
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     0.5
+    ]
+   ]
+  },
+  {
+   "image": "img/s2.png",
+   "t0": 12.62,
+   "t1": 15.23,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "img/s1.png",
+   "t0": 15.23,
+   "t1": 21.34,
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "pan": [
+    [
+     0.45,
+     0.55
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "image": "img/s4.png",
+   "t0": 21.34,
+   "t1": 27.02,
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "image": "img/s3.png",
+   "t0": 27.02,
+   "t1": 44.16,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.52
+    ]
+   ]
+  },
+  {
+   "image": "img/s5.png",
+   "t0": 44.16,
+   "t1": 52.77,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/lock-screen-frame0.png",
+   "t0": 52.77,
+   "t1": 63.45,
+   "tag": "example",
+   "crop_top": 0.3
+  }
+ ],
+ "overlays": [
+  {
+   "type": "stat",
+   "big": "3 MIN",
+   "small": "between sets",
+   "x": 0.5,
+   "y": 0.62,
+   "t0": 2.7,
+   "t1": 4.79
+  },
+  {
+   "type": "label",
+   "text": "FAST ENERGY",
+   "x": 0.5,
+   "y": 0.78,
+   "to": [
+    0.5,
+    0.6
+   ],
+   "t0": 10.4,
+   "t1": 12.54
+  },
+  {
+   "type": "label",
+   "text": "REFILLING",
+   "x": 0.5,
+   "y": 0.78,
+   "t0": 13.22,
+   "t1": 15.16
+  },
+  {
+   "type": "steps",
+   "items": [
+    "set 1: 8 reps",
+    "set 2: 5 reps"
+   ],
+   "y": 0.6,
+   "t0": 17.19,
+   "each": 1.4,
+   "t1": 21.25
+  },
+  {
+   "type": "cite",
+   "text": "example reps",
+   "t0": 17.19,
+   "t1": 21.25
+  },
+  {
+   "type": "label",
+   "text": "TENSION",
+   "x": 0.76,
+   "y": 0.78,
+   "to": [
+    0.62,
+    0.66
+   ],
+   "t0": 23.34,
+   "t1": 26.99
+  },
+  {
+   "type": "label",
+   "text": "1 MIN REST",
+   "x": 0.25,
+   "y": 0.8,
+   "t0": 35.12,
+   "t1": 44.05
+  },
+  {
+   "type": "label",
+   "text": "3 MIN REST",
+   "x": 0.75,
+   "y": 0.8,
+   "t0": 36.59,
+   "t1": 44.05
+  },
+  {
+   "type": "cite",
+   "text": "Schoenfeld et al. 2016 \u00b7 21 trained men \u00b7 8 weeks",
+   "t0": 28.02,
+   "t1": 44.05
+  },
+  {
+   "type": "steps",
+   "items": [
+    "stronger squat",
+    "stronger bench",
+    "thicker quads"
+   ],
+   "y": 0.42,
+   "t0": 39.97,
+   "each": 1.0,
+   "t1": 44.05
+  },
+  {
+   "type": "stat",
+   "big": "3:00",
+   "small": "start the timer",
+   "x": 0.5,
+   "y": 0.66,
+   "t0": 49.2,
+   "t1": 52.69
+  }
+ ],
+ "end": 63.45
+}
