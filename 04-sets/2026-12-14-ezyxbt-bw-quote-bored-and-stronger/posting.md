@@ -1,6 +1,6 @@
 # @ezyxbt · Mon 14 Dec · 23:20 · B&W quote photo
 
-Status: **PROPOSED Mon 14 Dec 23:20 UK (needs founder OK on the line).**
+Status: **APPROVED by the founder 14 Dec ("its ok") — post Mon 14 Dec 23:20 UK.**
 Format: quote over a B&W photo (same family as 13 Dec "no winter arc"; one-liner family). Single image, no app slide, no CTA.
 
 - Text: "4 years of guessing my weights. / i'd rather be bored and stronger." (his voice, our words)
