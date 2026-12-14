@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-15-liftstudies-explainer-sore-not-growing
 
-**Status: APPROVED by founder 11 Dec; Proposed Tue 15 Dec 19:30 UK (@lift.studies, 1 a day).**
+**Status: MOVED to @earndapp 14 Dec (`2026-12-16-earndapp-explainer-sore-not-growing`); @lift.studies paused, do NOT post here. Was: APPROVED by founder 11 Dec; Proposed Tue 15 Dec 19:30 UK (@lift.studies, 1 a day).**
 
 - **Account:** @lift.studies
 - **Upload:** `sore-not-growing.mp4` (voice + music baked in)
