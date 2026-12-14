@@ -491,3 +491,5 @@ This week:
 - [ ] Ryo | "the EXACT amount of sets per muscle" (gate pass: 3 accounts) as a ranking card + numbers slide.
 - [ ] Dale | "Same lifter. Two different programs." (sticktoit16 structure; remakes the 663 program hopper)
 - [ ] @lift.studies | "4 muscles, 4 studies: the stretched version grew more" (verified rows only)
+
+**Founder 14 Dec:** @ezyxbt character = 3D (not flat). @whatif.overload, @quiet.reps4 and @lift.studies are **paused**. Their items above are **parked** until they're unpaused.
