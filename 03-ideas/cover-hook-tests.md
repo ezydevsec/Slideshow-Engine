@@ -86,6 +86,6 @@ The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @e
 - B1 hook A "5 sets per exercise and still stuck?" 616 (1.06×, 2 saves).
 
 ## Slide-order test (Wed 16 – Tue 22 Dec, founder 15 Dec)
-1 slideshow a day per account (@earndapp, @ezyxbt, Ryo) in **hook → problem → app as the fix → bonus**; the rest keep **hook → payoff → app**. Log `slide_order` per post here.
+1 slideshow a day per account (@earndapp, @ezyxbt, Ryo) in **hook → problem → app as the fix → bonus**; the rest keep **hook → payoff → app**. Log `slide_order` per post here. Problem-order posts: ~10 words max per slide, last slide = soft recap (no sell). On 22 Dec also log the founder's Viewers → Locations split per account.
 | Date | Account | Post | slide_order | Views | Saves | × median | Slides viewed |
 |---|---|---|---|---|---|---|---|
