@@ -79,3 +79,8 @@ The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @e
 - @earndapp 15:00 · slide-1 test **B1 · hook A** "5 sets per exercise / and still not growing?" (H1 pain, mascot cover held fixed) · `2026-12-14-earndapp-sets-test-hook-a`. Tue 15 = hook B on the same body, Wed 16 = hook C.
 - @ezyxbt 15:20 · H12 identity × big top-third hook ("be the guy who writes the number down.")
 - Ryo 15:40 / 19:40 / 23:40 · ranking cards "sorry, squat / RDL / hip thrust fans."
+
+### 15 Dec stats note
+- 14 Dec 21:10–21:12 batch (@earndapp arm routine 216, @ezyxbt 3D ep. 5 207, Ryo quads ranking 212): all three posted within 2 min from one phone, all at ~0.37×. **Reach-throttled, not a hook/cover verdict.** Re-test each format once, posted ≥10 min apart.
+- @quiet.reps4 "last week's number" recovered to 474 (0.80×): no longer a flop.
+- B1 hook A "5 sets per exercise and still stuck?" 616 (1.06×, 2 saves).
