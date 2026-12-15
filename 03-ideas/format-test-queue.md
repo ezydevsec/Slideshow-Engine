@@ -210,3 +210,9 @@ Verified and built: Schoenfeld 2018 (squeeze, posted 3 Dec), Chaves 2020 (flat v
 | **Mon 14** | **verdict at the 03:10 stats pull:** views, avg watch time, follows vs @ezyxbt median, 2 flat vs 2 3D → the winner runs from Mon 14 in 1 of 3 daily slots, the other is dropped | | |
 Caveat: ep. 4 will only have ~8 h of data on Monday morning; compare day-1 numbers (first 8–12 h) for all four, from the founder's TikTok Studio if the scraper lags.
 8–12 s episodes, story skeleton of the IG drama breakout, AI label ON, frame check every clip.
+
+
+## 15 Dec gate
+- **PASS → queue (Ryo): "how to build the perfect X day: cover these N jobs"** (arrowfitnessapp leg day 163K / 28×, push day 82K / 14×; power.rap perfect leg day 548K; liftwsarah exact routine 145K). Slideshow: cover = the promise + 'you don't need 10 exercises'; one slide per job (exercise + the muscle it covers); last slide = the whole day on one card. Ryo ranking-card look.
+- **Watch:** bluebro.fit bodyweight strength standards (47K, 1 account; needs a real source before use).
+- **Parked (paused accounts):** smarterchoicevs 'Same stairs' 3.4M and neuronvisuals gold rain 148K (@quiet.reps4); dialed.lift '4 muscles, 4 studies' 228K and drop set vs 3 sets 220K (@lift.studies).
