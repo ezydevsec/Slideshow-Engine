@@ -495,3 +495,14 @@ This week:
 **Built 14 Dec (zips-2026-12-14):** @earndapp 15:00 slide-1 test hook A · 19:00 arm routine (founder link @ab.maxx.app recreation; drama ep. 5 moves to Tue) · 23:00 cant-tell-stronger. @ezyxbt 15:20 identity "writes the number down" · 19:20 3D ep. 5 "earned" (first narrated, Dylan) · 23:20 B&W quote "bored and stronger". Ryo 15:40 quads · 19:40 hamstrings · 23:40 glutes (chest-on-bench explainer moved to the backlog). Tue–Thu 23:00 @earndapp: the 3 explainers moved from the @lift.studies queue.
 
 **Founder 14 Dec:** @ezyxbt character = 3D (not flat). @whatif.overload, @quiet.reps4 and @lift.studies are **paused**. Their items above are **parked** until they're unpaused.
+
+## 15 Dec scan (02-research/trends/2026-12-15.md; daily stats 07-results/daily/2026-12-15.md)
+Scan ran at 18:10 UTC (worker restart), so this plans **Wed 16 Dec**. Posts on the same phone go ≥10 min apart (21:10 batch stalled at ~210).
+- [ ] @earndapp 15:00 | slide-1 test B1 **hook C** "how many sets per exercise? (the real answer)". Hook B was due Tue; if it wasn't posted, post B Wed, C Thu. Same cover image as A.
+- [ ] @earndapp 19:00 | drama ep. 5 (same file as IG @earnd_app 19:00)
+- [ ] @earndapp 23:00 | narrated explainer "sore, not growing" (built, `2026-12-16-earndapp-explainer-sore-not-growing`)
+- [ ] @earndapp this week | comment hook "why not train to failure? 1 rep short grows the same." (pain cover, H1) · finance "advent challenge" structure: "12 days of leg day. day 1: write the numbers down." · "same exercises every week or change them? same."
+- [ ] @ezyxbt | **B&W quote "4 years of guessing my weights. i'd rather be bored and stronger."** (approved 14 Dec, not posted yet) · 3D ep. 6 posted on its own (ep. 5 sat in the throttled batch: re-test) · "week 1 in the gym? do only this" (comment question, founder voice, single photo + one line). Identity post #2 Thu.
+- [ ] Ryo 19:40 | **long "every muscle, explained"** (approved, built; Tue's slot went to the hamstrings ranking) · **recreation: "how to build the perfect leg day. you don't need 10 exercises. cover these 6 jobs."** (arrowfitnessapp 163K, 28×): squat pattern (hack squat), hinge (RDL), knee flexion (seated leg curl: Maeo 2021), knee extension (leg extension), glutes (hip thrust), calves (calf press). Ranking-card look, pose + clothing check · **original: "the perfect pull day: cover these 5 jobs"** · comment hook "how many chest exercises do you actually need? 2." · pain cover: "squats don't grow your hamstrings. here's what does." (Kubo 2019 + Maeo 2021, verified).
+- [ ] Re-test once, posted ≥10 min apart: @earndapp arm routine format, Ryo quads ranking look (the 21:10 batch, 207–216).
+- Parked (paused accounts): smarterchoicevs "Same stairs" (3.4M) → @quiet.reps4 gold-line; neuronvisuals gold rain → @quiet.reps4; dialed.lift "4 muscles, 4 studies" + drop set vs 3 sets → @lift.studies.

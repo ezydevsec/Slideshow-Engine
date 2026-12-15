@@ -30,3 +30,16 @@ Founder method (11 Dec): open a viral slideshow in the niche, read the comments,
 | "Lower day next? 🔜" | masonflying (869K) | series cover: "your lower day. next." | Ryo (ranking card follow-up) | |
 | "can i ask which program are you using, guys?" | trobek_9 (202K) | confirms the "what app is this?" signal on filmed lifting | none | |
 | "would this work in a British gym?" (4,297 likes) | neurolab_ (1.4M) | UK joke hook: "does progressive overload work in a British gym? (yes)" | Dale video | |
+
+## Pulled 15 Dec 2026 (clockworks/tiktok-comments-scraper, 15 top slideshows, 236 comments, $0.50 cap)
+| Question (verbatim, shortened) | Source (views) | Our hook | Account | Used |
+|---|---|---|---|---|
+| "why not bench press to failure?" (87 likes) | johnwalkers2 app slideshow (915K) | "why not train to failure? 1 rep short grows the same." (Robinson/Refalo, verified rows only) | @earndapp | |
+| "So I shouldn't do any more than 2 chest exercises?" (67 likes) | bluebro.fit (621K) | "how many chest exercises do you actually need? 2." | Ryo (ranking card + numbers slide) | |
+| "For biceps I do preacher + hammer curls, is that good?" (31) | johnwalkers2 | "preacher + hammer curl: is that enough for arms?" | Ryo | |
+| "Is it okay to do the same exercise or change it every week?" (15) | johnwalkers2 | "same exercises every week or change them? same. here's why." | @earndapp (method) | |
+| "My gym doesn't have those calf machines, another way?" (14) | arrowfitnessapp leg day (163K) | "no calf machine? 3 ways to train calves anyway" | Ryo | |
+| "How about the glutes?" (19) / "And if my gym doesn't have a seated hamstring curl?" | bluebro.fit / arrowfitnessapp | series follow-ups: "every glute job, covered" · "no seated leg curl? do this" | Ryo | |
+| "why shouldn't you go heavy on back?" / "why more reps on back?" | johnwalkers2 | "should you go heavy on back? 4–8 reps works for back too" | @earndapp | |
+| "How many sets and reps to cover all of this in a full body?" | bluebro.fit | "full body or upper/lower? how many sets per session" | @earndapp | |
+| "Bro i am going gym for just 1 week… advice?" | johnwalkers2 | "week 1 in the gym? do only this" | @ezyxbt (founder voice) | |
