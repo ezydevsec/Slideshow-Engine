@@ -1,0 +1,101 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": false,
+ "set_id": "2026-12-15-ezyxbt-stopped-failure",
+ "format": "native photo slideshow, pain/confession cover (C1), app + App Store card on slide 3",
+ "new_format_test": "comment-question hook ('why not bench press to failure?', 87 likes) in founder voice",
+ "topic_source": "comment question 15 Dec; Refalo et al. 2024 (verified, study-bank)",
+ "caption": "why i stopped training to failure. the study surprised me. #gymtok #trainingtofailure #hypertrophy #gymtips #progressiveoverload",
+ "hook_type": "H1 pain / confession",
+ "cover_style": "C1 big hook top third over photo",
+ "post_at": "21:20",
+ "status": "proposed Tue 15 Dec 21:20 UK",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p047.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "i stopped training to failure. nothing got worse.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 68
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p042.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the study",
+   "lines": [
+    "18 trained lifters, 8 weeks",
+    "failure vs 1\u20132 reps short",
+    "same quad growth",
+    "Refalo et al., 2024"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "i stop 1 rep short",
+   "text": "the target shows the reps to beat. i leave one in the tank.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what changed",
+   "lines": [
+    "less fatigue",
+    "cleaner reps",
+    "same growth in the study"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p092.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "text": "leave one in the tank. write it down.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}
