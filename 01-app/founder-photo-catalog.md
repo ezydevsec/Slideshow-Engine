@@ -198,7 +198,7 @@ The old b-series files were lost in a container reset (the folder is git-ignored
 | p016.jpg | Seated behind a loaded barbell, green-lit floor (small figures far behind) | Wide covers |
 | p012.jpg | White tank, seated, wide green gym | "rest / he just…" slides |
 | p030.jpg | White tee, seated close, wide gym (people far behind) | Covers |
-| p076.jpg | Navy tee, close, machine floor | Covers, machine topics (p073 removed by the founder 15 Dec: "i dont like it"; never use it) |
+| ~~p073.jpg / p076.jpg~~ | REMOVED by the founder 15 Dec ("i dont like it"): navy-tee mirror shots by the leg machine. Never use them. | none |
 | p040.jpg / p042.jpg / p081.jpg | Navy tee, machine floor, green neon | Lists, tips |
 | p127.jpg | Navy tee at the lat pulldown, close | Pulldown / back topics |
 | p129.jpg / p126 (not kept) | Navy tee by the cable column | Back topics |
