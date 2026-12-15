@@ -1,0 +1,98 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": false,
+ "set_id": "2026-12-15-ezyxbt-week-1-do-only-this",
+ "format": "native photo slideshow, comment-question cover (C1), app + App Store card on slide 3",
+ "new_format_test": "comment-question hook (johnwalkers2 comments: 'going gym for just 1 week\u2026 advice?')",
+ "topic_source": "comment question 15 Dec; EARND Week 0",
+ "caption": "week 1 in the gym? this is all you need. save it for monday. #gymtips #gymtipsforbeginners #gymtok #beginnergym #progressiveoverload",
+ "hook_type": "H20 comment question",
+ "cover_style": "C1 big hook top third over photo",
+ "post_at": "19:20",
+ "status": "proposed Tue 15 Dec 19:20 UK",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "week 1 in the gym? do only this.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "week 1",
+   "lines": [
+    "6 machines",
+    "2 sets each",
+    "4\u20138 reps",
+    "write every number down"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "week 0 finds your numbers",
+   "text": "EARND starts with a practice week to find your starting weights.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p127.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "week 2",
+   "lines": [],
+   "text": "beat one of those numbers. that's it."
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p045.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "text": "you don't need a 6-day split in week 1.",
+   "sub": "i built EARND. search EARND Hypertrophy on the App Store."
+  }
+ ]
+}
