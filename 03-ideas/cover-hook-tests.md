@@ -84,3 +84,8 @@ The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @e
 - 14 Dec 21:10–21:12 batch (@earndapp arm routine 216, @ezyxbt 3D ep. 5 207, Ryo quads ranking 212): all three posted within 2 min from one phone, all at ~0.37×. **Reach-throttled, not a hook/cover verdict.** Re-test each format once, posted ≥10 min apart.
 - @quiet.reps4 "last week's number" recovered to 474 (0.80×): no longer a flop.
 - B1 hook A "5 sets per exercise and still stuck?" 616 (1.06×, 2 saves).
+
+## Slide-order test (Wed 16 – Tue 22 Dec, founder 15 Dec)
+1 slideshow a day per account (@earndapp, @ezyxbt, Ryo) in **hook → problem → app as the fix → bonus**; the rest keep **hook → payoff → app**. Log `slide_order` per post here.
+| Date | Account | Post | slide_order | Views | Saves | × median | Slides viewed |
+|---|---|---|---|---|---|---|---|
