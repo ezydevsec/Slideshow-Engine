@@ -17,3 +17,11 @@ His claim: first app $6,735 and 10k+ downloads in ~50 days with $0 on ads; the f
 - Bought warmed-up accounts, US mobile proxies, cloud phones: against TikTok's terms and a ban risk across the brand.
 - Automated posting through SocialFlared's MCP: posting stays manual (founder; Postiz hurt reach, 22 Nov).
 - 20 accounts / 120 posts a day: contradicts the 11 Dec rule (no new accounts until the current ones are warmed up; at most one a week).
+
+## Re-read 15 Dec (founder sent the link again)
+Now 20,101 views, 127 likes, 333 bookmarks (1.7% saved). Same text as 13 Dec. What changed on our side since:
+- His slide 2 = problem order is now our live test (Wed 16 – Tue 22 Dec, learned rule 2026-12-15), not "keep ours".
+- His slide-1-only hook test is live on @earndapp since Mon 14 Dec (learned rule 2026-12-13).
+- Not yet applied: **~10 words max per slide** (our cap is 25) and the **soft recap on the last slide**. Proposed for the problem-order test posts only, so the test stays one variable per account.
+- "Fix the account before you blame the content": his fix is US proxies (not for us). Our legit version: check TikTok Studio → Viewers → Locations on the 22 Dec pull; if most views still come from outside the UK/US (Greece was 55.5% in early Nov), that explains the ~600 floor better than the content does.
+- "Plan for 20 posts before you judge": our 7-day rule at 3 a day = 21 posts. Same bar.
