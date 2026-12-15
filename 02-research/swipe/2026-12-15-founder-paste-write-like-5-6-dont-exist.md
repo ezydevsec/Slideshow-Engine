@@ -1,6 +1,6 @@
 # Founder paste, 15 Dec 2026: "write every slideshow like slides 5 and 6 don't exist"
 
-Source: text the founder pasted (another creator's post; no link). Claim: their best TikTok slideshow had 6 slides, the average viewer saw 3.4, and it still got 74K likes.
+Source: **@julscales on X** (founder screenshot 15 Dec; same creator as the 29 Nov slide-3 tip and the 2 Dec "app part of the story" rule). The X post itself: 981K views, "photos viewed 3.4 / 6" (X's own metric on its 6 attached slides). Claim: their best TikTok slideshow had 6 slides, the average viewer saw 3.4, and it still got 74K likes.
 
 Their structure:
 1. Slide 1: the hook. If it doesn't stop the scroll, nothing else matters.
