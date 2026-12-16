@@ -96,3 +96,8 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 ## Checked 15 Dec 2026 (daily scan)
 - @liftrunbang1 14 Dec Dg7_kYdBWtU (117K): "you still cannot use the leg press to grow your hamstrings." Topic + Kubo K, Ikebukuro T, Yata H. 2019, Eur J Appl Physiol 119:1933–1942, PMID 31230110: 17 men, full (n 8) vs half squat (n 9), 10 weeks × 2/week, MRI. **Hamstrings: no change in either group** (abstract). Gluteus maximus +6.7% in full squats (secondary source, not yet checked against the full text). **Verified (hamstring finding).** Use: "squats and leg press don't grow your hamstrings. you need a leg curl." (Ryo hamstrings / @earndapp). Paired with Maeo 2021 (seated > lying leg curl), already verified.
 - @liftrunbang1 13 Dec plateau post and 14 Dec "life lately": topic only / personal, skipped (already logged 14 Dec).
+
+## Checked 16 Dec 2026 (daily scan)
+- @liftrunbang1 15 Dec (69K, 55K): active recovery arguments. Opinion, no study. Topic only.
+- appforthegym "which half of the curl … one arm each, 5 weeks" (1.2M): the study is not identified yet (Pedrosa 2023 is 8 weeks). **Unverified, don't use.**
+- Fink 2018 resurfaced (torq.method). Already verified.

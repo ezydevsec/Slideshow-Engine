@@ -43,3 +43,18 @@ Founder method (11 Dec): open a viral slideshow in the niche, read the comments,
 | "why shouldn't you go heavy on back?" / "why more reps on back?" | johnwalkers2 | "should you go heavy on back? 4–8 reps works for back too" | @earndapp | |
 | "How many sets and reps to cover all of this in a full body?" | bluebro.fit | "full body or upper/lower? how many sets per session" | @earndapp | |
 | "Bro i am going gym for just 1 week… advice?" | johnwalkers2 | "week 1 in the gym? do only this" | @ezyxbt (founder voice) | |
+
+## Pulled 16 Dec 2026 (14 top posts, 481 comments, $0.50 cap)
+| Question (verbatim, shortened) | Source (views) | Our hook | Account | Used |
+|---|---|---|---|---|
+| "what about full range?" (178 likes) | appforthegym "which half of the curl" (1.2M) | "full range or half reps? it depends on which half." (Pedrosa 2023 + Kassiano 2023, verified rows only) | Ryo (ranking card) | |
+| "So I shouldn't do any more than 2 chest exercises?" (67, again) | bluebro.fit (625K) | 2nd day in a row → build it: "how many chest exercises do you actually need? 2." | Ryo | |
+| "What does 'keep going' mean? Another 12? Go to failure?" (29) | dialedlift drop set (1.9M) | "what does 'one more set' actually mean? here's the rule." (double progression) | @earndapp | |
+| "Can this work on a chubby guy?" / "does it actually work?" (76/50) | black.dude023 plank 30 days (1.3M) | founder voice: "does lifting work if you're not lean yet? i started at [real start]." Only with his real story | @ezyxbt | |
+| "Everyday or set a schedule, like Sun/Tue/Thu?" (7) / "how many times a week?" | black.dude023 / torq.method | "how many days a week? 4. here's the order." (Upper A, Lower A, rest…) | @earndapp | |
+| "12 reps with less weight, or 8 reps with more weight?" / "2x12 to failure, should I switch to 3x8?" | trobek_9 (955K) | "12 light reps or 8 heavy ones? why we use 4–8" | @earndapp | |
+| "How about the glutes?" (19) / "how many exercises for glute day?" | bluebro / gymbratzzzz | "every glute exercise, ranked" | Ryo | |
+| "My gym doesn't have those calf machines" (18, again) | arrowfitnessapp leg day | "no calf machine? 3 ways to train calves" | Ryo | |
+| "Hey, can y'all rate this plan? Upper/Lower A:" / "PPL x Arnold?" / "Full body twice a week?" | cesare_shapable split tier list (405K) | "every gym split, ranked (for people who train 4 days)" | Ryo | |
+| "now how should I divide all of these in an hour, 3-4 days a week?" | workout.king38 (1.6M) | "4 days, 1 hour: the whole split on one slide" | @earndapp | |
+| "which program are you using?" / "What's the app called?" / "Is the app out yet?" | trobek_9 / workout.king38 | confirms the "what app is this?" signal | (reply only) | |
