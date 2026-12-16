@@ -56,6 +56,7 @@ def fit_in(img, im, box):
 
 def render(set_dir):
     sp = json.load(open(os.path.join(set_dir, "arrow.json")))
+    import no_example; sp = no_example.strip(sp)  # founder 16 Dec: no "example" tags
     out = os.path.join(set_dir, "final", "preview"); os.makedirs(out, exist_ok=True)
     for f_ in os.listdir(out): os.remove(os.path.join(out, f_))
     pages = []

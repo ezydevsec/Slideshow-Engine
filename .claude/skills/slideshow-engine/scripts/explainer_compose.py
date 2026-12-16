@@ -211,6 +211,7 @@ def overlay(img, d, o, t):
 
 def main(set_dir):
     sp = json.load(open(os.path.join(set_dir, "explainer.json")))
+    import no_example; sp = no_example.strip(sp)  # founder 16 Dec: no "example" tags
     global LIME, ACTIVE_INK
     LIME = tuple(sp.get("accent", LIME))              # account palette: lime = @earndapp; @lift.studies = #2F5BEA
     ACTIVE_INK = tuple(sp.get("accent_ink", ACTIVE_INK))
