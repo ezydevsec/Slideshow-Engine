@@ -1,6 +1,6 @@
 # ezyxbt · Wed 16 Dec 23:20 UK · bw-quote
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - The approved 14 Dec quote on a new photo (p092, hoodie, no flexing).
 - Upload: final/slide-01.jpg

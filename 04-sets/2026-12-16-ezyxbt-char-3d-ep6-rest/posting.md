@@ -1,6 +1,6 @@
 # ezyxbt · Wed 16 Dec 19:20 UK · ep6-rest
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - 3D founder character ep. 6, narrated (Alexey (was Dylan; founder 16 Dec, Balkan accent)). App moment = real Lock Screen rest timer counting down from 3:00, tagged example.
 - Upload: ep6-rest.mp4
