@@ -1,0 +1,296 @@
+{
+ "out": "quads-four.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "accent": [
+  255,
+  214,
+  10
+ ],
+ "accent_ink": [
+  11,
+  12,
+  13
+ ],
+ "caption_mode": "caps",
+ "caption_y": 1620,
+ "caption_keys": [
+  "quads",
+  "four",
+  "squat",
+  "lateralis",
+  "medialis",
+  "intermedius",
+  "rectus",
+  "femoris",
+  "hip",
+  "extensions",
+  "eight",
+  "weight",
+  "earnd",
+  "vasti",
+  "hack"
+ ],
+ "scenes": [
+  {
+   "image": "img/0-stand.png",
+   "t0": 0,
+   "t1": 4.9,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "pan": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "image": "img/q-lateral.png",
+   "t0": 4.9,
+   "t1": 8.7,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/q-medial.png",
+   "t0": 8.7,
+   "t1": 13.1,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/q-intermedius.png",
+   "t0": 13.1,
+   "t1": 19.0,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/q-rectus.png",
+   "t0": 19.0,
+   "t1": 22.9,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/q-squat.png",
+   "t0": 22.9,
+   "t1": 28.7,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/q-rectus.png",
+   "t0": 28.7,
+   "t1": 34.3,
+   "zoom": [
+    1.08,
+    1.18
+   ]
+  },
+  {
+   "image": "img/q-hack.png",
+   "t0": 34.3,
+   "t1": 39.7,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/b-quads.png",
+   "t0": 39.7,
+   "t1": 43.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/a-quads.png",
+   "t0": 43.6,
+   "t1": 49.4,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "image": "img/0-stand.png",
+   "t0": 49.4,
+   "t1": 51.6,
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "t0": 51.6,
+   "t1": 57.6,
+   "tag": "example",
+   "caps_y": 250
+  }
+ ],
+ "overlays": [
+  {
+   "type": "header",
+   "kicker": "YOUR QUADS",
+   "text": "= 4 MUSCLES",
+   "y": 0.12,
+   "size": 100,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 0,
+   "t1": 4.9
+  },
+  {
+   "type": "header",
+   "kicker": "OUTSIDE",
+   "text": "VASTUS LATERALIS",
+   "y": 0.12,
+   "size": 84,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 4.9,
+   "t1": 8.7
+  },
+  {
+   "type": "header",
+   "kicker": "INSIDE",
+   "text": "VASTUS MEDIALIS",
+   "y": 0.12,
+   "size": 84,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 8.7,
+   "t1": 13.1
+  },
+  {
+   "type": "header",
+   "kicker": "UNDERNEATH",
+   "text": "VASTUS INTERMEDIUS",
+   "y": 0.12,
+   "size": 78,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 13.1,
+   "t1": 19.0
+  },
+  {
+   "type": "header",
+   "kicker": "DOWN THE MIDDLE",
+   "text": "RECTUS FEMORIS",
+   "y": 0.12,
+   "size": 84,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 19.0,
+   "t1": 22.9
+  },
+  {
+   "type": "header",
+   "kicker": "THE PROBLEM",
+   "text": "SQUATS",
+   "y": 0.12,
+   "size": 100,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 22.9,
+   "t1": 28.7
+  },
+  {
+   "type": "header",
+   "kicker": "10 WEEKS OF SQUATS",
+   "text": "RECTUS FEMORIS: NO CHANGE",
+   "y": 0.12,
+   "size": 64,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 28.7,
+   "t1": 34.3
+  },
+  {
+   "type": "cite",
+   "text": "Kubo et al. 2019 \u00b7 17 men \u00b7 10 weeks \u00b7 MRI",
+   "t0": 29.2,
+   "t1": 34.3
+  },
+  {
+   "type": "header",
+   "kicker": "THE 3 VASTI",
+   "text": "HACK SQUAT",
+   "y": 0.12,
+   "size": 96,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 34.3,
+   "t1": 39.7
+  },
+  {
+   "type": "header",
+   "kicker": "RECTUS FEMORIS",
+   "text": "LEG EXTENSION",
+   "y": 0.12,
+   "size": 90,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 39.7,
+   "t1": 43.6
+  },
+  {
+   "type": "header",
+   "kicker": "THE ROUTINE",
+   "text": "2\u00d7 A WEEK",
+   "y": 0.12,
+   "size": 96,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 43.6,
+   "t1": 49.4
+  },
+  {
+   "type": "steps",
+   "items": [
+    "hack squat 2\u00d74\u20138",
+    "leg extension 2\u00d74\u20138",
+    "all 8s = add weight"
+   ],
+   "y": 0.5,
+   "t0": 43.8,
+   "each": 1.4,
+   "t1": 49.4
+  },
+  {
+   "type": "header",
+   "kicker": "EVERY WEIGHT?",
+   "text": "IMPOSSIBLE",
+   "y": 0.12,
+   "size": 100,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 49.4,
+   "t1": 51.6
+  }
+ ],
+ "end": 57.6
+}
