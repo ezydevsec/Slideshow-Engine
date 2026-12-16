@@ -2,7 +2,7 @@
 
 Status: **PROPOSED, needs founder OK in chat.**
 
-- 3D founder character ep. 6, narrated (Dylan). App moment = real Lock Screen rest timer counting down from 3:00, tagged example.
+- 3D founder character ep. 6, narrated (Alexey (was Dylan; founder 16 Dec, Balkan accent)). App moment = real Lock Screen rest timer counting down from 3:00, tagged example.
 - Upload: ep6-rest.mp4
 - **Caption:** i used to rush my rest. ep. 6 #gym #gymtok #progressiveoverload #fyp
 - **REPLY:** i built it. search EARND Hypertrophy on the App Store
