@@ -218,6 +218,7 @@ def render_clean(s):
 
 def main(set_dir):
     spec = json.load(open(os.path.join(set_dir, "native.json")))
+    import no_example; spec = no_example.strip(spec)  # founder 16 Dec: no "example" tags
     out = os.path.join(set_dir, "final", "preview"); os.makedirs(out, exist_ok=True)
     for f in os.listdir(out):
         if f.startswith("slide-"): os.remove(os.path.join(out, f))

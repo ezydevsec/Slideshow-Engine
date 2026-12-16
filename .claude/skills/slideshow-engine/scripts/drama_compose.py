@@ -81,6 +81,7 @@ def phone_frame(app_frame):
 
 def render(set_dir):
     sp = json.load(open(os.path.join(set_dir, "drama.json")))
+    import no_example; sp = no_example.strip(sp)  # founder 16 Dec: no "example" tags
     global LIME
     LIME = tuple(sp.get("accent", LIME))  # account palette: lime is @earndapp's; @ezyxbt = white
     out = os.path.join(set_dir, sp["out"]); tmpv = out + ".video.mp4"
