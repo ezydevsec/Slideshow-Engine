@@ -1,0 +1,13 @@
+{"out": "ep5-one-plate.mp4", "status": "draft, needs founder OK", "caption_y": 0.6,
+ "segments": [{"clip": "hf/c1.mp4", "dur": 30.0, "audio": "clip", "caption": true}, {"image": "hf/card.png", "dur": 3.0}],
+ "overlays": [
+  {"text": "HE LAUGHED AT HIS ONE PLATE.", "t0": 0.0, "t1": 2.6, "size": 76},
+  {"text": "12 WEEKS LATER", "t0": 12.6, "t1": 15.2},
+  {"image": "01-app/assets/demos/earned-card.png", "t0": 20.9, "t1": 25.1, "tag": "example", "w": 0.74, "h": 0.7, "cx": 0.37}],
+ "captions": [
+  [1.3, 2.6, "One plate?"], [2.6, 4.9, "My little brother lifts more than that."],
+  [6.6, 7.9, "It's week one."], [7.9, 10.0, "I start light and earn every kilo."],
+  [10.3, 12.5, "He'll still be on one plate at Christmas."],
+  [18.7, 19.4, "Wait..."], [19.4, 20.9, "that's more than me."],
+  [21.8, 23.2, "Hit eight, it goes up.", 0.07], [23.3, 24.6, "Every time.", 0.07],
+  [25.2, 27.2, "So... what do I do?"], [27.3, 29.4, "Start with one plate."]]}
