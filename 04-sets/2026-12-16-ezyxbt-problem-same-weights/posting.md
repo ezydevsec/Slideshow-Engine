@@ -1,6 +1,6 @@
 # ezyxbt · Wed 16 Dec 15:20 UK · same-weights-problem
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - Slide-order test: PROBLEM order.
 - Upload: final/preview/slide-NN.jpg

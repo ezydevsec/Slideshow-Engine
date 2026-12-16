@@ -1,6 +1,6 @@
 # ryo.lifts0 · Wed 16 Dec 19:40 UK · squats-hamstrings-problem
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - Slide-order test: PROBLEM order. Kubo 2019 + Maeo 2021 verified.
 - Upload: final/preview/slide-NN.jpg

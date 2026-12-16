@@ -1,6 +1,6 @@
 # earndapp · Wed 16 Dec 19:00 UK · failure-problem
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - Slide-order test: PROBLEM order (hook → problem → app → bonus → soft recap). Refalo 2024 verified.
 - Upload: final/preview/slide-NN.jpg

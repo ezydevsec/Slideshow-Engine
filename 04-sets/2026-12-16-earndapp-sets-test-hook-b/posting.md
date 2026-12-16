@@ -1,6 +1,6 @@
 # earndapp · Wed 16 Dec 15:00 UK · hook-b
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - Slide-1 hook test, body B1, hook B (hook C tomorrow). Slides 2–5 identical to Monday's hook A.
 - Upload: final/preview/slide-NN.jpg

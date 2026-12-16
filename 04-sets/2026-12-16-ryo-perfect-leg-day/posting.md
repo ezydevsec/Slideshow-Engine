@@ -1,6 +1,6 @@
 # ryo.lifts0 · Wed 16 Dec 15:40 UK · perfect-leg-day
 
-Status: **PROPOSED, needs founder OK in chat.**
+Status: **APPROVED by the founder 16 Dec (US-first times: see the post folder names) in chat.**
 
 - Recreation of arrowfitnessapp 'perfect leg day: 6 jobs' (205K, 37×). Seated leg curl pose redrawn 16 Dec (founder).
 - Upload: final/preview/slide-NN.jpg
