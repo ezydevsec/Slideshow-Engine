@@ -1,0 +1,89 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "set_id": "2026-12-16-earndapp-problem-failure",
+ "post_at": "19:00",
+ "status": "proposed Wed 16 Dec 19:00 UK",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose: AI label ON",
+ "format": "mascot gym-tips, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last",
+ "slide_order": "problem",
+ "hook_type": "H1 pain",
+ "cover_style": "C1 mascot cover, pointing pose",
+ "pain_cover": true,
+ "topic_source": "comment question 'why not bench press to failure?' (87 likes, 15 Dec) + Refalo 2024 (PMID 38393985, verified)",
+ "caption": "every set to failure and the weight still hasn't moved? stop one rep short. #gymtips #hypertrophy #progressiveoverload #gymtok #failure",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "every set to failure",
+     false
+    ],
+    [
+     "and still stuck?",
+     true
+    ]
+   ],
+   "sub": "(read this before your next set)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the problem",
+   "sub": "what failure does to set 2 (example).",
+   "items": [
+    "set 1: 8 reps",
+    "set 2: 5 reps",
+    "no clean number to beat"
+   ],
+   "note": "so the weight never moves."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "stop 1 rep short.",
+     false
+    ],
+    [
+     "beat the number",
+     true
+    ],
+    [
+     "next week.",
+     false
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "example": true,
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "1 short grows the same",
+   "sub": "Refalo et al., 2024 · 8 weeks · trained lifters",
+   "items": [
+    "to failure",
+    "1–2 reps short",
+    "same quad growth"
+   ],
+   "note": "stopping short isn't soft."
+  },
+  {
+   "type": "structure",
+   "title": "stop one rep short.",
+   "sub": "then beat it next week.",
+   "items": []
+  }
+ ]
+}

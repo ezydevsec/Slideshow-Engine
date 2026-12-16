@@ -1,0 +1,13 @@
+{"out": "ep6-rest-day.mp4", "status": "draft, founder asked for a drama every day on IG (16 Dec)", "caption_y": 0.6,
+ "segments": [{"clip": "hf/c1.mp4", "dur": 30.0, "audio": "clip", "caption": true}, {"image": "hf/card.png", "dur": 3.0}],
+ "overlays": [
+  {"text": "HE LAUGHED AT HIS 4-DAY WEEK.", "t0": 0.0, "t1": 2.8, "size": 72},
+  {"text": "12 WEEKS LATER", "t0": 12.9, "t1": 15.2},
+  {"image": "01-app/assets/demos/earned-card.png", "t0": 20.9, "t1": 25.2, "tag": "example", "w": 0.74, "h": 0.7, "cx": 0.37}],
+ "captions": [
+  [2.9, 4.4, "Haha, leaving already?"], [4.8, 6.5, "I train seven days a week."],
+  [6.8, 7.5, "Four days."], [7.9, 9.6, "And every session I beat last week."],
+  [11.0, 12.7, "He'll be tiny by summer."],
+  [17.2, 18.4, "Wait..."], [19.0, 20.7, "you never even come in."],
+  [21.5, 22.6, "Beat last week.", 0.07], [23.0, 23.9, "Every week.", 0.07],
+  [25.2, 27.3, "So... can I come on your rest day?"], [27.8, 29.4, "Rest day is the plan."]]}
