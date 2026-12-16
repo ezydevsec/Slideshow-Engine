@@ -63,13 +63,14 @@ No jargon. No guessing.
 ## Instagram (founder to-do 10 Dec: add the App Store link)
 Link field on every IG account: `https://apps.apple.com/app/id6838016180` (Edit profile → Links → Add external link). IG bio limit 150 characters.
 
-### @earnd_app
+### @earnd_app (updated 16 Dec, after ep. 6 hit 10.3K)
+Name field: `EARND | Sam vs Brody`
 ```
-Know exactly what to lift, every set.
-Weight only goes up when you've earned it.
-🎬 New episode every day.
-🔎 Search EARND Hypertrophy
+Sam vs Brody 🎬 new episode every day
+he does 2 sets. Brody does 10. who's right?
+Get the EARND app 👇
 ```
+Link: App Store link above. Pin: ep. 6 (10.3K) + the 2-sets episode (~33K).
 
 ### @ryolifts0 (Ryo, created 16 Dec)
 Name field: `Ryo | every exercise, ranked` (the name field is searchable)
