@@ -74,10 +74,11 @@ Weight only goes up when you've earned it.
 ### @ryolifts0 (Ryo, created 16 Dec)
 Name field: `Ryo | every exercise, ranked` (the name field is searchable)
 ```
-argue with me in the comments 👇
+argue with me in the comments.
 new reel every day.
-Get the EARND app 🔎 EARND Hypertrophy
+Get the EARND app 👇
 ```
+(The 👇 points at the App Store link right under the bio. Replies to "what app?": "Get the EARND app, link in bio 👆".)
 (The name field already says "every exercise, ranked", so the bio doesn't repeat it.)
 Photo: `01-app/brand/avatars/ryo-ig-yellow.png` (face on Ryo yellow). Link: App Store link above.
 
