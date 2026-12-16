@@ -166,7 +166,7 @@ def overlay(img, d, o, t):
     elif o["type"] == "header":   # @ab.maxx.app routine (founder link 14 Dec): small accent kicker + big white name, top
         y = o.get("y", .14) * H
         if o.get("kicker"):
-            fk = F(BOLD, 40); kt = " ".join(o["kicker"]); d.text((W / 2, y - 70), kt, font=fk, fill=LIME, anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+            fk = F(BOLD, o.get("kicker_size", 40)); kt = " ".join(o["kicker"]); d.text((W / 2, y - o.get("kicker_gap", 70)), kt, font=fk, fill=LIME, anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
         if o.get("text") and t >= o.get("t_text", o["t0"]):
             fb = F(BOLD, o.get("size", 96)); d.text((W / 2, y + 10), o["text"], font=fb, fill=INK, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
     elif o["type"] == "reps":   # big number + small accent unit
@@ -232,7 +232,7 @@ def main(set_dir):
         if idx > 0 and t - sc["t0"] < 0.25 and not scenes[idx - 1].get("app") and not scenes[idx - 1].get("card") and not sc.get("card"):   # short crossfade from the previous scene
             prev = scenes[idx - 1]; pf = scene_frame(imgs[prev["image"]], prev, t) if prev.get("image") else app_frame(prev, set_dir, cache)
             fr = Image.blend(pf, fr, (t - sc["t0"]) / 0.25)
-        if not sc.get("app") and not sc.get("card"):   # darken the top for captions
+        if not sc.get("app") and not sc.get("card") and not sp.get("light"):   # darken the top for captions ("light": true keeps light stills clean, Symmetry-style 16 Dec)
             grad = Image.new("L", (1, H)); [grad.putpixel((0, y), int(170 * max(0, 1 - y / 560))) for y in range(H)]
             fr = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), fr, grad.resize((W, H)))
         d = ImageDraw.Draw(fr, "RGBA")

@@ -1,0 +1,232 @@
+{
+ "out": "back-stack.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "light": true,
+ "caption_mode": "caps",
+ "caption_y": 1560,
+ "caption_keys": [
+  "lats",
+  "rows",
+  "rear",
+  "delts",
+  "reverse",
+  "flys",
+  "whole",
+  "weight",
+  "eight",
+  "earnd"
+ ],
+ "scenes": [
+  {
+   "image": "img/pad/pulldown.png",
+   "t0": 0,
+   "t1": 1.38,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/pad/back-lats.png",
+   "t0": 1.38,
+   "t1": 3.34,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/pad/back-lats.png",
+   "t0": 3.34,
+   "t1": 5.82,
+   "zoom": [
+    1.12,
+    1.25
+   ],
+   "pan": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "image": "img/pad/row.png",
+   "t0": 5.82,
+   "t1": 7.3,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/pad/back-mid.png",
+   "t0": 7.3,
+   "t1": 8.78,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/pad/back-rear.png",
+   "t0": 8.78,
+   "t1": 11.04,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/pad/revfly.png",
+   "t0": 11.04,
+   "t1": 12.06,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/pad/back-all.png",
+   "t0": 12.06,
+   "t1": 14.42,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/pad/back-all.png",
+   "t0": 14.42,
+   "t1": 17.1,
+   "zoom": [
+    1.06,
+    1.14
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/earned-card.png",
+   "t0": 17.1,
+   "t1": 23.5,
+   "tag": "example",
+   "caps_y": 250
+  }
+ ],
+ "overlays": [
+  {
+   "type": "header",
+   "kicker": "ONLY",
+   "text": "PULLDOWNS",
+   "y": 0.12,
+   "size": 115,
+   "t0": 0,
+   "t1": 1.38,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "WIDTH",
+   "text": "LATS",
+   "y": 0.12,
+   "size": 115,
+   "t0": 1.38,
+   "t1": 3.34,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "ALMOST NOTHING",
+   "text": "MIDDLE BACK",
+   "y": 0.12,
+   "size": 115,
+   "t0": 3.34,
+   "t1": 5.82,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "ring",
+   "x": 0.5,
+   "y": 0.455,
+   "r": 95,
+   "t0": 3.6,
+   "t1": 5.82
+  },
+  {
+   "type": "header",
+   "kicker": "PULLDOWNS +",
+   "text": "ROWS",
+   "y": 0.12,
+   "size": 115,
+   "t0": 5.82,
+   "t1": 7.3,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "NOW WORKING",
+   "text": "MIDDLE BACK",
+   "y": 0.12,
+   "size": 115,
+   "t0": 7.3,
+   "t1": 8.78,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "STILL MISSING",
+   "text": "REAR DELTS",
+   "y": 0.12,
+   "size": 115,
+   "t0": 8.78,
+   "t1": 11.04,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "PULLDOWNS + ROWS +",
+   "text": "REVERSE FLYS",
+   "y": 0.12,
+   "size": 80,
+   "t0": 11.04,
+   "t1": 12.06,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "ALL 3",
+   "text": "WHOLE UPPER BACK",
+   "y": 0.12,
+   "size": 80,
+   "t0": 12.06,
+   "t1": 14.42,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  },
+  {
+   "type": "header",
+   "kicker": "ONLY IF",
+   "text": "THE WEIGHT GOES UP",
+   "y": 0.12,
+   "size": 80,
+   "t0": 14.42,
+   "t1": 17.1,
+   "kicker_size": 58,
+   "kicker_gap": 88
+  }
+ ],
+ "end": 23.5
+}
