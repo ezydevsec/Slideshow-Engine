@@ -1,0 +1,99 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": true,
+ "set_id": "2026-12-16-ezyxbt-problem-same-weights",
+ "format": "native photo slideshow, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last",
+ "slide_order": "problem",
+ "hook_type": "H1 pain (founder confession)",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "same weights for months. that was me for years. #gymtips #progressiveoverload #gymtok #gymmotivation #plateau",
+ "post_at": "15:20",
+ "status": "proposed Wed 16 Dec 15:20 UK",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "same weights for months? that was me.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the problem",
+   "lines": [
+    "no notes",
+    "random weights",
+    "no number to beat"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "so i built the fix",
+   "text": "the number to beat, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true,
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the rule",
+   "lines": [
+    "8 reps on both sets",
+    "add weight",
+    "back to 4–5"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p120.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "beat one number. every week.",
+   "sub": ""
+  }
+ ]
+}

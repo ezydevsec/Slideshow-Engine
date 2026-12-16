@@ -1,0 +1,146 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-16-ryo-perfect-leg-day",
+ "post_at": "15:40",
+ "status": "proposed Wed 16 Dec 15:40 UK",
+ "caption": "how to build the perfect leg day. you don't need 10 exercises, you need these 6 jobs. save it for leg day 🦵 #legday #gymtok #hypertrophy #workoutplan #gymtips",
+ "hook_type": "H how to build the perfect X (arrowfitnessapp series, 37×)",
+ "cover_style": "ranking card cover, kicker + promise",
+ "slide_order": "payoff",
+ "new_format_test": "recreation: arrowfitnessapp 'perfect leg day: 6 jobs' (205K, 37× median)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "how to build the",
+   "title": "perfect leg day.",
+   "sorry": "you don't need 10 exercises.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "6 jobs. 1 exercise each.",
+   "sub": "2 hard sets of 4–8 on every one.",
+   "rows": [
+    [
+     "1",
+     [
+      [
+       "squat: hack squat",
+       "hack-squat"
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "hinge: romanian deadlift",
+       "romanian-deadlift"
+      ]
+     ]
+    ],
+    [
+     "3",
+     [
+      [
+       "curl: seated leg curl",
+       "seated-leg-curl"
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "extend: leg extension",
+       "leg-extension"
+      ]
+     ]
+    ],
+    [
+     "5",
+     [
+      [
+       "glutes: hip thrust",
+       "hip-thrust"
+      ]
+     ]
+    ],
+    [
+     "6",
+     [
+      [
+       "calves: calf press",
+       "calf-press"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "6 jobs, 12 hard sets.",
+    "beat every one next week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "1",
+   "name": "hack squat",
+   "pose": "hack-squat",
+   "line": "the squat job. quads, without your back giving out first.",
+   "n": "job 1 of 6"
+  },
+  {
+   "type": "card",
+   "tier": "2",
+   "name": "romanian deadlift",
+   "pose": "romanian-deadlift",
+   "line": "the hinge job. hamstrings and glutes on the stretch.",
+   "n": "job 2 of 6"
+  },
+  {
+   "type": "card",
+   "tier": "3",
+   "name": "seated leg curl",
+   "pose": "seated-leg-curl",
+   "line": "the curl job. squats barely touch your hamstrings.",
+   "n": "job 3 of 6"
+  },
+  {
+   "type": "card",
+   "tier": "4",
+   "name": "leg extension",
+   "pose": "leg-extension",
+   "line": "the extend job. the front quad squats miss.",
+   "n": "job 4 of 6"
+  },
+  {
+   "type": "card",
+   "tier": "5",
+   "name": "hip thrust",
+   "pose": "hip-thrust",
+   "line": "the glute job. heavy and stable.",
+   "n": "job 5 of 6"
+  },
+  {
+   "type": "card",
+   "tier": "6",
+   "name": "calf press",
+   "pose": "calf-press",
+   "line": "the calf job. do it first, pause in the stretch.",
+   "n": "job 6 of 6"
+  }
+ ]
+}

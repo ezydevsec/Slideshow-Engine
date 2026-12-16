@@ -1,0 +1,78 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-16-ryo-problem-squats-hamstrings",
+ "post_at": "19:40",
+ "status": "proposed Wed 16 Dec 19:40 UK",
+ "caption": "squats don't train your hamstrings. one curl does. sorry, squat fans 🦵 #legday #hamstrings #gymtok #squats #hypertrophy",
+ "hook_type": "H1 pain/myth",
+ "cover_style": "ranking card cover, myth line",
+ "slide_order": "problem",
+ "topic_source": "Kubo 2019 (PMID 31230110) + Maeo 2021 seated vs lying leg curl, verified rows",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "bad news:",
+   "title": "squats skip your hamstrings.",
+   "sorry": "sorry, squat fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "card",
+   "tier": "?",
+   "name": "the problem",
+   "pose": "hack-squat",
+   "line": "10 weeks of squats: hamstrings barely changed (Kubo et al., 2019).",
+   "n": "the problem"
+  },
+  {
+   "type": "app",
+   "title": [
+    "add one curl.",
+    "beat it every week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "example": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "seated leg curl",
+   "pose": "seated-leg-curl",
+   "line": "hips bent = hamstrings stretched. grew more than lying (Maeo et al., 2021).",
+   "n": "the fix"
+  },
+  {
+   "type": "board",
+   "title": "squats for quads.",
+   "sub": "curls for hamstrings.",
+   "rows": [
+    [
+     "Q",
+     [
+      [
+       "squat",
+       "hack-squat"
+      ]
+     ]
+    ],
+    [
+     "H",
+     [
+      [
+       "seated leg curl",
+       "seated-leg-curl"
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}
