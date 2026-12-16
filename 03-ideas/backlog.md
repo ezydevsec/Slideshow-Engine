@@ -521,7 +521,7 @@ The main phone is stuck at ~210 (daily file 16 Dec). Wait for the TikTok Studio 
 - Parked (paused accounts): smarterchoicevs "Same stairs" 3.5M + "cooking every night" 1.0M → @quiet.reps4 · neuronvisuals "one coin" 959K → @quiet.reps4 · study duel gate pass (Fink drop set via torq/dialedlift) → @lift.studies.
 
 ## Ryo on Instagram (founder 16 Dec: 1 video a day, 7-day test 17–23 Dec)
-- [ ] Thu 17 · every muscle, explained (`2026-12-15-ryo-long-every-muscle/every-muscle.mp4`)
-- [ ] Fri 18 · your quads are 4 muscles (`2026-12-16-ryo-long-quads-four/quads-four.mp4`)
-- [ ] Sat 19 · shoulder = 3 muscles (`2026-12-14-ryo-explainer-shoulder-3-heads/shoulder-3-heads.mp4`)
+- [x] Wed 16 (moved up, founder: "starting today") · every muscle, explained (`2026-12-15-ryo-long-every-muscle/every-muscle.mp4`)
+- [ ] Thu 17 · your quads are 4 muscles (`2026-12-16-ryo-long-quads-four/quads-four.mp4`)
+- [ ] Fri 18 · shoulder = 3 muscles (`2026-12-14-ryo-explainer-shoulder-3-heads/shoulder-3-heads.mp4`)
 - [ ] Sun 20 – Wed 23 · new Ryo narrated videos (build): "your hamstrings are 2 jobs" (Kubo 2019 + Maeo 2021) · "your back is 3 jobs" · "your chest: 2 exercises is enough" (comment hook, asked 2 days running) · "every glute exercise, ranked" (video version)
