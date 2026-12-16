@@ -35,3 +35,15 @@ Episode 1 "Two sets." built (`04-sets/2026-12-09-ig-reel-drama-two-sets/`). ~210
 | "…for three minutes" (rest 3 min explainer, 15 Dec) | narrated explainer | 112 |
 
 **Decision: @earnd_app IG posts drama episodes only.** Every drama sits at ~1.4–1.6K (≈13× the explainers); the two flops were the explainers, not the drama. Explainers stop on IG. Ep. 5 "One plate." (16 Dec) goes back to ep. 1's exact beats (mocked for doing less → 12 weeks later → visibly more plates). Cover text = "HE LAUGHED AT HIS ___." on frame 1 (ep. 1 and 2, the two best, both opened that way).
+
+## Grid check 16 Dec, 12:40 (founder screenshot)
+5 posts, all dramas · 21 followers · 9 following · 42.1K views in the last 30 days. Ep. 5 "One plate" was at 5,693 the morning after posting.
+Problem: 21 followers from 42K views (~0.05%). Viewers don't see that it's a series.
+Fixes from ep. 6:
+- "EP. N" label above the frame-1 hook.
+- End card: "new episode every day / follow so you don't miss ep. N+1" under the App Store line.
+- Caption: "Ep. N · new episode every day".
+Profile (founder to do):
+- bio line 1 "🎬 new episode every day"
+- pin the 2-sets episode (~30K) and ep. 5
+- keep the EARND icon as the profile photo
