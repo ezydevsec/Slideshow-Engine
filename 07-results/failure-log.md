@@ -66,3 +66,5 @@
 
 ## 12 Dec 2026: Dale stickfit-stills slideshows dropped (founder: "videos are cool but not slideshows")
 - Posted 11 Dec: Dale leg day (stills) 517 (0.91×). Half reps + never wrote it down re-made as videos before posting. Dale's stickfit look is video only.
+
+- 2026-12-16 · @earnd_app IG · narrated explainers ("WASTED" 116, "…for three minutes" 112) vs drama episodes 1,411–33.7K on the same account. Dropped on IG; IG = drama only. (Founder grid screenshot 16 Dec.)

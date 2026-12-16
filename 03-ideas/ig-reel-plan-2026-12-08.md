@@ -23,3 +23,15 @@ Our art, our words, nothing implying we're them. 7-day hard rule applies (check 
 New lead format: **animated gym mini-drama** (`02-research/swipe/2026-12-08-founder-link-linkinaction.md`), Sam vs Brody, one rule per episode.
 Rotation from Wed 9 Dec: **drama Wed / Fri / Sun**, stickmaxx comparison Mon / Thu, study duel Tue, neuron metaphor Sat.
 Episode 1 "Two sets." built (`04-sets/2026-12-09-ig-reel-drama-two-sets/`). ~210 credits per 30 s episode (Seedance 2.5, 720p).
+
+## Grid check 16 Dec (founder screenshot, 23:57)
+| Reel | Format | Views |
+|---|---|---|
+| ep. 1 "He laughed at his 2 sets" | drama | 33.7K |
+| ep. 2 "He laughed at his notes" | drama | 1,586 |
+| ep. 3 "Scrolling between sets?" | drama | 1,411 |
+| ep. 4 "Every set." (didn't even fail it) | drama | 1,479 |
+| "WASTED" (graphite mascot explainer) | narrated explainer | 116 |
+| "…for three minutes" (rest 3 min explainer, 15 Dec) | narrated explainer | 112 |
+
+**Decision: @earnd_app IG posts drama episodes only.** Every drama sits at ~1.4–1.6K (≈13× the explainers); the two flops were the explainers, not the drama. Explainers stop on IG. Ep. 5 "One plate." (16 Dec) goes back to ep. 1's exact beats (mocked for doing less → 12 weeks later → visibly more plates). Cover text = "HE LAUGHED AT HIS ___." on frame 1 (ep. 1 and 2, the two best, both opened that way).
