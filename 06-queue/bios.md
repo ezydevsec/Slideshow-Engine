@@ -67,9 +67,19 @@ Link field on every IG account: `https://apps.apple.com/app/id6838016180` (Edit 
 ```
 Know exactly what to lift, every set.
 Weight only goes up when you've earned it.
-New gym drama ep. Wed / Fri / Sun.
+🎬 New episode every day.
 🔎 Search EARND Hypertrophy
 ```
 
-### @earnie.lifts (Ryo), @whatif.overload, @gymbro.skits
+### @ryolifts0 (Ryo, created 16 Dec)
+Name field: `Ryo | every exercise, ranked` (the name field is searchable)
+```
+Every exercise, ranked.
+New video every day.
+Get the EARND app
+🔎 Search EARND Hypertrophy
+```
+Photo: `01-app/brand/avatars/ryo.png` (same as Ryo's TikTok). Link: App Store link above.
+
+### @whatif.overload, @gymbro.skits
 Use the same bio as the matching TikTok account above, plus the App Store link in the link field.
