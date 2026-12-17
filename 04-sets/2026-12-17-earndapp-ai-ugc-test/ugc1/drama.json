@@ -1,0 +1,39 @@
+{
+ "out": "ugc1-two-sets.mp4",
+ "music": "music.wav",
+ "music_db": -24,
+ "accent": [
+  198,
+  255,
+  61
+ ],
+ "segments": [
+  {
+   "clip": "hf/ugc1-uk.mp4",
+   "dur": 9.8,
+   "audio": "clip",
+   "caption": true,
+   "hook": [
+    "5 sets for 2 years.",
+    "2 was enough?"
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap.mp4",
+   "dur": 3.6
+  },
+  {
+   "image": "hf/card1.png",
+   "dur": 2.6
+  }
+ ],
+ "overlays": [
+  {
+   "text": "THE NUMBER TO BEAT, EVERY SET",
+   "t0": 9.8,
+   "t1": 13.4,
+   "size": 50,
+   "y": 150
+  }
+ ]
+}
