@@ -1,0 +1,40 @@
+{
+ "out": "ugc2-earn-it.mp4",
+ "music": "music.wav",
+ "music_db": -24,
+ "accent": [
+  198,
+  255,
+  61
+ ],
+ "segments": [
+  {
+   "clip": "hf/ugc2-us.mp4",
+   "dur": 9.8,
+   "audio": "clip",
+   "caption": true,
+   "hook": [
+    "nobody tells you",
+    "this rule"
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/earned.mp4",
+   "dur": 3.6,
+   "start": 2.6
+  },
+  {
+   "image": "hf/card2.png",
+   "dur": 2.6
+  }
+ ],
+ "overlays": [
+  {
+   "text": "8 REPS ON EVERY SET = +WEIGHT",
+   "t0": 9.8,
+   "t1": 13.4,
+   "size": 50,
+   "y": 150
+  }
+ ]
+}
