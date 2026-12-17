@@ -1,6 +1,6 @@
 # Posting pack: 2026-12-17-earndapp-explainer-stronger-before-bigger
 
-**Status: PROPOSED Thu 17 Dec 23:00 UK (@earndapp, 3rd slot; part of the 7-day explainer test, verdict Fri 18 Dec). Tailored from the approved @lift.studies queue (`2026-12-16-liftstudies-explainer-stronger-before-bigger`, approved 11 Dec) after @lift.studies was paused (founder 14 Dec: "any queued post, tailor them on our 3 active accounts").**
+**Status: MOVED (founder 17 Dec: tonight's 00:00 @earndapp slot goes to AI UGC test ugc1). Re-slot on a later day. Was: PROPOSED Thu 17 Dec 23:00 UK (@earndapp, 3rd slot; part of the 7-day explainer test, verdict Fri 18 Dec). Tailored from the approved @lift.studies queue (`2026-12-16-liftstudies-explainer-stronger-before-bigger`, approved 11 Dec) after @lift.studies was paused (founder 14 Dec: "any queued post, tailor them on our 3 active accounts").**
 
 - **Account:** @earndapp
 - **Upload:** `stronger-before-bigger.mp4` (53.0 s, voice + music baked in)
