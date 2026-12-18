@@ -1,0 +1,29 @@
+{
+ "out": "ep1-program-hopper.mp4",
+ "caption_y": 0.6,
+ "segments": [
+  {"clip": "hf/c1.mp4", "dur": 30.0, "audio": "clip", "caption": true},
+  {"image": "hf/card.png", "dur": 3.0}
+ ],
+ "overlays": [
+  {"text": "6 PROGRAMS IN A MONTH.", "t0": 0.0, "t1": 2.0, "size": 72},
+  {"text": "EP. 1", "t0": 0.0, "t1": 2.0, "size": 44, "y": 170},
+  {"text": "12 WEEKS LATER", "t0": 13.0, "t1": 15.2},
+  {"image": "01-app/assets/demos/one-tap-frame0.png", "t0": 21.3, "t1": 25.3, "w": 0.74, "h": 0.7, "cx": 0.6}
+ ],
+ "captions": [
+  [2.1, 3.0, "Same workout again?"],
+  [3.7, 5.3, "I've tried six programs this month."],
+  [7.0, 7.8, "Same four days."],
+  [8.4, 9.4, "I just beat last week."],
+  [10.7, 12.0, "Bro's gonna look the same in March."],
+  [19.1, 19.8, "Wait."],
+  [20.0, 21.0, "Which program is that?"],
+  [22.0, 22.6, "Same one.", 0.07],
+  [22.9, 24.2, "It tells me when to add weight.", 0.07],
+  [25.3, 25.9, "Okay..."],
+  [26.4, 27.3, "Send it to me?"],
+  [27.9, 28.4, "Pick one."],
+  [28.8, 29.6, "Stay on it."]
+ ]
+}
