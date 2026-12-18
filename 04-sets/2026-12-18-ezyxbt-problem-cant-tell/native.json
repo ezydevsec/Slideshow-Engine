@@ -1,0 +1,98 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": true,
+ "set_id": "2026-12-18-ezyxbt-problem-cant-tell",
+ "format": "native photo slideshow, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last",
+ "slide_order": "problem",
+ "hook_type": "H1 pain (founder confession)",
+ "cover_style": "C3 hook mid-frame over close photo",
+ "caption": "i trained for years and couldn't tell if i was getting stronger. #gymtips #progressiveoverload #gymtok #gymmotivation",
+ "post_at": "16:20",
+ "status": "proposed Fri 18 Dec 16:20 UK",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "can't tell if you're getting stronger?",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "that was me",
+   "lines": [
+    "no notes",
+    "went by feel",
+    "every week felt the same"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "so i built the fix",
+   "text": "last week's number, on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the rule",
+   "lines": [
+    "beat last week's number",
+    "8 reps on both sets",
+    "then add weight"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p120.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "one number. beat it.",
+   "sub": ""
+  }
+ ]
+}

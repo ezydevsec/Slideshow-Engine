@@ -1,0 +1,128 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-18-ryo-perfect-pull-day",
+ "post_at": "16:40",
+ "status": "proposed Fri 18 Dec 16:40 UK",
+ "caption": "how to build the perfect pull day. you don't need 8 exercises, you need these 5 jobs. save it 💪 #backday #pullday #gymtok #hypertrophy #gymtips",
+ "hook_type": "H how to build the perfect X (arrowfitnessapp series)",
+ "cover_style": "ranking card cover, kicker + promise",
+ "slide_order": "payoff",
+ "new_format_test": "recreation #2 of arrowfitnessapp 'perfect X day: N jobs' series",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "how to build the",
+   "title": "perfect pull day.",
+   "sorry": "you don't need 8 exercises.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "5 jobs. 1 exercise each.",
+   "sub": "2 hard sets of 4–8 on every one.",
+   "rows": [
+    [
+     "1",
+     [
+      [
+       "width: pulldown",
+       "pulldown"
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "thickness: one-arm row",
+       "single-arm-row"
+      ]
+     ]
+    ],
+    [
+     "3",
+     [
+      [
+       "rear delts: reverse fly",
+       "reverse-fly"
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "lats: straight-arm pulldown",
+       "straight-arm-pulldown"
+      ]
+     ]
+    ],
+    [
+     "5",
+     [
+      [
+       "biceps: bayesian curl",
+       "bayesian-curl"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "5 jobs, 10 hard sets.",
+    "beat every one next week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "1",
+   "name": "pulldown",
+   "pose": "pulldown",
+   "line": "the width job. elbows down to your sides.",
+   "n": "job 1 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "2",
+   "name": "one-arm row",
+   "pose": "single-arm-row",
+   "line": "the thickness job. pull to your hip.",
+   "n": "job 2 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "3",
+   "name": "reverse fly",
+   "pose": "reverse-fly",
+   "line": "the rear delt job. the part every pull day forgets.",
+   "n": "job 3 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "4",
+   "name": "straight-arm pulldown",
+   "pose": "straight-arm-pulldown",
+   "line": "the lat job. arms straight, no biceps.",
+   "n": "job 4 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "5",
+   "name": "bayesian curl",
+   "pose": "bayesian-curl",
+   "line": "the biceps job. stretched behind you.",
+   "n": "job 5 of 5"
+  }
+ ]
+}

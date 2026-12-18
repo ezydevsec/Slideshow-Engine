@@ -1,0 +1,99 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": false,
+ "set_id": "2026-12-18-ezyxbt-starting-at-33",
+ "format": "native photo slideshow, payoff order, app + App Store card on slide 3",
+ "slide_order": "payoff",
+ "hook_type": "H4 reassurance (comment question 'I'm 33, am I too late?', higherupwellness)",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "just starting at 30+? you're not late. you're on week 1. #gymtips #beginnergym #gymtok #gymmotivation",
+ "post_at": "00:20",
+ "status": "proposed Sat 19 Dec 00:20 UK (Fri's 3rd slot)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p120.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "just starting at 30+? you're not late.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "week 1 is all you need",
+   "lines": [
+    "4 days a week",
+    "2 hard sets per exercise",
+    "4–8 reps",
+    "write every number down"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the only thing that matters",
+   "text": "beat last week's number.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "skip this",
+   "lines": [
+    "5 sets of everything",
+    "a new program every week",
+    "guessing your weights"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "you're not late. you're on week 1.",
+   "sub": ""
+  }
+ ]
+}
