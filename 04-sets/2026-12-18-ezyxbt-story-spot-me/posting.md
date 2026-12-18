@@ -1,6 +1,6 @@
 # ezyxbt · "Spot me." (@linkinaction story format, ep. 1)
 
-Status: PROPOSED (founder 18 Dec: "I want videos like this" + "Recreate posts for ezy like this profile"; analysis in 02-research/swipe/2026-12-18-founder-link-linkinaction.md)
+Status: APPROVED v2 for @ezyxbt Fri 18 Dec 20:20 (founder 18 Dec: "put spot me at 20:20"; was PROPOSED: "I want videos like this" + "Recreate posts for ezy like this profile"; analysis in 02-research/swipe/2026-12-18-founder-link-linkinaction.md)
 
 - Their skeleton: disrespect in second 0 → underdog stays calm → hidden status found on a phone → mocker comes back asking → underdog's last line flips the first. Ours: "can you spot me?" / "I don't spot beginners." → "he's on his phone more than the bar" → night: Jay finds the real App Store listing (real `app-store-header.png` over his phone, 14.6–17.2 s): "wait... he built this?" → "the phone guy made the app" / "told you he wasn't texting" → "hey... can you spot me?" → "I don't spot beginners."
 - The reveal is true (the founder built EARND). No fake wealth, users, reviews or popularity.
