@@ -58,3 +58,16 @@ Founder method (11 Dec): open a viral slideshow in the niche, read the comments,
 | "Hey, can y'all rate this plan? Upper/Lower A:" / "PPL x Arnold?" / "Full body twice a week?" | cesare_shapable split tier list (405K) | "every gym split, ranked (for people who train 4 days)" | Ryo | |
 | "now how should I divide all of these in an hour, 3-4 days a week?" | workout.king38 (1.6M) | "4 days, 1 hour: the whole split on one slide" | @earndapp | |
 | "which program are you using?" / "What's the app called?" / "Is the app out yet?" | trobek_9 / workout.king38 | confirms the "what app is this?" signal | (reply only) | |
+
+## Pulled 17 Dec 2026 (run 18 Dec 08:05 UTC after a worker restart; 14 top posts, 451 comments, $0.50 cap)
+| Question (verbatim, shortened) | Source (views) | Our hook | Account | Used |
+|---|---|---|---|---|
+| "So I shouldn't do any more than 2 chest exercises?" (70, **3rd day running**) | bluebro.fit | "how many chest exercises do you actually need? 2." **build it now** | Ryo | |
+| "What does 'keep going' mean? Another 12? Go to failure?" (29) / "kept going… to what?" | dialedlift drop set | "what does 'one more set' actually mean? here's the rule." | @earndapp | |
+| "I'm starting. I'm 33. Am I too late?" (13) / "can i start at 60?" (7) | higherupwellness | "starting at 33? you're not late. you're on week 1." (no physique promise) | @ezyxbt | |
+| "Is just dumbbells enough?" (17) | higherupwellness | "only dumbbells? every DB exercise, ranked" | Ryo | |
+| "Full body twice a week ok?" (10) | higherupwellness | "2 days a week? the sequence just rolls on." | @earndapp | |
+| "But preacher curls bias the brachialis?" (42) | rajandroh (464K) | "every biceps curl, ranked" (topic only, no unverified claims) | Ryo | |
+| "12 reps with less weight, or 8 reps with more weight?" / "2x12 to failure, should I switch to 3x8?" | trobek_9 | "12 light or 8 heavy? why 4–8" (asked 2 days running) | @earndapp | |
+| "How many sets and reps to cover all this in full body?" | bluebro.fit | "2 hard sets. 4–8 reps. every exercise." | @earndapp | |
+| "can i ask which program are you using?" / "What's the app called?" | trobek_9 / workout.king38 | "what app is this?" signal | (reply only) | |
