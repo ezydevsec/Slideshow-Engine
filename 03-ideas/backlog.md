@@ -525,3 +525,11 @@ The main phone is stuck at ~210 (daily file 16 Dec). Wait for the TikTok Studio 
 - [ ] Thu 17 · your quads are 4 muscles (`2026-12-16-ryo-long-quads-four/quads-four.mp4`)
 - [ ] Fri 18 · shoulder = 3 muscles (`2026-12-14-ryo-explainer-shoulder-3-heads/shoulder-3-heads.mp4`)
 - [ ] Sun 20 – Wed 23 · new Ryo narrated videos (build): "your hamstrings are 2 jobs" (Kubo 2019 + Maeo 2021) · "your back is 3 jobs" · "your chest: 2 exercises is enough" (comment hook, asked 2 days running) · "every glute exercise, ranked" (video version)
+
+## 17 Dec scan (02-research/trends/2026-12-17.md) → plans Fri 18 Dec
+The main phone is still at ~210 (day 3). Founder's TikTok Studio check still open.
+- [ ] Ryo | **"how many chest exercises do you actually need? 2."** (asked 3 days running on bluebro) · recreation "the perfect pull day: 6 jobs" (arrow series) · "only dumbbells? every DB exercise, ranked" (higherupwellness comments).
+- [ ] @earndapp | "what does 'one more set' actually mean?" · "12 light or 8 heavy? why 4–8" (asked 2 days running) · "2 days a week? the sequence just rolls on." · AI UGC test clip 2 (ugc2) at 00:00.
+- [ ] @ezyxbt | "starting at 33? you're not late. you're on week 1." (higherupwellness comments, founder voice) · 3D ep. 7 (Alexey).
+- [ ] IG @earnd_app | drama ep. 7: try a day counter (DAY 1 → DAY 90) from sticktoit16 (162K, 15.6×).
+- [ ] IG @ryolifts0 | Fri 18: shoulder = 3 muscles.
