@@ -1,0 +1,77 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-18-ryo-problem-arms-only-curls",
+ "post_at": "20:40",
+ "status": "proposed Fri 18 Dec 20:40 UK",
+ "caption": "arms not growing? you're only training half of them. sorry, curl fans 💪 #armday #triceps #gymtok #hypertrophy #biceps",
+ "hook_type": "H1 pain/myth",
+ "cover_style": "ranking card cover, myth line",
+ "slide_order": "problem",
+ "topic_source": "Maeo 2023 overhead vs pushdown (verified, in study bank)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "bad news:",
+   "title": "curls are half your arm.",
+   "sorry": "sorry, curl fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "card",
+   "tier": "?",
+   "name": "the problem",
+   "pose": "preacher-curl",
+   "line": "triceps are the bigger part of your upper arm. curls don't touch them.",
+   "n": "the problem"
+  },
+  {
+   "type": "app",
+   "title": [
+    "add one triceps move.",
+    "beat it every week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "overhead extension",
+   "pose": "overhead-extension",
+   "line": "arms overhead = triceps stretched. grew more than pushdowns (Maeo et al., 2023).",
+   "n": "the fix"
+  },
+  {
+   "type": "board",
+   "title": "curls for biceps.",
+   "sub": "overhead for triceps.",
+   "rows": [
+    [
+     "B",
+     [
+      [
+       "preacher curl",
+       "preacher-curl"
+      ]
+     ]
+    ],
+    [
+     "T",
+     [
+      [
+       "overhead extension",
+       "overhead-extension"
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}
