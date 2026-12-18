@@ -1,6 +1,6 @@
 # ezyxbt · Sat 19 Dec 00:20 UK (Fri's 3rd slot) · ezyxbt-starting-at-33
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Format: native photo slideshow, payoff order, app + App Store card on slide 3
 - Slide order: **payoff** (slide-order test 16–22 Dec)

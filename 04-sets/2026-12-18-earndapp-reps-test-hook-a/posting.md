@@ -1,6 +1,6 @@
 # earndapp · Fri 18 Dec 16:00 UK · earndapp-reps-test-hook-a
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Format: mascot gym-tips, 5 slides, app + App Store card on slide 3
 - Slide order: **payoff** (slide-order test 16–22 Dec)

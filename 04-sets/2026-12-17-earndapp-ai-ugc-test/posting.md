@@ -1,6 +1,6 @@
 # AI UGC test 1 (Muse Video 2)
 
-**ugc1: APPROVED (founder 17 Dec): TikTok @earndapp, 00:00 UK tonight (Fri 18 Dec 00:00), replaces the stronger-before-bigger explainer in that slot. ugc2: proposed for the next night's 00:00 slot.**
+**ugc1: APPROVED (founder 17 Dec), not posted on 18 Dec 00:00; moved to Sat 19 Dec 00:00 UK (Fri's late @earndapp slot, zipped 18 Dec). ugc2: proposed for Sun 20 Dec 00:00.**
 
 Format: photoreal selfie reaction to a method fact → real app screen → App Store card. 16 s, native voice.
 Rules held: the person reacts to a training fact, never claims to use EARND or shows results from it. AI-generated label ON.

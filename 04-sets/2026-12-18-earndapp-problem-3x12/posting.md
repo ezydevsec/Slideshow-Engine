@@ -1,6 +1,6 @@
 # earndapp · Fri 18 Dec 20:00 UK · earndapp-problem-3x12
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Format: mascot gym-tips, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last
 - Slide order: **problem** (slide-order test 16–22 Dec)

@@ -1,6 +1,6 @@
 # ryo · Fri 18 Dec 16:40 UK · ryo-perfect-pull-day
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Format: rank-cards
 - Slide order: **payoff** (slide-order test 16–22 Dec)

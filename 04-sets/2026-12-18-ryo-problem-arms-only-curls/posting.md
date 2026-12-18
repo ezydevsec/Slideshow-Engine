@@ -1,6 +1,6 @@
 # ryo · Fri 18 Dec 20:40 UK · ryo-problem-arms-only-curls
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Format: rank-cards
 - Slide order: **problem** (slide-order test 16–22 Dec)
