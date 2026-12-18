@@ -12,3 +12,10 @@ Status: PROPOSED (founder 18 Dec: "I want videos like this" + "Recreate posts fo
 - Frame check 2 fps PASS (re-checked after the fix): founder's build matches his character sheet, outfits consistent, generated phone screens never readable (Jay's phone faces away; the real listing covers the reveal), captions 1–2 words, caps, centred, white only.
 - Known: Jay's hoodie reads dark brown and his hair darker in the night shots (lighting); voices are the video model's own, not Alexey.
 - Not matched: square 1080×1080 (ours 9:16), wealth reveals, romance plots, no-brand ending (ours adds a 2.5 s card).
+
+## v2 (founder 18 Dec: "spot me is still bad, create a better one" → storyboard approved → 210 credits approved)
+- **Upload: `v2/spot-me-v2.mp4`** (29.3 s: 26.8 s story + 2.5 s card) · cover `v2/cover.jpg`
+- One Seedance 2.5 30 s run (210 credits) from 8 approved storyboard stills (`storyboard/`). Dialogue is native: "Hey, can you spot me?" / "I don't spot beginners." → "He's on his phone more than the bar." → bench alone → night: Jay finds the founder's video, "I built an app that tells you what to lift." → "Wait… that's the phone guy?" → next day Jay: "Hey… can you spot me?" → founder: "I don't spot beginners."
+- Edit: bench shot trimmed to 8.85–10.3 s (the rest showed an uneven lockout, bar tilted); walk-off past the camera cut after the last line.
+- Frame check 2 fps PASS (`v2/framecheck.jpg`): heads face the right way on the bench, faces and builds match the character sheets, Jay orange in every shot, no readable generated app UI (the phone shows the founder's own video). Captions 2-word caps, white, centred (y 0.75 over the phone reveal).
+- Caption: Spot me. #fyp #gym #gymtok #viral · REPLY: i built it. search EARND Hypertrophy on the App Store · AI label ON

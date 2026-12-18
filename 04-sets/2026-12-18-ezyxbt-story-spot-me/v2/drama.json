@@ -1,0 +1,19 @@
+{
+ "out": "spot-me-v2.mp4",
+ "caption_y": 0.5,
+ "segments": [
+  {"clip": "v2.mp4", "dur": 7.1, "audio": "clip"},
+  {"clip": "v2.mp4", "start": 8.85, "dur": 1.45, "audio": "clip"},
+  {"clip": "v2.mp4", "start": 10.8, "dur": 18.2, "audio": "clip"},
+  {"image": "card.png", "dur": 2.5}
+ ],
+ "captions": [
+  [0.0, 1.1, "HEY,"], [1.1, 1.6, "CAN YOU"], [1.6, 2.5, "SPOT ME?"],
+  [2.6, 2.86, "I DON'T"], [2.86, 3.9, "SPOT BEGINNERS."],
+  [4.86, 5.58, "HE'S ON"], [5.58, 5.96, "HIS PHONE"], [5.96, 6.34, "MORE THAN"], [6.34, 7.0, "THE BAR."],
+  [12.05, 12.85, "I BUILT", 0.75], [12.85, 13.35, "AN APP", 0.75], [13.35, 14.05, "THAT TELLS", 0.75], [14.05, 14.75, "YOU WHAT", 0.75], [14.75, 15.6, "TO LIFT.", 0.75],
+  [16.07, 17.0, "WAIT..."], [17.19, 17.83, "THAT'S THE"], [17.83, 18.7, "PHONE GUY?"],
+  [21.37, 21.97, "HEY..."], [21.97, 22.67, "CAN YOU"], [22.67, 23.5, "SPOT ME?"],
+  [25.03, 25.81, "I DON'T"], [25.81, 26.8, "SPOT BEGINNERS."]
+ ]
+}
