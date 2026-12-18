@@ -1,0 +1,299 @@
+{
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "accent": [
+  255,
+  214,
+  10
+ ],
+ "accent_ink": [
+  11,
+  12,
+  13
+ ],
+ "caption_mode": "caps",
+ "caption_y": 1620,
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "out": "abs-two-jobs.mp4",
+ "end": 33.4,
+ "caption_keys": [
+  "santa",
+  "abs",
+  "nothing",
+  "mistake",
+  "two",
+  "curl",
+  "twist",
+  "first",
+  "crunch",
+  "chop",
+  "eight",
+  "weight",
+  "earnd",
+  "rank"
+ ],
+ "scenes": [
+  {
+   "image": "img/0-stand.png",
+   "t0": 0,
+   "t1": 2.2,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "pan": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "image": "img/1-annoyed.png",
+   "t0": 2.2,
+   "t1": 4.7,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/0-stand.png",
+   "t0": 4.7,
+   "t1": 7.7,
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "image": "img/2-rectus.png",
+   "t0": 7.7,
+   "t1": 11.0,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/2b-obliques.png",
+   "t0": 11.0,
+   "t1": 12.6,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/3-crunch.png",
+   "t0": 12.6,
+   "t1": 14.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/4-chop.png",
+   "t0": 14.6,
+   "t1": 16.2,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/3-crunch.png",
+   "t0": 16.2,
+   "t1": 17.9,
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "image": "img/4-chop.png",
+   "t0": 17.9,
+   "t1": 20.0,
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "image": "img/5-rest.png",
+   "t0": 20.0,
+   "t1": 25.6,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/0-stand.png",
+   "t0": 25.6,
+   "t1": 27.8,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "t0": 27.8,
+   "t1": 33.4,
+   "caps_y": 250
+  }
+ ],
+ "overlays": [
+  {
+   "type": "header",
+   "kicker": "SANTA WON'T BRING",
+   "text": "ABS",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 0,
+   "t1": 2.2
+  },
+  {
+   "type": "header",
+   "kicker": "CRUNCHES DAILY?",
+   "text": "NOTHING",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 2.2,
+   "t1": 4.7
+  },
+  {
+   "type": "header",
+   "kicker": "ONE MISTAKE",
+   "text": "ONE WAY",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 4.7,
+   "t1": 7.7
+  },
+  {
+   "type": "header",
+   "kicker": "ABS",
+   "text": "= 2 JOBS",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 7.7,
+   "t1": 9.4
+  },
+  {
+   "type": "header",
+   "kicker": "JOB 1",
+   "text": "CURL",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 9.4,
+   "t1": 11.0
+  },
+  {
+   "type": "header",
+   "kicker": "JOB 2",
+   "text": "TWIST",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 11.0,
+   "t1": 12.6
+  },
+  {
+   "type": "header",
+   "kicker": "CRUNCHES",
+   "text": "= JOB 1 ONLY",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 12.6,
+   "t1": 14.6
+  },
+  {
+   "type": "header",
+   "kicker": "THE FIX",
+   "text": "ADD A TWIST",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 14.6,
+   "t1": 16.2
+  },
+  {
+   "type": "header",
+   "kicker": "JOB 1 · CURL",
+   "text": "CABLE CRUNCH",
+   "y": 0.068,
+   "size": 80,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 16.2,
+   "t1": 17.9
+  },
+  {
+   "type": "header",
+   "kicker": "JOB 2 · TWIST",
+   "text": "CABLE WOODCHOP",
+   "y": 0.068,
+   "size": 76,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 17.9,
+   "t1": 20.0
+  },
+  {
+   "type": "header",
+   "kicker": "THE RULE",
+   "text": "2 × 4–8",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 20.0,
+   "t1": 25.6
+  },
+  {
+   "type": "steps",
+   "items": [
+    "cable crunch 2×4–8",
+    "woodchop 2×4–8",
+    "all 8s = add weight"
+   ],
+   "y": 0.5,
+   "t0": 20.3,
+   "each": 1.3,
+   "t1": 25.6
+  },
+  {
+   "type": "header",
+   "kicker": "ALL 8s?",
+   "text": "+ WEIGHT",
+   "y": 0.068,
+   "size": 92,
+   "kicker_size": 56,
+   "kicker_gap": 86,
+   "t0": 25.6,
+   "t1": 27.8
+  }
+ ]
+}
