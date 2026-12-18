@@ -1,6 +1,6 @@
 # ryo · Fri 18 Dec 00:40 UK (Sat 19 Dec 00:40, Fri's 3rd slot) · long-chest-two
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Ryo narrated explainer (voice Julian, yellow only), from the comment question asked 3 days running on bluebro.fit: "so I shouldn't do more than 2 chest exercises?"
 - Script: one press (machine/DB press, push heavy, add weight) + one fly (pec deck/cable, chest stretched) · "most people do five, by the fourth every set is just tired" · 2 hard sets each, 4–8, twice a week · hit 8 → add weight · app close.

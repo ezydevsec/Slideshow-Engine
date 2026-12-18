@@ -1,6 +1,6 @@
 # ezyxbt · Fri 18 Dec 16:20 UK · ezyxbt-problem-cant-tell
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Format: native photo slideshow, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last
 - Slide order: **problem** (slide-order test 16–22 Dec)

@@ -1,6 +1,6 @@
 # earnd_app IG · Sat 19 Dec 00:10 UK (Fri's IG slot) · drama-ep7-write-it-down
 
-Status: **PROPOSED, waiting for founder approval.**
+Status: **APPROVED by the founder 18 Dec in chat (zipped).**
 
 - Drama ep. 7. Brody mocks Sam for "texting between sets" (logging) → "if I don't know last week's number, how do I beat it?" → 12 WEEKS LATER → Sam lifting heavy, Brody stunned: "how do you know what to put on?" → real one-tap screen covers Sam's generated phone (21–25 s): "It tells me. Every set." → "can you write mine down?" / "Write your own."
 - Upload: `ep7-write-it-down.mp4` (33 s) · cover `cover.jpg`
