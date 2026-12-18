@@ -1,6 +1,6 @@
 # earndapp · "Act natural" (Higgsfield Viral Hub effect test)
 
-Status: PROPOSED (founder 18 Dec: "yes run act natural"; slot to confirm)
+Status: APPROVED for @earndapp Sat 19 Dec video slot (founder 18 Dec: "tmr"); goes in the 19 Dec zip
 
 - Higgsfield Viral Hub preset **Act natural** (d43818b0…, 720p 9:16, **42 credits**) from a Seedream start frame (0.75 credits) of the graphite mascot in a busy gym. Total ~43 credits.
 - The preset freezes the subject and runs the world in time-lapse (not the reverse, as first pitched), so the story became: the gym rushes past and everyone guesses; the mascot stands still on his phone because he already knows his next set → real `lock-screen-tap.mp4` (logging from the Lock Screen) → App Store card.
