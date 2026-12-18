@@ -1,0 +1,342 @@
+{
+ "out": "back-routine.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "audio/music.mp3",
+ "music_db": -22,
+ "caption_mode": "none",
+ "end": 41.6,
+ "scenes": [
+  {
+   "image": "img/00-hook.png",
+   "t0": 0,
+   "t1": 5.0,
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "image": "img/01-facepalm.png",
+   "t0": 5.0,
+   "t1": 6.2,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/00-hook.png",
+   "t0": 6.2,
+   "t1": 8.4,
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "image": "img/03-upper.png",
+   "t0": 8.4,
+   "t1": 11.6,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/02-lats.png",
+   "t0": 11.6,
+   "t1": 15.0,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/04-trash.png",
+   "t0": 15.0,
+   "t1": 18.4,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/05-pulldown-top.png",
+   "t0": 18.4,
+   "t1": 19.4,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/06-pulldown-bottom.png",
+   "t0": 19.4,
+   "t1": 20.4,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "image": "img/07-row.png",
+   "t0": 20.4,
+   "t1": 22.7,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/08-rest.png",
+   "t0": 22.7,
+   "t1": 28.1,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/00-hook.png",
+   "t0": 28.1,
+   "t1": 30.0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "image": "img/06-pulldown-bottom.png",
+   "t0": 30.0,
+   "t1": 32.2,
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/one-tap-frame0.png",
+   "t0": 32.2,
+   "t1": 37.2
+  },
+  {
+   "image": "img/00-hook.png",
+   "t0": 37.2,
+   "t1": 41.6,
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "pan": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "bigword",
+   "text": "STILL THE SAME.",
+   "y": 0.2,
+   "size": 100,
+   "t0": 2.7,
+   "t1": 5.0
+  },
+  {
+   "type": "bigword",
+   "text": "ONE MISTAKE.",
+   "y": 0.2,
+   "size": 120,
+   "t0": 5.1,
+   "t1": 6.2
+  },
+  {
+   "type": "bigword",
+   "text": "SAME WAY.",
+   "y": 0.2,
+   "size": 140,
+   "t0": 7.3,
+   "t1": 8.4
+  },
+  {
+   "type": "bigword",
+   "text": "ROWS = UPPER BACK",
+   "y": 0.065,
+   "size": 88,
+   "t0": 8.5,
+   "t1": 11.6
+  },
+  {
+   "type": "label",
+   "text": "UPPER BACK",
+   "x": 0.5,
+   "y": 0.8,
+   "t0": 10.7,
+   "t1": 11.6
+  },
+  {
+   "type": "label",
+   "text": "LATS",
+   "x": 0.5,
+   "y": 0.8,
+   "t0": 12.1,
+   "t1": 15.0
+  },
+  {
+   "type": "bigword",
+   "text": "BARELY TRAINED.",
+   "y": 0.065,
+   "size": 100,
+   "t0": 13.8,
+   "t1": 15.0
+  },
+  {
+   "type": "bigword",
+   "text": "DROP IT.",
+   "y": 0.2,
+   "size": 150,
+   "t0": 15.2,
+   "t1": 16.7
+  },
+  {
+   "type": "bigword",
+   "text": "1 MOVE PER PART.",
+   "y": 0.2,
+   "size": 96,
+   "t0": 16.8,
+   "t1": 18.4
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 01",
+   "text": "LAT PULLDOWN",
+   "t_text": 18.5,
+   "t0": 18.4,
+   "t1": 20.4,
+   "size": 90
+  },
+  {
+   "type": "label",
+   "text": "LATS",
+   "x": 0.5,
+   "y": 0.85,
+   "t0": 19.6,
+   "t1": 20.4
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 02",
+   "text": "CHEST-SUPPORTED ROW",
+   "t_text": 20.5,
+   "t0": 20.4,
+   "t1": 22.7,
+   "size": 72
+  },
+  {
+   "type": "label",
+   "text": "UPPER BACK",
+   "x": 0.5,
+   "y": 0.85,
+   "t0": 22.0,
+   "t1": 22.7
+  },
+  {
+   "type": "reps",
+   "big": "2",
+   "small": "HARD SETS EACH",
+   "y": 0.8,
+   "t0": 22.8,
+   "t1": 24.5
+  },
+  {
+   "type": "reps",
+   "big": "4\u20138",
+   "small": "REPS",
+   "y": 0.7,
+   "t0": 24.6,
+   "t1": 26.0
+  },
+  {
+   "type": "timer",
+   "big": "3",
+   "small": "MIN REST",
+   "y": 0.7,
+   "t0": 26.0,
+   "t1": 27.4
+  },
+  {
+   "type": "week",
+   "on": [
+    0,
+    3
+   ],
+   "labels": [
+    "Upper A",
+    "Upper B"
+   ],
+   "y": 0.7,
+   "t0": 27.4,
+   "t1": 28.1
+  },
+  {
+   "type": "bigword",
+   "text": "THE WHOLE BACK.",
+   "y": 0.2,
+   "size": 96,
+   "t0": 28.2,
+   "t1": 30.0
+  },
+  {
+   "type": "bigword",
+   "text": "WHICH LIFT IS MOVING?",
+   "y": 0.2,
+   "size": 80,
+   "t0": 30.1,
+   "t1": 32.2
+  },
+  {
+   "type": "bigword",
+   "text": "BEFORE NEW YEAR.",
+   "y": 0.2,
+   "size": 100,
+   "t0": 37.3,
+   "t1": 38.7,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "12 WEEKS.",
+   "y": 0.2,
+   "size": 150,
+   "t0": 38.8,
+   "t1": 40.2,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "LOOK AGAIN.",
+   "y": 0.2,
+   "size": 130,
+   "t0": 40.3,
+   "t1": 41.6,
+   "accent": true
+  }
+ ]
+}
