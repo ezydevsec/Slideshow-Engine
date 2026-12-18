@@ -1,0 +1,13 @@
+{
+ "out": "act-natural.mp4",
+ "caption_y": 0.055,
+ "segments": [
+  {"clip": "hf/act.mp4", "dur": 6.0, "audio": "clip", "hook": ["everyone's guessing.", "he already knows his next set."]},
+  {"app": "01-app/assets/demos/lock-screen-tap.mp4", "dur": 4.6},
+  {"image": "hf/card.png", "dur": 2.5}
+ ],
+ "captions": [
+  [6.1, 8.2, "LOGGED FROM THE"],
+  [8.2, 10.5, "LOCK SCREEN."]
+ ]
+}
