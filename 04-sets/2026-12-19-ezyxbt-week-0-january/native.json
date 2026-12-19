@@ -1,0 +1,99 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": false,
+ "set_id": "2026-12-19-ezyxbt-week-0-january",
+ "format": "native photo slideshow, payoff order, app + App Store card on slide 3",
+ "slide_order": "payoff",
+ "hook_type": "H4 identity + comment question ('how do I start in January?')",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "starting in january? do week 0 first. one practice week, then you know your weights. #gymtips #newyear #beginnergym #gymtok",
+ "post_at": "20:20",
+ "status": "proposed Sat 19 Dec 20:20 UK",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p021.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "starting in january? do week 0 first.",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p040.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "week 0 = practice week",
+   "lines": [
+    "learn every machine",
+    "find a weight you can do 8 times",
+    "stop 1–2 reps short",
+    "write it all down"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p023.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "then week 1 starts",
+   "text": "with real numbers to beat.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p127.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "don't",
+   "lines": [
+    "max out on day 1",
+    "copy someone's weights",
+    "start 5 days a week"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "week 0 first. then beat it.",
+   "sub": ""
+  }
+ ]
+}

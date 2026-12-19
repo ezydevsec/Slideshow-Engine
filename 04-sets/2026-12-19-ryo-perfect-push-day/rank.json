@@ -1,0 +1,128 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-19-ryo-perfect-push-day",
+ "post_at": "20:40",
+ "status": "proposed Sat 19 Dec 20:40 UK",
+ "caption": "how to build the perfect push day. 5 jobs, 1 exercise each. save it 💪 #pushday #chestday #gymtok #hypertrophy #gymtips",
+ "hook_type": "H how to build the perfect X (arrowfitnessapp series)",
+ "cover_style": "ranking card cover, kicker + promise",
+ "slide_order": "payoff",
+ "new_format_test": "recreation #3 of arrowfitnessapp 'perfect X day' series (push day 116K)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "how to build the",
+   "title": "perfect push day.",
+   "sorry": "you don't need 8 exercises.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "5 jobs. 1 exercise each.",
+   "sub": "2 hard sets of 4–8 on every one.",
+   "rows": [
+    [
+     "1",
+     [
+      [
+       "chest: chest press",
+       "chest-press"
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "stretch: pec deck",
+       "pec-deck"
+      ]
+     ]
+    ],
+    [
+     "3",
+     [
+      [
+       "front delts: shoulder press",
+       "shoulder-press"
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "side delts: lateral raise",
+       "lateral-raise"
+      ]
+     ]
+    ],
+    [
+     "5",
+     [
+      [
+       "triceps: overhead extension",
+       "overhead-extension"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "5 jobs, 10 hard sets.",
+    "beat every one next week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "1",
+   "name": "chest press",
+   "pose": "chest-press",
+   "line": "the chest job. press forward, not up.",
+   "n": "job 1 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "2",
+   "name": "pec deck",
+   "pose": "pec-deck",
+   "line": "the stretch job. let the arms open wide.",
+   "n": "job 2 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "3",
+   "name": "shoulder press",
+   "pose": "shoulder-press",
+   "line": "the pressing job. elbows under the handles.",
+   "n": "job 3 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "4",
+   "name": "lateral raise",
+   "pose": "lateral-raise",
+   "line": "the width job. lead with the elbows.",
+   "n": "job 4 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "5",
+   "name": "overhead extension",
+   "pose": "overhead-extension",
+   "line": "the triceps job. arms overhead, full stretch.",
+   "n": "job 5 of 5"
+  }
+ ]
+}
