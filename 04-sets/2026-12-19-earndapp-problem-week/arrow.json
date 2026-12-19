@@ -1,0 +1,85 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "set_id": "2026-12-19-earndapp-problem-week",
+ "post_at": "00:00",
+ "status": "proposed Sun 20 Dec 00:00 UK (Sat's 3rd slot)",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose: AI label ON",
+ "format": "mascot gym-tips, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last",
+ "slide_order": "problem",
+ "hook_type": "H2 comment question ('what's the whole week look like?')",
+ "cover_style": "C2 mascot pointing, pain line",
+ "pain_cover": true,
+ "topic_source": "comment hook 19 Dec (62 likes) + EARND method (Upper/Lower 4 days)",
+ "caption": "random workouts every week? here's the whole week on one slide. save it #gymtips #upperlower #workoutsplit #gymtok #hypertrophy",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "random workouts",
+     false
+    ],
+    [
+     "every week?",
+     true
+    ]
+   ],
+   "sub": "(here's the whole week on one slide)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the problem",
+   "sub": "a new workout every session.",
+   "items": [
+    "nothing repeats",
+    "so nothing to beat",
+    "so you can't tell if you got stronger"
+   ],
+   "note": "no plan, no progress to see."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "the whole week,",
+     false
+    ],
+    [
+     "already written.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "the week",
+   "sub": "upper / lower, 4 days.",
+   "items": [
+    "mon upper A · tue lower A",
+    "wed rest",
+    "thu upper B · fri lower B",
+    "sat + sun rest"
+   ],
+   "note": "2 hard sets of 4–8 on every exercise."
+  },
+  {
+   "type": "structure",
+   "title": "same week. beat it.",
+   "sub": "that's the whole plan.",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "set_id": "2026-12-19-earndapp-reps-test-hook-b",
+ "post_at": "20:00",
+ "status": "proposed Sat 19 Dec 20:00 UK",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose (generated art): AI label ON",
+ "format": "mascot gym-tips, 5 slides, app + App Store card on slide 3",
+ "hook_test": "B2 (12 light or 8 heavy) · hook B (same body as Fri hook A)",
+ "hook_type": "H3 curiosity (the rule we use)",
+ "cover_style": "C1 mascot cover (held fixed for the 3-day hook test)",
+ "pain_cover": false,
+ "slide_order": "payoff",
+ "topic_source": "comment question '12 reps with less weight, or 8 reps with more weight?' + EARND method (4–8, double progression)",
+ "caption": "the rep range we put on every exercise, and why it isn't 12. save this #gymtips #hypertrophy #progressiveoverload #gymtok #reps",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the rep range we put",
+     false
+    ],
+    [
+     "on every exercise.",
+     true
+    ]
+   ],
+   "sub": "(and why it isn't 12)",
+   "pose": "thinking"
+  },
+  {
+   "type": "structure",
+   "title": "pick 4–8",
+   "sub": "on every exercise.",
+   "items": [
+    "heavy enough that 8 is hard",
+    "stop 1 rep short",
+    "2 hard sets"
+   ],
+   "note": "heavy reps are easy to track and easy to beat."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your 4–8 target",
+     false
+    ],
+    [
+     "on every set,",
+     false
+    ],
+    [
+     "already written",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "why not 12+?",
+   "sub": "light sets work too, if they go near failure.",
+   "items": [
+    "but the last reps burn out first",
+    "harder to judge how close you are",
+    "harder to see you got stronger"
+   ],
+   "note": "4–8 = a number you can beat."
+  },
+  {
+   "type": "structure",
+   "title": "the 8-rep rule",
+   "sub": "double progression.",
+   "items": [
+    "hit 8 on both sets",
+    "→ add weight",
+    "back to 4–5, build up again"
+   ],
+   "note": "weight only goes up when you've earned it."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "pain_cover": true,
+ "set_id": "2026-12-19-ezyxbt-problem-new-program",
+ "format": "native photo slideshow, problem order (slide-order test 16–22 Dec), app + App Store card on slide 3, soft recap last",
+ "slide_order": "problem",
+ "hook_type": "H1 pain (founder confession)",
+ "cover_style": "C3 hook mid-frame over close photo",
+ "caption": "new year, new program, again? i did that for years. #gymtips #newyear #progressiveoverload #gymtok",
+ "post_at": "00:20",
+ "status": "proposed Sun 20 Dec 00:20 UK (Sat's 3rd slot)",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "new year. new program. again?",
+   "sub": "",
+   "hook_y": 0.16,
+   "hook_size": 72
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "that was me",
+   "lines": [
+    "new program every few months",
+    "new weights every time",
+    "never beat the old ones"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "so i built the fix",
+   "text": "one plan. last week's number on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p111.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "keep it 12 weeks",
+   "lines": [
+    "same exercises",
+    "2 hard sets of 4–8",
+    "8 on both sets → add weight"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p114.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "same plan. new numbers.",
+   "sub": ""
+  }
+ ]
+}

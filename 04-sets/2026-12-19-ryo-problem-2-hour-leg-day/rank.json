@@ -1,0 +1,104 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "set_id": "2026-12-19-ryo-problem-2-hour-leg-day",
+ "post_at": "00:40",
+ "status": "proposed Sun 20 Dec 00:40 UK (Sat's 3rd slot)",
+ "caption": "2 hours on leg day and nothing moves? sorry, volume fans 🦵 #legday #gymtok #hypertrophy #gymtips #quads",
+ "hook_type": "H1 pain/myth",
+ "cover_style": "ranking card cover, myth line",
+ "slide_order": "problem",
+ "topic_source": "arrowfitnessapp 'perfect leg day' 354K angle + EARND method",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "bad news:",
+   "title": "2-hour leg days are overkill.",
+   "sorry": "sorry, volume fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "card",
+   "tier": "?",
+   "name": "the problem",
+   "pose": "leg-press",
+   "line": "8 exercises, 4 sets each. too many to beat next week.",
+   "n": "the problem"
+  },
+  {
+   "type": "app",
+   "title": [
+    "5 exercises. 2 hard sets.",
+    "beat them next week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "hack squat",
+   "pose": "hack-squat",
+   "line": "the quad job. deep, controlled, 4–8 reps.",
+   "n": "the fix"
+  },
+  {
+   "type": "board",
+   "title": "the whole leg day.",
+   "sub": "2 hard sets of 4–8 each.",
+   "rows": [
+    [
+     "1",
+     [
+      [
+       "quads: hack squat",
+       "hack-squat"
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "quads: leg extension",
+       "leg-extension"
+      ]
+     ]
+    ],
+    [
+     "3",
+     [
+      [
+       "hamstrings: seated leg curl",
+       "seated-leg-curl"
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "glutes: hip thrust",
+       "hip-thrust"
+      ]
+     ]
+    ],
+    [
+     "5",
+     [
+      [
+       "calves: calf press",
+       "calf-press"
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}
