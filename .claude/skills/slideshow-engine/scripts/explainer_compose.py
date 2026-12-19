@@ -49,6 +49,25 @@ def scene_frame(img, sc, t):
     return img.resize((W, H), Image.BICUBIC, box=(left, top, left + cw, top + ch))
 
 
+VIDS = {}
+
+
+def load_clip(p, set_dir):   # leanbulkgod format (19 Dec): animated rep clips as scenes {"video": "clips/x.mp4", "speed": 1, "loop": true, "ss": 0}
+    if p not in VIDS:
+        q = path(p, set_dir)
+        w, h = map(int, subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", q]).decode().strip().split(","))
+        raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", q, "-vf", f"fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"])
+        n = len(raw) // (w * h * 3); VIDS[p] = [Image.frombytes("RGB", (w, h), raw[i * w * h * 3:(i + 1) * w * h * 3]) for i in range(n)]
+    return VIDS[p]
+
+
+def src(sc, t, imgs):
+    if sc.get("video"):
+        fr = VIDS[sc["video"]]; k = int((t - sc["t0"] + sc.get("ss", 0)) * FPS * sc.get("speed", 1))
+        return scene_frame(fr[k % len(fr)] if sc.get("loop", True) else fr[min(k, len(fr) - 1)], sc, t)
+    return scene_frame(imgs[sc["image"]], sc, t)
+
+
 def app_frame(sc, set_dir, cache):
     if "app_img" not in cache:
         base = Image.new("RGB", (W, H), BG)
@@ -174,6 +193,8 @@ def overlay(img, d, o, t):
         bw = d.textlength(o["big"], font=fb); sw = d.textlength(o["small"], font=fs); x0 = x - (bw + 18 + sw) / 2
         d.text((x0, y), o["big"], font=fb, fill=INK, anchor="ls", stroke_width=6, stroke_fill=(0, 0, 0))
         d.text((x0 + bw + 18, y), o["small"], font=fs, fill=LIME, anchor="ls", stroke_width=4, stroke_fill=(0, 0, 0))
+    elif o["type"] == "toplabel":   # leanbulkgod: small condensed caps at the very top, light grey (or accent)
+        f = F(BOLD, o.get("size", 58)); d.text((W / 2, o.get("y", .085) * H), o["text"], font=f, fill=LIME if o.get("accent") else (190, 192, 204), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
     elif o["type"] == "bigword":
         x, y = o.get("x", .5) * W, o.get("y", .2) * H; sc_ = 1 + 0.25 * (1 - ease((t - o["t0"]) / 0.25))
         f = F(BOLD, int(o.get("size", 150) * sc_)); d.text((x, y), o["text"], font=f, fill=LIME if o.get("accent") else INK, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
@@ -219,6 +240,7 @@ def main(set_dir):
     imgs = {}
     for sc in sp["scenes"]:
         if sc.get("image") and sc["image"] not in imgs: imgs[sc["image"]] = Image.open(path(sc["image"], set_dir)).convert("RGB")
+        if sc.get("video"): load_clip(sc["video"], set_dir)
     end = sp["end"]; n = int(end * FPS); cache = {}
     tmp = os.path.join(set_dir, "_silent.mp4"); out = os.path.join(set_dir, sp["out"])
     pr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -228,10 +250,10 @@ def main(set_dir):
         t = i / FPS
         cur = [s for s in scenes if s["t0"] <= t < s["t1"]] or [scenes[-1]]
         sc = cur[-1]
-        fr = app_frame(sc, set_dir, cache) if sc.get("app") else card_frame(sc) if sc.get("card") else scene_frame(imgs[sc["image"]], sc, t)
+        fr = app_frame(sc, set_dir, cache) if sc.get("app") else card_frame(sc) if sc.get("card") else src(sc, t, imgs)
         idx = scenes.index(sc)
         if idx > 0 and t - sc["t0"] < 0.25 and not scenes[idx - 1].get("app") and not scenes[idx - 1].get("card") and not sc.get("card"):   # short crossfade from the previous scene
-            prev = scenes[idx - 1]; pf = scene_frame(imgs[prev["image"]], prev, t) if prev.get("image") else app_frame(prev, set_dir, cache)
+            prev = scenes[idx - 1]; pf = src(prev, t, imgs) if (prev.get("image") or prev.get("video")) else app_frame(prev, set_dir, cache)
             fr = Image.blend(pf, fr, (t - sc["t0"]) / 0.25)
         if not sc.get("app") and not sc.get("card") and not sp.get("light"):   # darken the top for captions ("light": true keeps light stills clean, Symmetry-style 16 Dec)
             grad = Image.new("L", (1, H)); [grad.putpixel((0, y), int(170 * max(0, 1 - y / 560))) for y in range(H)]
