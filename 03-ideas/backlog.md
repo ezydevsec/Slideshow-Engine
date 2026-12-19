@@ -533,3 +533,12 @@ The main phone is still at ~210 (day 3). Founder's TikTok Studio check still ope
 - [ ] @ezyxbt | "starting at 33? you're not late. you're on week 1." (higherupwellness comments, founder voice) · 3D ep. 7 (Alexey).
 - [ ] IG @earnd_app | drama ep. 7: try a day counter (DAY 1 → DAY 90) from sticktoit16 (162K, 15.6×).
 - [ ] IG @ryolifts0 | Fri 18: shoulder = 3 muscles.
+
+## 19 Dec trend scan → plan for Sun 20 Dec (active: @earndapp, @ezyxbt, Ryo; IG @earnd_app, @ryolifts0)
+Reach is on the floor on all 3 TikTok accounts (day 5), so no format verdicts; keep volume, spend no video credits on TikTok.
+- **Ryo (slideshows):** remake "how to build the perfect X day" (only posts still saving) → "the perfect push day" (arrowfitnessapp 116K recreation, our cards) · hook type: question-from-comments, cover: ranking card with the day's 6 jobs. Original: "5 swaps, same effort, more muscle" (verified swaps only) · hook: number + payoff, cover: before→after card. Pain cover: "curls + extensions every week and your legs still look the same?".
+- **@earndapp (slideshows):** "upper / lower, 4 days. the whole week on one slide" (comment hook, 62 likes) · hook: comment question, cover: mascot + week strip. "how long should a workout take?" (liftrunbang1 topic) · hook: number, cover: timer.
+- **@ezyxbt:** "starting in January? do week 0 first" (identity + comment hook) · cover: B&W photo, white line. Second: "what i'd do in week 1 if i started again".
+- **IG @earnd_app reels:** calves (built), + "the stretch rule: 4 muscles, 4 studies" (dialed.lift 305K angle, our words, verified numbers), + chest (upper vs mid).
+- **IG @ryolifts0 reels:** adductors (built), + "every leg muscle, explained" (workout.king38 8.2% saves), + "the perfect push day" narrated.
+- Parked for paused accounts: smarterchoicevs / sticktoit16 / neuronvisuals two-paths metaphors (@quiet.reps4).

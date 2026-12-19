@@ -101,3 +101,7 @@ Last post logged: 2026-11-30 (DgYBrdch7JD, cable RDL variation, no study); scan 
 - @liftrunbang1 15 Dec (69K, 55K): active recovery arguments. Opinion, no study. Topic only.
 - appforthegym "which half of the curl … one arm each, 5 weeks" (1.2M): the study is not identified yet (Pedrosa 2023 is 8 weeks). **Unverified, don't use.**
 - Fink 2018 resurfaced (torq.method). Already verified.
+
+## Checked 19 Dec 2026 (daily scan)
+- @liftrunbang1 16 Dec DhBcbw1h26X (149K): hinge for hams/glutes, not required. Topic only. 18 Dec DhGDez6g7Ut (129K): sessions don't need 2 hours. Topic only. 15 Dec Dg-q0Gth82y (102K): active insufficiency, opinion. 17/18/19 Dec: no caption.
+- dialed.lift 13 Dec (305K): "4 muscles, 4 studies, stretched version grew more" = Maeo 2023, Maeo 2021, Kassiano 2023, Pedrosa 2023, all verified above. Use their real numbers only (Pedrosa has no %).

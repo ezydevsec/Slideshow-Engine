@@ -71,3 +71,12 @@ Founder method (11 Dec): open a viral slideshow in the niche, read the comments,
 | "12 reps with less weight, or 8 reps with more weight?" / "2x12 to failure, should I switch to 3x8?" | trobek_9 | "12 light or 8 heavy? why 4–8" (asked 2 days running) | @earndapp | |
 | "How many sets and reps to cover all this in full body?" | bluebro.fit | "2 hard sets. 4–8 reps. every exercise." | @earndapp | |
 | "can i ask which program are you using?" / "What's the app called?" | trobek_9 / workout.king38 | "what app is this?" signal | (reply only) | |
+| "How long does this routine take you?" (27) / "How long does this take you?" | jadekrumm | "how long should a workout take? 2 hard sets is why ours is under an hour" | @earndapp | 19 Dec |
+| "should I workout 3 muscle groups every time i go?" (5) | johns.workout | "how many muscles per day? the perfect upper day" | Ryo | 19 Dec |
+| "My gym doesn't have those machines for calves, another way?" (19) / "And if my gym doesn't have a seated hamstring curl?" | arrowfitnessapp | "no machine? the swap, ranked" | Ryo | 19 Dec |
+| "Is it also possible to do hip thrust 2x a week?" (10) | liftwsarah | "every muscle twice a week. here's the split" | @earndapp | 19 Dec |
+| "So you don't separate upper and lower days?" (62) | jadekrumm | "upper / lower, 4 days. the whole week on one slide" | @earndapp | 19 Dec |
+| "Did you start with these exact workouts initially?" (44) | jadekrumm | "what i'd do in week 1 if i started again" | @ezyxbt | 19 Dec |
+| "im starting in January, what does the -10 mean?" | johns.workout | "starting in January? do week 0 first" | @ezyxbt | 19 Dec |
+| "if i feel a stretch on my chest doesn't that mean it works?" | black.dude023 | "the stretch rule: 4 muscles, same result" | @earndapp (reel) | 19 Dec |
+| "if im doing hamstring curls should i also be doing leg extension?" | liftwsarah | "curls + extensions? the perfect leg day" | Ryo | 19 Dec |
