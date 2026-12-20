@@ -1,0 +1,10 @@
+{"slug": "story-two-sets", "panels": [
+ {"pose": "shoulder-press", "label": "day 1 · 2 sets", "bubble": "2 sets? that's it?", "dur": 2.8},
+ {"pose": "walking-sore", "label": "out in 45 minutes", "bubble": "bro didn't even sweat", "dur": 2.6},
+ {"pose": "couch-controller", "label": "rest day", "bubble": "he'll never get strong like that", "dur": 2.6},
+ {"big": "12 weeks later", "dur": 1.8},
+ {"pose": "warm-up-plate", "label": "every set hit 8", "chip": "+2.5 kg", "dur": 2.8},
+ {"pose": "hack-squat", "label": "still 2 sets", "bubble": "wait… how do you know what to put on?", "dur": 2.9},
+ {"pose": "cover-arms-crossed", "bubble": "it's written down.", "who": "ryo", "dur": 2.6},
+ {"app": {"title": ["know exactly what", "to lift on every set."], "shot": "01-app/assets/demos/one-tap-frame0.png", "crop": [0, 0.03, 1, 0.62], "store_card": true}, "dur": 3.4}
+]}

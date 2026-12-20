@@ -10,7 +10,8 @@ Same beats as eps 1/5/7. Sam and Brody in Santa beanies (until 25 Dec).
 6. Brody: "how do you know what to put on?" Sam: "It's written down." Brody: "…can you start mine?" Sam: "Week 0." (the mocker's line comes back)
 
 - App fact used: the sessions run in a fixed sequence, so 2–3 days a week over the holidays still works; the plan has a Week 0 to find starting weights. No physique promise, no "results".
-- **Caption:** "I'll start in January." 🎄 ep. 8 #gym #gymtok #progressiveoverload #fyp
+- **Caption (20 Dec, swoleboysclub pattern):** "I'll start in January." tag the friend who starts fresh every January 🎄👇 ep. 8 #gym #gymtok #gymhumor #progressiveoverload
+- **Archetype (swoleboysclub):** Brody = the "I'll start in January" friend. **Prompt look:** keep the Pixar-like 3D; warm lamp light vs teal shadows like swoleboys. **Reveal (linkinaction/dreamina):** beat 5 is the reveal; beat 6 flips Brody's first line.
 - **REPLY:** EARND is on the App Store 🔎 Search EARND Hypertrophy
 - AI label ON. Frame check at 2 fps before zipping.
 
