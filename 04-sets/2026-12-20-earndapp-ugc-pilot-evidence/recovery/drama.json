@@ -1,0 +1,47 @@
+{
+ "music": "music.wav",
+ "music_db": -26,
+ "accent": [
+  198,
+  255,
+  61
+ ],
+ "out": "ugc-recovery.mp4",
+ "segments": [
+  {
+   "clip": "hf/recovery.mp4",
+   "dur": 10.0,
+   "audio": "clip",
+   "caption": true,
+   "hook": [
+    "light sets wreck you",
+    "for 3 days?"
+   ]
+  },
+  {
+   "app": "01-app/assets/demos/earned.mp4",
+   "dur": 3.6,
+   "start": 2.6
+  },
+  {
+   "image": "hf/card1.png",
+   "dur": 2.6
+  }
+ ],
+ "overlays": [
+  {
+   "text": "Bartolomei 2017 \u00b7 Farrow 2020",
+   "t0": 6.0,
+   "t1": 10.0,
+   "size": 34,
+   "y": 1560
+  },
+  {
+   "text": "HEAVY SETS. WEIGHT EARNED.",
+   "t0": 10.0,
+   "t1": 13.6,
+   "size": 50,
+   "y": 150
+  }
+ ]
+}
