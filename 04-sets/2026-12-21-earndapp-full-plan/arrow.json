@@ -1,0 +1,27 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "set_id": "2026-12-21-earndapp-full-plan",
+ "status": "proposed, founder approval needed",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose: AI label ON",
+ "format": "give away the whole plan (Hormozi: give away the what, sell the how), 9 slides, app + App Store card on slide 3",
+ "slide_order": "payoff",
+ "hook_type": "H1 number/outcome",
+ "cover_style": "C2 mascot pointing",
+ "topic_source": "Hormozi $100M Leads: give away the secrets, sell the implementation",
+ "caption": "the whole 4-day plan. every exercise, every set, the rule for adding weight. save it before monday #gymtips #upperlower #workoutplan #gymtok #hypertrophy",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slides": [
+  {"type": "cover", "title": [["the whole plan.", false], ["4 days. 22 exercises.", true]], "sub": "(save it. this is everything.)", "pose": "pointing"},
+  {"type": "structure", "title": "the week", "sub": "upper / lower, 4 days.", "items": ["mon upper A · tue lower A", "wed rest", "thu upper B · fri lower B", "sat + sun rest"], "note": "2 hard sets of 4–8. 3 min rest."},
+  {"type": "app", "title": [["or let EARND", false], ["tell you the weight", true], ["on every set.", false]], "shot": "01-app/assets/demos/one-tap-frame0.png", "crop": [0, 0.03, 1, 0.62], "store_card": true},
+  {"type": "structure", "title": "upper A", "sub": "2 × 4–8 each.", "items": ["machine chest press", "wide-grip pulldown", "chest-supported row", "lateral raise", "preacher curl", "triceps pushdown"]},
+  {"type": "structure", "title": "lower A", "sub": "calves first.", "items": ["calf press", "seated leg curl", "leg extension", "adductor machine", "hip thrust"]},
+  {"type": "structure", "title": "upper B", "sub": "2 × 4–8 each.", "items": ["machine shoulder press", "pullover", "shrug", "pec deck", "bayesian curl", "overhead triceps extension"]},
+  {"type": "structure", "title": "lower B", "sub": "calves first.", "items": ["calf press", "single-leg curl", "single-leg extension", "romanian deadlift", "pendulum / hack squat"]},
+  {"type": "structure", "title": "the rule", "sub": "double progression, 4–8 reps.", "items": ["same weight, add reps", "every set hits 8 clean → add weight", "back near 4–5, build to 8 again"], "note": "1 rep left in the tank. not to failure."},
+  {"type": "structure", "title": "beat last week.", "sub": "same plan, every week. that's it.", "items": []}
+ ]
+}
