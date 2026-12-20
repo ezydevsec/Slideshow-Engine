@@ -1,0 +1,93 @@
+{
+ "out": "ep10-six-sets.mp4",
+ "caption_y": 0.6,
+ "segments": [
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 28.4,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "text": "HE TRAINS FOR 2 HOURS.",
+   "t0": 0.0,
+   "t1": 3.2,
+   "size": 72
+  },
+  {
+   "text": "EP. 10",
+   "t0": 0.0,
+   "t1": 3.2,
+   "size": 44,
+   "y": 170
+  },
+  {
+   "text": "12 WEEKS LATER",
+   "t0": 13.0,
+   "t1": 15.2
+  },
+  {
+   "image": "01-app/assets/demos/lock-screen-frame0.png",
+   "t0": 21.0,
+   "t1": 25.0,
+   "w": 0.74,
+   "h": 0.7,
+   "cx": 0.37
+  }
+ ],
+ "captions": [
+  [
+   1.2,
+   2.7,
+   "If you're not here two hours,"
+  ],
+  [
+   2.7,
+   4.4,
+   "you're not training."
+  ],
+  [
+   7.3,
+   9.2,
+   "Two hard sets. Done."
+  ],
+  [
+   10.6,
+   12.9,
+   "He'll never grow doing that."
+  ],
+  [
+   18.6,
+   19.3,
+   "Wait."
+  ],
+  [
+   19.3,
+   21.2,
+   "How are you out in 50 minutes?"
+  ],
+  [
+   21.6,
+   23.0,
+   "Two hard sets.",
+   0.07
+  ],
+  [
+   23.0,
+   24.5,
+   "No junk volume.",
+   0.07
+  ],
+  [
+   26.9,
+   28.4,
+   "...two hours, huh."
+  ]
+ ]
+}

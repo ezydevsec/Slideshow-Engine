@@ -1,0 +1,98 @@
+{
+ "out": "ep8-christmas-week.mp4",
+ "caption_y": 0.6,
+ "segments": [
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 30.0,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "text": "HE'LL START IN JANUARY.",
+   "t0": 0.0,
+   "t1": 3.2,
+   "size": 72
+  },
+  {
+   "text": "EP. 8",
+   "t0": 0.0,
+   "t1": 3.2,
+   "size": 44,
+   "y": 170
+  },
+  {
+   "text": "JANUARY",
+   "t0": 13.0,
+   "t1": 15.2
+  },
+  {
+   "image": "01-app/assets/demos/one-tap-frame0.png",
+   "t0": 21.0,
+   "t1": 25.0,
+   "w": 0.74,
+   "h": 0.7,
+   "cx": 0.37
+  }
+ ],
+ "captions": [
+  [
+   1.08,
+   2.9,
+   "No point training over Christmas."
+  ],
+  [
+   3.4,
+   4.8,
+   "I'll start fresh in January."
+  ],
+  [
+   7.4,
+   9.3,
+   "I just do the next session."
+  ],
+  [
+   10.0,
+   11.9,
+   "You'll lose it all over the holidays."
+  ],
+  [
+   19.0,
+   19.7,
+   "Wait."
+  ],
+  [
+   20.0,
+   21.2,
+   "How do you know what to put on?"
+  ],
+  [
+   22.2,
+   22.8,
+   "Upper B.",
+   0.07
+  ],
+  [
+   23.1,
+   24.5,
+   "Same numbers as before Christmas.",
+   0.07
+  ],
+  [
+   25.4,
+   27.0,
+   "So... can you start mine?"
+  ],
+  [
+   27.9,
+   29.0,
+   "Week zero."
+  ]
+ ]
+}
