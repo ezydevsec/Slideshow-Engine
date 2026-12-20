@@ -103,3 +103,7 @@ EARND isn't in EU stores yet because Apple's EU trader check isn't done. EU law 
 3. **Small Business Program: yes (15%).** Apple pays ~$25.49 per $29.99 yearly sub (~$5.95 per $6.99 monthly). Break-even ad cost per paid yearly user is ~$25 in year one. Aim for under $20 to leave room for refunds and monthly subs.
 4. **Credit top-up: likely** for daily drama in January (not confirmed yet). Until it lands, drama runs every other day.
 5. **Ryo on IG: founder leaning towards dropping him** unless his reels can be made without Higgsfield. Option on the table: credit-free Ryo reels built from the 40 existing pose drawings (`01-app/brand/earnie-v3/`). Decide after the 22 Dec verdict + one sample.
+
+
+## Hormozi additions (20 Dec)
+See `03-ideas/hormozi-playbook.md`: full-plan giveaway posts, IG "comment PLAN" DM (`ct=ig_dm_plan`), value-equation checklist, paywall anchor / yearly upsell / win-back / review prompt (app side), warm outreach ×100, creator offer codes.
