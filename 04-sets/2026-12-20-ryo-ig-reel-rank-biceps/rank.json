@@ -1,0 +1,17 @@
+{
+ "set_id": "2026-12-20-ryo-ig-reel-rank-biceps",
+ "account": "@ryolifts0",
+ "style": "rank-cards reel (0 credits)",
+ "post_at": "16:50",
+ "caption": "ranking every bicep exercise. sorry, barbell curl fans. where would you put it? 👇 #armday #biceps #gymtok #gymtips #tierlist",
+ "reply": "Get the EARND app, link in bio 👆",
+ "slides": [
+  {"type": "cover", "kicker": "ranking every", "title": "bicep exercise.", "sorry": "sorry, barbell curl fans.", "pose": "cover-arms-crossed"},
+  {"type": "card", "tier": "S", "name": "bayesian cable curl", "pose": "bayesian-curl", "line": "arm behind you. tension where the bicep is stretched.", "n": "1 of 4"},
+  {"type": "card", "tier": "S", "name": "preacher curl", "pose": "preacher-curl", "line": "pad locks the elbow. no swing, all bicep.", "n": "2 of 4"},
+  {"type": "card", "tier": "A", "name": "hammer curl", "pose": "hammer-curl", "line": "bicep plus the forearm and brachialis.", "n": "3 of 4"},
+  {"type": "card", "tier": "C", "name": "cheat curl", "pose": "cheat-curl", "line": "the swing lifts it. the bicep watches.", "n": "4 of 4"},
+  {"type": "board", "title": "the full ranking", "sub": "ryo's list. argue below.", "rows": [["S", [["bayesian cable curl", "bayesian-curl"], ["preacher curl", "preacher-curl"]]], ["A", [["hammer curl", "hammer-curl"], ["incline db curl", null]]], ["B", [["barbell curl", null]]], ["C", [["cheat curl", "cheat-curl"]]]]},
+  {"type": "app", "title": ["pick 2.", "beat last week."], "shot": "01-app/assets/demos/one-tap-frame0.png", "crop": [0, 0.03, 1, 0.62], "store_card": true}
+ ]
+}
