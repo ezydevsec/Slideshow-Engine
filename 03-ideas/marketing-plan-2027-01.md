@@ -97,9 +97,9 @@ EARND isn't in EU stores yet because Apple's EU trader check isn't done. EU law 
 | Mon 4 Jan, Mon 11 Jan | Weekly numbers: downloads by campaign link, ASA cost per paid user, IG views. |
 | Thu 14 Jan | Verdict: ASA scale/stop, UGC keep/drop, drama cadence. EU storefronts added to ASA if live. |
 
-## Decisions for the founder
-1. ASA start date: 27 Dec (data before the peak) or 1 Jan?
-2. ASA starting budget: $25/day OK?
-3. AI UGC on a fresh IG account or Trial Reels on @earnd_app?
-4. Credit top-up for daily drama in January, or every other day?
-5. Small Business Program: is EARND on the 15% rate? It changes the break-even ad cost.
+## Founder decisions (20 Dec)
+1. **Apple Search Ads start Mon 28 Dec**, UK + US, **$25/day**.
+2. **AI UGC runs as Trial Reels on @earnd_app** (not shown to followers, doesn't touch the main grid).
+3. **Small Business Program: yes (15%).** Apple pays ~$25.49 per $29.99 yearly sub (~$5.95 per $6.99 monthly). Break-even ad cost per paid yearly user is ~$25 in year one. Aim for under $20 to leave room for refunds and monthly subs.
+4. **Credit top-up: likely** for daily drama in January (not confirmed yet). Until it lands, drama runs every other day.
+5. **Ryo on IG: founder leaning towards dropping him** unless his reels can be made without Higgsfield. Option on the table: credit-free Ryo reels built from the 40 existing pose drawings (`01-app/brand/earnie-v3/`). Decide after the 22 Dec verdict + one sample.
