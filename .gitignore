@@ -21,3 +21,6 @@ __pycache__/
 # 3D render caches (one PNG per pose)
 04-sets/*/3d/
 04-sets/*/frames/
+
+# MoveKit preview clips/frames: pose references only, third-party, not committed
+05-tutorials/v3/movekit-ref/*/
