@@ -313,3 +313,35 @@ Bank:
   - Send the 5 warm DMs.
 
 - 20 Dec 2026: the long, honest giving-up post (147 words) got 77 views, 3 likes and 3 replies, the best original so far. Use one long, honest personal post a week, on Sundays.
+
+## Hook swipe file (@Denche2005, 26 Dec 2026; 7.8k views, 140 bookmarks). Use only templates that are true for Ezy.
+Fits Ezy now: 06 (I used [tool]... here's what broke: the scheduler), 10, 13, 19, plus 01–05 lists and 16 contrast. Needs Ezy's real numbers first: 11 (first product numbers) and 12 (time-ago proof). Doesn't fit: 14 (no launch-day data) and 18.
+
+Drafts:
+
+- Template 10 (I followed [advice] for [time]. nothing happened.) (206 characters)
+> I followed "just post more" for two months.
+> 
+> 500 TikTok slideshows. Not one broke 2,000 views.
+> 
+> More volume only multiplied a hook that wasn't working.
+> 
+> Fix the first slide before you post the next hundred.
+
+- Template 19 (Everyone wants [result]. nobody wants [boring part].) (223 characters)
+> Everyone wants a viral app.
+> 
+> Nobody wants to post 500 slideshows by hand around two jobs.
+> 
+> The boring part isn't in the way of the result. It is the result.
+> 
+> Pick the dull task you've been avoiding and do it first tomorrow.
+
+- Template 13 (I almost quit [thing] in [month].) (232 characters)
+> I almost quit TikTok slideshows in December.
+> 
+> What stopped me was realising I'd been testing nothing. Same format, eight accounts, hoping.
+> 
+> Quitting the method isn't quitting the goal.
+> 
+> Change one variable this week, not everything.
