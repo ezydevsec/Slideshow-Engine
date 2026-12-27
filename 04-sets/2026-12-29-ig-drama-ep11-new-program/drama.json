@@ -1,0 +1,91 @@
+{
+ "out": "ep11-new-program.mp4",
+ "caption_y": 0.6,
+ "segments": [
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 28.6,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "text": "HE SWITCHES PROGRAMS EVERY MONTH.",
+   "t0": 0.0,
+   "t1": 3.4,
+   "size": 64
+  },
+  {
+   "text": "EP. 11",
+   "t0": 0.0,
+   "t1": 3.4,
+   "size": 44,
+   "y": 170
+  },
+  {
+   "text": "12 WEEKS LATER",
+   "t0": 11.0,
+   "t1": 13.4
+  },
+  {
+   "image": "01-app/assets/demos/lock-screen-frame0.png",
+   "t0": 22.7,
+   "t1": 25.6,
+   "w": 0.74,
+   "h": 0.7,
+   "cx": 0.37
+  }
+ ],
+ "captions": [
+  [
+   0.0,
+   2.1,
+   "New year, new program."
+  ],
+  [
+   2.5,
+   3.6,
+   "Fourth one this year."
+  ],
+  [
+   5.6,
+   7.7,
+   "Same plan. Beat last week."
+  ],
+  [
+   8.8,
+   10.6,
+   "Boring. He'll be stuck forever."
+  ],
+  [
+   15.2,
+   17.4,
+   "Okay. This one's the one."
+  ],
+  [
+   20.6,
+   22.5,
+   "What program are you even on?"
+  ],
+  [
+   22.7,
+   23.2,
+   "Same one."
+  ],
+  [
+   23.3,
+   25.1,
+   "Both sets hit 8, the weight goes up."
+  ],
+  [
+   26.8,
+   27.8,
+   "…fifth one, huh."
+  ]
+ ]
+}
