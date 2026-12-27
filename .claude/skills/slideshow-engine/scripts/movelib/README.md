@@ -44,6 +44,7 @@ Clips loop: one rep that starts and ends at the same pose.
 | seated-leg-curl | hamstrings, gastrocs | seat + backrest, thigh pad above the knees, roller behind the lower calves, lever on the knee axis |
 | lat-pulldown | lats, biceps, rear delt, rhomboids | tower + top pulley, cable, wide bar, thigh roller |
 | incline-db-press | upper chest, front delt, triceps (lateral head) | 30° incline bench (torso -58°), dumbbells |
+| incline-machine-press | upper + mid chest, front delt, triceps | plate-loaded incline press (torso -38°): levers on a pivot above/behind the head, so the handles travel a real arc; plates on horns; front 3/4 camera like the MoveKit reference (2026-12-27) |
 
 ## Adding an exercise
 

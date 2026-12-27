@@ -210,7 +210,71 @@ def incline_db_press():
     return dict(reps=1, down=1.4, hold=.2, up=1.1, top=.3, start_top=True, glow=["upper_chest", "front_delt", "triceps_lateral"],
                 cam=dict(loc=V(2.5, -.55, 1.45), tgt=V(0, .2, .95), lens=40), pose=pose, grip=60)
 
-EXS = {"seated-leg-curl": seated_leg_curl, "lat-pulldown": lat_pulldown, "incline-db-press": incline_db_press}
+def incline_machine_press():
+    """Plate-loaded incline chest press: levers swing on a pivot above/behind the head, so the
+    handles travel a real arc (rigid levers), up and slightly in."""
+    seat = V(0, .06, .55); lean = -38
+    box("seat", (0, .02, seat.z - .12), (.36, .40, .08), PAD())
+    bc = torso_pt(V(0, .15, 1.22), seat, lean)
+    box("back", tuple(bc), (.38, .08, .86), PAD(), rot=(lean, 0, 0))
+    box("base", (0, .45, .035), (1.05, 1.5, .05), FRAME(), bevel=.006)
+    box("seatpost", (0, .05, (seat.z - .16) / 2), (.08, .08, seat.z - .16), FRAME(), bevel=.006)
+    rp = torso_pt(V(0, .23, .95), seat, lean)
+    cyl("strut", (0, rp.y, rp.z), (0, rp.y + .1, .07), .03, FRAME())
+    cyl("footbar", (-.32, -.50, .12), (.32, -.50, .12), .02, FRAME())
+    box("footbase", (0, -.22, .06), (.07, .62, .05), FRAME(), bevel=.006)
+    fwd = (Rx(lean) @ V(0, -1, 0).to_4d()).to_3d().normalized()
+    up = (Rx(lean) @ V(0, 0, 1).to_4d()).to_3d().normalized()
+    path = {}
+    for s, sx in (("l", 1), ("r", -1)):
+        sh = torso_pt(SH0[s], seat, lean)
+        bot = sh + fwd * .10 - up * .13 + V(.17 * sx, 0, 0)
+        pdir = (fwd + up * .42).normalized()               # incline machines press up-and-out, not straight out
+        top = sh + pdir * (UARM + FARM) * .985 + V(.03 * sx, 0, 0)
+        dvec = (top - bot).normalized()
+        n = (up - dvec * up.dot(dvec)).normalized()        # perpendicular to the press line, towards the head
+        piv = (bot + top) / 2 + n * 1.0 + V(.16 * sx, 0, 0) # equidistant from both ends -> rigid lever
+        path[s] = (piv, bot - piv, top - piv)
+    plate_m = mat("iron", (.018, .018, .02), .45, .3)
+    parts = {}
+    for s, sx in (("l", 1), ("r", -1)):
+        piv = path[s][0]
+        post_b = V(piv.x + .06 * sx, piv.y + .05, .06)
+        cyl(f"post{s}", post_b, (piv.x + .06 * sx, piv.y, piv.z), .04, FRAME())
+        cyl(f"axle{s}", (piv.x - .02 * sx, piv.y, piv.z), (piv.x + .10 * sx, piv.y, piv.z), .05, FRAME())
+        cyl(f"store{s}", (.50 * sx, .95, .20), (.66 * sx, .95, .20), .025, CHROME())
+        cyl(f"storeplate{s}", (.55 * sx, .95, .20), (.59 * sx, .95, .20), .2, plate_m, verts=48)
+        parts[s] = dict(lever=cyl(f"lever{s}", (0, 0, 0), (0, 0, 1), .028, FRAME()),
+                        grip=cyl(f"grip{s}", (0, 0, 0), (0, 0, 1), .019, PAD()),
+                        horn=cyl(f"horn{s}", (0, 0, 0), (0, 0, 1), .024, CHROME()),
+                        plate=cyl(f"plate{s}", (0, 0, 0), (0, 0, 1), .2, plate_m, verts=48))
+    pa, pb_ = path["l"][0], path["r"][0]
+    cyl("crossbar", (pa.x + .06, pa.y, pa.z), (pb_.x - .06, pb_.y, pb_.z), .035, FRAME())
+    def pose(a, f):
+        place_torso(seat, lean)
+        hand = {}
+        for s, sx in (("l", 1), ("r", -1)):
+            piv, vb, vt = path[s]
+            hand[s] = piv + vt.slerp(vb, a)
+            sh = torso_pt(SH0[s], seat, lean)
+            CTL[f"hand_{s}"].location = hand[s]
+            CTL[f"handpole_{s}"].location = sh + V(1.0 * sx, 0, 0) - up * .7 + fwd * .1
+            CTL[f"foot_{s}"].location = V(.33 * sx, -.52, .14); CTL[f"footpole_{s}"].location = V(.75 * sx, -1.0, .9)
+        bpy.context.view_layer.update()
+        for s, sx in (("l", 1), ("r", -1)):
+            p = palm(s); piv = path[s][0]; P = parts[s]
+            g0, g1 = p - V(.07 * sx, 0, 0), p + V(.07 * sx, 0, 0)
+            set_cyl(P["grip"], g0, g1); key(P["grip"], f, scale=True)
+            set_cyl(P["lever"], piv, g1); key(P["lever"], f, scale=True)
+            hb = g1.lerp(piv, .30); he = hb + V(.26 * sx, 0, 0)
+            set_cyl(P["horn"], hb, he); key(P["horn"], f, scale=True)
+            set_cyl(P["plate"], hb + V(.12 * sx, 0, 0), hb + V(.165 * sx, 0, 0)); key(P["plate"], f, scale=True)
+    return dict(reps=1, down=1.3, hold=.2, up=1.0, top=.35, start_top=True,
+                glow=["upper_chest", "mid_chest", "front_delt", "triceps_lateral", "triceps_long"],
+                cam=dict(loc=V(1.35, -3.0, 1.85), tgt=V(0, .1, 1.0), lens=40), pose=pose, grip=65)
+
+EXS = {"seated-leg-curl": seated_leg_curl, "lat-pulldown": lat_pulldown, "incline-db-press": incline_db_press,
+       "incline-machine-press": incline_machine_press}
 
 # ---------------------------------------------------------------- body material + anatomy
 def body_material(glow):
