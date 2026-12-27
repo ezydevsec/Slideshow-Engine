@@ -1,0 +1,83 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Mon 28 Dec",
+ "set_id": "2026-12-28-earndapp-same-weights-summer",
+ "post_at": "20:00",
+ "format": "mascot gym-tips, payoff order, app + App Store card on slide 3",
+ "hook_type": "hook bank #8 stop scrolling if you ___",
+ "cover_style": "C3 mascot thinking",
+ "caption": "stop scrolling if you've used the same weights since summer. here's the fix 👇 #gymtips #progressiveoverload #gymtok #plateau #newyear",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "same weights",
+     false
+    ],
+    [
+     "since summer?",
+     true
+    ]
+   ],
+   "sub": "(stop scrolling. here's why)",
+   "pose": "thinking"
+  },
+  {
+   "type": "structure",
+   "title": "the fix",
+   "sub": "no number to beat = no reason to move.",
+   "items": [
+    "pick one plan and keep it",
+    "write every set down",
+    "8 reps on every set → add weight",
+    "missed one? same weight, beat a rep"
+   ],
+   "note": "same plan. a number to beat. every set."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "last week's number,",
+     false
+    ],
+    [
+     "on your lock screen.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/lock-screen-frame0.png",
+   "crop": [
+    0,
+    0.6,
+    1,
+    0.88
+   ],
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "your first week back",
+   "sub": "week 0 = practice week.",
+   "items": [
+    "find a weight you can lift 8 times",
+    "stop 1 rep short",
+    "next session: beat one number"
+   ],
+   "note": "that's the whole start."
+  },
+  {
+   "type": "structure",
+   "title": "a number to beat.",
+   "sub": "every set.",
+   "items": []
+  }
+ ]
+}

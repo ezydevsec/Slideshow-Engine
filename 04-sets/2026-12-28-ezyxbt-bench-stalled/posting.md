@@ -4,6 +4,7 @@ Status: **proposed; founder story, facts confirmed 27 Dec ("they r all true", "b
 
 - Upload: `final/preview/slide-01.jpg` … in order
 - **Caption:** i added 20 kg to my bench in a year. then i stopped writing it down. here's what happened 👇 #benchpress #gymtips #progressiveoverload #gymtok
+- **PIN:** what's the lift you stopped writing down? 👇
 - **REPLY:** i built it. search EARND Hypertrophy on the App Store
 - **AI label:** OFF (real photos + real app screen)
 - **Hook:** Thisath #11 open loop (confirmed founder fact) · cover C1 big hook top third over photo

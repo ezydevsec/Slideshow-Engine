@@ -1,0 +1,82 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Mon 28 Dec",
+ "set_id": "2026-12-28-earndapp-signs-add-weight",
+ "post_at": "16:00",
+ "format": "mascot gym-tips, payoff order, app + App Store card on slide 3",
+ "hook_type": "hook bank #12 signs you need to ___",
+ "cover_style": "C1 mascot arms open",
+ "caption": "signs you need to add weight (and signs you don't). save it for your next session #gymtips #progressiveoverload #gymtok #hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "signs you need to",
+     false
+    ],
+    [
+     "add weight",
+     true
+    ]
+   ],
+   "sub": "(most people add it too early)",
+   "pose": "cover-arms-open"
+  },
+  {
+   "type": "structure",
+   "title": "add weight when",
+   "sub": "all 3, on every set.",
+   "items": [
+    "you hit 8 reps on every set",
+    "your form held on the last rep",
+    "you still had 1 rep left"
+   ],
+   "note": "all 3? add weight. not yet? same weight, beat a rep."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "you'll know the set",
+     false
+    ],
+    [
+     "you earned it.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/earned-card.png",
+   "crop": [
+    0,
+    0.15,
+    1,
+    0.8
+   ],
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "not ready yet if",
+   "sub": "keep the weight.",
+   "items": [
+    "you missed 8 on any set",
+    "the last reps got ugly",
+    "you had to grind to failure"
+   ],
+   "note": "beat one rep next time."
+  },
+  {
+   "type": "structure",
+   "title": "earn it. then add it.",
+   "sub": "every session.",
+   "items": []
+  }
+ ]
+}

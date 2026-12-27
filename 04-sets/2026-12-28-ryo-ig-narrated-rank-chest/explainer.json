@@ -1,0 +1,127 @@
+{
+ "out": "rank-chest-narrated.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "04-sets/2026-12-15-ryo-long-every-muscle/audio/music.mp3",
+ "music_db": -22,
+ "accent": [
+  255,
+  214,
+  10
+ ],
+ "accent_ink": [
+  11,
+  12,
+  13
+ ],
+ "caption_mode": "caps",
+ "caption_y": 1600,
+ "caption_keys": [
+  "s-tier,",
+  "a-tier,",
+  "b-tier,",
+  "machine",
+  "pec",
+  "push-ups.",
+  "two.",
+  "eight",
+  "week."
+ ],
+ "scenes": [
+  {
+   "image": "img/cover.png",
+   "t0": 0,
+   "t1": 3.2,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.36
+    ]
+   ],
+   "caps_y": 1240
+  },
+  {
+   "image": "img/s2.png",
+   "t0": 3.2,
+   "t1": 8.3,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s3.png",
+   "t0": 8.3,
+   "t1": 11.62,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s4.png",
+   "t0": 11.62,
+   "t1": 15.1,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s5.png",
+   "t0": 15.1,
+   "t1": 18.14,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s6.png",
+   "t0": 18.14,
+   "t1": 20.9,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "image": "img/s7.png",
+   "t0": 20.9,
+   "t1": 24.5,
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "no_caps": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "bigword",
+   "text": "RANKING EVERY",
+   "y": 0.13,
+   "size": 104,
+   "t0": 0.0,
+   "t1": 3.2
+  },
+  {
+   "type": "bigword",
+   "text": "CHEST EXERCISE.",
+   "accent": true,
+   "y": 0.2,
+   "size": 112,
+   "t0": 0.0,
+   "t1": 3.2
+  }
+ ],
+ "end": 24.5
+}

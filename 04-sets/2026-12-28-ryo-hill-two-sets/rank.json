@@ -1,0 +1,102 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Mon 28 Dec",
+ "set_id": "2026-12-28-ryo-hill-two-sets",
+ "post_at": "20:40",
+ "hook_type": "hook bank #11 a hill I'll die on",
+ "cover_style": "ranking card cover",
+ "caption": "a hill i'll die on: 2 hard sets beat 5 easy ones. agree or fight me 👇 #gymtips #hypertrophy #gymtok #junkvolume",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "a hill i'll die on:",
+   "title": "2 hard sets beat 5 easy ones.",
+   "sorry": "fight me.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "sets per exercise",
+   "sub": "ryo's ranking.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "2 hard sets, 1 rep left",
+       null
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "3 hard sets",
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "5 easy sets",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "sets until it burns",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 sets. 4–8 reps.",
+    "every one written down."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "2 hard sets",
+   "pose": "preacher-curl",
+   "line": "4–8 reps, 1 left in the tank. then rest 3 min.",
+   "n": "1 of 3"
+  },
+  {
+   "type": "card",
+   "tier": "B",
+   "name": "5 easy sets",
+   "pose": "pec-deck",
+   "line": "lots of sets, none of them hard. that's junk volume.",
+   "n": "2 of 3"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "sets until it burns",
+   "pose": "walking-sore",
+   "line": "a burn isn't a target. a number is.",
+   "n": "3 of 3"
+  }
+ ]
+}

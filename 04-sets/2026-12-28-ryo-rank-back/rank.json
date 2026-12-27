@@ -1,0 +1,118 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Mon 28 Dec",
+ "set_id": "2026-12-28-ryo-rank-back",
+ "post_at": "16:40",
+ "hook_type": "ranking every X. sorry, Y fans. (hook bank #17)",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every back exercise. sorry, deadlift fans. where would you put yours? 👇 #backday #lats #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "back exercise.",
+   "sorry": "sorry, deadlift fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "pulldown",
+       "pulldown"
+      ],
+      [
+       "single-arm row",
+       "single-arm-row"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "pull-up",
+       "pull-up"
+      ],
+      [
+       "reverse fly",
+       "reverse-fly"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "straight-arm pulldown",
+       "straight-arm-pulldown"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "deadlift (for back size)",
+       "deadlift"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "pulldown",
+   "pose": "pulldown",
+   "line": "easy to load, easy to add a rep every week.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "single-arm row",
+   "pose": "single-arm-row",
+   "line": "long stretch, one side at a time.",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "pull-up",
+   "pose": "pull-up",
+   "line": "great, until you can't add weight cleanly.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "deadlift",
+   "pose": "deadlift",
+   "line": "great lift. hard to recover from as a back builder.",
+   "n": "4 of 4"
+  }
+ ]
+}
