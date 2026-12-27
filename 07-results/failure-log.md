@@ -68,3 +68,8 @@
 - Posted 11 Dec: Dale leg day (stills) 517 (0.91×). Half reps + never wrote it down re-made as videos before posting. Dale's stickfit look is video only.
 
 - 2026-12-16 · @earnd_app IG · narrated explainers ("WASTED" 116, "…for three minutes" 112) vs drama episodes 1,411–33.7K on the same account. Dropped on IG; IG = drama only. (Founder grid screenshot 16 Dec.)
+
+## 2026-12-27 · IG @ryolifts0 · vibe-knowledge-film reels (20–22 Dec): dropped
+- 6 posted reels: 0 / 57 / 23 / 122 / 138 / 114 views (median ~86). White, minimal, silent, a prop on screen, no Ryo on the cover.
+- Same account's narrated "EXPLAINED." reel (16 Dec: Ryo big on a dark cover, bold caps hook, voice Julian, word-by-word captions) = **642**. That's ~7× the vkf median; caveat: it was the account's first post, and a new account's first post can get a boost.
+- Lesson: on IG, Ryo's face + a big caps hook + a voice beat silent minimal films. Next Ryo format keeps all three.
