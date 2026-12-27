@@ -15,6 +15,8 @@ On X, never name the app in posts or replies (Ezy, 29 Nov 2026, after launch). R
 
 ## The brief
 
+Volume update (Ezy, 27 Dec 2026, after @Denche2005's data: 1,992 posts from 107 accounts over 16–18 Dec, creator-reported, correlation only). Views per post stayed about the same at any volume. Accounts posting 10+ a day got about 11x the daily views of a typical account; under 2 a day got 0.19x. New schedule: 5 originals a day now (10:00, 12:00, 14:00, 18:00, 22:00, London), rising towards 8–10 by mid-January. Quote posts count. Every post must still pass the true, useful and strict-style checks; no filler, no near-duplicates.
+
 Posting schedule (Ezy, 8 Dec 2026): three originals a day, at 14:00, 18:00 and 22:00 London time. This replaces the two-post schedule and the 13:00/18:00 times below. Mix them: one document or story post, one idea post, and one Article quote or lifting post.
 
 Deliver for the publication day:
