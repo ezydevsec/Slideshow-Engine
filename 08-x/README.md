@@ -102,3 +102,23 @@ Direct, calm, ambitious, slightly ruthless British English. Avoid: generic motiv
 ## Weekly review (Saturday)
 
 Ask Ezy for the week's profile visits, new follows and author replies. Add them to `metrics.csv`. Note which reply and post types drove visits, and adjust next week's angles.
+
+## Goal: X Original Content Rewards (Ezy, 27 Dec 2026)
+Source: help.x.com/en/using-x/original-content-rewards (checked 27 Dec 2026). The UK is eligible.
+- **Entry requirements:**
+  - Premium (Ezy has it).
+  - 500 verified followers. Ezy has 18 of 67.
+  - 500,000 Home Timeline impressions from verified users in the last 90 days. That's about 5,600 a day, and impressions on replies don't count. Ezy's best week so far was 944 impressions in total.
+- **What earns:** qualified impressions, meaning unique impressions from Premium users on the Home Timeline, on original content.
+- **Ineligible content:**
+  - copied or barely changed content, aggregation, cross-platform reposts by non-authors
+  - content created or posted using automated means
+  - content about monetisation coaching or payouts
+  - engagement bait ("like / repost / follow")
+  - content with a helpful Community Note
+- **Strategy changes:**
+  1. Originals carry the eligibility count (replies are excluded), so post volume, threads, Articles and quote-commentary all matter. Replies are still how Ezy gains followers.
+  2. Grow verified followers. Prioritise replying to and engaging verified builders, since most of the reply circle is verified.
+  3. Every post is Ezy's own experience and voice. Ezy edits each draft before posting, never posts it word for word, and doesn't run automated posting tools.
+  4. No posts about content rewards or payouts, and no asking people to like, repost or follow.
+- **Milestones:** 100 verified followers by the end of January. Then track impressions on originals only (not replies) weekly in metrics.csv.
