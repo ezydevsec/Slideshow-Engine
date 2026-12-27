@@ -89,3 +89,26 @@ The app-list hooks only run where it's honest: on @earndapp ("#4 is ours") or @e
 1 slideshow a day per account (@earndapp, @ezyxbt, Ryo) in **hook → problem → app as the fix → bonus**; the rest keep **hook → payoff → app**. Log `slide_order` per post here. Problem-order posts: ~10 words max per slide, last slide = soft recap (no sell). On 22 Dec also log the founder's Viewers → Locations split per account.
 | Date | Account | Post | slide_order | Views | Saves | × median | Slides viewed |
 |---|---|---|---|---|---|---|---|
+
+## Hook bank: 17 viral consumer-app slideshow hooks, EARND versions (founder paste, 27 Dec 2026)
+Rule from the paste (already ours): the app goes on slide 3 or 4, never slide 1. Hooks should read like something a friend would send, and promise a story, a ranking or a mistake.
+
+| # | Hook pattern | EARND version | Account |
+|---|---|---|---|
+| 1 | things I wish I knew before… | things i wish i knew before my first year of lifting | @ezyxbt |
+| 2 | POV: you finally… | POV: you finally know what to lift on every set | @earndapp |
+| 3 | rating every ___ I tried this year | rating every way i tracked my lifts (memory, notes app, spreadsheet…) | @ezyxbt |
+| 4 | my therapist told me to stop ___ | **skip**: needs a made-up story | – |
+| 5 | if you're over 25, stop doing this | if you're over 25, stop doing 5 sets of everything | @earndapp |
+| 6 | nobody tells you this about ___ | nobody tells you this about progressive overload | @earndapp |
+| 7 | day 1 vs day 30 of ___ | day 1 vs day 30 of writing down every set (the log, never the body) | @earndapp |
+| 8 | stop scrolling if you ___ | stop scrolling if you've used the same weights since summer | @earndapp |
+| 9 | the ___ nobody warned me about | the plateau nobody warned me about | @ezyxbt |
+| 10 | things that fixed my ___ for good | things that got me unstuck on bench (no "for good" promise) | @ezyxbt |
+| 11 | a hill I'll die on about ___ | a hill i'll die on: 2 hard sets beat 5 easy ones | Ryo |
+| 12 | signs you need to ___ | signs you need to add weight | @earndapp |
+| 13 | what nobody tells you after ___ | what nobody tells you after 6 months of lifting | @ezyxbt |
+| 14 | how I went from ___ to ___ without ___ | how i went from guessing my weights to knowing them, without a coach | @ezyxbt |
+| 15 | the laziest way to ___ | the laziest way to track your lifts | @earndapp |
+| 16 | if you're still doing ___, read this | if you're still taking every set to failure, read this | Ryo |
+| 17 | ranking ___ from worst to best | ranking every chest exercise from worst to best (Ryo's series) | Ryo |
