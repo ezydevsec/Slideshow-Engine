@@ -112,3 +112,6 @@ Rule from the paste (already ours): the app goes on slide 3 or 4, never slide 1.
 | 15 | the laziest way to ___ | the laziest way to track your lifts | @earndapp |
 | 16 | if you're still doing ___, read this | if you're still taking every set to failure, read this | Ryo |
 | 17 | ranking ___ from worst to best | ranking every chest exercise from worst to best (Ryo's series) | Ryo |
+
+## Hook bank: 15 templates from @ThisathKR's masterclass (27 Dec 2026)
+Full table with EARND lines: `02-research/swipe/2026-12-27-founder-paste-thisath-hooks-masterclass.md`. Cover check from now on: each slide 1 hits 2 of the 3 Cs (callout · credibility · curiosity); slide 2 carries the payoff + one re-hook line to slide 3. Weekly slots split 70% proven / 20% borrowed from other niches / 10% wild.
