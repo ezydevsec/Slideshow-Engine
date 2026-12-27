@@ -78,7 +78,7 @@
    "type": "card",
    "tier": "S",
    "name": "1 rep left",
-   "pose": "chest-press",
+   "pose": "mk/chest-press",
    "line": "stop when one more rep would break your form.",
    "n": "1 of 3"
   },

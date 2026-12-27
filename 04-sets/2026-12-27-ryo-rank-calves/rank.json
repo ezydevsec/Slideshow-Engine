@@ -27,7 +27,7 @@
      [
       [
        "calf press",
-       "calf-press"
+       "mk/calf-press"
       ]
      ]
     ],
@@ -36,7 +36,7 @@
      [
       [
        "standing calf raise",
-       "calf-raise"
+       "mk/calf-raise"
       ]
      ]
     ],
@@ -45,7 +45,7 @@
      [
       [
        "seated calf raise",
-       "seated-calf-raise"
+       "mk/seated-calf-raise"
       ]
      ]
     ],
@@ -78,7 +78,7 @@
    "type": "card",
    "tier": "S",
    "name": "calf press",
-   "pose": "calf-press",
+   "pose": "mk/calf-press",
    "line": "deep stretch at the bottom. easy to load heavy.",
    "n": "1 of 3"
   },
@@ -86,7 +86,7 @@
    "type": "card",
    "tier": "A",
    "name": "standing calf raise",
-   "pose": "calf-raise",
+   "pose": "mk/calf-raise",
    "line": "straight knee, full stretch. pause at the bottom.",
    "n": "2 of 3"
   },
@@ -94,7 +94,7 @@
    "type": "card",
    "tier": "B",
    "name": "seated calf raise",
-   "pose": "seated-calf-raise",
+   "pose": "mk/seated-calf-raise",
    "line": "bent knee shifts the work to the soleus. good second pick.",
    "n": "3 of 3"
   }

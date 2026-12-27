@@ -26,7 +26,9 @@ F = ImageFont.truetype
 
 def cutout(name, box):
     """Pose on transparent: near-white pixels become transparent, soft edge."""
-    im = Image.open(os.path.join(ROOT, "01-app", "brand", "earnie-v3", f"{name}.png")).convert("RGB")
+    path = (os.path.join(ROOT, "01-app", "brand", "movekit-poses", "ryo", name[3:] + ".png") if name.startswith("mk/")   # MoveKit poses (founder 27 Dec)
+            else os.path.join(ROOT, "01-app", "brand", "earnie-v3", f"{name}.png"))
+    im = Image.open(path).convert("RGB")
     a = np.asarray(im).astype(np.int16); dist = (255 - a).max(axis=2)
     alpha = np.clip((dist - 6) * 16, 0, 255).astype(np.uint8)
     rgba = im.convert("RGBA"); rgba.putalpha(Image.fromarray(alpha).filter(ImageFilter.GaussianBlur(0.8)))
