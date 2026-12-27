@@ -35,6 +35,12 @@ def hl_line(d, x, y, text, size, hl, center=False):
 
 
 def pose(name):
+    if name.startswith("3d/"):   # ivory 3D mascot still (founder 27 Dec), shown as a rounded card
+        im = Image.open(os.path.join(ROOT, "01-app", "brand", "mascot-3d", "stills", name[3:] + ".png")).convert("RGB")
+        if im.width >= im.height:   # square stills: trim the empty sides so the figure fills a taller card
+            cw = int(im.height * 0.82); im = im.crop(((im.width - cw) // 2, 0, (im.width + cw) // 2, im.height))
+        m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0) + im.size, int(im.width * 0.05), fill=255)
+        im = im.convert("RGBA"); im.putalpha(m); return im
     return Image.open(os.path.join(ROOT, "01-app", "brand", "poses", f"{name}-cutout.png")).convert("RGBA")
 
 
@@ -125,9 +131,13 @@ def render(set_dir):
             for i, (name, p) in enumerate(s["options"]):
                 x0 = M if i == 0 else mid + 20; x1 = mid - 20 if i == 0 else W - M
                 if len(s["options"]) == 1: x0, x1 = M + 120, W - M - 120
-                fit_in(img, pose(p), (x0, top, x1, bot))
+                if p.startswith("3d/"):   # 3D mascot cards: as big as the column allows, centred in the free space
+                    im3 = pose(p); im3.thumbnail((x1 - x0, bot - top), Image.LANCZOS)
+                    ly = int(top + (bot - top - im3.height) / 2)
+                    img.paste(im3, (int(x0 + (x1 - x0 - im3.width) / 2), ly), im3); ly += im3.height - (bot - 0)
+                else: fit_in(img, pose(p), (x0, top, x1, bot)); ly = 0
                 f2 = F(BOLD, 38); tw = d.textlength(name, font=f2)
-                d.text(((x0 + x1 - tw) / 2, bot + 30), name, font=f2, fill=INK)
+                d.text(((x0 + x1 - tw) / 2, bot + 30 + ly), name, font=f2, fill=INK)
             d = ImageDraw.Draw(img)
             if len(s["options"]) > 1: d.line([(mid, top + 40), (mid, bot)], fill=LIME, width=5)
         elif t == "app":
