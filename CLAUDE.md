@@ -81,6 +81,13 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-27 night (founder decisions):
+  - **No IG Trial Reels for now**: IG stays at 1 feed reel a day per account.
+  - **Drama ep. 11 (Tue 29 Dec 00:10) stays on**: the founder tops up before Mon night; quote 210 credits once the balance covers it.
+  - **Ryo IG reel Mon 28 Dec 00:50 = chest narrated ranking** (1.2 credits, approved).
+  - **ManyChat "comment PLAN" this week**: the founder sets it up from `04-sets/2026-12-21-earndapp-dm-plan-pdf/posting.md`; once live, @earnd_app captions end "comment PLAN and I'll send you the one-page version".
+  - **No growth panels or account-rental services** (SocialFlared: bought engagement and aged accounts; TikTornado: accounts they own and run). Revisit TikTornado-style US accounts only if Monday's Viewers → Locations still shows most views outside the UK/US.
+
 - 2026-12-27 later (founder: "Ryo flopped", "bring back the slideshows for tiktok", then picked "3 accounts, 2 a day" and "narrated rankings"):
   - **TikTok slideshows are back from Sun 27 Dec:** @earndapp, @ezyxbt and Ryo post **2 slideshows a day each, no videos** (6 a day, 0 credits), at the 16 Dec slots: @earndapp 16:00 / 20:00, @ezyxbt 16:20 / 20:20, Ryo 16:40 / 20:40. Covers come from the hook bank in `03-ideas/cover-hook-tests.md` (27 Dec); the app stays on slide 3.
   - **IG @ryolifts0 = narrated ranking reels (1 a day, see below):** Ryo big on a dark cover with a bold caps hook (the look of his 642-view "EXPLAINED." reel), ranking cards that drop into tiers, voice Julian with word-by-word captions, real app screen + App Store card at the end. Voice ~0.6 credits a reel; the founder OK'd about 2 credits a day.
