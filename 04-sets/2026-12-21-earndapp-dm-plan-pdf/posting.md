@@ -22,7 +22,7 @@ the whole 4-day plan 👇
 
 2 hard sets of 4–8 on every exercise. 2–3 min rest. stop 1 rep short of failure.
 
-UPPER A: incline machine chest press, wide pulldown, chest-supported row, lateral raise, preacher curl, poliquin pushdown
+UPPER A: machine chest press, wide pulldown, chest-supported row, lateral raise, preacher curl, poliquin pushdown
 LOWER A: calf press, seated leg curl, leg extension, adductor, hip thrust
 rest
 UPPER B: shoulder press, pullover, shrug, pec deck, bayesian curl, triceps extension

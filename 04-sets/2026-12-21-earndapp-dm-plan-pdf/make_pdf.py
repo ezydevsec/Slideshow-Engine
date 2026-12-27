@@ -10,7 +10,7 @@ d.text((M, 70), "EARND", font=F(B, 34), fill=INK)
 d.text((M, 120), "The 4-day Upper / Lower plan", font=F(B, 64), fill=INK)
 d.text((M, 205), "2 hard sets of 4–8 on every exercise · 2–3 min rest · ~1 rep in reserve", font=F(S, 28), fill=SOFT)
 d.text((M, 255), "Mon Upper A · Tue Lower A · Wed rest · Thu Upper B · Fri Lower B · Sat–Sun rest", font=F(S, 26), fill=INK)
-days = [("Upper A", ["Incline machine chest press", "Wide-grip pulldown", "Chest-supported row", "Lateral raise", "Preacher curl", "Poliquin pushdown"]),
+days = [("Upper A", ["Machine chest press", "Wide-grip pulldown", "Chest-supported row", "Lateral raise", "Preacher curl", "Poliquin pushdown"]),
         ("Lower A", ["Calf press (3–5 s stretch)", "Seated leg curl", "Leg extension", "Adductor machine", "Hip thrust"]),
         ("Upper B", ["Machine shoulder press", "Pullover", "Shrug", "Pec deck", "Bayesian curl", "Triceps extension"]),
         ("Lower B", ["Calf press (3–5 s stretch)", "Single-leg curl", "Single-leg extension", "Romanian deadlift", "Pendulum / hack squat"])]
