@@ -81,6 +81,11 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-27 later (founder: "Ryo flopped", "bring back the slideshows for tiktok", then picked "3 accounts, 2 a day" and "narrated rankings"):
+  - **TikTok slideshows are back from Sun 27 Dec:** @earndapp, @ezyxbt and Ryo post **2 slideshows a day each, no videos** (6 a day, 0 credits), at the 16 Dec slots: @earndapp 16:00 / 20:00, @ezyxbt 16:20 / 20:20, Ryo 16:40 / 20:40. Covers come from the hook bank in `03-ideas/cover-hook-tests.md` (27 Dec); the app stays on slide 3.
+  - **IG @ryolifts0 = narrated ranking reels, 3 a day:** Ryo big on a dark cover with a bold caps hook (the look of his 642-view "EXPLAINED." reel), ranking cards that drop into tiers, voice Julian with word-by-word captions, real app screen + App Store card at the end. Voice ~0.6 credits a reel; the founder OK'd about 2 credits a day.
+  - The vkf films are in the failure log.
+
 - 2026-12-27 (founder decisions: "no ads for now, ryo needs a new format, we keep the drama, no app changes for now, rest go with your recommendations"):
   1. **No paid ads for now:** Apple Search Ads (planned from 28 Dec) and Meta boosts are off until the founder says otherwise. This replaces the 20 Dec Search Ads rule.
   2. **IG drama stays:** one @earnd_app episode every 2 days at 00:10 UK, 210 credits each, quoted first (balance ~126 on 27 Dec, so a top-up is needed before ep. 11).
