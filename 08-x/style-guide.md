@@ -311,3 +311,5 @@ Bank:
   - One proof post a day with a screenshot and a number (@kylekane's 681 vs 142 views).
   - Keep strict Dan Koe form, but at least one post a day is personal (the eight-accounts series, a real moment).
   - Send the 5 warm DMs.
+
+- 20 Dec 2026: the long, honest giving-up post (147 words) got 77 views, 3 likes and 3 replies, the best original so far. Use one long, honest personal post a week, on Sundays.
