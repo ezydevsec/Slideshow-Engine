@@ -85,7 +85,7 @@ default_app_slide: 4
   - **No IG Trial Reels for now**: IG stays at 1 feed reel a day per account.
   - **Drama ep. 11 (Tue 29 Dec 00:10) stays on**: the founder tops up before Mon night; quote 210 credits once the balance covers it.
   - **Ryo IG reel Mon 28 Dec 00:50 = chest narrated ranking** (1.2 credits, approved).
-  - **ManyChat "comment PLAN" this week**: the founder sets it up from `04-sets/2026-12-21-earndapp-dm-plan-pdf/posting.md`; once live, @earnd_app captions end "comment PLAN and I'll send you the one-page version".
+  - **ManyChat "comment PLAN" is LIVE on IG @earnd_app (27 Dec):** every @earnd_app IG caption ends **"comment PLAN and I'll send you the one-page version"** (`accounts.json` → `cta.ig_comment_plan`), and the `PIN:` line in caption.txt is the same line. Setup: `04-sets/2026-12-21-earndapp-dm-plan-pdf/posting.md`. IG only (TikTok has no ManyChat), never "free". Judge after 7 days: comments per 1,000 views, DMs sent in ManyChat, `ct=ig_dm_plan` downloads.
   - **No growth panels or account-rental services** (SocialFlared: bought engagement and aged accounts; TikTornado: accounts they own and run). Revisit TikTornado-style US accounts only if Monday's Viewers → Locations still shows most views outside the UK/US.
 
 - 2026-12-27 later (founder: "Ryo flopped", "bring back the slideshows for tiktok", then picked "3 accounts, 2 a day" and "narrated rankings"):
