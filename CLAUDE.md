@@ -82,6 +82,8 @@ default_app_slide: 4
 (Added after each weekly review. Newest at the top.)
 
 - 2026-12-27 night (founder decisions):
+  - **Zips only after approval** (founder 27 Dec: "ask for my approval before ever sending zips"): show the finished slides/frames first, wait for his OK in chat, then build and send the zips. Applies every day, including redos.
+  - **Ryo and the graphite mascot do our exercises like MoveKit** (founder 27 Dec): exercise images are redrawn in MoveKit's machine, pose and camera angle (its preview frames in `05-tutorials/v3/movekit-ref/` are pose references only, never shipped), in our own characters and palettes.
   - **No IG Trial Reels for now**: IG stays at 1 feed reel a day per account.
   - **Drama ep. 11 (Tue 29 Dec 00:10) stays on**: the founder tops up before Mon night; quote 210 credits once the balance covers it.
   - **Ryo IG reel Mon 28 Dec 00:50 = chest narrated ranking** (1.2 credits, approved).
