@@ -1,0 +1,98 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Sun 27 Dec",
+ "format": "native photo slideshow, payoff order, app + App Store card on slide 3",
+ "set_id": "2026-12-27-ezyxbt-tracking-rated",
+ "post_at": "20:20",
+ "hook_type": "hook bank #3 rating every ___",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "every way to track your lifts, rated. which one are you? 👇 #gymtips #progressiveoverload #gymtok #workoutlog",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p024.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "hook": "every way to track your lifts, rated",
+   "sub": "",
+   "hook_y": 0.14,
+   "hook_size": 80
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p062.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "rated",
+   "lines": [
+    "memory: 2/10. gone by thursday",
+    "notes app: 5/10. scrolling mid-set",
+    "spreadsheet: 6/10. never opened at the gym",
+    "paper log: 6/10. left in the car"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p081.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i wanted",
+   "text": "last week's numbers and today's target, one tap per set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "so i built EARND. (biased, i know)",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p131.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "whatever you use",
+   "lines": [
+    "log weight and reps for every set",
+    "same exercises for a while",
+    "beat one number next week"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p127.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "track it. or you're guessing.",
+   "sub": ""
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Sun 27 Dec",
+ "set_id": "2026-12-27-ryo-failure-read-this",
+ "post_at": "20:40",
+ "hook_type": "hook bank #16 if you're still doing ___, read this",
+ "cover_style": "ranking card cover",
+ "caption": "if you're still taking every set to failure, read this. how hard should a set be? 👇 #gymtips #hypertrophy #gymtok #rir",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "if you're still taking",
+   "title": "every set to failure.",
+   "sorry": "read this.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "how hard to push a set",
+   "sub": "ryo's ranking.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "1 rep left in the tank",
+       null
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "2 reps left",
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "failure on every set",
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "stop at the first burn",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "stop 1 rep short.",
+    "beat it next week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "1 rep left",
+   "pose": "chest-press",
+   "line": "stop when one more rep would break your form.",
+   "n": "1 of 3"
+  },
+  {
+   "type": "card",
+   "tier": "B",
+   "name": "failure every set",
+   "pose": "walking-sore",
+   "line": "your later sets and next session pay for it.",
+   "n": "2 of 3"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "first burn",
+   "pose": "couch-controller",
+   "line": "5 reps left isn't a hard set.",
+   "n": "3 of 3"
+  }
+ ]
+}

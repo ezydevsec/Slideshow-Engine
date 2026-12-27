@@ -1,0 +1,102 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Sun 27 Dec",
+ "set_id": "2026-12-27-ryo-rank-calves",
+ "post_at": "16:40",
+ "hook_type": "ranking every X. sorry, Y fans. (hook bank #17)",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every calf exercise. sorry, seated calf fans. where would you put it? 👇 #calves #legday #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "calf exercise.",
+   "sorry": "sorry, seated calf fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. argue below.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "calf press",
+       "calf-press"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "standing calf raise",
+       "calf-raise"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "seated calf raise",
+       "seated-calf-raise"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "bouncy half reps",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "calves first.",
+    "3–5 s stretch."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "calf press",
+   "pose": "calf-press",
+   "line": "deep stretch at the bottom. easy to load heavy.",
+   "n": "1 of 3"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "standing calf raise",
+   "pose": "calf-raise",
+   "line": "straight knee, full stretch. pause at the bottom.",
+   "n": "2 of 3"
+  },
+  {
+   "type": "card",
+   "tier": "B",
+   "name": "seated calf raise",
+   "pose": "seated-calf-raise",
+   "line": "bent knee shifts the work to the soleus. good second pick.",
+   "n": "3 of 3"
+  }
+ ]
+}

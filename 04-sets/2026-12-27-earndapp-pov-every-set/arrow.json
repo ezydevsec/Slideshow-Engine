@@ -1,0 +1,82 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot pose: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Sun 27 Dec",
+ "set_id": "2026-12-27-earndapp-pov-every-set",
+ "post_at": "16:00",
+ "format": "mascot gym-tips, payoff order, app + App Store card on slide 3",
+ "hook_type": "hook bank #2 POV: you finally…",
+ "cover_style": "C2 mascot pointing",
+ "caption": "POV: you finally know what to lift on every set. save it for your next session #gymtips #progressiveoverload #gymtok #hypertrophy #newyear",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "POV: you finally know",
+     false
+    ],
+    [
+     "what to lift on every set",
+     true
+    ]
+   ],
+   "sub": "(one rule. that's it.)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the rule",
+   "sub": "double progression, 4–8 reps.",
+   "items": [
+    "hit 8 reps on every set",
+    "→ add weight next time",
+    "missed one? same weight, beat a rep"
+   ],
+   "note": "the weight only goes up when you've earned it."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your target,",
+     false
+    ],
+    [
+     "on every set.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "structure",
+   "title": "how to start",
+   "sub": "week 0 = practice week.",
+   "items": [
+    "find a weight you can lift 8 times",
+    "stop 1–2 reps short",
+    "write every set down"
+   ],
+   "note": "week 1 starts with numbers to beat."
+  },
+  {
+   "type": "structure",
+   "title": "know the number. beat it.",
+   "sub": "every session.",
+   "items": []
+  }
+ ]
+}

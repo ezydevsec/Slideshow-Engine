@@ -1,0 +1,98 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Sun 27 Dec",
+ "format": "native photo slideshow, payoff order, app + App Store card on slide 3",
+ "set_id": "2026-12-27-ezyxbt-wish-i-knew",
+ "post_at": "16:20",
+ "hook_type": "hook bank #1 things I wish I knew before…",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "things i wish i knew before my first year of lifting. save this if you're starting in january #gymtips #beginnergym #newyear #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p059.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "things i wish i knew before my first year of lifting",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 76
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p047.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what i'd tell myself",
+   "lines": [
+    "write down every set",
+    "keep the same exercises long enough to beat them",
+    "2 hard sets beat 5 easy ones",
+    "add weight only when you hit 8 on every set"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p030.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "the one that mattered most",
+   "text": "knowing what to beat before i touch the bar.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "so i built EARND for it.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p109.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what i'd skip",
+   "lines": [
+    "every set to failure",
+    "a new program every month",
+    "copying someone else's weights"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p068.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "write it down. beat it.",
+   "sub": ""
+  }
+ ]
+}
