@@ -82,6 +82,7 @@ default_app_slide: 4
 (Added after each weekly review. Newest at the top.)
 
 - 2026-12-27 night (founder decisions):
+  - **Zips sorted by platform** (founder 27 Dec: "Sort the zips TikTok, IG"): each day ships two zips, `06-queue/zips-DATE/TikTok <D Mon>.zip` and `IG <D Mon>.zip`, each holding one folder per account (`earndapp <D Mon>/`, `ezyxbt …/`, `ryo …/` · `earnd_app …/`, `ryolifts0 …/`) with posts numbered by UK time inside. Replaces the one-zip-per-account rule (20 Dec).
   - **@earndapp checklist slideshows are cut** (founder 27 Dec: "cut this format"): no more mascot-cover + tick-list sets (over-25, pov-every-set, the two 28 Dec sets dropped; `failure-log.md`). @earndapp slideshows run the "perfect X day" pick-1 series with the graphite mascot in MoveKit poses.
   - **Zips only after approval** (founder 27 Dec: "ask for my approval before ever sending zips"): show the finished slides/frames first, wait for his OK in chat, then build and send the zips. Applies every day, including redos.
   - **Ryo and the graphite mascot do our exercises like MoveKit** (founder 27 Dec): exercise images are redrawn in MoveKit's machine, pose and camera angle (its preview frames in `05-tutorials/v3/movekit-ref/` are pose references only, never shipped), in our own characters and palettes.
