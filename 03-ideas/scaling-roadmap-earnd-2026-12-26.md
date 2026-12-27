@@ -44,3 +44,10 @@ One avatar (the intermediate lifter stuck at the same weights), one offer, then 
 2. Send the first 10 tester DMs (template in the Grok takeaways file).
 3. App: rating prompt moved earlier.
 4. Founder: Monday numbers (installs, paid, Day-7 retention, reviews).
+
+## Hormozi "So rich in 2027 it feels illegal" (20 Dec 2026), applied (27 Dec)
+- **EARND is already the right kind of vehicle:** software, subscription, no 1:1 headcount, data stays on the phone. Keep it that way (no coaching or done-for-you add-ons that need people).
+- **Level 1, permanent revenue (90%+ kept a year later):** consumer fitness apps don't get there; most lose a big share of subscribers each year. So the one number that matters after Stage 0 is retention: Day-30 logging, month-2 renewal on monthly, year-1 renewal on yearly. The product levers are the habit itself (Lock Screen logging, EARNED moments, the 12-week target and then the next block) and getting more people onto yearly.
+- **Level 2, CAC → value:** keep the cost to get a user low with word of mouth (share card, the EARNED moment, organic content, creators) before paid ads. A small subscription app is valued on its profit and its retention, so better retention raises the value more than more installs do.
+- **Level 3, recycle capital:** not yet. No raising money. The bootstrap version applies after Stage 1–2: profit goes back into the one channel that works (creators / Search Ads) while cost per paid user stays under break-even.
+- **What changes now:** nothing new to build. Stage 0's gate (people still logging at Day 14) is Level 1 in miniature. From Monday the numbers ask grows: installs, paid, Day-7 / Day-30 retention, monthly→month-2 renewals, yearly share.
