@@ -5,3 +5,4 @@
 - He **lost 3 months of progress to one habit** (which habit: ask before writing the body).
 - **4 years of gym mistakes** (his training history is 4+ years).
 Use only as stated. No invented details, no physique claims.
+- 27 Dec follow-up: after he stopped writing his sets down, **his bench stalled**. The habit that cost 3 months was **switching programs every month**.

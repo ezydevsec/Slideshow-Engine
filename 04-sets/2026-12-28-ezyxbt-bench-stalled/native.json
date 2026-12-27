@@ -1,0 +1,98 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Mon 28 Dec",
+ "format": "native photo slideshow, founder story (confirmed facts 27 Dec), app + App Store card on slide 3",
+ "set_id": "2026-12-28-ezyxbt-bench-stalled",
+ "post_at": "16:20",
+ "hook_type": "Thisath #11 open loop (confirmed founder fact)",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "i added 20 kg to my bench in a year. then i stopped writing it down. here's what happened 👇 #benchpress #gymtips #progressiveoverload #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "p012.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "i added 20 kg to my bench in a year. then i stopped writing it down.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p042.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "my bench stalled",
+   "lines": [
+    "no number from last week",
+    "so no number to beat",
+    "i just lifted what felt right",
+    "felt right = the same weight"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "p010.jpg",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "label": "what i was missing",
+   "text": "last week's sets, and the one number to beat today.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "so i built EARND. now i can't skip it.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "p104.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "if you're stuck too",
+   "lines": [
+    "write every set: weight × reps",
+    "hit 8 on every set → add weight",
+    "missed? same weight, beat a rep"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "p053.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "no number, no progress.",
+   "sub": ""
+  }
+ ]
+}
