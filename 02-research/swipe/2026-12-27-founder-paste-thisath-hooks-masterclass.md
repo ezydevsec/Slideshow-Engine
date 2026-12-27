@@ -30,9 +30,9 @@ X article, text pasted by the founder. Gate: not a format (no view data), so thi
 | 8 | [habit] is costing you [thing] | 5 sets of everything is costing you an hour a session | @earndapp |
 | 9 | the fastest way to [outcome] is to stop [behaviour] | the fastest way to get stronger is to stop changing your program | Ryo |
 | 10 | everyone wants X. few will do Y | everyone wants bigger arms. few will write down a single set | @ezyxbt |
-| 11 | open loop | i added 20 kg to my bench in a year. then i stopped writing it down. (only if true, founder confirms) | @ezyxbt |
+| 11 | open loop | i added 20 kg to my bench in a year. then i stopped writing it down. (confirmed true 27 Dec) | @ezyxbt |
 | 12 | transformation | **only the log, never the body**: "a year ago my notes app said 'chest day?'. now every set has a number" | @ezyxbt |
-| 13 | expensive mistake | i lost 3 months of progress to one habit | @ezyxbt (founder confirms it's true) |
+| 13 | expensive mistake | i lost 3 months of progress to one habit (confirmed true 27 Dec) | @ezyxbt |
 | 14 | underdog | 2 sets of 4–8 vs 5 sets of 12 (as a contrast, no made-up people) | Ryo |
 | 15 | missing chapter | everyone knows progressive overload. almost nobody knows when to add the weight | @earndapp |
 
