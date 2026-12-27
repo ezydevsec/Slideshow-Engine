@@ -1,12 +1,15 @@
 # Alex Hormozi's accounts, studied 27 Dec 2026 (founder: "study Alex Hormozi's social media accounts… apply what's best for us")
 
-Pulled with Apify (~$0.30): Instagram @hormozi (latest 60 posts), YouTube @AlexHormozi (30 latest long videos + 30 shorts, 4.74M subs). TikTok: `alexhormozi` came back "not found" and `hormozi` is an empty account; he posts the same clips across platforms, so IG + YT cover it.
+Pulled with Apify (~$0.30): Instagram @hormozi (latest 60 posts), YouTube @AlexHormozi (30 latest long videos + 30 shorts, 4.74M subs). TikTok @ahormozi (founder sent the handle; latest 60 posts).
 
 ## What the numbers say
 - **IG reels:** median **354K plays** (29 reels). Top: 2.79M ("I thought it was an automatic setting…", 26 s), 1.29M (18 s), 929K (24 s). Talking-head clips, 18–90 s, one-line caption, the best ones are the shortest.
 - **IG carousels (28) + images (3) get the likes and comments:** the top 2 posts by likes are carousels (103K, 99K). Comments on carousels run 100–1,650, often higher than reels.
 - **YouTube long-form is the money:** median **642K views**, top 3.17M ("How To Make More Money Than You Deserve (My 2027 Framework)"). Titles = a promise + a time box ("Give Me 21 Minutes…", "Achieve More in 1 Week than Most People Do in 24 Months").
 - **YouTube Shorts are weak for him:** median **11.8K**. Same clips as IG, 30–90 s.
+
+- **TikTok @ahormozi:** 1.9M followers, **5,767 videos**, yet the latest-60 **median is only 22.7K**. Zero slideshows. Top: 889K (109 s clip, "By the time you have all the information, the opportunity is gone"), then two **"DM me MAP"** clips (242K / 220K, 150–164 s) with the most saves (2.5–3K) and shares (900–1,100). He **reposts the same clip** (e.g. "Everything you want is on the other side of a few hard conversations" went up twice, 83K and 57K).
+  → Even at his size reach comes from a few outliers on top of huge volume, and a winner gets posted again.
 
 ## His formats
 1. **Black tweet-card carousel** (most of his carousels): pure black, round avatar + name + handle, one big white line per slide, 5–7 slides. Two shapes:
@@ -22,6 +25,8 @@ Pulled with Apify (~$0.30): Instagram @hormozi (latest 60 posts), YouTube @AlexH
 2. **Story carousel for @ezyxbt** when the founder has a real dated photo + a real moment (e.g. the day he decided to build EARND). Ask him; never invent dialogue.
 3. **Comment keyword on IG @earnd_app:** "comment PLAN" → ManyChat DM with the one-page plan (already planned 20 Dec, `03-ideas/hormozi-playbook.md`). Needs the founder to set up ManyChat. Never say "free" in our posts (brief rule; Hormozi says it, we don't).
 4. **Short wins:** his best reels are the shortest (18–26 s). Ryo's narrated ranking reels stay at ~25 s.
+
+5. **Repost proven winners** (his habit on TikTok): a post at ≥1.5× the account median goes up again ~10–14 days later with a new cover line, on top of the remake ×5 rule.
 
 ## Skip (for now)
 - YouTube long-form: it's his biggest channel but needs filming (founder: no filming) and hours of editing.
