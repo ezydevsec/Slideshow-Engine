@@ -81,6 +81,20 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-27 (founder decisions: "no ads for now, ryo needs a new format, we keep the drama, no app changes for now, rest go with your recommendations"):
+  1. **No paid ads for now:** Apple Search Ads (planned from 28 Dec) and Meta boosts are off until the founder says otherwise. This replaces the 20 Dec Search Ads rule.
+  2. **IG drama stays:** one @earnd_app episode every 2 days at 00:10 UK, 210 credits each, quoted first (balance ~126 on 27 Dec, so a top-up is needed before ep. 11).
+  3. **Ryo needs a new IG format:** the vibe-knowledge-film test (20–22 Dec) is over and dropped. Still 3 reels a day at 0–2 credits.
+  4. **No app changes for now:** the rating prompt, commitment screen and yearly default are on hold. Reviews come from asking happy testers on day 14.
+  5. **The rest, as recommended:**
+     - No trial during Stage 0; the trial is the first paywall test in mid-January.
+     - Creator round 1 from mid-January: 3–5 UK/US creators, $300–600 total, a minimum view clause at ≤ ~$1.50–2 per 1,000 views, then a revenue share for the ones who bring paid users.
+     - App Store Connect numbers only (no analytics SDK).
+     - 1 text post a day on X about building EARND (Claude drafts in `06-queue/x-posts/`, the founder posts).
+     - No paywall exit offer.
+     - TikTok stays paused through Stage 0.
+     - After New Year only the weekly stats pull comes back, not the daily scan.
+
 - 2026-12-27 (founder, on the code-built incline machine press: "thats like very ugly, we'll use higgsfield later to recreate them when needed"): **the Blender move library (`movelib`) is parked for looks.** MoveKit-style exercise clips get recreated with Higgsfield later, only when a post or the app actually needs one (quote credits first; start + end frames → Kling, stabilised, frame-checked, like the 22 Nov tutorials v2). Don't build more movelib exercises.
 
 - 2026-12-26 (founder: "We start tmr", after the $100M Scaling Roadmap, `03-ideas/scaling-roadmap-earnd-2026-12-26.md`): **EARND is at Stage 0 (Improvise) from Sun 27 Dec: the priority is retained users and reviews, not views.** 20 testers (warm first, then the 8 Dec creators + batch 2, then up to 5 cold) on 1-month offer codes, tracked in `07-results/testers.csv`; check-ins on day 3 / day 10, review ask only on day 14 and only to testers who like it, never tied to the code. Exit gate: 10+ still logging at Day 14, 5+ honest reviews, one "why I stay" sentence. No new content accounts or formats until then; IG drama + Ryo reels keep running as they are. Day-1 kit: `06-queue/stage0-day1-2026-12-27.md`.
