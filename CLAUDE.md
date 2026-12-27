@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-27 (founder, on the code-built incline machine press: "thats like very ugly, we'll use higgsfield later to recreate them when needed"): **the Blender move library (`movelib`) is parked for looks.** MoveKit-style exercise clips get recreated with Higgsfield later, only when a post or the app actually needs one (quote credits first; start + end frames → Kling, stabilised, frame-checked, like the 22 Nov tutorials v2). Don't build more movelib exercises.
+
 - 2026-12-26 (founder: "We start tmr", after the $100M Scaling Roadmap, `03-ideas/scaling-roadmap-earnd-2026-12-26.md`): **EARND is at Stage 0 (Improvise) from Sun 27 Dec: the priority is retained users and reviews, not views.** 20 testers (warm first, then the 8 Dec creators + batch 2, then up to 5 cold) on 1-month offer codes, tracked in `07-results/testers.csv`; check-ins on day 3 / day 10, review ask only on day 14 and only to testers who like it, never tied to the code. Exit gate: 10+ still logging at Day 14, 5+ honest reviews, one "why I stay" sentence. No new content accounts or formats until then; IG drama + Ryo reels keep running as they are. Day-1 kit: `06-queue/stage0-day1-2026-12-27.md`.
 
 - 2026-12-20 (founder: "From now on split the ig folders for Ryo and earndapp"): **one zip per IG account per day**: `06-queue/zips-DATE/earnd_app <D Mon>.zip` and `ryolifts0 <D Mon>.zip`, top folder named the same, posts numbered with their UK time inside (`1 - 00.10 - slug/`). Replaces the 18 Dec "both IG accounts in one `IG <D Mon>.zip`" rule. The 20–22 Dec zips are already split.
