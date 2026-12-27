@@ -34,3 +34,9 @@ the rule: keep the weight, add reps. when every set hits 8 clean reps, add weigh
 want the weight for every set worked out for you? that's what EARND does 👇
 ```
 - Link button: "Open App Store" → App Store link with ct=ig_dm_plan
+
+## From Hormozi's DMs (founder screenshot 27 Dec)
+- His comment DM = one bold line + one button, nothing else. Ours: opening DM "your 4-day plan 👇" · button "send it".
+- He also DMs every **new follower** (shown as "messaged you because you followed their account"). Ours, if ManyChat offers a new-follower trigger:
+  "thanks for the follow.\n\nthe whole method is one rule: hit 8 clean reps on every set, then the weight goes up. until then, it doesn't.\n\nwant the full 4-day plan built on it?" · button "send me the plan" → same plan text + App Store button.
+- Not copied: "free, no catch" (we never say free).
