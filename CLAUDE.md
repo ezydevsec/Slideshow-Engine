@@ -83,8 +83,9 @@ default_app_slide: 4
 
 - 2026-12-27 later (founder: "Ryo flopped", "bring back the slideshows for tiktok", then picked "3 accounts, 2 a day" and "narrated rankings"):
   - **TikTok slideshows are back from Sun 27 Dec:** @earndapp, @ezyxbt and Ryo post **2 slideshows a day each, no videos** (6 a day, 0 credits), at the 16 Dec slots: @earndapp 16:00 / 20:00, @ezyxbt 16:20 / 20:20, Ryo 16:40 / 20:40. Covers come from the hook bank in `03-ideas/cover-hook-tests.md` (27 Dec); the app stays on slide 3.
-  - **IG @ryolifts0 = narrated ranking reels, 3 a day:** Ryo big on a dark cover with a bold caps hook (the look of his 642-view "EXPLAINED." reel), ranking cards that drop into tiers, voice Julian with word-by-word captions, real app screen + App Store card at the end. Voice ~0.6 credits a reel; the founder OK'd about 2 credits a day.
+  - **IG @ryolifts0 = narrated ranking reels (1 a day, see below):** Ryo big on a dark cover with a bold caps hook (the look of his 642-view "EXPLAINED." reel), ranking cards that drop into tiers, voice Julian with word-by-word captions, real app screen + App Store card at the end. Voice ~0.6 credits a reel; the founder OK'd about 2 credits a day.
   - The vkf films are in the failure log.
+  - **IG = max 1 reel a day per account** (founder 27 Dec: "keep the ig accounts at 1 reel per day"): @ryolifts0 1 narrated ranking reel a day at **00:50 UK** (voice 1.2 credits a reel, OK'd); @earnd_app keeps its drama every 2 days at 00:10.
   - **Founder decisions 27 Dec (later):** no creators yet: the creator round waits until the Stage 0 gate is passed (was mid-January). The founder tops up Higgsfield credits so the IG drama keeps its every-2-days run (ep. 11 quoted at 210 first). The founder sends TikTok Studio **slides viewed + Viewers → Locations** for @earndapp, @ezyxbt and Ryo **every Monday** with the App Store Connect numbers (impressions, product page views, downloads, paid subs).
 
 - 2026-12-27 (founder decisions: "no ads for now, ryo needs a new format, we keep the drama, no app changes for now, rest go with your recommendations"):

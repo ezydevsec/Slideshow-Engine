@@ -1,0 +1,129 @@
+{
+ "out": "rank-biceps-narrated.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "04-sets/2026-12-15-ryo-long-every-muscle/audio/music.mp3",
+ "music_db": -22,
+ "accent": [
+  255,
+  214,
+  10
+ ],
+ "accent_ink": [
+  11,
+  12,
+  13
+ ],
+ "caption_mode": "caps",
+ "caption_y": 1600,
+ "caption_keys": [
+  "s-tier,",
+  "a-tier,",
+  "c-tier,",
+  "bayesian",
+  "preacher",
+  "hammer",
+  "cheat",
+  "stretched.",
+  "two.",
+  "eight",
+  "week."
+ ],
+ "scenes": [
+  {
+   "image": "img/cover.png",
+   "t0": 0,
+   "t1": 4.0,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.36
+    ]
+   ],
+   "caps_y": 1240
+  },
+  {
+   "image": "img/s2.png",
+   "t0": 4.0,
+   "t1": 8.5,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s3.png",
+   "t0": 8.5,
+   "t1": 12.8,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s4.png",
+   "t0": 12.8,
+   "t1": 15.85,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s5.png",
+   "t0": 15.85,
+   "t1": 20.2,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/s6.png",
+   "t0": 20.2,
+   "t1": 22.7,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "image": "img/s7.png",
+   "t0": 22.7,
+   "t1": 27.0,
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "no_caps": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "bigword",
+   "text": "RANKING EVERY",
+   "y": 0.13,
+   "size": 104,
+   "t0": 0.0,
+   "t1": 4.0
+  },
+  {
+   "type": "bigword",
+   "text": "BICEP EXERCISE.",
+   "accent": true,
+   "y": 0.2,
+   "size": 112,
+   "t0": 0.0,
+   "t1": 4.0
+  }
+ ],
+ "end": 27.0
+}
