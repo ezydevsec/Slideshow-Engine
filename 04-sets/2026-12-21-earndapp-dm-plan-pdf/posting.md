@@ -20,16 +20,16 @@ The file people get: `earnd-4-day-plan.pdf` (also `.png` for IG DMs, which show 
 ```
 the whole 4-day plan 👇
 
-2 hard sets of 4–8 on every exercise. 3 min rest. stop 1 rep short of failure.
+2 hard sets of 4–8 on every exercise. 2–3 min rest. stop 1 rep short of failure.
 
-UPPER A: chest press, wide pulldown, chest-supported row, lateral raise, preacher curl, triceps pushdown
+UPPER A: incline machine chest press, wide pulldown, chest-supported row, lateral raise, preacher curl, poliquin pushdown
 LOWER A: calf press, seated leg curl, leg extension, adductor, hip thrust
 rest
-UPPER B: shoulder press, pullover, shrug, pec deck, bayesian curl, overhead triceps extension
+UPPER B: shoulder press, pullover, shrug, pec deck, bayesian curl, triceps extension
 LOWER B: calf press, single-leg curl, single-leg extension, RDL, pendulum/hack squat
 rest, rest
 
-the rule: keep the weight, add reps. when every set hits 8 clean reps, add weight. the new weight puts you back near 4–5. build to 8 again.
+the rule: keep the weight, add reps. when both sets hit 8 clean reps, add weight. the new weight puts you back near 4–5. build to 8 again.
 
 want the weight for every set worked out for you? that's what EARND does 👇
 ```
