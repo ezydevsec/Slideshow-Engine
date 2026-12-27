@@ -1,0 +1,51 @@
+{
+ "set_id": "2026-12-29-ezyxbt-hz-stuck-every-level",
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "real founder photo avatar + real app screen, nothing generated",
+ "format": "black tweet-card carousel (Alex Hormozi IG format, studied 27 Dec), escalating pattern, app + App Store card on slide 3",
+ "slide_order": "payoff",
+ "hook_type": "escalating pattern ('I lost $10k on my way to $100k…' structure)",
+ "cover_style": "black tweet card, avatar + one line",
+ "post_at": "16:20",
+ "status": "proposed Tue 29 Dec",
+ "caption": "stuck at every level for a different reason. same fix every time. which one are you? 👇 #gymtips #progressiveoverload #gymtok #gymmotivation",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "name": "ezyxbt",
+ "handle": "@ezyxbt",
+ "avatar": "01-app/founder-photos/p021.jpg",
+ "avatar_crop": [
+  380,
+  0,
+  780,
+  400
+ ],
+ "slides": [
+  {
+   "text": "beginners stay stuck because they have no plan."
+  },
+  {
+   "text": "1 year in, you stay stuck because you keep changing the plan.\n\n3 years in, because you stopped writing it down."
+  },
+  {
+   "text": "i did the last two. so i built the app that won't let me.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "shot_crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "store_card": true,
+   "size": 56
+  },
+  {
+   "text": "the fix is the same at every level:\n\none plan. every set written down. add weight when you hit 8."
+  },
+  {
+   "text": "boring works. you just have to keep doing it."
+  }
+ ]
+}
