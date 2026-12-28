@@ -9,3 +9,5 @@ Status: **built; TikTok slideshows (founder 27 Dec: 3 accounts × 2 a day).**
 - **AI label:** ON (generated character art)
 - **Hook:** ranking every X. sorry, Y fans. (hook bank #17) · cover ranking card cover
 - Checks: palette OK; poses + clothing checked; app + App Store card on slide 3; no 'example' tags; dup_check run.
+
+**Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**

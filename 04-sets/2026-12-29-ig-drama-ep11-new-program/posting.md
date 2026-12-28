@@ -10,3 +10,5 @@ comment PLAN and I'll send you the one-page version
 
 REPLY: EARND is on the App Store 🔎 Search EARND Hypertrophy
 PIN: comment PLAN and I'll send you the one-page version
+
+**Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**

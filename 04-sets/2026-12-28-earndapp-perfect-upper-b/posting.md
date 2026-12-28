@@ -11,3 +11,5 @@ Format: 'the perfect X day' pick-1 series (remake of the 1,743 winner), graphite
 CAPTION: the perfect upper day, part 2. the other half of the week, 2 hard sets per exercise. pick 1 per slide and save it 👇 #upperbody #gymtips #hypertrophy #gymtok #progressiveoverload
 REPLY: EARND is on the App Store 🔎 Search EARND Hypertrophy
 PIN: which ones did you pick? 👇
+
+**Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**

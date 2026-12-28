@@ -10,3 +10,5 @@ Status: **built; founder approved ~6.4 credits (28 Dec, "yes go ahead, build it 
 - Voice Julian (text2speech_v2 / elevenlabs, ~2.4 credits); an ad-libbed "12 sets, no." cut out of the take. 4 stills on Seedream 5.5 (4 credits): biceps awake / triceps asleep, hamster wheel, bin (used); anatomy close-up (not used, the muscle layout looked off). The moves use Ryo's original drawings (`earnie-v3`; founder 28 Dec: MoveKit-style poses are low quality). Music bed from the 15 Dec set at −22 dB.
 - Frame check at 1 fps PASSED (`framecheck.jpg`): every scene matches the line being said, each move shows the exercise its title names, clothing complete, yellow only, real app screen + App Store card at the end, captions above IG's bottom bar.
 - Not matched from the original: six-pack / physique lines, "the app scans your body" (EARND has no scan), the blue mascot, multi-colour zones.
+
+**Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**

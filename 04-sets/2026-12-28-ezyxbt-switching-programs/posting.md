@@ -9,3 +9,5 @@ Status: **proposed; founder story, facts confirmed 27 Dec ("they r all true", "b
 - **AI label:** OFF (real photos + real app screen)
 - **Hook:** Thisath #13 expensive mistake (confirmed founder fact) · cover C1 big hook top third over photo
 - Checks: white palette; face clear of text; app + App Store card on slide 3; only confirmed facts; no 'example' tags.
+
+**Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**

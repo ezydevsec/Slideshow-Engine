@@ -11,3 +11,5 @@ Format: 'the perfect X day' pick-1 series (remake of the 1,743 winner), graphite
 CAPTION: the perfect lower day, part 2. calves first, one leg at a time on the machines. pick 1 per slide and save it for leg day 👇 #legday #gymtips #hypertrophy #gymtok #progressiveoverload
 REPLY: EARND is on the App Store 🔎 Search EARND Hypertrophy
 PIN: which ones did you pick? 👇
+
+**Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**
