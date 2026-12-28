@@ -1,4 +1,4 @@
-# IG @earnd_app · Wed 30 Dec 00:10 UK (Tue night) · "four lifters" (motivation / no plan / ego / the plan)
+# IG @earnd_app · Tue 29 Dec 00:10 UK (Mon night) · "four lifters" (motivation / no plan / ego / the plan)
 
 Format: @fitnxq "Motivation vs Discipline vs Obsession vs Anger" (**15.4M**, IG #gymmotivation, 16 Dec; evening scan 28 Dec). Same structure: 4 figures on a pull-up bar, counter over each, DAY 1 → 30 → 100 → 365 cards, one-line quips, the weak ones drop out, "which one are you?". Ours: our words, EARND palette (white + one lime figure), the plan is the one still on the bar, real Lock Screen screen + App Store card at the end.
 
@@ -10,9 +10,9 @@ Format: @fitnxq "Motivation vs Discipline vs Obsession vs Anger" (**15.4M**, IG 
 CAPTION:
 motivation quits on day 1. ego burns out by day 30. no plan stops at day 100. the plan is still on the bar at day 365. which one are you? 👇
 
-comment PLAN and I'll send you the 12-week logbook
+comment PLAN and I'll send you the one-page version
 
 REPLY: EARND is on the App Store 🔎 Search EARND Hypertrophy
-PIN: comment PLAN and I'll send you the 12-week logbook
+PIN: comment PLAN and I'll send you the one-page version
 
-Needs before posting: ManyChat "PLAN" DM swaps in the logbook PDF (`04-sets/2026-12-29-lead-magnet-12-week-logbook/`). Until then use the old line: "comment PLAN and I'll send you the one-page version".
+Posted Tue 29 Dec 00:10 (Mon night, founder: "i want the ig reel for tonight"), replacing drama ep. 11. PLAN DM stays the one-page plan (founder: "stick to plan dm for now").
