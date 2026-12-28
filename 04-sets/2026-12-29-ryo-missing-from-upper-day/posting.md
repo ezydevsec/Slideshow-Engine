@@ -8,3 +8,6 @@ Status: **proposed (trend scan 28 Dec, founder: "find the format that's already 
 - **REPLY:** Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 - Hook type: which one is missing from your X day · Cover: ranking card cover · slide order: payoff
 - App + App Store card on slide 3. Poses/photos checked (exercise matches its label, clothing complete). 0 credits.
+
+## Slide-3 test: variant A, control (Tue 29 Dec 20:40 UK)
+Upload `final/preview/` as is (app on slide 3), caption above unchanged. Plan: `06-queue/slide3-test/plan.md`.

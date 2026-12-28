@@ -13,3 +13,9 @@ REPLY: EARND is on the App Store 🔎 Search EARND Hypertrophy
 PIN: which ones did you pick? 👇
 
 **Approved by founder 28 Dec ("yes to all, build the zips"); zipped in `06-queue/zips-2026-12-28/`.**
+
+## Slide-3 test: variant B (Tue 29 Dec 16:00 UK) — founder 28 Dec: "run the slide-3 test"
+Upload `final/test-b-app-last/` (app slide moved to the LAST slide, no asks in the caption, no PIN). Plan: `06-queue/slide3-test/plan.md`. This replaces the caption above.
+
+CAPTION (B): the perfect lower day, part 2. calves first, one leg at a time on the machines. 5 exercises, 2 hard sets each. #legday #gymtips #hypertrophy #gymtok #progressiveoverload
+REPLY: as above.

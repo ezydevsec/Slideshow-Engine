@@ -8,3 +8,9 @@ Status: **proposed (trend scan 28 Dec, founder: "find the format that's already 
 - **REPLY:** Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 - Hook type: how many X do you actually need · Cover: ranking card cover · slide order: payoff
 - App + App Store card on slide 3. Poses/photos checked (exercise matches its label, clothing complete). 0 credits.
+
+## Slide-3 test: variant B (Tue 29 Dec 16:40 UK) — founder 28 Dec: "run the slide-3 test"
+Upload `final/test-b-app-last/` (app slide moved to the LAST slide, no asks in the caption, no PIN). Plan: `06-queue/slide3-test/plan.md`. This replaces the caption above.
+
+CAPTION (B): how many exercises every muscle actually needs. less than you think: 2 hard sets each. #hypertrophy #gymtips #workoutplan #gymtok #musclebuilding
+REPLY: as above.
