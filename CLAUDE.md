@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-28 night (founder: "Use the best quality models all the time"): **every Higgsfield generation uses the top model and settings, named explicitly, never `auto`, a "flash" model or a budget tier:** images = Nano Banana 3 (`nano_banana_3`, resolution 2k or higher, `thinking_level` high); video = the top tier of the model in use (e.g. Kling 3.0 pro, not std; Seedance at its highest resolution); voice = ElevenLabs via `text2speech_v2`. Check each job's returned `model` field: if the server swapped in a cheaper model, redo it. Credits are still quoted and OK'd per video.
+
 - 2026-12-28 night (founder: "those formats dont seem good enough for tomorrows sets, i want the ig reel for tonight, ryo reels suck, stick to plan dm for now, lets run the next test"): **IG @earnd_app posts the code-drawn "four lifters" reel tonight (Tue 29 Dec 00:10), replacing drama ep. 11. IG @ryolifts0 reels are paused** (tonight's arms reel doesn't post; no more Ryo IG reels until a new format passes the quality bar). The ManyChat PLAN DM stays the one-page plan (the 12-week logbook is parked). Tue 29 Dec's 6 TikTok slideshows are on hold (not good enough); the next test is the narrated X-ray study duel (leg extension vs leg press, Kinoshita/Maeo 2026), credits quoted first.
 
 - 2026-12-28 night (founder: "move it back to 1 reel per day"): **IG is back to 1 reel a day per account: @earnd_app 00:10, @ryolifts0 00:50** (replaces the 2-a-day rule set earlier on 28 Dec). Each reel must pass the quality bar; credits quoted first.
