@@ -9,3 +9,5 @@ Status: **built; moved to Tue 29 Dec 00:50 (28 Dec: the arms reel took tonight).
 - **AI label:** ON (generated character art + voice)
 - Voice Julian (Higgsfield text2speech_v2 / elevenlabs, 1.2 credits), music bed from the 15 Dec set at −22 dB. Loudness −17.4 dB mean, −1.9 dB peak.
 - Frame check at 1 fps PASSED (`framecheck.jpg`): each card matches the line being said, captions sit above IG's bottom bar, yellow only, real app screen + App Store card at the end.
+
+- **Approved by founder 28 Dec; moved to Mon 28 Dec 20:50 UK (extra reel tonight) and zipped.**

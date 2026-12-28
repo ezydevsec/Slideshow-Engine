@@ -12,3 +12,5 @@
 CAPTION: he laughed at one plate. 12 weeks later he stopped laughing. the rule: 8 clean reps, then the weight goes up. that's all EARND does. comment PLAN and I'll send you the one-page version
 REPLY: EARND is on the App Store 🔎 Search EARND Hypertrophy
 PIN: comment PLAN and I'll send you the one-page version
+
+- **Approved by founder 28 Dec; moved to Mon 28 Dec 20:10 UK (extra reel tonight) and zipped.**
