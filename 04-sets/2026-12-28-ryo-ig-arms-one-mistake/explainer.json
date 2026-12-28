@@ -1,0 +1,321 @@
+{
+ "out": "arms-one-mistake.mp4",
+ "voice": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "music": "04-sets/2026-12-15-ryo-long-every-muscle/audio/music.mp3",
+ "music_db": -22,
+ "accent": [
+  255,
+  214,
+  10
+ ],
+ "accent_ink": [
+  11,
+  12,
+  13
+ ],
+ "caption_mode": "caps",
+ "caption_y": 1560,
+ "caption_keys": [
+  "curl",
+  "mistake",
+  "one",
+  "biceps",
+  "triceps",
+  "bin",
+  "hammer",
+  "cable",
+  "overhead",
+  "same",
+  "EARND",
+  "earned",
+  "bio.",
+  "long."
+ ],
+ "end": 54.4,
+ "scenes": [
+  {
+   "image": "img/f-cable-curl.png",
+   "t0": 0,
+   "t1": 3.1,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/f-wheel.png",
+   "t0": 3.1,
+   "t1": 5.5,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/f-only-curls.png",
+   "t0": 5.5,
+   "t1": 7.9,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/f-asleep.png",
+   "t0": 7.9,
+   "t1": 11.7,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "image": "img/f-overhead-extension.png",
+   "t0": 11.7,
+   "t1": 16.9,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "image": "img/f-bin.png",
+   "t0": 16.9,
+   "t1": 20.6,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "image": "img/f-hammer-curl.png",
+   "t0": 20.6,
+   "t1": 27.0,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "image": "img/f-pushdown.png",
+   "t0": 27.0,
+   "t1": 33.45,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "image": "img/f-overhead-extension.png",
+   "t0": 33.45,
+   "t1": 40.95,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "image": "img/f-wheel.png",
+   "t0": 40.95,
+   "t1": 44.95,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "image": "img/app.png",
+   "t0": 44.95,
+   "t1": 51.2,
+   "zoom": [
+    1.0,
+    1.02
+   ]
+  },
+  {
+   "image": "img/f-end.png",
+   "t0": 51.2,
+   "t1": 54.4,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "bigword",
+   "text": "DAY 74",
+   "y": 0.15,
+   "size": 140,
+   "t0": 0,
+   "t1": 1.5
+  },
+  {
+   "type": "bigword",
+   "text": "DAY 365",
+   "y": 0.15,
+   "size": 140,
+   "t0": 1.5,
+   "t1": 3.1,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "1 MISTAKE",
+   "y": 0.15,
+   "size": 140,
+   "t0": 3.1,
+   "t1": 5.5,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "ONLY CURLS.",
+   "y": 0.15,
+   "size": 130,
+   "t0": 5.5,
+   "t1": 7.9
+  },
+  {
+   "type": "bigword",
+   "text": "BICEPS: AWAKE.",
+   "y": 0.15,
+   "size": 110,
+   "t0": 7.9,
+   "t1": 9.6
+  },
+  {
+   "type": "bigword",
+   "text": "THE REST: ASLEEP.",
+   "y": 0.15,
+   "size": 96,
+   "t0": 9.6,
+   "t1": 11.7,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "TRICEPS",
+   "y": 0.15,
+   "size": 150,
+   "t0": 11.7,
+   "t1": 16.9,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "MORE OF YOUR ARM",
+   "y": 0.22,
+   "size": 80,
+   "t0": 12.6,
+   "t1": 16.9
+  },
+  {
+   "type": "bigword",
+   "text": "BIN IT.",
+   "y": 0.15,
+   "size": 160,
+   "t0": 16.9,
+   "t1": 18.4,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "DO THIS INSTEAD.",
+   "y": 0.15,
+   "size": 100,
+   "t0": 18.4,
+   "t1": 20.6
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 01",
+   "text": "HAMMER CURL",
+   "t_text": 20.7,
+   "t0": 20.6,
+   "t1": 27.0,
+   "size": 96
+  },
+  {
+   "type": "reps",
+   "big": "2 × 4–8",
+   "small": "THUMBS UP",
+   "y": 0.27,
+   "t0": 24.5,
+   "t1": 27.0,
+   "size": 110
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 02",
+   "text": "CABLE PUSHDOWN",
+   "t_text": 27.1,
+   "t0": 27.0,
+   "t1": 33.45,
+   "size": 88
+  },
+  {
+   "type": "reps",
+   "big": "2 × 4–8",
+   "small": "ELBOWS PINNED",
+   "y": 0.27,
+   "t0": 29.6,
+   "t1": 33.45,
+   "size": 110
+  },
+  {
+   "type": "header",
+   "kicker": "EXERCISE 03",
+   "text": "OVERHEAD EXTENSION",
+   "t_text": 33.5,
+   "t0": 33.45,
+   "t1": 40.95,
+   "size": 76
+  },
+  {
+   "type": "reps",
+   "big": "2 × 4–8",
+   "small": "FULL STRETCH",
+   "y": 0.27,
+   "t0": 36.2,
+   "t1": 40.95,
+   "size": 110
+  },
+  {
+   "type": "bigword",
+   "text": "SAME WEIGHT.",
+   "y": 0.15,
+   "size": 120,
+   "t0": 40.95,
+   "t1": 42.9
+  },
+  {
+   "type": "bigword",
+   "text": "SAME MISTAKE.",
+   "y": 0.15,
+   "size": 120,
+   "t0": 42.9,
+   "t1": 44.95,
+   "accent": true
+  },
+  {
+   "type": "bigword",
+   "text": "NOT ALONE",
+   "y": 0.15,
+   "size": 140,
+   "t0": 51.2,
+   "t1": 54.4
+  },
+  {
+   "type": "bigword",
+   "text": "FOR LONG.",
+   "y": 0.22,
+   "size": 140,
+   "t0": 51.6,
+   "t1": 54.4,
+   "accent": true
+  }
+ ]
+}
