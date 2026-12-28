@@ -1,0 +1,108 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Tue 29 Dec",
+ "set_id": "2026-12-29-ryo-rank-triceps",
+ "post_at": "20:40",
+ "format_source": "exercise ranking / tier list: @j.magnuson 355K, @henryistiny 135K, @coachdjango_ 122K, @arrowfitnessapp + @bluebro.fit slideshows (night scan 28 Dec)",
+ "hook_type": "ranking every X. sorry, Y fans.",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every triceps exercise. sorry, push-up fans. where would you put yours? 👇 #armday #triceps #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "triceps exercise.",
+   "sorry": "sorry, push-up fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "overhead extension",
+       "overhead-extension"
+      ],
+      [
+       "pushdown",
+       "pushdown"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "machine dip",
+       "machine-dip"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "push-up",
+       "push-up"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "overhead extension",
+   "pose": "overhead-extension",
+   "line": "arms overhead stretch the long head, the biggest part.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "pushdown",
+   "pose": "pushdown",
+   "line": "easy to load. easy to beat last week.",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "machine dip",
+   "pose": "machine-dip",
+   "line": "heavy, but your chest and shoulders take a share.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "push-up",
+   "pose": "push-up",
+   "line": "mostly a chest move. triceps come along.",
+   "n": "4 of 4"
+  }
+ ]
+}

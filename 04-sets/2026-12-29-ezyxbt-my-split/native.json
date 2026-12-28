@@ -1,0 +1,151 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Tue 29 Dec",
+ "format": "'my weekly split', day by day: @reesewoodside 335K, @jthomas.lifts 260K, @youneslifts 86K + 58K (night scan 28 Dec)",
+ "set_id": "2026-12-29-ezyxbt-my-split",
+ "post_at": "20:20",
+ "hook_type": "viral structure, founder voice",
+ "cover_style": "native photo hook",
+ "caption": "my weekly split. 4 days, 2 hard sets per exercise. what's yours? 👇 #workoutsplit #upperlower #gymtips #gymtok #hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f22.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "my weekly split. 4 days. 2 sets an exercise.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f06.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "my week",
+   "lines": [
+    "day 1: upper A",
+    "day 2: lower A",
+    "day 3: rest",
+    "day 4: upper B",
+    "day 5: lower B",
+    "day 6 + 7: rest"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "how i run it",
+   "text": "every set already written: last week's numbers and today's target.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f17.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "upper A",
+   "lines": [
+    "machine chest press",
+    "pulldown",
+    "chest-supported row",
+    "lateral raise",
+    "preacher curl + pushdown"
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f18.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "lower A",
+   "lines": [
+    "calf press (first)",
+    "seated leg curl",
+    "leg extension",
+    "adductor machine",
+    "hip thrust"
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f04.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "upper B",
+   "lines": [
+    "machine shoulder press",
+    "pullover",
+    "shrug",
+    "pec deck",
+    "hammer curl + triceps extension"
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f12.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "lower B",
+   "lines": [
+    "calf press (first)",
+    "single-leg curl",
+    "single-leg extension",
+    "rdl",
+    "hack squat"
+   ],
+   "note": "every exercise: 2 × 4–8"
+  }
+ ]
+}

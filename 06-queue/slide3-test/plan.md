@@ -25,3 +25,10 @@ Founder 28 Dec: "run the slide-3 test". This comes from the algorithm audit (`07
 B wins if it beats A on views and swipe-through on 2 of the 3 accounts without losing profile visits. If B wins, the default moves to app-last (it replaces the 29 Nov "app on slide 3" rule). If it ties, keep slide 3.
 
 Each spec logs `"slide3_test": "A"` or `"B"`.
+
+**Tue 29 Dec, final (founder 28 Dec: viral formats that work for 3+ other accounts only):**
+- @earndapp: 16:00 perfect lower day 2 (B), 20:00 duel video (not in the test).
+- @ezyxbt: 16:20 "how many sets? 2" (B), 20:20 "my split" (A).
+- Ryo: 16:40 ranking every shoulder exercise (B), 20:40 ranking every triceps exercise (A).
+- Each A/B pair is the same format on the same account.
+- Dropped from Tue (one-account proof only): ezyxbt first-workout-2027, ezyxbt hz-stuck-every-level, ryo exercises-per-muscle, ryo missing-from-upper-day.

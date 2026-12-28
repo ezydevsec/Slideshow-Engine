@@ -1,0 +1,108 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Tue 29 Dec",
+ "set_id": "2026-12-29-ryo-rank-shoulders",
+ "post_at": "16:40",
+ "format_source": "exercise ranking / tier list: @j.magnuson 355K, @henryistiny 135K, @coachdjango_ 122K, @arrowfitnessapp + @bluebro.fit slideshows (night scan 28 Dec)",
+ "hook_type": "ranking every X. sorry, Y fans.",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every shoulder exercise. the side delts are the ones you're missing. #shoulderday #delts #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "shoulder exercise.",
+   "sorry": "sorry, front raise fans.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "lateral raise",
+       "lateral-raise"
+      ],
+      [
+       "shoulder press",
+       "shoulder-press"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "reverse fly",
+       "reverse-fly"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "front raise",
+       "front-raise"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "lateral raise",
+   "pose": "lateral-raise",
+   "line": "the side delts make the width. nothing else hits them.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "shoulder press",
+   "pose": "shoulder-press",
+   "line": "easy to load. add a rep every week.",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "reverse fly",
+   "pose": "reverse-fly",
+   "line": "rear delts. most upper days skip them.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "front raise",
+   "pose": "front-raise",
+   "line": "every press already trains the front.",
+   "n": "4 of 4"
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  }
+ ]
+}
