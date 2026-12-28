@@ -1,0 +1,148 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses (Higgsfield Seedream): AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Tue 29 Dec",
+ "set_id": "2026-12-29-earndapp-perfect-lower-a",
+ "post_at": "20:00",
+ "format": "'the perfect X day' pick-1 series (remake of the 1,743 winner), graphite mascot in MoveKit poses, app + App Store card on slide 3",
+ "hook_type": "the perfect ___ day (series skeleton)",
+ "cover_style": "C8 graphite mascot (2D comic), thinking",
+ "caption": "the perfect lower day, calves first, 2 hard sets per exercise. pick 1 per slide and save it for leg day 👇 #legday #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the science of the",
+     false
+    ],
+    [
+     "perfect lower day",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole session",
+   "sub": "5 exercises. 2 hard sets each. calves first.",
+   "items": [
+    "calves",
+    "hamstrings",
+    "quads",
+    "adductors",
+    "glutes"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your leg day,",
+     false
+    ],
+    [
+     "already written.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/lock-screen-frame0.png",
+   "crop": [
+    0,
+    0.52,
+    1,
+    0.92
+   ],
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "calves",
+   "sets": "2 × 4–8",
+   "anatomy": "calves",
+   "options": [
+    [
+     "calf press",
+     "mk/calf-press"
+    ],
+    [
+     "standing calf raise",
+     "mk/standing-calf-raise"
+    ]
+   ],
+   "note": "3–5 s stretch at the bottom."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "hamstrings",
+   "sets": "2 × 4–8",
+   "anatomy": "hamstrings",
+   "options": [
+    [
+     "seated leg curl",
+     "mk/seated-leg-curl"
+    ],
+    [
+     "lying leg curl",
+     "mk/lying-leg-curl"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "quads",
+   "sets": "2 × 4–8",
+   "anatomy": "quads",
+   "options": [
+    [
+     "leg extension",
+     "mk/leg-extension"
+    ]
+   ],
+   "note": "pause at the top."
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "adductors",
+   "sets": "2 × 4–8",
+   "anatomy": "adductors",
+   "options": [
+    [
+     "adductor machine",
+     "mk/adductor"
+    ]
+   ],
+   "note": "slow on the way out."
+  },
+  {
+   "type": "pick",
+   "n": 5,
+   "muscle": "glutes",
+   "sets": "2 × 4–8",
+   "anatomy": "glutes",
+   "options": [
+    [
+     "hip thrust",
+     "mk/hip-thrust"
+    ],
+    [
+     "glute bridge",
+     "mk/glute-bridge"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  }
+ ]
+}
