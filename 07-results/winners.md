@@ -1,5 +1,10 @@
 # Winners
 
+## 27 Dec 2026 (founder screenshots 28 Dec, 16:03)
+- **"the science of the perfect upper day" (pick 1 per slide, graphite mascot)** — @earndapp, **1,743 views** (~3× the ~585 median; first post over 1.5× since 18 Dec). Remake ×5 over two weeks (rule 1): Upper B, Lower B, then arms/shoulders, full-body, the "2-day" version. Same skeleton, new exercises and wording, cover "the science of the / perfect X day".
+- "the science of the perfect lower day" — @earndapp, 592 (at median).
+- Ryo "every set to failure. read this." — 730 (1.25× median); calf ranking ~690.
+
 ## Week of 1–7 Nov 2026 (approved by founder 2026-11-08; source 07-results/weekly-review-2026-11-08.md)
 - **"the upper day behind EARND. save it for your next session"** — @earndapp edu slideshow (full workout-day template), 512–515 views, 10–12 saves. Milk: one post per day of the split, plus "lower day" (518 views, 9 saves).
 - **"if you can only train 4 days, steal this split"** — @earndapp edu slideshow, 540 views, 8 saves.
