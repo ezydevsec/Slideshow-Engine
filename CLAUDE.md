@@ -84,7 +84,7 @@ default_app_slide: 4
 - 2026-12-28 (founder: "from earndapp cut the episodes tag etc just make the content"; "have ryo copy earndapp poses"):
   - **IG @earnd_app reels: no episode tags.** No "EP. N" on screen, no "ep. N" in captions, no "more episodes / don't miss ep. N" on the end card: every reel stands alone. Inspiration accounts: @swoleboysclub, @linkinactionig, @dreamina.fit2 (Pixar-style 3D gym stories: disrespect → calm underdog → reveal → the line flips). Still storyboard-first, credits quoted.
   - **IG @ryolifts0 inspiration:** @leanbulkgod, @ab.maxx.app, @aestheticguyofficial (swipe notes 13/14/18/19 Dec).
-  - **Ryo's exercise poses = redrawn from the @earndapp mascot poses** (`01-app/brand/movekit-poses/ryo/`, 28 Dec; old ones in `ryo/old/`). Use `mk/<name>` in rank.json.
+  - **Ryo's poses = his original drawings again** (founder 28 Dec, later: "bring back ryos format, those movekit poses r low quality"): `01-app/brand/earnie-v3/<name>.png` (plain names in rank.json, no `mk/`). The MoveKit-style Ryo redraws in `01-app/brand/movekit-poses/ryo/` are retired; don't use them.
 
 - 2026-12-27 night (founder decisions):
   - **IG drama goes storyboard-first from the next episode** (founder 27 Dec, after @VadimStrizheus's post: "Today's is fine we'll try it tmr"): ~8 storyboard stills of Sam and Brody (~1 credit each, shown to the founder first), then 6 Kling 3.0 std 5 s 9:16 clips at 7.5 credits each, with ElevenLabs voices + our music bed added in compose. About 55 credits an episode instead of 210 for one Seedance take. Same 30 s and the same story beats. Every clip gets the frame check; the generated phone screen is still covered by a real app screen. Build it Mon 28 Dec, quote first. Ep. 11 tonight stays on Seedance.

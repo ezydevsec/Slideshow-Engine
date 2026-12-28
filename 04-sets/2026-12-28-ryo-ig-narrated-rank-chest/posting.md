@@ -1,6 +1,6 @@
 # @ryolifts0 · Instagram reel · Mon 28 Dec 00:50 UK (night of Mon → Tue) · 2026-12-28-ryo-ig-narrated-rank-chest
 
-Status: **built; moved to Tue 29 Dec 00:50 (28 Dec: the arms reel took tonight). Cards still use the old Ryo poses: re-render with the new ones before posting.**
+Status: **built; moved to Tue 29 Dec 00:50 (28 Dec: the arms reel took tonight). Uses Ryo's original drawings (founder 28 Dec: MoveKit-style poses retired), so it ships as built.**
 
 - Upload: `rank-chest-narrated.mp4` (24.5 s), cover `cover.jpg`
 - **Caption:** ranking every chest exercise. sorry, bench fans. where would you put yours? 👇 #chestday #chest #gymtok #gymtips #tierlist

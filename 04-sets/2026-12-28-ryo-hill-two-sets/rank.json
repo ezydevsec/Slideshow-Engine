@@ -78,7 +78,7 @@
    "type": "card",
    "tier": "S",
    "name": "2 hard sets",
-   "pose": "mk/preacher-curl",
+   "pose": "preacher-curl",
    "line": "4–8 reps, 1 left in the tank. then rest 2–3 min.",
    "n": "1 of 3"
   },
@@ -86,7 +86,7 @@
    "type": "card",
    "tier": "B",
    "name": "5 easy sets",
-   "pose": "mk/pec-deck",
+   "pose": "pec-deck",
    "line": "lots of sets, none of them hard. that's junk volume.",
    "n": "2 of 3"
   },

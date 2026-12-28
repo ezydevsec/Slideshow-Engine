@@ -28,11 +28,11 @@
      [
       [
        "chest press",
-       "mk/chest-press"
+       "chest-press"
       ],
       [
-       "lat pulldown",
-       "mk/lat-pulldown"
+       "pulldown",
+       "pulldown"
       ]
      ]
     ],
@@ -40,12 +40,12 @@
      "2",
      [
       [
-       "chest-supported row",
-       "mk/chest-supported-row"
+       "single-arm row",
+       "single-arm-row"
       ],
       [
        "lateral raise",
-       "mk/lateral-raise"
+       "lateral-raise"
       ]
      ]
     ],
@@ -54,11 +54,11 @@
      [
       [
        "preacher curl",
-       "mk/preacher-curl"
+       "preacher-curl"
       ],
       [
        "pushdown",
-       "mk/pushdown"
+       "pushdown"
       ]
      ]
     ]
@@ -81,8 +81,8 @@
   {
    "type": "card",
    "tier": "?",
-   "name": "chest-supported row",
-   "pose": "mk/chest-supported-row",
+   "name": "single-arm row",
+   "pose": "single-arm-row",
    "line": "the pulldown makes it wide. the row makes it thick. most upper days skip it.",
    "n": "most missed #1"
   },
@@ -90,7 +90,7 @@
    "type": "card",
    "tier": "?",
    "name": "lateral raise",
-   "pose": "mk/lateral-raise",
+   "pose": "lateral-raise",
    "line": "presses train the front of the shoulder. the sides need their own move.",
    "n": "most missed #2"
   },
@@ -98,7 +98,7 @@
    "type": "card",
    "tier": "?",
    "name": "pushdown",
-   "pose": "mk/pushdown",
+   "pose": "pushdown",
    "line": "triceps are most of your upper arm. curls alone don't cover it.",
    "n": "most missed #3"
   }

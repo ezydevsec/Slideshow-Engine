@@ -114,12 +114,12 @@
    "moves": [
     [
      "chest press",
-     "mk/chest-press",
+     "chest-press",
      "2 × 4–8"
     ],
     [
      "pec deck",
-     "mk/pec-deck",
+     "pec-deck",
      "2 × 4–8"
     ]
    ]
@@ -129,22 +129,22 @@
    "name": "back",
    "count": "3",
    "unit": "exercises",
-   "line": "pull down for width, row for thickness, pullover for the lats.",
+   "line": "pull down for width, row for thickness, straight-arm for the lats.",
    "n": "2 of 7",
    "moves": [
     [
-     "lat pulldown",
-     "mk/lat-pulldown",
+     "pulldown",
+     "pulldown",
      "2 × 4–8"
     ],
     [
-     "chest-supported row",
-     "mk/chest-supported-row",
+     "single-arm row",
+     "single-arm-row",
      "2 × 4–8"
     ],
     [
-     "pullover",
-     "mk/cable-pullover",
+     "straight-arm pulldown",
+     "straight-arm-pulldown",
      "2 × 4–8"
     ]
    ]
@@ -159,12 +159,12 @@
    "moves": [
     [
      "shoulder press",
-     "mk/machine-shoulder-press",
+     "shoulder-press",
      "2 × 4–8"
     ],
     [
      "lateral raise",
-     "mk/lateral-raise",
+     "lateral-raise",
      "2 × 4–8"
     ]
    ]
@@ -179,12 +179,12 @@
    "moves": [
     [
      "preacher curl",
-     "mk/preacher-curl",
+     "preacher-curl",
      "2 × 4–8"
     ],
     [
      "hammer curl",
-     "mk/hammer-curl",
+     "hammer-curl",
      "2 × 4–8"
     ]
    ]
@@ -199,12 +199,12 @@
    "moves": [
     [
      "pushdown",
-     "mk/pushdown",
+     "pushdown",
      "2 × 4–8"
     ],
     [
      "overhead extension",
-     "mk/overhead-extension",
+     "overhead-extension",
      "2 × 4–8"
     ]
    ]
@@ -218,13 +218,13 @@
    "n": "6 of 7",
    "moves": [
     [
-     "pendulum squat",
-     "mk/pendulum-squat",
+     "hack squat",
+     "hack-squat",
      "2 × 4–8"
     ],
     [
      "leg extension",
-     "mk/leg-extension",
+     "leg-extension",
      "2 × 4–8"
     ]
    ]
@@ -239,12 +239,12 @@
    "moves": [
     [
      "leg curl",
-     "mk/seated-leg-curl",
+     "seated-leg-curl",
      "2 × 4–8"
     ],
     [
      "rdl",
-     "mk/rdl",
+     "romanian-deadlift",
      "2 × 4–8"
     ]
    ]
