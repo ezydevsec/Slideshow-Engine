@@ -1,3 +1,5 @@
+> Superseded in parts by `hormozi-100m-plan-2026-12-28.md`: founder picked **20% off** (not 30%), list starts Tue 29 Dec.
+
 # EARND Founding Creator offer (Hormozi Grand Slam Offer, $0 upfront)
 
 Founder 28 Dec: "I need a 100m from alex hormozi offer for those creators, but i cannot afford to pay upfront."
