@@ -113,5 +113,16 @@ Rule from the paste (already ours): the app goes on slide 3 or 4, never slide 1.
 | 16 | if you're still doing ___, read this | if you're still taking every set to failure, read this | Ryo |
 | 17 | ranking ___ from worst to best | ranking every chest exercise from worst to best (Ryo's series) | Ryo |
 
+**Status 28 Dec (founder re-sent the list):** used so far: #1 (@ezyxbt 27 Dec), #3 (@ezyxbt 27 Dec), #11 (Ryo 28 Dec), #16 (Ryo 27 Dec), #17 (Ryo's ranking series). **#2, #5, #8, #12 never went out**: they sat on the @earndapp checklist sets, which were cut on 27 Dec, so they stay untested. They now go on the "perfect X day" body instead.
+Schedule (1 of each account's 2 daily slideshows; the other slot keeps its proven format):
+| day | @earndapp (perfect-X-day body) | @ezyxbt | Ryo |
+|---|---|---|---|
+| Wed 30 Dec | #5 if you're over 25, stop doing 5 sets of everything | #9 the plateau nobody warned me about | #6-style: nobody tells you this about junk volume (ranking) |
+| Thu 31 Dec | #8 stop scrolling if you've used the same weights since summer | #13 what nobody tells you after 6 months of lifting | #17 ranking every leg exercise from worst to best |
+| Fri 1 Jan | #2 POV: you finally know what to lift on every set | #14 how i went from guessing my weights to knowing them, without a coach | #11 a hill i'll die on: machines build more muscle than you think |
+| Sat 2 Jan | #12 signs you need to add weight | #10 things that got me unstuck on bench | #16 if you're still doing 5 exercises for biceps, read this |
+| Sun 3 Jan | #15 the laziest way to track your lifts | #7 day 1 vs day 30 of writing down every set | #17 ranking every shoulder exercise from worst to best |
+Judged at the Mon 4 Jan stats pull on day-1 views vs each account's median, saves ÷ views as the tiebreak. Tue 29 Dec is already built ("how many exercises", "which one is missing", "first workout of 2027").
+
 ## Hook bank: 15 templates from @ThisathKR's masterclass (27 Dec 2026)
 Full table with EARND lines: `02-research/swipe/2026-12-27-founder-paste-thisath-hooks-masterclass.md`. Cover check from now on: each slide 1 hits 2 of the 3 Cs (callout · credibility · curiosity); slide 2 carries the payoff + one re-hook line to slide 3. Weekly slots split 70% proven / 20% borrowed from other niches / 10% wild.
