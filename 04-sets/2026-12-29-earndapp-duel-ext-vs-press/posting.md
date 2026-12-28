@@ -6,7 +6,7 @@
 - **Upload:** `ext-vs-press.mp4` (40.6 s, 1080×1920, narrated, real EARNED screen + App Store card at the end). Cover: `cover.jpg`.
 - **Format:** X-ray narrated study duel (@gaingoat 1.55M IG, @dialedlift 2.3M / 1.3M TT). Our words, @earndapp palette (lime only), voice Marcus.
 - **Study (abstract read 28 Dec via Europe PMC):** Kinoshita, Maeo et al. 2026, "Hypertrophic Effects of Single- versus Multi-Joint Exercise", PMID 41630124. 17 untrained adults, one leg on each machine, 5 × 10 at 70% 1RM, 2×/week, 12 weeks, MRI. Whole quad +7.1% vs +4.9% (comparable). Rectus femoris +13.2% vs +1.1%. Only the leg press grew the gluteus maximus (+15.4%) and the adductor magnus (+6.2%); the leg extension didn't significantly change them (shown as "NOT SIGNIFICANT", not 0).
-- **Credits:** 12 (6 stills incl. 2 redos + 1 glow edit at 1.5, voice 1.5). Stills only, all motion is code zoom/pan.
+- **Credits:** ~17 in total. v1: 12 (stills + voice). Cleaner v2 (founder 28 Dec: "make the cleaner version first"; "use the best quality models all the time"): ~5 (one master figure + leg press + 2 pixel-aligned glow edits, Nano Banana 3 at 2k, high thinking; the voice is reused). Built by `compose2.py` (v1 = `compose.py`, stills in `hf/`). One consistent figure, glow fades on, big counting numbers, no boxes.
 - **AI label:** ON (figures from an image model, AI narrator).
 - **Frame check (1 fps, 28 Dec):** passed. Leg extension shown as a seated leg extension the whole time, leg press as a 45° sled press; the glow is on the rectus femoris for the extension and the glutes for the press; every number matches the abstract.
 
