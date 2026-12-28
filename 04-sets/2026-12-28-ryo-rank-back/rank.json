@@ -8,13 +8,13 @@
  "post_at": "16:40",
  "hook_type": "ranking every X. sorry, Y fans. (hook bank #17)",
  "cover_style": "ranking card cover",
- "caption": "ranking every back exercise. sorry, deadlift fans. where would you put yours? 👇 #backday #lats #gymtok #gymtips #tierlist",
+ "caption": "ranking every back exercise. sorry, rdl fans. where would you put yours? 👇 #backday #lats #gymtok #gymtips #tierlist",
  "slides": [
   {
    "type": "cover",
    "kicker": "ranking every",
    "title": "back exercise.",
-   "sorry": "sorry, deadlift fans.",
+   "sorry": "sorry, rdl fans.",
    "pose": "cover-arms-crossed"
   },
   {
@@ -26,12 +26,12 @@
      "S",
      [
       [
-       "pulldown",
-       "pulldown"
+       "lat pulldown",
+       "mk/lat-pulldown"
       ],
       [
-       "single-arm row",
-       "single-arm-row"
+       "seated cable row",
+       "mk/seated-cable-row"
       ]
      ]
     ],
@@ -40,11 +40,11 @@
      [
       [
        "pull-up",
-       "pull-up"
+       "mk/pull-up"
       ],
       [
-       "reverse fly",
-       "reverse-fly"
+       "chest-supported row",
+       "mk/chest-supported-row"
       ]
      ]
     ],
@@ -53,7 +53,7 @@
      [
       [
        "straight-arm pulldown",
-       "straight-arm-pulldown"
+       "mk/cable-pullover"
       ]
      ]
     ],
@@ -61,8 +61,8 @@
      "C",
      [
       [
-       "deadlift (for back size)",
-       "deadlift"
+       "rdl (for back size)",
+       "mk/rdl"
       ]
      ]
     ]
@@ -85,33 +85,33 @@
   {
    "type": "card",
    "tier": "S",
-   "name": "pulldown",
-   "pose": "pulldown",
+   "name": "lat pulldown",
+   "pose": "mk/lat-pulldown",
    "line": "easy to load, easy to add a rep every week.",
    "n": "1 of 4"
   },
   {
    "type": "card",
    "tier": "S",
-   "name": "single-arm row",
-   "pose": "single-arm-row",
-   "line": "long stretch, one side at a time.",
+   "name": "seated cable row",
+   "pose": "mk/seated-cable-row",
+   "line": "full stretch forward, elbows back past the ribs.",
    "n": "2 of 4"
   },
   {
    "type": "card",
    "tier": "A",
    "name": "pull-up",
-   "pose": "pull-up",
+   "pose": "mk/pull-up",
    "line": "great, until you can't add weight cleanly.",
    "n": "3 of 4"
   },
   {
    "type": "card",
    "tier": "C",
-   "name": "deadlift",
-   "pose": "deadlift",
-   "line": "great lift. hard to recover from as a back builder.",
+   "name": "rdl",
+   "pose": "mk/rdl",
+   "line": "great hinge. a hamstring lift more than a back builder.",
    "n": "4 of 4"
   }
  ]
