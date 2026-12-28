@@ -193,7 +193,7 @@ def render(s):
         return img
     if t == "cta":
         img = photo_bg(s["photo"], dim=0.35)
-        y = native_text(img, s["text"], 70, int(H * 0.45))
+        y = native_text(img, s["text"], 70, int(H * s.get("text_y", 0.45)))
         if s.get("sub"): native_text(img, s["sub"], 44, y + 70, font=SEMI)
         return img
     raise ValueError(t)

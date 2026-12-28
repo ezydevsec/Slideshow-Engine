@@ -17,10 +17,16 @@
   {
    "type": "cover",
    "photo": {
-    "file": "p012.jpg",
+    "file": "f21.jpg",
     "focus": [
      0.5,
      0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
     ]
    },
    "hook": "i added 20 kg to my bench in a year. then i stopped writing it down.",
@@ -31,10 +37,16 @@
   {
    "type": "list",
    "photo": {
-    "file": "p042.jpg",
+    "file": "f18.jpg",
     "focus": [
      0.5,
      0.45
+    ],
+    "crop": [
+     0.08,
+     0.0,
+     0.8,
+     1.0
     ]
    },
    "title": "my bench stalled",
@@ -48,10 +60,16 @@
   {
    "type": "tip",
    "photo": {
-    "file": "p010.jpg",
+    "file": "f17.jpg",
     "focus": [
      0.5,
-     0.4
+     0.45
+    ],
+    "crop": [
+     0.03,
+     0.05,
+     0.7,
+     1.0
     ]
    },
    "label": "what i was missing",
@@ -69,10 +87,16 @@
   {
    "type": "list",
    "photo": {
-    "file": "p104.jpg",
+    "file": "f22.jpg",
     "focus": [
      0.5,
      0.45
+    ],
+    "crop": [
+     0.4,
+     0.0,
+     1.0,
+     1.0
     ]
    },
    "title": "if you're stuck too",
@@ -85,14 +109,15 @@
   {
    "type": "cta",
    "photo": {
-    "file": "p053.jpg",
+    "file": "f19.jpg",
     "focus": [
      0.5,
      0.45
     ]
    },
    "text": "no number, no progress.",
-   "sub": ""
+   "sub": "",
+   "text_y": 0.2
   }
  ]
 }

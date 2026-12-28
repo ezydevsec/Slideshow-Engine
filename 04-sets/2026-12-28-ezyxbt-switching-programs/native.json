@@ -17,7 +17,7 @@
   {
    "type": "cover",
    "photo": {
-    "file": "p015.jpg",
+    "file": "f02.jpg",
     "focus": [
      0.5,
      0.45
@@ -31,9 +31,9 @@
   {
    "type": "list",
    "photo": {
-    "file": "p045.jpg",
+    "file": "f10.jpg",
     "focus": [
-     0.5,
+     0.35,
      0.45
     ]
    },
@@ -48,10 +48,10 @@
   {
    "type": "tip",
    "photo": {
-    "file": "p085.jpg",
+    "file": "f09.jpg",
     "focus": [
-     0.5,
-     0.4
+     0.35,
+     0.45
     ]
    },
    "label": "what fixed it",
@@ -69,9 +69,9 @@
   {
    "type": "list",
    "photo": {
-    "file": "p121.jpg",
+    "file": "f05.jpg",
     "focus": [
-     0.5,
+     0.55,
      0.45
     ]
    },
@@ -85,14 +85,15 @@
   {
    "type": "cta",
    "photo": {
-    "file": "p090.jpg",
+    "file": "f11.jpg",
     "focus": [
      0.5,
      0.45
     ]
    },
    "text": "same plan. heavier weights.",
-   "sub": ""
+   "sub": "",
+   "text_y": 0.09
   }
  ]
 }
