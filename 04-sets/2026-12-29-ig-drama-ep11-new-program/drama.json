@@ -1,5 +1,5 @@
 {
- "out": "ep11-new-program.mp4",
+ "out": "new-program.mp4",
  "caption_y": 0.6,
  "segments": [
   {
@@ -19,13 +19,6 @@
    "t0": 0.0,
    "t1": 3.4,
    "size": 64
-  },
-  {
-   "text": "EP. 11",
-   "t0": 0.0,
-   "t1": 3.4,
-   "size": 44,
-   "y": 170
   },
   {
    "text": "12 WEEKS LATER",
