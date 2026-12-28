@@ -1,0 +1,253 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Tue 29 Dec",
+ "set_id": "2026-12-29-ryo-exercises-per-muscle",
+ "post_at": "16:40",
+ "format_source": "@bluebro.fit 'how many exercises every muscle actually needs' slideshow, 122.7K (17.6x its median), 24 Dec; trend scan 28 Dec",
+ "hook_type": "how many X do you actually need",
+ "cover_style": "ranking card cover",
+ "caption": "how many exercises every muscle actually needs. it's less than you think. how many are you doing? 👇 #hypertrophy #gymtips #workoutplan #gymtok #musclebuilding",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "how many exercises",
+   "title": "every muscle actually needs.",
+   "sorry": "less than you think.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the whole week",
+   "sub": "exercises per muscle. 2 hard sets each.",
+   "rows": [
+    [
+     "3",
+     [
+      [
+       "back",
+       null
+      ],
+      [
+       "hamstrings",
+       null
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "chest",
+       null
+      ],
+      [
+       "shoulders",
+       null
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "biceps",
+       null
+      ],
+      [
+       "triceps",
+       null
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "quads",
+       null
+      ],
+      [
+       "glutes",
+       null
+      ]
+     ]
+    ],
+    [
+     "1",
+     [
+      [
+       "calves",
+       null
+      ],
+      [
+       "adductors",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets each.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "chest",
+   "count": "2",
+   "unit": "exercises",
+   "line": "one press, one fly. that's it.",
+   "n": "1 of 7",
+   "moves": [
+    [
+     "chest press",
+     "mk/chest-press",
+     "2 × 4–8"
+    ],
+    [
+     "pec deck",
+     "mk/pec-deck",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "back",
+   "count": "3",
+   "unit": "exercises",
+   "line": "pull down for width, row for thickness, pullover for the lats.",
+   "n": "2 of 7",
+   "moves": [
+    [
+     "lat pulldown",
+     "mk/lat-pulldown",
+     "2 × 4–8"
+    ],
+    [
+     "chest-supported row",
+     "mk/chest-supported-row",
+     "2 × 4–8"
+    ],
+    [
+     "pullover",
+     "mk/cable-pullover",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "shoulders",
+   "count": "2",
+   "unit": "exercises",
+   "line": "the press hits the front. raises hit the sides.",
+   "n": "3 of 7",
+   "moves": [
+    [
+     "shoulder press",
+     "mk/machine-shoulder-press",
+     "2 × 4–8"
+    ],
+    [
+     "lateral raise",
+     "mk/lateral-raise",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "biceps",
+   "count": "2",
+   "unit": "exercises",
+   "line": "one with the arm in front, one with the thumbs up.",
+   "n": "4 of 7",
+   "moves": [
+    [
+     "preacher curl",
+     "mk/preacher-curl",
+     "2 × 4–8"
+    ],
+    [
+     "hammer curl",
+     "mk/hammer-curl",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "triceps",
+   "count": "2",
+   "unit": "exercises",
+   "line": "one pushdown, one overhead for the long head.",
+   "n": "5 of 7",
+   "moves": [
+    [
+     "pushdown",
+     "mk/pushdown",
+     "2 × 4–8"
+    ],
+    [
+     "overhead extension",
+     "mk/overhead-extension",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "quads",
+   "count": "2",
+   "unit": "exercises",
+   "line": "one squat pattern, one extension.",
+   "n": "6 of 7",
+   "moves": [
+    [
+     "pendulum squat",
+     "mk/pendulum-squat",
+     "2 × 4–8"
+    ],
+    [
+     "leg extension",
+     "mk/leg-extension",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "hamstrings",
+   "count": "2",
+   "unit": "exercises",
+   "line": "one curl (bends the knee), one hinge (moves the hip).",
+   "n": "7 of 7",
+   "moves": [
+    [
+     "leg curl",
+     "mk/seated-leg-curl",
+     "2 × 4–8"
+    ],
+    [
+     "rdl",
+     "mk/rdl",
+     "2 × 4–8"
+    ]
+   ]
+  }
+ ]
+}

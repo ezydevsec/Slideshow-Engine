@@ -1,0 +1,107 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "ai_note": "real founder photos and real app screens, nothing generated",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Tue 29 Dec",
+ "format": "native photo slideshow; format from @aestheticguyofficial 'Your First Workout of 2027' (124.8K in ~9 h, 28 Dec, trend scan); founder voice, app + App Store card on slide 3",
+ "set_id": "2026-12-29-ezyxbt-first-workout-2027",
+ "post_at": "20:20",
+ "hook_type": "timely: first gym day of the year",
+ "cover_style": "C1 big hook top third over photo",
+ "caption": "first time in a gym this january? don't wing it. this is the exact first week i'd do 👇 save it for day 1 #newyeargym #gymforbeginners #gymtips #beginnerworkout #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f05.jpg",
+    "focus": [
+     0.55,
+     0.45
+    ]
+   },
+   "hook": "first time in a gym this january? do exactly this.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f10.jpg",
+    "focus": [
+     0.35,
+     0.45
+    ]
+   },
+   "title": "your first week",
+   "lines": [
+    "4 days: upper, lower, rest, upper, lower",
+    "5–6 machines a day",
+    "2 sets each, 4–8 reps",
+    "week 1 is practice: find your weights"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "the part everyone skips",
+   "text": "write down every set. next week you only beat it by one rep.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND to do that part for you.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f09.jpg",
+    "focus": [
+     0.35,
+     0.45
+    ]
+   },
+   "title": "day 1, upper",
+   "lines": [
+    "machine chest press",
+    "lat pulldown",
+    "chest-supported row",
+    "lateral raise",
+    "preacher curl + pushdown"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "f19.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "don't wing day 1.",
+   "sub": "",
+   "text_y": 0.2
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "status": "proposed Tue 29 Dec",
+ "set_id": "2026-12-29-ryo-missing-from-upper-day",
+ "post_at": "20:40",
+ "format_source": "@bluebro.fit 'which one of these is missing from your push day?' 203.4K (29x its median), 24 Dec; trend scan 28 Dec",
+ "hook_type": "which one is missing from your X day",
+ "cover_style": "ranking card cover",
+ "caption": "which one of these is missing from your upper day? be honest 👇 #upperbody #gymtips #workoutplan #gymtok #hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "which one is missing from",
+   "title": "your upper day?",
+   "sorry": "be honest.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "ryo's upper day",
+   "sub": "6 moves. 2 hard sets each. 4–8 reps.",
+   "rows": [
+    [
+     "1",
+     [
+      [
+       "chest press",
+       "mk/chest-press"
+      ],
+      [
+       "lat pulldown",
+       "mk/lat-pulldown"
+      ]
+     ]
+    ],
+    [
+     "2",
+     [
+      [
+       "chest-supported row",
+       "mk/chest-supported-row"
+      ],
+      [
+       "lateral raise",
+       "mk/lateral-raise"
+      ]
+     ]
+    ],
+    [
+     "3",
+     [
+      [
+       "preacher curl",
+       "mk/preacher-curl"
+      ],
+      [
+       "pushdown",
+       "mk/pushdown"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "6 moves. 2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "?",
+   "name": "chest-supported row",
+   "pose": "mk/chest-supported-row",
+   "line": "the pulldown makes it wide. the row makes it thick. most upper days skip it.",
+   "n": "most missed #1"
+  },
+  {
+   "type": "card",
+   "tier": "?",
+   "name": "lateral raise",
+   "pose": "mk/lateral-raise",
+   "line": "presses train the front of the shoulder. the sides need their own move.",
+   "n": "most missed #2"
+  },
+  {
+   "type": "card",
+   "tier": "?",
+   "name": "pushdown",
+   "pose": "mk/pushdown",
+   "line": "triceps are most of your upper arm. curls alone don't cover it.",
+   "n": "most missed #3"
+  }
+ ]
+}

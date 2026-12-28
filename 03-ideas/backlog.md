@@ -542,3 +542,11 @@ Reach is on the floor on all 3 TikTok accounts (day 5), so no format verdicts; k
 - **IG @earnd_app reels:** calves (built), + "the stretch rule: 4 muscles, 4 studies" (dialed.lift 305K angle, our words, verified numbers), + chest (upper vs mid).
 - **IG @ryolifts0 reels:** adductors (built), + "every leg muscle, explained" (workout.king38 8.2% saves), + "the perfect push day" narrated.
 - Parked for paused accounts: smarterchoicevs / sticktoit16 / neuronvisuals two-paths metaphors (@quiet.reps4).
+
+## Trend scan 28 Dec: working formats → versions
+- [built] Ryo TT Tue 29 Dec 16:40 · "how many exercises every muscle actually needs" (bluebro 122.7K) · `04-sets/2026-12-29-ryo-exercises-per-muscle`
+- [built] Ryo TT Tue 29 Dec 20:40 · "which one is missing from your upper day?" (bluebro 203.4K) · `04-sets/2026-12-29-ryo-missing-from-upper-day`
+- [built] @ezyxbt TT Tue 29 Dec 20:20 · "first time in a gym this january? do exactly this." (aestheticguy 124.8K in 9 h) · `04-sets/2026-12-29-ezyxbt-first-workout-2027`
+- [next] Ryo: "which one is missing from your lower day?" · "how many exercises your arms actually need"
+- [next] @earndapp: keep "perfect X day" (arrow 417.7K); next: perfect leg day remake with a new cover line "you don't need 10 exercises. cover these 6 jobs."
+- [watch] @earndapp "machine taken in january? swap it for this" (workitapp swap format 1.1M)

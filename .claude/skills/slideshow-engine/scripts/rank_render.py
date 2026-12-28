@@ -9,6 +9,9 @@ rank.json slides:
   {"type": "board", "title": "the full ranking", "rows": [["S", [["machine chest press", "chest-press"], ["incline db press", null]]], ...]}
   {"type": "app", "title": ["line 1", "line 2"], "shot": "01-app/assets/demos/one-tap-frame0.png", "crop": [0,0,1,1], "example": true}
   {"type": "card", "tier": "S", "name": "machine chest press", "pose": "chest-press", "line": "why, one line", "n": "1 of 3"}
+  {"type": "muscle", "name": "chest", "count": "2", "unit": "exercises", "line": "one press, one fly.", "n": "1 of 5",
+   "moves": [["machine chest press", "mk/chest-press", "2 × 4–8"], ["pec deck", "mk/pec-deck", "2 × 4–8"]]}
+     (@bluebro.fit "how many exercises every muscle actually needs", 122K, founder 28 Dec: "make a couple versions")
 Poses: 01-app/brand/earnie-v3/<pose>.png (white background, cut out by colour distance).
 """
 import json, os, sys
@@ -127,6 +130,30 @@ def card(s):
     return img
 
 
+def muscle(s):
+    img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
+    f = F(BL, 96); d.text((60, 56), s["name"], font=f, fill=INK)
+    if s.get("n"): fn = F(BO, 32); d.text((W - 60 - d.textlength(s["n"], font=fn), 80), s["n"], font=fn, fill=GREY)
+    y = 196; r = 74; cx = 60 + r
+    d.ellipse([cx - r, y, cx + r, y + 2 * r], fill=YEL)
+    fc = fit(d, s["count"], BL, 92, 2 * r - 20); bb = d.textbbox((0, 0), s["count"], font=fc)
+    d.text((cx - (bb[2] - bb[0]) / 2 - bb[0], y + r - (bb[3] - bb[1]) / 2 - bb[1]), s["count"], font=fc, fill=INK)
+    d.text((cx + r + 26, y + r - 30), s.get("unit", "exercises"), font=F(BO, 50), fill=INK)
+    fl = F(SE, 38); ly = y + 2 * r + 26
+    for i, ln in enumerate(wrap(d, "✓ " + s["line"], fl, W - 120)[:2]): d.text((60, ly + i * 48), ln, font=fl, fill=GREY)
+    mv = s["moves"]; top = ly + 2 * 48 + 30; n = len(mv); gap = 22; cw = (W - 120 - gap * (n - 1)) // n; ch = H - 50 - top
+    for k, (nm, pose, rx) in enumerate(mv):
+        x = 60 + k * (cw + gap)
+        d.rounded_rectangle([x, top, x + cw, top + ch], 26, fill=CARD, outline=LINE, width=2)
+        fn = fit(d, nm, BO, 36, cw - 30); fr = F(BL, 34)
+        ty = top + ch - 110
+        p = cutout(pose, (cw - 30, ty - top - 30)); img.paste(p, (x + (cw - p.width) // 2, ty - 12 - p.height), p)
+        d.text((x + (cw - d.textlength(nm, font=fn)) / 2, ty + 4), nm, font=fn, fill=INK)
+        tw = d.textlength(rx, font=fr); d.rounded_rectangle([x + (cw - tw) / 2 - 14, ty + 52, x + (cw + tw) / 2 + 14, ty + 96], 12, fill=YEL)
+        d.text((x + (cw - tw) / 2, ty + 54), rx, font=fr, fill=INK)
+    return img
+
+
 def render(set_dir):
     sp = json.load(open(os.path.join(set_dir, "rank.json")))
     import no_example; sp = no_example.strip(sp)  # founder 16 Dec: no "example" tags
@@ -134,7 +161,7 @@ def render(set_dir):
     for f_ in os.listdir(out): os.remove(os.path.join(out, f_))
     pages = []
     for n, s in enumerate(sp["slides"], 1):
-        img = {"cover": cover, "board": board, "app": app, "card": card}[s["type"]](s)
+        img = {"cover": cover, "board": board, "app": app, "card": card, "muscle": muscle}[s["type"]](s)
         img.save(os.path.join(out, f"slide-{n:02d}.jpg"), quality=93); pages.append(img)
     sh = Image.new("RGB", (len(pages) * 310, 400), (230, 230, 230))
     for i, p in enumerate(pages): sh.paste(p.resize((300, 375)), (5 + i * 310, 12))
