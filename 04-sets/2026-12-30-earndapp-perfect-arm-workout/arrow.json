@@ -1,0 +1,127 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-earndapp-perfect-arm-workout",
+ "post_at": "16:00",
+ "format": "'perfect X day/workout' pick-1 list: @arrowfitnessapp 418K + 65K (back+biceps), @power.rap 925K, @maryaberdeen 741K, @fitness_room1 233K (scan 28 Dec); our own 1,745",
+ "hook_type": "the science of the perfect X",
+ "cover_style": "mascot cover",
+ "caption": "the perfect arm workout: 4 exercises, 2 hard sets each, 2 on each upper day. how many arm exercises are you doing right now? 👇 #armday #biceps #triceps #gymtips #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the science of the",
+     false
+    ],
+    [
+     "perfect arm workout",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole workout",
+   "sub": "4 exercises. 2 on each upper day.",
+   "items": [
+    "preacher curl",
+    "hammer curl",
+    "overhead extension",
+    "pushdown"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "every set,",
+     false
+    ],
+    [
+     "already written.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "biceps",
+   "sets": "2 × 4–8",
+   "anatomy": "biceps",
+   "options": [
+    [
+     "preacher curl",
+     "mk/preacher-curl"
+    ],
+    [
+     "cable curl",
+     "mk/cable-curl"
+    ]
+   ],
+   "note": "arm in front of you. full stretch at the bottom."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "biceps + forearm",
+   "sets": "2 × 4–8",
+   "anatomy": "biceps",
+   "options": [
+    [
+     "hammer curl",
+     "mk/hammer-curl"
+    ]
+   ],
+   "note": "thumbs up. hits the brachialis too."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "triceps long head",
+   "sets": "2 × 4–8",
+   "anatomy": "triceps",
+   "options": [
+    [
+     "overhead extension",
+     "mk/overhead-extension"
+    ]
+   ],
+   "note": "arms overhead stretch the biggest head."
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "triceps",
+   "sets": "2 × 4–8",
+   "anatomy": "triceps",
+   "options": [
+    [
+     "pushdown",
+     "mk/pushdown"
+    ]
+   ],
+   "note": "elbows pinned. both sets hit 8 → add weight."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-earndapp-perfect-back-workout",
+ "post_at": "20:00",
+ "format": "'perfect X day/workout' pick-1 list: @arrowfitnessapp 418K + 65K (back+biceps), @power.rap 925K, @maryaberdeen 741K, @fitness_room1 233K (scan 28 Dec); our own 1,745",
+ "hook_type": "the science of the perfect X",
+ "cover_style": "mascot cover",
+ "caption": "the perfect back workout. 4 exercises, 2 hard sets each, pick 1 per slide. #backday #lats #gymtips #hypertrophy #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the science of the",
+     false
+    ],
+    [
+     "perfect back workout",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "thinking"
+  },
+  {
+   "type": "structure",
+   "title": "the whole workout",
+   "sub": "4 exercises. 2 hard sets each.",
+   "items": [
+    "lat pulldown",
+    "chest-supported row",
+    "cable pullover",
+    "shrug"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "lats",
+   "sets": "2 × 4–8",
+   "anatomy": "lats",
+   "options": [
+    [
+     "lat pulldown",
+     "mk/lat-pulldown"
+    ],
+    [
+     "pull-up",
+     "mk/pull-up"
+    ]
+   ],
+   "note": "pull to the upper chest. control it up."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "upper back",
+   "sets": "2 × 4–8",
+   "anatomy": "upper-back",
+   "options": [
+    [
+     "chest-supported row",
+     "mk/chest-supported-row"
+    ],
+    [
+     "seated cable row",
+     "mk/seated-cable-row"
+    ]
+   ],
+   "note": "chest on the pad. squeeze the shoulder blades."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "lats (stretch)",
+   "sets": "2 × 4–8",
+   "anatomy": "lats",
+   "options": [
+    [
+     "cable pullover",
+     "mk/cable-pullover"
+    ]
+   ],
+   "note": "arms almost straight. feel the lats pull."
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "traps",
+   "sets": "2 × 4–8",
+   "anatomy": "traps",
+   "options": [
+    [
+     "dumbbell shrug",
+     "mk/shrug"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "every set,",
+     false
+    ],
+    [
+     "already written.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  }
+ ]
+}

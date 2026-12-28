@@ -1,0 +1,108 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-ryo-rank-quads",
+ "post_at": "16:40",
+ "format_source": "exercise ranking / tier list: @j.magnuson 355K, @henryistiny 135K, @coachdjango_ 122K + @arrowfitnessapp/@bluebro.fit slideshows",
+ "hook_type": "ranking every X + curiosity line (audit 28 Dec: no 'sorry X fans')",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every quad exercise. #1 isn't the squat. how many quad exercises are on your leg day? 👇 #legday #quads #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "quad exercise.",
+   "sorry": "#1 isn't the squat.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. screenshot it.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "hack squat",
+       "hack-squat"
+      ],
+      [
+       "leg extension",
+       "leg-extension"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "leg press",
+       "leg-press"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "split squat",
+       "split-squat"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "hack squat",
+   "pose": "hack-squat",
+   "line": "deep, stable, easy to add weight.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "leg extension",
+   "pose": "leg-extension",
+   "line": "top of the thigh: +13% vs +1% on the leg press (2026 MRI study).",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "leg press",
+   "pose": "leg-press",
+   "line": "whole quads + glutes. the top of the thigh barely grew.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "B",
+   "name": "split squat",
+   "pose": "split-squat",
+   "line": "works, but balance limits the load.",
+   "n": "4 of 4"
+  }
+ ]
+}

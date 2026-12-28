@@ -1,0 +1,108 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-ryo-rank-hamstrings",
+ "post_at": "20:40",
+ "format_source": "exercise ranking / tier list: @j.magnuson 355K, @henryistiny 135K, @coachdjango_ 122K + @arrowfitnessapp/@bluebro.fit slideshows",
+ "hook_type": "ranking every X + curiosity line (audit 28 Dec: no 'sorry X fans')",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every hamstring exercise. seated beats lying. #legday #hamstrings #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "hamstring exercise.",
+   "sorry": "seated beats lying.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. screenshot it.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "seated leg curl",
+       "seated-leg-curl"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "romanian deadlift",
+       "romanian-deadlift"
+      ],
+      [
+       "lying leg curl",
+       "lying-leg-curl"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "good morning",
+       "good-morning"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "seated leg curl",
+   "pose": "seated-leg-curl",
+   "line": "hips bent = hamstrings stretched. it grew more than lying curls in a 2021 study.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "romanian deadlift",
+   "pose": "romanian-deadlift",
+   "line": "the hinge. hips back, bar close.",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "lying leg curl",
+   "pose": "lying-leg-curl",
+   "line": "good, just less stretch than seated.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "good morning",
+   "pose": "good-morning",
+   "line": "hard to load and hard to beat week to week.",
+   "n": "4 of 4"
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  }
+ ]
+}

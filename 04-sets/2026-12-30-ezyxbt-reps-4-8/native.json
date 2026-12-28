@@ -1,0 +1,104 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Wed 30 Dec",
+ "format": "sets/reps debate: @j.magnuson 355K ('ranking sets and reps'), @mr4x4_ 1.5M, @evan.lawton.fitness 139K, @trstnn.lifts 47K (scan 28 Dec)",
+ "set_id": "2026-12-30-ezyxbt-reps-4-8",
+ "post_at": "20:20",
+ "hook_type": "viral structure, founder voice",
+ "cover_style": "native photo hook",
+ "caption": "how many reps i actually do: 4–8 on every exercise. here's why. #gymtips #hypertrophy #progressiveoverload #gymtok #repranges",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f09.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "how many reps should you actually do?",
+   "sub": "(i do 4–8)",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f06.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why 4–8",
+   "lines": [
+    "heavy enough that 8 is hard",
+    "light enough for clean form",
+    "about 1 rep left in the tank",
+    "same range on every exercise"
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f22.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "how it moves",
+   "lines": [
+    "both sets hit 8 → add weight",
+    "back to about 5 reps, climb again"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "f04.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "4 to 8. every exercise. every week.",
+   "sub": "",
+   "text_y": 0.2
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "the part i built",
+   "text": "the target for every set, so i know when i've earned more weight.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "that's why i built EARND.",
+   "store_card": true
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Wed 30 Dec",
+ "format": "leg-day routine list: @power.rap 925K, @maryaberdeen 741K, @trstnn.lifts 372K, @jessicabickling 318K, @fitness_room1 233K (scan 28 Dec)",
+ "set_id": "2026-12-30-ezyxbt-my-leg-day",
+ "post_at": "16:20",
+ "hook_type": "viral structure, founder voice",
+ "cover_style": "native photo hook",
+ "caption": "my leg day. 5 exercises, 2 hard sets each, calves first. how many exercises are on yours? 👇 #legday #gymtips #hypertrophy #gymtok #workoutplan",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f18.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "my leg day. 5 exercises. calves first.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f06.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "my leg day",
+   "lines": [
+    "calf press",
+    "seated leg curl",
+    "leg extension",
+    "adductor machine",
+    "hip thrust"
+   ],
+   "note": "every exercise: 2 × 4–8"
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "how i run it",
+   "text": "last week's numbers on every set, and the one to beat today.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f17.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why calves first",
+   "lines": [
+    "they get skipped when you're tired",
+    "3–5 s stretch at the bottom"
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f12.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the rule",
+   "lines": [
+    "both sets hit 8 clean reps → add weight",
+    "miss it → same weight next week"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "f07.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "same 5 every week. only the weight moves.",
+   "sub": "",
+   "text_y": 0.2
+  }
+ ]
+}
