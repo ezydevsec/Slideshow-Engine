@@ -1,0 +1,35 @@
+{
+ "out": "one-plate.mp4",
+ "music": "audio/music.mp3",
+ "music_db": -19,
+ "caption_y": 0.66,
+ "segments": [
+  {"clip": "hf/c1.mp4", "dur": 3.8, "voice": "voice/t1.mp3"},
+  {"clip": "hf/z2.mp4", "dur": 2.4, "voice": "voice/t2.mp3"},
+  {"clip": "hf/c3.mp4", "dur": 3.4, "voice": "voice/t3.mp3"},
+  {"clip": "hf/z4.mp4", "dur": 2.6, "voice": "voice/t4.mp3"},
+  {"clip": "hf/c5.mp4", "dur": 3.4, "voice": "voice/t5.mp3"},
+  {"clip": "hf/c6.mp4", "dur": 4.0, "title": "12 WEEKS LATER"},
+  {"clip": "hf/c7.mp4", "dur": 4.0, "start": 0.8, "voice": "voice/t7p.mp3"},
+  {"clip": "hf/c8.mp4", "dur": 3.4, "voice": "voice/t8.mp3"},
+  {"image": "hf/card.png", "dur": 3.0}
+ ],
+ "overlays": [
+  {"text": "HE LAUGHED AT ONE PLATE.", "t0": 0.0, "t1": 3.0, "size": 68},
+  {"image": "01-app/assets/demos/lock-screen-frame0.png", "t0": 6.5, "t1": 9.6, "w": 0.6, "h": 0.6},
+  {"image": "01-app/assets/demos/earned-card.png", "t0": 13.6, "t1": 15.6, "w": 0.7, "h": 0.6}
+ ],
+ "captions": [
+  [0.2, 1.5, "One plate?"],
+  [1.5, 3.1, "At your age?"],
+  [4.0, 5.7, "See you in the kids' section."],
+  [6.4, 7.9, "Dad. Eight reps.", 0.08],
+  [7.9, 9.4, "Then it goes up.", 0.08],
+  [10.0, 11.0, "Seven..."],
+  [11.0, 12.2, "eight!"],
+  [12.4, 13.6, "Earned it."],
+  [21.2, 23.6, "...one plate, huh."],
+  [23.8, 24.6, "Told you."],
+  [24.6, 25.8, "It goes up."]
+ ]
+}
