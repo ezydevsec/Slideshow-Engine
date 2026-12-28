@@ -1,0 +1,160 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses (Higgsfield Seedream): AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Mon 28 Dec",
+ "set_id": "2026-12-28-earndapp-perfect-upper-b",
+ "post_at": "18:00",
+ "format": "'the perfect X day' pick-1 series (remake of the 1,743 winner), graphite mascot in MoveKit poses, app + App Store card on slide 3",
+ "hook_type": "the perfect ___ day (series skeleton)",
+ "cover_style": "C8 graphite mascot (2D comic), pointing",
+ "caption": "the perfect upper day, part 2. the other half of the week, 2 hard sets per exercise. pick 1 per slide and save it 👇 #upperbody #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the science of the",
+     false
+    ],
+    [
+     "perfect upper day 2",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole session",
+   "sub": "6 exercises. 2 hard sets each. that's it.",
+   "items": [
+    "shoulder press",
+    "pullover",
+    "shrug",
+    "chest fly",
+    "biceps",
+    "triceps"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "every session,",
+     false
+    ],
+    [
+     "already written.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "shoulders",
+   "sets": "2 × 4–8",
+   "anatomy": "delts",
+   "options": [
+    [
+     "machine shoulder press",
+     "mk/machine-shoulder-press"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "lats",
+   "sets": "2 × 4–8",
+   "anatomy": "lats",
+   "options": [
+    [
+     "cable pullover",
+     "mk/cable-pullover"
+    ]
+   ],
+   "note": "arms almost straight. feel the lats pull."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "traps",
+   "sets": "2 × 4–8",
+   "anatomy": "traps",
+   "options": [
+    [
+     "dumbbell shrug",
+     "mk/shrug"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "chest",
+   "sets": "2 × 4–8",
+   "anatomy": "chest",
+   "options": [
+    [
+     "pec deck",
+     "mk/pec-deck"
+    ],
+    [
+     "cable fly",
+     "mk/cable-fly"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 5,
+   "muscle": "biceps",
+   "sets": "2 × 4–8",
+   "anatomy": "biceps",
+   "options": [
+    [
+     "hammer curl",
+     "mk/hammer-curl"
+    ],
+    [
+     "preacher curl",
+     "mk/preacher-curl"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 6,
+   "muscle": "triceps",
+   "sets": "2 × 4–8",
+   "anatomy": "triceps",
+   "options": [
+    [
+     "overhead extension",
+     "mk/overhead-extension"
+    ],
+    [
+     "pushdown",
+     "mk/pushdown"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  }
+ ]
+}
