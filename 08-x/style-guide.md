@@ -497,3 +497,12 @@ Drafts:
 - "Soliciting engagements (such as 'let's connect') will make you ineligible for rev share." Never use it.
 - His best posts are dry, funny, real-life moments in one or two lines (returning the tree to Home Depot, a 19-year-old tuition refund), not lessons. Add one real, funny line from Ezy's life now and then. It only works if Ezy supplies the moment; never invent one.
 - "It takes 12 seconds to write a post." Volume is cheap; consistency is the edge.
+
+## Making replies Ezy's own (29 Dec 2026, after Nikita Bier's note on automated replies)
+- Read the post before replying. If you don't agree with or don't get the draft, skip it.
+- Say it the way you'd say it out loud. Swap words for your own.
+- Add one real detail only you have, where it fits: the gym, two jobs, the slideshows, the app.
+- Break the neat AI pattern. Drop mirrored lines like "x is y. z is w." and avoid starting every reply the same way.
+- Vary the length. Sometimes just "very nice", "this", or a question.
+- Typos and lowercase are fine.
+- From now on, briefs give a one-line angle with each draft, so Ezy can write his own reply instead.
