@@ -1,0 +1,125 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-earndapp-perfect-week",
+ "post_at": "20:00",
+ "format": "'perfect X day' pick-1: @arrowfitnessapp 419.5K (36×), 148.6K, 65.5K; @bluebro.fit push/leg day 224K / 39K; our 1,745. REA teardown 29 Dec: outliers promise the whole thing (0/10 single-muscle covers vs 6/10 in ordinary posts)",
+ "hook_type": "whole-session promise",
+ "cover_style": "mascot cover",
+ "caption": "the perfect week. 4 days, every muscle twice, 2 hard sets per exercise. #workoutsplit #upperlower #gymtips #hypertrophy #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the science of the",
+     false
+    ],
+    [
+     "perfect week",
+     true
+    ]
+   ],
+   "sub": "(4 days. every muscle twice.)",
+   "pose": "thinking"
+  },
+  {
+   "type": "structure",
+   "title": "the whole week",
+   "sub": "4 sessions. 2 hard sets per exercise.",
+   "items": [
+    "day 1 · upper A",
+    "day 2 · lower A",
+    "day 3 · rest",
+    "day 4 · upper B",
+    "day 5 · lower B",
+    "day 6–7 · rest"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "upper A",
+   "sets": "day 1 · 6 exercises",
+   "anatomy": "chest",
+   "options": [
+    [
+     "machine chest press",
+     "mk/chest-press"
+    ]
+   ],
+   "note": "+ pulldown · row · lateral raise · curl · pushdown"
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "lower A",
+   "sets": "day 2 · 5 exercises",
+   "anatomy": "quads",
+   "options": [
+    [
+     "leg extension",
+     "mk/leg-extension"
+    ]
+   ],
+   "note": "calf press first · leg curl · adductor · hip thrust"
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "upper B",
+   "sets": "day 4 · 6 exercises",
+   "anatomy": "delts",
+   "options": [
+    [
+     "machine shoulder press",
+     "mk/machine-shoulder-press"
+    ]
+   ],
+   "note": "+ pullover · shrug · pec deck · curl · triceps"
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "lower B",
+   "sets": "day 5 · 5 exercises",
+   "anatomy": "hamstrings",
+   "options": [
+    [
+     "romanian deadlift",
+     "mk/rdl"
+    ]
+   ],
+   "note": "calf press first · leg curl · leg extension · hack squat"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "every set,",
+     false
+    ],
+    [
+     "already written.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  }
+ ]
+}

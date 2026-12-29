@@ -34,3 +34,5 @@ Each spec logs `"slide3_test": "A"` or `"B"`.
 - Dropped from Tue (one-account proof only): ezyxbt first-workout-2027, ezyxbt hz-stuck-every-level, ryo exercises-per-muscle, ryo missing-from-upper-day.
 
 **Wed 30 Dec (built from the audit):** @earndapp 16:00 perfect arm workout (A) · 20:00 perfect back workout (B) · @ezyxbt 16:20 my leg day (A) · 20:20 how many reps? 4–8 (B) · Ryo 16:40 ranking every quad exercise (A) · 20:40 ranking every hamstring exercise (B). IG @earnd_app Wed 00:10 = four lifters (zip ready since 28 Dec).
+
+**Wed 30 Dec, rebuilt (founder 29 Dec):** @earndapp 16:00 perfect upper day (A) · 20:00 perfect week (B) · Ryo 16:40 sets every muscle needs a week (A) · 20:40 the #1 exercise for every muscle (B). @ezyxbt unchanged (my leg day A, reps 4–8 B).

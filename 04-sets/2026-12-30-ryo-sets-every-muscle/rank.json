@@ -1,0 +1,237 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-ryo-sets-every-muscle",
+ "post_at": "16:40",
+ "format_source": "'how many per muscle' board: @bluebro.fit 721.6K (87.6×) + 123.5K (15×), @mr4x4_ 1.5M, @neildang_fitness 148K. REA teardown 29 Dec: outliers promise the whole thing (0/10 single-muscle covers vs 6/10 in ordinary posts)",
+ "hook_type": "every-muscle promise",
+ "cover_style": "ranking card cover",
+ "caption": "how many sets every muscle needs a week. fewer than you think. how many are you doing for chest? 👇 #hypertrophy #gymtips #workoutplan #gymtok #musclebuilding",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "how many sets",
+   "title": "every muscle needs a week.",
+   "sorry": "fewer than you think.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the whole week",
+   "sub": "hard sets per muscle. screenshot it.",
+   "rows": [
+    [
+     "6",
+     [
+      [
+       "back",
+       null
+      ],
+      [
+       "quads",
+       null
+      ]
+     ]
+    ],
+    [
+     "6",
+     [
+      [
+       "hamstrings",
+       null
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "chest",
+       null
+      ],
+      [
+       "shoulders",
+       null
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "biceps",
+       null
+      ],
+      [
+       "triceps",
+       null
+      ]
+     ]
+    ],
+    [
+     "4",
+     [
+      [
+       "calves",
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "muscle",
+   "name": "chest",
+   "count": "4",
+   "unit": "hard sets a week",
+   "line": "chest press on upper A, pec deck on upper B.",
+   "n": "1 of 7",
+   "moves": [
+    [
+     "chest press",
+     "chest-press",
+     "2 × 4–8"
+    ],
+    [
+     "pec deck",
+     "pec-deck",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "back",
+   "count": "6",
+   "unit": "hard sets a week",
+   "line": "pulldown, row, pullover. 2 each.",
+   "n": "2 of 7",
+   "moves": [
+    [
+     "pulldown",
+     "pulldown",
+     "2 × 4–8"
+    ],
+    [
+     "single-arm row",
+     "single-arm-row",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "shoulders",
+   "count": "4",
+   "unit": "hard sets a week",
+   "line": "a press for the front, raises for the sides.",
+   "n": "3 of 7",
+   "moves": [
+    [
+     "shoulder press",
+     "shoulder-press",
+     "2 × 4–8"
+    ],
+    [
+     "lateral raise",
+     "lateral-raise",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "arms",
+   "count": "4 + 4",
+   "unit": "hard sets a week",
+   "line": "4 for biceps, 4 for triceps.",
+   "n": "4 of 7",
+   "moves": [
+    [
+     "preacher curl",
+     "preacher-curl",
+     "2 × 4–8"
+    ],
+    [
+     "pushdown",
+     "pushdown",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "quads",
+   "count": "6",
+   "unit": "hard sets a week",
+   "line": "leg extension twice, one squat.",
+   "n": "5 of 7",
+   "moves": [
+    [
+     "leg extension",
+     "leg-extension",
+     "2 × 4–8"
+    ],
+    [
+     "hack squat",
+     "hack-squat",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "hamstrings",
+   "count": "6",
+   "unit": "hard sets a week",
+   "line": "leg curl twice, one hinge.",
+   "n": "6 of 7",
+   "moves": [
+    [
+     "leg curl",
+     "seated-leg-curl",
+     "2 × 4–8"
+    ],
+    [
+     "rdl",
+     "romanian-deadlift",
+     "2 × 4–8"
+    ]
+   ]
+  },
+  {
+   "type": "muscle",
+   "name": "calves",
+   "count": "4",
+   "unit": "hard sets a week",
+   "line": "first thing on both lower days.",
+   "n": "7 of 7",
+   "moves": [
+    [
+     "calf press",
+     "calf-press",
+     "2 × 4–8"
+    ]
+   ]
+  }
+ ]
+}

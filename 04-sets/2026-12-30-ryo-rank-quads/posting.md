@@ -11,3 +11,5 @@ ranking every quad exercise. #1 isn't the squat. how many quad exercises are on 
 
 REPLY (only to people who ask for the app, first hour): Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 AI label: OFF
+
+**DROPPED 29 Dec (founder approved the rebuild):** single-muscle scope, the ordinary group's feature in the outliers-vs-ordinary teardown (`02-research/formats/rea-outliers-vs-ordinary-2026-12-29.md`). Parked.

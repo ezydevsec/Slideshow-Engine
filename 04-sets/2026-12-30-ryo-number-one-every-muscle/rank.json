@@ -1,0 +1,161 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Wed 30 Dec",
+ "set_id": "2026-12-30-ryo-number-one-every-muscle",
+ "post_at": "20:40",
+ "format_source": "'the #1 exercise for every muscle': @bluebro.fit 25.4K (3.1×); whole-body lists @arrowfitnessapp 54.8K (4.7×). REA teardown 29 Dec: outliers promise the whole thing (0/10 single-muscle covers vs 6/10 in ordinary posts)",
+ "hook_type": "every-muscle promise",
+ "cover_style": "ranking card cover",
+ "caption": "the #1 exercise for every muscle. one each, chest to calves. #gymtips #bestexercises #hypertrophy #gymtok #musclebuilding",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "the #1 exercise",
+   "title": "for every muscle.",
+   "sorry": "screenshot this.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "ryo's #1s",
+   "sub": "one per muscle.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "chest press",
+       "chest-press"
+      ],
+      [
+       "pulldown",
+       "pulldown"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "lateral raise",
+       "lateral-raise"
+      ],
+      [
+       "preacher curl",
+       "preacher-curl"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "overhead extension",
+       "overhead-extension"
+      ],
+      [
+       "hack squat",
+       "hack-squat"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "seated leg curl",
+       "seated-leg-curl"
+      ],
+      [
+       "calf press",
+       "calf-press"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "chest: chest press",
+   "pose": "chest-press",
+   "line": "stable, easy to load, easy to beat.",
+   "n": "1 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "lats: pulldown",
+   "pose": "pulldown",
+   "line": "add a rep every week.",
+   "n": "2 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "side delts: lateral raise",
+   "pose": "lateral-raise",
+   "line": "nothing else hits them.",
+   "n": "3 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "biceps: preacher curl",
+   "pose": "preacher-curl",
+   "line": "hard where the muscle is stretched.",
+   "n": "4 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "triceps: overhead extension",
+   "pose": "overhead-extension",
+   "line": "stretches the long head, the biggest part.",
+   "n": "5 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "quads: hack squat",
+   "pose": "hack-squat",
+   "line": "deep, stable, easy to add weight.",
+   "n": "6 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "hamstrings: seated leg curl",
+   "pose": "seated-leg-curl",
+   "line": "grew more than lying curls in a 2021 study.",
+   "n": "7 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "calves: calf press",
+   "pose": "calf-press",
+   "line": "3–5 s stretch at the bottom.",
+   "n": "8 of 8"
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "beat last week."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  }
+ ]
+}

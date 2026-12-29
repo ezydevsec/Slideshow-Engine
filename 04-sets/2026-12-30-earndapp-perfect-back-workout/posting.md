@@ -11,3 +11,5 @@ the perfect back workout. 4 exercises, 2 hard sets each, pick 1 per slide. #back
 
 REPLY (only to people who ask for the app, first hour): EARND is on the App Store 🔎 Search EARND Hypertrophy
 AI label: ON
+
+**DROPPED 29 Dec (founder approved the rebuild):** single-muscle scope, the ordinary group's feature in the outliers-vs-ordinary teardown (`02-research/formats/rea-outliers-vs-ordinary-2026-12-29.md`). Parked.
