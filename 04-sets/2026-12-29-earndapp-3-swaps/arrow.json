@@ -1,0 +1,31 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Tue 29 Dec (extra post)",
+ "set_id": "2026-12-29-earndapp-3-swaps",
+ "post_at": "22:00",
+ "format": "'N exercise swaps that build more muscle': @arrowfitnessapp 7 swaps (4.7x, REA outlier O8, whole body); studies from 03-ideas/study-bank.md (verified)",
+ "hook_type": "whole-body promise, correction",
+ "cover_style": "mascot cover",
+ "caption": "3 swaps, same 2 hard sets, more growth. all three are MRI/ultrasound studies (Maeo 2021, Maeo 2023, Kassiano 2023). which one are you making? 👇 #gymtips #hypertrophy #legday #triceps #gymtok",
+ "slides": [
+  {"type": "cover", "title": [["3 swaps that build", false], ["more muscle", true]], "sub": "(same 2 hard sets. 3 studies.)", "pose": "thinking"},
+  {"type": "structure", "title": "the 3 swaps", "sub": "same sets. more growth.",
+   "items": ["lying leg curl → seated leg curl", "pushdown → overhead extension", "top-half calf reps → deep stretch"],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"},
+  {"type": "app", "title": [["the right exercise.", false], ["the number to beat.", true]],
+   "shot": "01-app/assets/stills-2026-12-29/01-workout.png", "crop": [0, 0.03, 1, 0.72], "store_card": true},
+  {"type": "swap", "n": 1, "muscle": "hamstrings", "anatomy": "hamstrings", "result": "+14% vs +9% in 12 weeks",
+   "note": "Maeo et al. 2021 · MRI · one leg each", "options": [["lying leg curl", "mk/lying-leg-curl"], ["seated leg curl", "mk/seated-leg-curl"]]},
+  {"type": "swap", "n": 2, "muscle": "triceps", "anatomy": "triceps", "result": "+20% vs +14% in 12 weeks",
+   "note": "Maeo et al. 2023 · MRI · one arm each", "options": [["pushdown", "mk/pushdown"], ["overhead extension", "mk/overhead-extension"]]},
+  {"type": "swap", "n": 3, "muscle": "calves", "anatomy": "calves", "result": "+15% vs +3% in 8 weeks",
+   "note": "Kassiano et al. 2023 · bottom half vs top half", "options": [["top-half reps", "mk/calf-press"], ["deep stretch reps", "mk/calf-press-stretch"]]}
+ ]
+}
