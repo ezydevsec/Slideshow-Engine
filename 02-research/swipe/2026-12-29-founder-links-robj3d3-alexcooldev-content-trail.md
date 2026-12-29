@@ -23,3 +23,5 @@
 
 ## Decision for the founder
 Lift the "no filming" rule for @ezyxbt (and X) so he can start a real video trail? Smallest version: 1 short clip a week, phone on the bench, him training or talking for 20–30 s, no face needed at first (voice + hands + the app on his phone).
+
+**Founder 29 Dec: "nah no filming yet."** The 8 Dec no-filming rule stays. The founder trail runs on X text posts and @ezyxbt with his existing photos. Revisit only when he raises it.
