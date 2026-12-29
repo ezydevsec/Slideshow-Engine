@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-29 (founder: "the very first slide is the most important, so i think we need to be testing better visuals/covers not just the hooks"): **cover tests vary the cover VISUAL (layout, figure size, type size, image), not only the hook line.** One layer at a time (REA method): same hook text and same slides 2+, only the cover visual changes. Starts after the slide-3 test (Thu 31 Dec is its last day; Thu keeps one cover style per account so the two tests don't mix). Mock-up covers are shown to the founder before any set is built. Replaces the 13 Dec hook-only slide-1 test.
+
 - 2026-12-29 (founder: "let me see the sets first always before building the zips"): **always show the finished sets (a preview sheet of every slide) and wait for the founder's OK in chat before building any zip, even when the same message says "build the zips"** (that means "build them once I've OK'd what you show me"). Every rebuild or change gets shown again before zipping. Applies to TikTok and IG, slideshows and videos.
 
 - 2026-12-28 night (founder: "Use the best quality models all the time"): **every Higgsfield generation uses the top model and settings, named explicitly, never `auto`, a "flash" model or a budget tier:** images = Nano Banana 3 (`nano_banana_3`, resolution 2k or higher, `thinking_level` high); video = the top tier of the model in use (e.g. Kling 3.0 pro, not std; Seedance at its highest resolution); voice = ElevenLabs via `text2speech_v2`. Check each job's returned `model` field: if the server swapped in a cheaper model, redo it. Credits are still quoted and OK'd per video.
