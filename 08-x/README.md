@@ -148,3 +148,21 @@ Plan:
 7. Sunday long post. One Article in the first week of January.
 8. Profile: face photo, a bio saying who Ezy helps and what they get, and the best post pinned.
 Track weekly: followers, verified followers, profile visits, and impressions on originals vs replies.
+
+## Volume research (Apify search, 29 Dec 2026; all claims creator-reported)
+- Replies-first under 1k followers:
+  - @PanosGiannouli: 2.5k followers in 2 weeks on 200+ replies a day, "stop posting" under 1k.
+  - @anand_creates: switched to 200 a day.
+  - @maxkker: 10 genuine replies a day to accounts your size.
+  - @CryptoSawyer: 50 a day.
+- Warning from @0xkekov (230 likes): 150–300 replies a day to anyone was a mistake, so targeting and quality matter.
+- Originals:
+  - @TTrimoreau: 3,551 originals in 315 days (about 11 a day) for 0 to 19.4k.
+  - @JoaoZorro: space originals 4+ hours apart.
+  - Earlier @Denche2005 data: 10+ posts a day got about 11x the daily views.
+- Many fast-growth accounts run Grok bots. Ezy doesn't: Content Rewards excludes content created or posted by automated means.
+- Decision for Ezy (two jobs, about 70 followers):
+  - Replies are the engine until 1k followers. 50 a day now, in 2–3 blocks of about 20 minutes, ramping to 80–100 a day by mid-January if time allows.
+  - Mostly reply to posts under 1 hour old, from accounts 1–10x Ezy's size plus some 10k–150k.
+  - Keep 5 originals a day, 2–3 hours apart.
+  - No "let's connect 🤝" sign-offs, no bait.
