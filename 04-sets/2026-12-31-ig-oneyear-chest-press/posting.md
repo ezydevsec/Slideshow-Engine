@@ -1,5 +1,5 @@
 # IG rebuilt Ryo account: "2x8 chest press, 1 year" (reel 1)
-Account: IG @ryolifts0 → rename to **@every.set.for.a.year** (founder does it in the app). Slot 00:50 UK. Zipped (founder 29 Dec: "yes build both zips"): `06-queue/zips-2026-12-30/Ryo IG 30 Dec.zip` (full cut, posts Wed 30 Dec 00:50).
+Account: IG @ryolifts0 (handle and name "Ryo | hypertrophy tips" kept by the founder 29 Dec; new photo + bio). Slot 00:50 UK. Zipped (founder 29 Dec: "yes build both zips"): `06-queue/zips-2026-12-30/Ryo IG 30 Dec.zip` (full cut, posts Wed 30 Dec 00:50).
 Format: Next_Gen "N reps every day for a year" (52.7M) + @ab.maxx.app devices (02-research/swipe/2026-12-29-founder-link-nextgen-ig.md).
 
 Two cuts, same 34 s timeline (build.py):

@@ -72,17 +72,17 @@ Get the EARND app 👇
 ```
 Link: App Store link above. Pin: ep. 6 (10.3K) + the 2-sets episode (~33K).
 
-### IG @every.set.for.a.year (was @ryolifts0; proposed 29 Dec, founder renames it in the app)
-Name field: `Theo | 2 sets, 1 year`
+### IG @ryolifts0 (rebuilt 29 Dec; founder kept the handle and name: "I'll keep it like that")
+Name field: `Ryo | hypertrophy tips`
 ```
 2 hard sets. every week. for a year.
 the weight only goes up when it's earned.
 Get the EARND app 👇
 ```
-Photo: `01-app/brand/avatars/oneyear-ig.png` (Theo on #FFD60A). Link: App Store link. Backup handles if taken: @oneyear.reps, @52weeks.lift.
+Photo: `01-app/brand/avatars/oneyear-ig.png` (the new character on #FFD60A). Link: App Store link. Grid cleared (0 posts on 29 Dec).
 Format: "2x8 [machine], every week for a year" reels (Next_Gen + ab.maxx devices), 00:50 UK.
 
-### @ryolifts0 (Ryo, created 16 Dec) (old profile, replaced by the rebuild above)
+### @ryolifts0 (Ryo, created 16 Dec) (old profile, replaced 29 Dec by the rebuild above)
 Name field: `Ryo | every exercise, ranked` (the name field is searchable)
 ```
 argue with me in the comments.
