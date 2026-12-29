@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-29 (founder: "we'll do 2 reels per day and 6 tt slideshows, ill handle the top ups"): **daily volume = 6 TikTok slideshows (@earndapp, @ezyxbt, Ryo × 2) + 2 IG reels: @earnd_app animated story (Seedance 30 s 720p, 210 credits) at 00:10 and @ryolifts0 "2x8 [machine], every week for a year" fast-cut reel (~60 credits) at 00:50.** ~8,100 credits a month; the founder handles top-ups (on Ultra; balance 2,278 on 29 Dec). Credits are still quoted per video before generating, and if the balance can't cover the next reel, say so before building.
+
 - 2026-12-29 (founder: "keep the earndapp profile only for animated storytelling like that", after the "number to beat" Seedance story reel): **IG @earnd_app posts only animated story reels** (Pixar-style characters, a short story: mocked → calm rule → proof → the line flips; the app shown through real screens inside the story). No code-drawn explainers, rankings, routines, duels or four-lifters-style motion graphics on @earnd_app; those formats go elsewhere or are parked. Quality bar, frame check and credit quotes still apply (single Seedance take, 720p, 210 credits, founder OK each time).
 
 - 2026-12-29 (founder: "pause the creators for now"): **the creator programme is paused**: no creator list, no DMs, no creator packs until the founder restarts it. The 28–29 Dec offer and criteria stay in `03-ideas/creator-offer-2026-12-28.md` for later. Nothing was scraped on 29 Dec.
