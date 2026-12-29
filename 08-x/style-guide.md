@@ -464,3 +464,24 @@ Drafts:
 > It took me 500 slideshows to listen.
 > 
 > Drop yours below. I'm collecting them for 2027.
+
+## Voice: write like @levelsio (Ezy, 29 Dec 2026). This replaces strict Dan Koe mode.
+- Normal sentence case. Short plain lines, written the way you'd text a friend. No formula of hook, why, proof and closing line. No quotable closing line, and no "do this tomorrow" step at the end.
+- Say what happened and what you think about it. "I think" and "lol" are fine. Mild opinions, real specifics such as tool names, small details and the boring truth.
+- Personal life is allowed: lifting, two jobs, being tired. levelsio's back-injury, Thailand and shoes posts are among his best.
+- Replies are short and human ("very nice", "exactly", or one real thought). They stay lowercase.
+
+## Nikita Bier rule (X head of product, Sep 2025, 5.5M views; shared via @Denche2005)
+- One subject Ezy knows better than almost anyone: marketing a consumer app with no budget, around two jobs (500 slideshows, 8 accounts, cover and hook tests, App Store tweaks).
+- Every day, post one unexpected insight from Ezy's own experience in that subject, in under 5 sentences. Keep going for 6 months. It's the core post of each day.
+- Also from him: creator revenue alone won't make Ezy rich. Content Rewards is the milestone; the audience is the asset.
+
+## Applied from @eptwts (distribution 101, 316k views; how to ACTUALLY grow, 374k), Elon via @Denche2005, and @milesdeutscher (course and video, only partly readable)
+- Profile: simple real name, a one-line non-salesy bio, no CTA.
+- Dwell time: Elon says "post long form". So the weekly Sunday long post and Article stay. Daily posts follow Bier's under-5-sentences rule. One-liners at most once a day.
+- First 30 minutes decide reach. Post when the circle is online and reply to every comment fast. Profile clicks are a big signal.
+- Big-account engagement is the outside push. Ezy does it organically: genuine replies that make mid-to-big accounts (5k+ average impressions) engage back. No paid engagement, no aged or bought accounts, no affiliate swaps. These break X rules or count as paid or artificial impressions under Content Rewards.
+- "Don't be a reply guy": no low-value or AI-sounding replies. Every reply adds a real thought. Volume stays (50 a day) but quality comes first.
+- "Don't document your journey": teach the insight, with the story only as proof.
+- Niche: the builder or tech audience is high-value and right for Content Rewards (Premium impressions), even though app buyers are lifters. The app is never named on X anyway.
+- No pods or follow-for-follow. They dilute the relationship graph.
