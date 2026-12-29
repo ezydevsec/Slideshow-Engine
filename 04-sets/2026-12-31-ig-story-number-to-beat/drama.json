@@ -1,0 +1,153 @@
+{
+ "out": "number-to-beat.mp4",
+ "caption_y": 0.6,
+ "segments": [
+  {
+   "clip": "hf/c1b.mp4",
+   "dur": 19.4,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "app": "01-app/assets/demos/one-tap.mp4",
+   "start": 2.6,
+   "dur": 3.2
+  },
+  {
+   "app": "01-app/assets/demos/earned.mp4",
+   "start": 4.2,
+   "dur": 4.0
+  },
+  {
+   "clip": "hf/c1b.mp4",
+   "start": 26.6,
+   "dur": 3.44,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "image": "01-app/assets/stills-2026-12-29/01-workout.png",
+   "t0": 8.0,
+   "t1": 10.85,
+   "w": 0.8,
+   "h": 0.92,
+   "cx": 0.37
+  },
+  {
+   "image": "01-app/assets/stills-2026-12-29/01-workout.png",
+   "t0": 12.9,
+   "t1": 16.45,
+   "w": 0.8,
+   "h": 0.92,
+   "cx": 0.37
+  }
+ ],
+ "captions": [
+  [
+   0.0,
+   1.2,
+   "On your phone"
+  ],
+  [
+   1.2,
+   2.2,
+   "between sets?"
+  ],
+  [
+   2.2,
+   2.9,
+   "It's not what"
+  ],
+  [
+   2.9,
+   3.5,
+   "it looks like."
+  ],
+  [
+   3.5,
+   4.5,
+   "An app telling"
+  ],
+  [
+   4.5,
+   5.5,
+   "him what to lift."
+  ],
+  [
+   5.5,
+   6.6,
+   "Everyone, this is what"
+  ],
+  [
+   6.6,
+   8.1,
+   "guessing looks like."
+  ],
+  [
+   8.1,
+   9.3,
+   "It's not guessing."
+  ],
+  [
+   9.3,
+   10.8,
+   "It's a number to beat."
+  ],
+  [
+   10.8,
+   12.5,
+   "A number. Fine."
+  ],
+  [
+   12.5,
+   13.3,
+   "Last week?"
+  ],
+  [
+   13.3,
+   14.3,
+   "100 kilos."
+  ],
+  [
+   14.3,
+   15.4,
+   "Eight, then seven."
+  ],
+  [
+   15.4,
+   16.2,
+   "And today?"
+  ],
+  [
+   16.2,
+   17.0,
+   "Eight and eight."
+  ],
+  [
+   17.0,
+   17.9,
+   "Go on then."
+  ],
+  [
+   27.0,
+   27.9,
+   "What's it called?"
+  ],
+  [
+   27.9,
+   28.9,
+   "Still think"
+  ],
+  [
+   28.9,
+   30.0,
+   "it's guessing?"
+  ]
+ ]
+}
