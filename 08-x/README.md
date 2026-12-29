@@ -122,3 +122,10 @@ Source: help.x.com/en/using-x/original-content-rewards (checked 27 Dec 2026). Th
   3. Every post is Ezy's own experience and voice. Ezy edits each draft before posting, never posts it word for word, and doesn't run automated posting tools.
   4. No posts about content rewards or payouts, and no asking people to like, repost or follow.
 - **Milestones:** 100 verified followers by the end of January. Then track impressions on originals only (not replies) weekly in metrics.csv.
+
+## Content mix (Ezy, 29 Dec 2026; overrides earlier proof-post guidance)
+- **Most daily posts:** useful lessons from building the app (product, onboarding, App Store, marketing tests, working around two jobs). Never name the app.
+- **Some posts:** one-line opinions for reach.
+- **Real numbers only for a real milestone,** such as a first-time high, a launch or an update shipped. No routine stats posts.
+- **No bait:** no "DM me", no "tell me I'm wrong?", no asking for likes, reposts or follows. A genuine closing question is still allowed, at most one a day.
+- **Queue changes:** the "Same app. Same founder. Two formats." and "Episode 6 vs Episode 7" drafts are dropped, because the 34.5K milestone was already posted on 28 Dec. Number-heavy drafts get rewritten as lessons.
