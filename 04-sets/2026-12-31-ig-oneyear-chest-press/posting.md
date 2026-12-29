@@ -16,3 +16,10 @@ AI label: ON
 - **Hybrid** Tue 29 Dec 18:50 → `06-queue/zips-2026-12-29/Ryo IG 29 Dec.zip` (own caption: "one year on the chest press…").
 - **Full** Wed 30 Dec 00:50 → `Ryo IG 30 Dec.zip`.
 Verdict at the Thu 31 Dec stats pull: plays, avg watch time, saves, shares per 1,000 plays (different slots, so read it as a hint, not a clean A/B). Risk: same footage twice in one day can get the second one held back.
+
+## Fast re-cut (founder 29 Dec: "I want both reels sped up… quick cuts… good sound effects… basically like the videos attached")
+References: Next_Gen DhXlReEMsnn (50 cuts / 34 s), DhXCzGjvXUo (43 / 34 s), DhWLqcVPgR0 "100 Mike Tyson push-ups" (65 cuts / 31 s, 38M plays).
+`build2.py` → `fast-full.mp4` (Kling clips) and `fast-hybrid.mp4` (same edit, stills only): 30 s, 39 shots + flash cuts = 62 cuts (~0.5 s each), one caps line per beat, live rep counter, X-ray + fibre macro, strain close-up, sore-in-bed, poster tick, total card, "same room" ghost, question, end card.
+Audio = SFX only (founder adds the music): swish on every cut, ticks on reps, hits/crunch on the burn, clank on the pin, ding on EARNED, heartbeat on "one more", boom on week 52 / last rep.
+New stills (3 credits): s13 poster tick, s14 sore in bed, s15 strain close-up, s16 fibre macro.
+Frame check: framecheck-fast-full.jpg / framecheck-fast-hybrid.jpg (2 fps), passed.
