@@ -491,3 +491,9 @@ Drafts:
 - One list, many posts. Each point of a list becomes its own daily insight.
 - Start broad: daily insights should hit a common builder problem, not a niche detail only lifters would get.
 - Keep investing in relationships with the reply circle.
+
+## @nikitabier (studied 29 Dec 2026; former X head of product, now an advisor since Aug 2026)
+- X removed 42,000 accounts that automated replies with chatbots. So every reply is typed and sent by Ezy himself, after reading the post. Drafts are a starting point: change a word or two so each one is his.
+- "Soliciting engagements (such as 'let's connect') will make you ineligible for rev share." Never use it.
+- His best posts are dry, funny, real-life moments in one or two lines (returning the tree to Home Depot, a 19-year-old tuition refund), not lessons. Add one real, funny line from Ezy's life now and then. It only works if Ezy supplies the moment; never invent one.
+- "It takes 12 seconds to write a post." Volume is cheap; consistency is the edge.
