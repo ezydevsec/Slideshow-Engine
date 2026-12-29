@@ -72,7 +72,17 @@ Get the EARND app 👇
 ```
 Link: App Store link above. Pin: ep. 6 (10.3K) + the 2-sets episode (~33K).
 
-### @ryolifts0 (Ryo, created 16 Dec)
+### IG @every.set.for.a.year (was @ryolifts0; proposed 29 Dec, founder renames it in the app)
+Name field: `Theo | 2 sets, 1 year`
+```
+2 hard sets. every week. for a year.
+the weight only goes up when it's earned.
+Get the EARND app 👇
+```
+Photo: `01-app/brand/avatars/oneyear-ig.png` (Theo on #FFD60A). Link: App Store link. Backup handles if taken: @oneyear.reps, @52weeks.lift.
+Format: "2x8 [machine], every week for a year" reels (Next_Gen + ab.maxx devices), 00:50 UK.
+
+### @ryolifts0 (Ryo, created 16 Dec) (old profile, replaced by the rebuild above)
 Name field: `Ryo | every exercise, ranked` (the name field is searchable)
 ```
 argue with me in the comments.

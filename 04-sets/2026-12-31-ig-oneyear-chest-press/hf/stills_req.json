@@ -1,0 +1,206 @@
+[
+ {
+  "index": 1,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Wide shot: he sits slumped on the chest press looking bored and tired, cobwebs on the weight stack, dust on the handles, the tally poster blank, gloomy blue night light, sad mood.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 2,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Close-up of the machine's weight stack, a metal selector pin in one plate, his hand reaching for the pin, warm lamp light, no numbers on the plates.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 3,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Medium side shot of him pushing the chest press handles fully forward, arms straight, face strained, sweat drops, chest area clearly visible from the side.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 4,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Same medium side shot, but as a glowing translucent X-ray view of his upper body: blue see-through skin with the chest (pectoral) muscles glowing bright yellow, ribs and arm bones faintly visible, pushing the handles forward.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 5,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Medium side shot of him doing a lazy half rep: arms only halfway forward, elbows still bent, slouched posture, unfocused.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 6,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Close-up: his hand moving the selector pin one plate lower in the weight stack, the other hand making a small fist, he smiles, warm light.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 7,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Medium shot: he sits on the machine holding his phone up towards the camera with the screen facing us (screen blank white), looking at it with a proud small smile.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 8,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Wide shot on a bright sunny afternoon, sunlight through the window: he presses the chest press handles forward, focused and confident, more plates selected in the stack, a few rows of the wall poster ticked off with marker.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 9,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Wide shot on a rainy night, rain on the window, lamp on: he presses the handles forward with grit, half of the wall poster boxes ticked off with marker.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 10,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Wide shot on a snowy winter night, snow outside the window, fairy lights glowing: he presses the handles forward, strained but strong, sweat drops, the wall poster almost fully ticked off.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 11,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "9:16",
+   "use_case": "film_story",
+   "prompt": "Same character, same bedroom, same art style as the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top, dark grey shorts, barefoot; bedroom with navy duvet, fairy lights, orange bedside lamp, desk with laptop, teal rug, tally poster on the wall; compact seated chest press machine next to the bed). Keep his build exactly the same (slim, not muscular). Vertical 9:16, no text, no letters, no numbers, no logos, no watermark. Wide shot: he stands next to the chest press, hands on hips, proud calm smile, looking at the wall poster which is completely ticked off with marker, warm cosy light.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ },
+ {
+  "index": 12,
+  "params": {
+   "model": "nano_banana_3",
+   "resolution": "2k",
+   "thinking_level": "high",
+   "aspect_ratio": "1:1",
+   "use_case": "characters",
+   "prompt": "Profile picture of the same character from the reference image (stylised 3D cartoon, minimal face with dot eyes, pale light-grey skin, messy spiky sandy-blond hair, white tank top). Head and shoulders, centred, determined little smile, a single small bead of sweat, plain solid warm yellow (#FFD60A) background, soft studio light, reads clearly at small size. No text, no letters, no logos.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2ea7b25c-9e8c-496a-afc3-bf89eb98a827"
+    }
+   ]
+  }
+ }
+]
