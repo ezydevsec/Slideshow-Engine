@@ -506,3 +506,11 @@ Drafts:
 - Vary the length. Sometimes just "very nice", "this", or a question.
 - Typos and lowercase are fine.
 - From now on, briefs give a one-line angle with each draft, so Ezy can write his own reply instead.
+
+## Update (Ezy, 29 Dec 2026): no time to rewrite replies
+- I write every reply so it already sounds like Ezy texting. Ezy only makes tiny edits, like deleting a word or a full stop.
+- Mix the lengths: some 3–6 words, some one sentence, a few questions.
+- No mirrored "x is y. z is w." lines. No neat closing lines. No full stop at the end most of the time.
+- Casual words where natural (tbh, lol, man, wild, crazy). One true personal detail when it fits.
+- Vary the openings. Don't start replies with "the".
+- The one-line angle is dropped from briefs.
