@@ -485,3 +485,9 @@ Drafts:
 - "Don't document your journey": teach the insight, with the story only as proof.
 - Niche: the builder or tech audience is high-value and right for Content Rewards (Premium impressions), even though app buyers are lifters. The app is never named on X anyway.
 - No pods or follow-for-follow. They dilute the relationship graph.
+
+## Dan Koe on growing (via @Denche2005, 9 Dec 2026). Kept within the levelsio voice
+- Short posts test ideas, long posts keep people. When a short insight does well, expand it into the Sunday long post or an Article.
+- One list, many posts. Each point of a list becomes its own daily insight.
+- Start broad: daily insights should hit a common builder problem, not a niche detail only lifters would get.
+- Keep investing in relationships with the reply circle.
