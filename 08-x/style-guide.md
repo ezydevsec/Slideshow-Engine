@@ -386,3 +386,81 @@ Drafts:
 > My cartoon story reels beat my clean educational ones by miles.
 > 
 > Give your app a face before you give it another feature.
+
+## @denko0x '500 most bookmarked X hooks' (28 Dec 2026; 6.2k views, 113 bookmarks; 10-image swipe file)
+- **Why it worked:** it's a save-worthy resource with a plain-number hook ("i saved 500 X hooks") plus a pain line ("most good posts die in the first sentence"). The bookmark count is close to the like count, so people saved it as a reference.
+- **Best-fit categories for Ezy:** personal result (101–150), story and lesson, mistake and setback (251–300), contrarian (201–250), question (351–400). Skip the authority-jack and "[expert] says" templates unless Ezy has a real source, and skip the "I'm begging you" and "99% of people" ones.
+- **Resource post to build later:** "every hook I tested across 500 slideshows, with the views". This needs the real per-hook numbers from the content engine results. It's a bookmark magnet and counts as original content.
+- **Context from the other chats (29 Dec):**
+  - App update 1.0.2 is going to review with the missed-session fix, one-tap warm-ups, a Strength Report and UK localisation.
+  - The content engine starts cover tests on Fri 1 Jan (three looks, same hook).
+  - The owned phrase is "number to beat".
+  - Never name the app on X, and no prices or guarantee details.
+
+Drafts:
+
+- 103 playbook I wish I had (276 characters)
+> I've spent two months posting TikTok slideshows for my app. What I wish I'd known on day one:
+> 
+> 1. Slide one decides everything
+> 2. Change one thing per test
+> 3. Volume multiplies a bad hook too
+> 4. A character beats a clean layout
+> 
+> Write your own list before your next 100 posts.
+
+- 251 mistake (product) (244 characters)
+> Miss a session in my app and it used to move on without you.
+> 
+> The update I'm shipping this week fixes it. Your next workout waits.
+> 
+> Real weeks go wrong. Build for those, not the perfect one.
+> 
+> Check what your app does when a user has a bad week.
+
+- contrarian (cover test) (220 characters)
+> Everyone tests hooks. Almost nobody tests the picture under them.
+> 
+> 500 slideshows in, I'd only ever changed the words.
+> 
+> From Friday: same hook, three different covers.
+> 
+> Change the image before you rewrite the line again.
+
+- positioning (own the phrase) (231 characters)
+> Every gym app shows last week's numbers.
+> 
+> None of them call it what it is: the number to beat.
+> 
+> So that phrase is going on everything I make.
+> 
+> Features get copied. Names stick.
+> 
+> Find what your whole category does and name it first.
+
+- 475 everybody sucks at the start (197 characters)
+> Everybody's first 100 posts are bad. I made 500.
+> 
+> Nobody asks about those once one reel does 34.5K.
+> 
+> The flops are the price of finding the format.
+> 
+> Post the next one before you judge the last one.
+
+- 150 three achievements (year end) (216 characters)
+> This year I shipped my first app, posted 500 slideshows and kept two jobs.
+> 
+> None of it felt impressive while I was doing it.
+> 
+> Progress only looks obvious looking back.
+> 
+> Write down three things you finished this year.
+
+- 400 question (216 characters)
+> What's the single best piece of advice another builder ever gave you?
+> 
+> Mine: stop changing everything at once and test one thing.
+> 
+> It took me 500 slideshows to listen.
+> 
+> Drop yours below. I'm collecting them for 2027.
