@@ -23,3 +23,5 @@ References: Next_Gen DhXlReEMsnn (50 cuts / 34 s), DhXCzGjvXUo (43 / 34 s), DhWL
 Audio = SFX only (founder adds the music): swish on every cut, ticks on reps, hits/crunch on the burn, clank on the pin, ding on EARNED, heartbeat on "one more", boom on week 52 / last rep.
 New stills (3 credits): s13 poster tick, s14 sore in bed, s15 strain close-up, s16 fibre macro.
 Frame check: framecheck-fast-full.jpg / framecheck-fast-hybrid.jpg (2 fps), passed.
+
+**Decision (founder 29 Dec): post only the fast full cut, Wed 30 Dec 00:50** (`Ryo IG 30 Dec.zip` rebuilt). The 18:50 hybrid is dropped (near-duplicate risk, tiny difference at this pace). Next test = same format on a different machine.
