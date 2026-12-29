@@ -166,3 +166,11 @@ Track weekly: followers, verified followers, profile visits, and impressions on 
   - Mostly reply to posts under 1 hour old, from accounts 1–10x Ezy's size plus some 10k–150k.
   - Keep 5 originals a day, 2–3 hours apart.
   - No "let's connect 🤝" sign-offs, no bait.
+
+## Profile (checked with the EARND Distribution chat, 29 Dec 2026)
+- **Name:** Ezy. Keep @ezyxbt, the same across X, TikTok and IG.
+- **Bio:** "building a lifting app around two jobs". Never name the app on X.
+- **Header:** "Building a lifting app around two jobs."
+- **Photo:** the same solo face photo on all three platforms. Options: ezy-10 (close mirror selfie, white tank, crop above the gym-branded pad) or b7-15 (side-on portrait, dark gym). Ezy sends the file, or a fresh solo face photo. Crop or resize only. No AI edits, nobody else in shot, no shirtless photos.
+- **Pin:** Ezy's best post.
+- **Employer stays private:** "two jobs" only, never the company name.
