@@ -82,3 +82,5 @@ Follow-up after 3 days if no reply: one line, "no worries if not, the 50% spots 
 - Ask for a few videos a month for 3+ months, not one post.
 - Weekly 10-minute check-in with the top 5 creators (founder), sharing what's working on our accounts (format, cover, where people drop off).
 - Real creators who use EARND may say "I had this problem, this fixed it" in their own words, with paid-partnership / #ad on.
+
+**PAUSED 29 Dec (founder: "pause the creators for now").** No list, no DMs until he restarts it.

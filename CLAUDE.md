@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-29 (founder: "pause the creators for now"): **the creator programme is paused**: no creator list, no DMs, no creator packs until the founder restarts it. The 28–29 Dec offer and criteria stay in `03-ideas/creator-offer-2026-12-28.md` for later. Nothing was scraped on 29 Dec.
+
 - 2026-12-29 (founder: "yes, use number to beat", from the "It's toasted" lesson: name what every app in the category does before anyone else, repeat it until it's ours): **EARND's owned phrase is "Every set has a number to beat."** Every tracker shows last session's numbers; we name it. Repeat it on every account from Thu 31 Dec: the app slide line next to the real screen ("your number to beat"), @earndapp captions/replies ("the number to beat is already on the screen"), @ezyxbt in his voice ("i only care about one number: the one to beat"), Ryo's cards ("number to beat" instead of "beat last week"). Say what EARND does, never that other apps don't (no "only app that…").
 
 - 2026-12-29 (founder: "the very first slide is the most important, so i think we need to be testing better visuals/covers not just the hooks"): **cover tests vary the cover VISUAL (layout, figure size, type size, image), not only the hook line.** One layer at a time (REA method): same hook text and same slides 2+, only the cover visual changes. Starts after the slide-3 test (Thu 31 Dec is its last day; Thu keeps one cover style per account so the two tests don't mix). Mock-up covers are shown to the founder before any set is built. Replaces the 13 Dec hook-only slide-1 test.

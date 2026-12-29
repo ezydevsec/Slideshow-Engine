@@ -13,7 +13,7 @@ Built from what the founder fed in on 28–29 Dec:
 2. **"Number to beat" on every app slide** next to the real screen. @earndapp captions: "the number to beat is already on the screen." @ezyxbt: "i only care about one number: the one to beat." Ryo: "number to beat" replaces "beat last week".
 3. **@ezyxbt is the human account:** every post is first person, his real photos, his real routine (my split / my leg day / my upper day). No generated or invented story.
 4. **Captions:** A posts ask for one number ("how many sets do you do for chest? 👇"). B posts ask nothing. No "tell me I'm wrong", no "comment X". REPLY only to people who ask for the app.
-5. **Our accounts are the lab:** every Sunday the best format of the week becomes the **creator pack**: 10 hooks, the format, real app clips. Creators who say yes film it in their own words.
+5. ~~Creator pack~~ paused 29 Dec (founder: "pause the creators for now").
 
 ## Thu 31 Dec: last day of the slide-3 test (same format inside each pair)
 | | 16:xx (B: app last, no ask) | 20:xx (A: app slide 3) |
