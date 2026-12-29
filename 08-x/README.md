@@ -129,3 +129,22 @@ Source: help.x.com/en/using-x/original-content-rewards (checked 27 Dec 2026). Th
 - **Real numbers only for a real milestone,** such as a first-time high, a launch or an update shipped. No routine stats posts.
 - **No bait:** no "DM me", no "tell me I'm wrong?", no asking for likes, reposts or follows. A genuine closing question is still allowed, at most one a day.
 - **Queue changes:** the "Same app. Same founder. Two formats." and "Episode 6 vs Episode 7" drafts are dropped, because the 34.5K milestone was already posted on 28 Dec. Number-heavy drafts get rewritten as lessons.
+
+## Growth push (Ezy, 29 Dec 2026: "we need to up those numbers")
+Evidence so far:
+- Early replies to bigger verified accounts got 48–108 views each (@Denche2005, @danhinvests, @FreeFly_1, @PratikSinhatwt).
+- Late replies (2+ hours after the original post) got 1–9 views.
+- Ezy's own posts get 1–56 views at about 70 followers.
+- The honest long post got 77 views.
+
+Plan:
+1. Turn on post notifications (the bell) for about 15 core accounts and reply within 15 minutes of them posting. That's the biggest lever, because sweeps are often stale by the time Ezy reads them.
+   - Accounts: Denche2005, alexcooldev, starter_story, david_attisaas, julscales, marlbuilds, LinoLeighton, VadimStrizheus, YCInsight, robj3d3, aapakari, buildwtim, PerezHatesAI, RyanRayMartin, MaxHirsch13.
+2. Two reply blocks a day: 25 minutes in the morning and 25 at night, about 20 replies each, so 40+ a day. Target accounts with 5k–150k followers on posts under 1 hour old.
+3. Post, then reply: right after each post goes up, do 5 replies so profile visitors land on a fresh post.
+4. Answer every reply within the hour. Follow anyone who engages twice.
+5. Post a lesson in the Build in Public X Community about 3 times a week, to reach beyond followers.
+6. Quote-post one big builder post a day with a take. It counts as original content.
+7. Sunday long post. One Article in the first week of January.
+8. Profile: face photo, a bio saying who Ezy helps and what they get, and the best post pinned.
+Track weekly: followers, verified followers, profile visits, and impressions on originals vs replies.
