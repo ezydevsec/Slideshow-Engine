@@ -74,3 +74,8 @@
 - Same account's narrated "EXPLAINED." reel (16 Dec: Ryo big on a dark cover, bold caps hook, voice Julian, word-by-word captions) = **642**. That's ~7× the vkf median; caveat: it was the account's first post, and a new account's first post can get a boost.
 - Lesson: on IG, Ryo's face + a big caps hook + a voice beat silent minimal films. Next Ryo format keeps all three.
 - 2026-12-27 (founder: "cut this format"): **@earndapp mascot-cover + checklist slideshows** (cover with the standing mascot, then "do this instead" / "what you get back" tick-lists, app on slide 3, one-line end slide; `arrow_render.py` cover + structure + app). Dropped before posting: over-25-five-sets (27 Dec 20:00), pov-every-set (parked), same-weights-summer and signs-add-weight (28 Dec). Day-1 numbers for the earlier posts in this look come with Monday's data. Replacement: the "perfect X day" pick-1 series (mascot in MoveKit poses).
+
+## 2026-12-29 · @earndapp real-app demo, 5 hook versions (never posted)
+- Format: 3 s hook text over the EARNED card → 10 s screen recordings (Lock Screen, one tap, EARNED) → App Store card. Built from the @milesdeutscher UGC roadmap ("5 versions, change the first 3 s").
+- Founder 29 Dec: "thats a bad video that wont convert, ik for a fact."
+- Why: it's an ad from frame 1 (product screens, no person, no story), breaking the 2 Dec rule "the app is part of the story, never an ad". Don't make pure app-demo videos for TikTok/IG feeds. The app goes inside a story or a value post (the IG drama at 24.6K / 11.4K, "perfect upper day" at 1,745).

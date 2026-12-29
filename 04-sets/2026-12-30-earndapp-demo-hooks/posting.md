@@ -1,4 +1,4 @@
-# @earndapp · real app demo, 5 hook versions · proposed (not scheduled)
+# @earndapp · real app demo, 5 hook versions · DROPPED 29 Dec (founder: "bad video that wont convert")
 
 Founder 29 Dec: "run this for us" (@milesdeutscher AI UGC roadmap → path 2: own pages, own product; step 3: 5+ versions of one video, only the first 3 seconds change). Format from the founder's own brief: 3 s hook → ~10 s real app → "Search EARND Hypertrophy".
 
