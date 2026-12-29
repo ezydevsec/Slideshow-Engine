@@ -80,3 +80,11 @@ Founder method (11 Dec): open a viral slideshow in the niche, read the comments,
 | "im starting in January, what does the -10 mean?" | johns.workout | "starting in January? do week 0 first" | @ezyxbt | 19 Dec |
 | "if i feel a stretch on my chest doesn't that mean it works?" | black.dude023 | "the stretch rule: 4 muscles, same result" | @earndapp (reel) | 19 Dec |
 | "if im doing hamstring curls should i also be doing leg extension?" | liftwsarah | "curls + extensions? the perfect leg day" | Ryo | 19 Dec |
+
+## 29 Dec 2026 (trend scan)
+| Question | Source | Views | Our hook | Account |
+|---|---|---|---|---|
+| No shoulder press? | @bluebro.fit push day video | 253K | no shoulder press on push day? here's why. | Ryo |
+| My gym doesn't have those calf machines, another way? | @arrowfitnessapp perfect leg day | 424K | no calf machine? the perfect calf day anyway. | @earndapp |
+| Abductor machine? / no abductor?? | @arrowfitnessapp perfect leg day | 424K | where's the abductor? the perfect lower day, answered. | @earndapp |
+| One full body workout or split into 2 days? | @bluebro.fit exercises per muscle | 125K | it's not one workout. it's 2 days. here's my split. | @ezyxbt |
