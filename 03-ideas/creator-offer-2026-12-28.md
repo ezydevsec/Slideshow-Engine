@@ -75,3 +75,10 @@ Follow-up after 3 days if no reply: one line, "no worries if not, the 50% spots 
 - **Lower priority:** bios that say "UGC creator / influencer / brand deals / DM for collabs" (scripted, used to upfront fees).
 - **Skip:** bought-looking engagement (one viral spike, comments in emoji or other languages only), PED/physique-transformation pages, under 18.
 - Creators film in their own words; we send hooks, the format that's winning on our accounts, and real app clips.
+
+## Running it like a program (29 Dec, from @daniyelmur, ex-Higgsfield creator program)
+- Creators elsewhere get $75–150 base per video now; our edge is revenue share + a product they use + done-for-you hooks/edits. Pitch that, never compete on base.
+- Audience fit before follower count: their viewers must be UK/US gym-goers like ours.
+- Ask for a few videos a month for 3+ months, not one post.
+- Weekly 10-minute check-in with the top 5 creators (founder), sharing what's working on our accounts (format, cover, where people drop off).
+- Real creators who use EARND may say "I had this problem, this fixed it" in their own words, with paid-partnership / #ad on.
