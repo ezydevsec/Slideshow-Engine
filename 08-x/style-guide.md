@@ -345,3 +345,44 @@ Drafts:
 > Quitting the method isn't quitting the goal.
 > 
 > Change one variable this week, not everything.
+
+## 0 → 20k playbook (pasted by Ezy, 29 Dec 2026; author unknown, the growth claim is unverified)
+What we adopt:
+- **Formats:** add tier lists and rankings, numbered lists, quote posts of trending builder news with a strong take, and 1 Article a week (1,500–3,000 words; Articles count towards Content Rewards impressions). Add a graphic only on days Ezy can attach one. Text only is the default.
+- **Hooks:** add avatar callout ("If you're building an app around a 9-5, read this:"), result ("I did X in Y"), prediction ("Mark my words…"), list ("N things that…"), confession ("Nobody wants to admit this…") and authority flex ("500 slideshows in, here's…"). Every hook must be true for Ezy. Avoid the "I'm begging you" plea and "99% of people" claims unless they can be backed up.
+- **Frequency:** keep 5 posts a day, 2–3 hours apart. That's within the playbook's 3–5 for personal brands. Pause the 8–10 ramp until the 5 a day post well.
+- **Engagement:** 20 minutes of replies in the morning and 20 at night. Reply to every comment in the first hour. Keep growing with the reply circle.
+- **Profile:** a clear face photo, a bio saying who Ezy helps and what they get, a banner with one promise, and the best post pinned.
+- **Avoid:** engagement bait, more than one niche, AI slop, copying. This matches the Content Rewards rules, which also exclude monetisation coaching, so money topics use only Ezy's real numbers with no prices.
+
+Drafts:
+
+- Avatar callout (243 characters)
+> If you're building an app around a 9-5, read this:
+> 
+> You don't need more hours. You need one format that works.
+> 
+> I posted 500 TikTok slideshows before testing a different one. The new format hit 34.5K.
+> 
+> Test the format before you add the hours.
+
+- Tier list (text only) (230 characters)
+> Every way I've marketed my app, ranked:
+> 
+> S: cartoon story reels
+> A: replies on X
+> B: educational TikTok slideshows
+> C: scheduling tools
+> 
+> The ones I spent the most time on ranked lowest.
+> 
+> Rank your own channels by results, not effort.
+
+- Prediction (237 characters)
+> Mark my words: in 2027 the apps that win won't have the best features.
+> 
+> They'll have a character people recognise.
+> 
+> My cartoon story reels beat my clean educational ones by miles.
+> 
+> Give your app a face before you give it another feature.
