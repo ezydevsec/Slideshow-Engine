@@ -81,6 +81,8 @@ default_app_slide: 4
 
 (Added after each weekly review. Newest at the top.)
 
+- 2026-12-29 (founder: "keep the earndapp profile only for animated storytelling like that", after the "number to beat" Seedance story reel): **IG @earnd_app posts only animated story reels** (Pixar-style characters, a short story: mocked → calm rule → proof → the line flips; the app shown through real screens inside the story). No code-drawn explainers, rankings, routines, duels or four-lifters-style motion graphics on @earnd_app; those formats go elsewhere or are parked. Quality bar, frame check and credit quotes still apply (single Seedance take, 720p, 210 credits, founder OK each time).
+
 - 2026-12-29 (founder: "pause the creators for now"): **the creator programme is paused**: no creator list, no DMs, no creator packs until the founder restarts it. The 28–29 Dec offer and criteria stay in `03-ideas/creator-offer-2026-12-28.md` for later. Nothing was scraped on 29 Dec.
 
 - 2026-12-29 (founder: "yes, use number to beat", from the "It's toasted" lesson: name what every app in the category does before anyone else, repeat it until it's ours): **EARND's owned phrase is "Every set has a number to beat."** Every tracker shows last session's numbers; we name it. Repeat it on every account from Thu 31 Dec: the app slide line next to the real screen ("your number to beat"), @earndapp captions/replies ("the number to beat is already on the screen"), @ezyxbt in his voice ("i only care about one number: the one to beat"), Ryo's cards ("number to beat" instead of "beat last week"). Say what EARND does, never that other apps don't (no "only app that…").

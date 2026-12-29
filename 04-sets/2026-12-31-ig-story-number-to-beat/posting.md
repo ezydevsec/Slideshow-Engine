@@ -1,4 +1,4 @@
-# IG @earnd_app · story reel "number to beat" · built 29 Dec, waiting for the founder's OK (no zip yet)
+# IG @earnd_app · story reel "number to beat" · Wed 30 Dec 00:10 UK (founder 29 Dec: "ill post it today"; replaces four-lifters)
 
 - **Upload:** number-to-beat.mp4 (1080×1920, 33 s: 30 s story + 3 s end card, voices + gym sound from the take). Cover: cover.jpg (1 s).
 - **Made:** one Seedance 2.5 take, 720p, 9:16, 30 s, native audio = **210 credits** (founder OK 29 Dec). Reference: @milesdeutscher's Pixar professor/student reel (200K+ in 24 h). Script: story.md. **AI label ON.** No episode tag.

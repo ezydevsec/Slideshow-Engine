@@ -1,4 +1,4 @@
-# IG @earnd_app · Tue 29 Dec 00:10 UK (Mon night) · "four lifters" (motivation / no plan / ego / the plan)
+# IG @earnd_app · "four lifters" · PARKED 29 Dec: not posted (founder: @earnd_app = animated storytelling only; the "number to beat" story reel took the 30 Dec slot)
 
 Format: @fitnxq "Motivation vs Discipline vs Obsession vs Anger" (**15.4M**, IG #gymmotivation, 16 Dec; evening scan 28 Dec). Same structure: 4 figures on a pull-up bar, counter over each, DAY 1 → 30 → 100 → 365 cards, one-line quips, the weak ones drop out, "which one are you?". Ours: our words, EARND palette (white + one lime figure), the plan is the one still on the bar, real Lock Screen screen + App Store card at the end.
 
