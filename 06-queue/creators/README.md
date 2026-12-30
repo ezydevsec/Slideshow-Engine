@@ -11,7 +11,7 @@ From one TikTok hashtag pull (#naturalbodybuilding, #hypertrophytraining, #progr
 - Monday 4 Jan: I top the list up to 50 and vet comments with the scraper.
 
 ## The DM
-**Use the v2 offer and DM in `03-ideas/creator-offer-v2-2026-12-30.md` §5** (EARND Founding 20: 50% / 60%, view-bonus floor, done-for-you pack, no contract). Hold the first DMs until the founder decides on the view-bonus floor (§6).
+**Use the v2 offer and DM in `03-ideas/creator-offer-v2-2026-12-30.md` §5** (EARND Founding 20: 50% / 60%, view-bonus floor, done-for-you pack, no contract). Floor approved, deadline 28 Feb (founder 30 Dec): **DMs can go out now**, A list first.
 
 Log each DM in the csv (`dm_sent` date, `reply`).
 

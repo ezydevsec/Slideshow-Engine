@@ -33,7 +33,7 @@ Replaces the stack in `creator-offer-2026-12-28.md` (the money table, tracking a
 | 11 | **Service guarantee** | If their first video brings in under 5 paid subscribers, we write and edit their next 2 videos for them | Risk ↓ |
 
 **Real scarcity:** 20 spots. After that new creators get 40% and no view-bonus floor.
-**Real urgency:** the view-bonus floor applies to videos posted **before 31 Jan 2027**. (Both true only if we stick to them.)
+**Real urgency:** the view-bonus floor applies to videos posted **by 28 Feb 2027** (founder 30 Dec; was 31 Jan). (Both true only if we stick to them.)
 **What we ask:** 4 videos a month for 3 months, #ad / paid partnership on every one. "Ask", not a contract: they keep their earnings either way.
 
 ## 3. Why this is safe with no cash upfront
@@ -60,7 +60,7 @@ Estimates, never promised in the DM: we only say how the deal works.
 >
 > i can't pay a monthly fee yet, so here's the deal for my first 20 creators:
 > - 50% of what every subscriber from your code pays in their first year (60% after 25)
-> - any video that hits 50K views pays you at least $50, 100K at least $75, 500K $300, 1M $600, even if nobody buys
+> - any video you post by 28 feb that hits 50K views pays you at least $50, 100K at least $75, 500K $300, 1M $600, even if nobody buys
 > - i write the hooks and send the clips, you film it your way
 > - 12 months of the app, your followers get 20% off with your code
 > - no contract. stop whenever, you keep earning on everyone you brought
@@ -71,7 +71,7 @@ Follow-up after 3 days: "no worries if not. if you're curious i'll send 5 hooks 
 
 ## 6. Decisions (founder 30 Dec: "yes to the floor, move the deadline")
 - **View-bonus floor: YES** (capped at $600 per creator a month).
-- **Deadline: moving from 31 Jan, new date to confirm.**
+- **Deadline: 28 Feb 2027** (founder 30 Dec).
 
 ### Original questions
 1. **View-bonus floor: yes or no?** It's the only piece that can cost cash without sales (capped at $600 per creator a month). Without it the offer is revenue-only (DM without the floor line).
