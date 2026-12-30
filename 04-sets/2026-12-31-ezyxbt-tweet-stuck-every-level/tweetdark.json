@@ -1,0 +1,53 @@
+{
+ "set_id": "2026-12-31-ezyxbt-tweet-stuck-every-level",
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1350",
+ "ai_images": false,
+ "ai_note": "real founder photo avatar + real app screen, nothing generated",
+ "format": "black tweet-card carousel (Alex Hormozi IG format, studied 27 Dec), escalating pattern, app + App Store card on slide 3",
+ "slide_order": "payoff",
+ "hook_type": "escalating pattern ('I lost $10k on my way to $100k…' structure)",
+ "cover_style": "black tweet card, avatar + one line",
+ "post_at": "21:20",
+ "status": "proposed Thu 31 Dec",
+ "caption": "stuck at every level for a different reason. same fix every time. #gymtips #progressiveoverload #gymtok #gymmotivation",
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "name": "ezyxbt",
+ "handle": "@ezyxbt",
+ "avatar": "01-app/founder-photos/f09.jpg",
+ "avatar_crop": [
+  440,
+  520,
+  960,
+  1040
+ ],
+ "slides": [
+  {
+   "text": "beginners stay stuck because they have no plan."
+  },
+  {
+   "text": "1 year in, you stay stuck because you keep changing the plan.\n\n3 years in, because you stopped writing it down.\n\ni did the last two."
+  },
+  {
+   "text": "the fix is the same at every level:\n\none plan. every set written down. add weight when you hit 8."
+  },
+  {
+   "text": "boring works. you just have to keep doing it."
+  },
+  {
+   "text": "so i built the app that shows me the number to beat on every set.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "shot_crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "store_card": true,
+   "size": 56
+  }
+ ],
+ "slide3_test": "B",
+ "rung": "ezyxbt #1: cover = black tweet card (copied from his 1,420 'every monday' tweet card + Hormozi carousels) instead of photo"
+}

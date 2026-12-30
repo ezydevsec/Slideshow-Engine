@@ -1,0 +1,123 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Thu 31 Dec",
+ "format": "routine list ('my X day'), founder voice: @power.rap 925K, @maryaberdeen 741K, @trstnn.lifts 372K (scan 28 Dec); his own 'my split' series",
+ "set_id": "2026-12-31-ezyxbt-my-upper-day",
+ "post_at": "00:20",
+ "hook_type": "viral structure, founder voice",
+ "cover_style": "native photo hook",
+ "caption": "my upper day. 6 exercises, 2 hard sets each, one number to beat on every set. how many exercises are on yours? 👇 #upperbody #gymtips #hypertrophy #gymtok #workoutplan",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f04.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "my upper day. 6 exercises. one number to beat each.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f05.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "my upper day",
+   "lines": [
+    "machine chest press",
+    "wide-grip pulldown",
+    "chest-supported row",
+    "lateral raise",
+    "preacher curl",
+    "pushdown"
+   ],
+   "note": "every exercise: 2 × 4–8"
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "how i run it",
+   "text": "i only care about one number: the one to beat.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f12.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why only 2 sets",
+   "lines": [
+    "both are hard, 1 rep left",
+    "no junk volume, more left for next week"
+   ]
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f06.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "the rule",
+   "lines": [
+    "both sets hit 8 clean reps → add weight",
+    "miss it → same weight next week"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "f07.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "same 6 every week. only the weight moves.",
+   "sub": "",
+   "text_y": 0.2
+  }
+ ],
+ "rung": "ezyxbt: recipe v1 control post (photo + one big line), routine topic"
+}

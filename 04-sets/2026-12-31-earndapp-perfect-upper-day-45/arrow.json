@@ -1,0 +1,168 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Thu 31 Dec",
+ "format": "'perfect X day' pick-1: @arrowfitnessapp 419.5K (36×), 148.6K, 65.5K; @bluebro.fit push/leg day 224K / 39K; our 1,745. REA teardown 29 Dec: outliers promise the whole thing (0/10 single-muscle covers vs 6/10 in ordinary posts)",
+ "hook_type": "whole-session promise",
+ "cover_style": "mascot cover (recipe v1)",
+ "set_id": "2026-12-31-earndapp-perfect-upper-day-45",
+ "post_at": "00:00",
+ "slide3_test": "A",
+ "rung": "earndapp #0 (pair): topic = upper day, no 'part N'",
+ "caption": "the perfect upper day in 45 minutes: 6 exercises, 2 hard sets each. how long is your upper day right now? 👇 #upperbody #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "the perfect upper day",
+     false
+    ],
+    [
+     "in 45 minutes",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole session",
+   "sub": "6 exercises. 12 hard sets. ~45 minutes.",
+   "items": [
+    "machine shoulder press",
+    "cable pullover",
+    "shrug",
+    "pec deck",
+    "hammer curl",
+    "overhead extension"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your number to beat,",
+     false
+    ],
+    [
+     "already on the screen.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "shoulders",
+   "sets": "2 × 4–8",
+   "anatomy": "delts",
+   "options": [
+    [
+     "machine shoulder press",
+     "mk/machine-shoulder-press"
+    ]
+   ],
+   "note": "press straight up."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "lats",
+   "sets": "2 × 4–8",
+   "anatomy": "lats",
+   "options": [
+    [
+     "cable pullover",
+     "mk/cable-pullover"
+    ],
+    [
+     "lat pulldown",
+     "mk/lat-pulldown"
+    ]
+   ],
+   "note": "arms long, pull with the lats."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "traps",
+   "sets": "2 × 4–8",
+   "anatomy": "traps",
+   "options": [
+    [
+     "shrug",
+     "mk/shrug"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "chest",
+   "sets": "2 × 4–8",
+   "anatomy": "chest",
+   "options": [
+    [
+     "pec deck",
+     "mk/pec-deck"
+    ],
+    [
+     "cable fly",
+     "mk/cable-fly"
+    ]
+   ],
+   "note": "hug the tree, squeeze in."
+  },
+  {
+   "type": "pick",
+   "n": 5,
+   "muscle": "biceps",
+   "sets": "2 × 4–8",
+   "anatomy": "biceps",
+   "options": [
+    [
+     "hammer curl",
+     "mk/hammer-curl"
+    ],
+    [
+     "cable curl",
+     "mk/cable-curl"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 6,
+   "muscle": "triceps",
+   "sets": "2 × 4–8",
+   "anatomy": "triceps",
+   "options": [
+    [
+     "overhead extension",
+     "mk/overhead-extension"
+    ],
+    [
+     "pushdown",
+     "mk/pushdown"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  }
+ ]
+}

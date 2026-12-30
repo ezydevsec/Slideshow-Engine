@@ -1,0 +1,109 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "B",
+ "status": "proposed Thu 31 Dec",
+ "set_id": "2026-12-31-ryo-rank-chest",
+ "post_at": "21:40",
+ "format_source": "exercise ranking / tier list: @j.magnuson 355K, @henryistiny 135K, @coachdjango_ 122K + @arrowfitnessapp/@bluebro.fit slideshows",
+ "hook_type": "ranking every X + curiosity line (audit 28 Dec: no 'sorry X fans')",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every chest exercise. the bench isn't #1. #chestday #chest #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "chest exercise.",
+   "sorry": "#1 isn't the bench.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. screenshot it.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "machine chest press",
+       "chest-press"
+      ],
+      [
+       "pec deck",
+       "pec-deck"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "machine dip",
+       "machine-dip"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "push-up",
+       "push-up"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "machine chest press",
+   "pose": "chest-press",
+   "line": "same path every rep, so you can add weight every week.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "pec deck",
+   "pose": "pec-deck",
+   "line": "big stretch, nothing else gives out first.",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "machine dip",
+   "pose": "machine-dip",
+   "line": "press down, chest up. lower chest + triceps.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "push-up",
+   "pose": "push-up",
+   "line": "great anywhere. just hard to load past 20 reps.",
+   "n": "4 of 4"
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "your number to beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  }
+ ],
+ "rung": "Ryo #1: the ranking choice = a fan favourite placed below a machine (comment bait); everything else recipe v1"
+}

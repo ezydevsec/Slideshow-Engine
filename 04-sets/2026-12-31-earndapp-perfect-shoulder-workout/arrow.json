@@ -1,0 +1,113 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "status": "proposed Thu 31 Dec",
+ "format": "'perfect X day' pick-1: @arrowfitnessapp 419.5K (36×), 148.6K, 65.5K; @bluebro.fit push/leg day 224K / 39K; our 1,745. REA teardown 29 Dec: outliers promise the whole thing (0/10 single-muscle covers vs 6/10 in ordinary posts)",
+ "hook_type": "whole-session promise",
+ "cover_style": "mascot cover (recipe v1)",
+ "set_id": "2026-12-31-earndapp-perfect-shoulder-workout",
+ "post_at": "21:00",
+ "slide3_test": "B",
+ "rung": "earndapp #0: topic = shoulders/upper (no 'part N'); everything else recipe v1",
+ "caption": "the perfect shoulder day. 3 exercises, 2 hard sets each, pick 1 per slide. #shoulders #shoulderday #gymtips #hypertrophy #gymtok",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "how to build the",
+     false
+    ],
+    [
+     "perfect shoulder day",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole workout",
+   "sub": "3 exercises. 2 hard sets each. swap any for its pick.",
+   "items": [
+    "machine shoulder press",
+    "cable lateral raise",
+    "shrug"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "front delts",
+   "sets": "2 × 4–8",
+   "anatomy": "delts",
+   "options": [
+    [
+     "machine shoulder press",
+     "mk/machine-shoulder-press"
+    ]
+   ],
+   "note": "press straight up, don't lean back."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "side delts",
+   "sets": "2 × 4–8",
+   "anatomy": "delts",
+   "options": [
+    [
+     "cable lateral raise",
+     "mk/cable-lateral-raise"
+    ],
+    [
+     "lateral raise",
+     "mk/lateral-raise"
+    ]
+   ],
+   "note": "lead with the elbows."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "traps",
+   "sets": "2 × 4–8",
+   "anatomy": "traps",
+   "options": [
+    [
+     "shrug",
+     "mk/shrug"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your number to beat,",
+     false
+    ],
+    [
+     "already on the screen.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  }
+ ]
+}

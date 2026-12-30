@@ -1,0 +1,109 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "slide3_test": "A",
+ "status": "proposed Thu 31 Dec",
+ "set_id": "2026-12-31-ryo-rank-biceps",
+ "post_at": "00:40",
+ "format_source": "exercise ranking / tier list: @j.magnuson 355K, @henryistiny 135K, @coachdjango_ 122K + @arrowfitnessapp/@bluebro.fit slideshows",
+ "hook_type": "ranking every X + curiosity line (audit 28 Dec: no 'sorry X fans')",
+ "cover_style": "ranking card cover",
+ "caption": "ranking every biceps exercise. the barbell curl didn't make S. which one would you put at #1? 👇 #armday #biceps #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ranking every",
+   "title": "biceps exercise.",
+   "sorry": "#1 isn't the barbell curl.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. screenshot it.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "preacher curl",
+       "preacher-curl"
+      ],
+      [
+       "bayesian curl",
+       "bayesian-curl"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "hammer curl",
+       "hammer-curl"
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       "cheat curl",
+       "cheat-curl"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "your number to beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "preacher curl",
+   "pose": "preacher-curl",
+   "line": "arm locked in. no swinging, just biceps.",
+   "n": "1 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "bayesian curl",
+   "pose": "bayesian-curl",
+   "line": "cable behind you = the stretch most curls miss.",
+   "n": "2 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "hammer curl",
+   "pose": "hammer-curl",
+   "line": "hits the brachialis too. thicker arm.",
+   "n": "3 of 4"
+  },
+  {
+   "type": "card",
+   "tier": "D",
+   "name": "cheat curl",
+   "pose": "cheat-curl",
+   "line": "the back did the rep. you can't beat that number honestly.",
+   "n": "4 of 4"
+  }
+ ],
+ "rung": "Ryo #1: the ranking choice = a fan favourite placed below a machine (comment bait); everything else recipe v1"
+}
