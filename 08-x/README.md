@@ -183,3 +183,13 @@ Track weekly: followers, verified followers, profile visits, and impressions on 
   - Do an evening reply block at 21:00–23:00 UK, when US builders are active.
   - At least 2 posts a day carry an image. I make simple text or number cards in 08-x/media that Ezy only uploads, or use a real screenshot (crop out names; never show the app name on X).
   - Videos and GIFs only from Ezy's real material.
+
+## Posting times, US-first (Ezy, 30 Dec 2026; replaces every earlier schedule)
+UK → US Eastern / Pacific:
+- 14:00 → 9am ET / 6am PT
+- 17:00 → noon ET / 9am PT
+- 20:00 → 3pm ET / noon PT
+- 23:00 → 6pm ET / 3pm PT
+- 02:00 → 9pm ET / 6pm PT (scheduled in X)
+- Replies: a block at about 14:00–15:00 UK (US morning) and a main block at 21:00–23:00 UK (US afternoon). Skip UK-morning replies except for reply-backs.
+- The best post of the day goes at 23:00 or 02:00, which matches the 1.15–1.19x late-UK window in Denche's data.
