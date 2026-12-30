@@ -72,6 +72,7 @@ Follow-up after 3 days if no reply: one line, "no worries if not, the 50% spots 
 
 ## Who goes on the list (29 Dec, from @Tristanrhee3 / Launchpoint)
 "Most good creators still don't call themselves creators. You'll find them by looking at their work, not their last job title."
+- **Men only** (founder 30 Dec), matching EARND's audience.
 - **Yes:** UK/US lifters who post their own training with clean form, 5K–100K followers (the range approved 28 Dec), 3+ posts a week, real comments, views spread across posts (not one spike). Gym-goers who explain what they do (sets, reps, machines) are the best fit for EARND.
 - **Lower priority:** bios that say "UGC creator / influencer / brand deals / DM for collabs" (scripted, used to upfront fees).
 - **Skip:** bought-looking engagement (one viral spike, comments in emoji or other languages only), PED/physique-transformation pages, under 18.

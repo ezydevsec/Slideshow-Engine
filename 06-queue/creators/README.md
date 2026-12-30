@@ -2,7 +2,9 @@
 
 Offer: `03-ideas/creator-offer-2026-12-28.md` (50% of what EARND receives for each subscriber's first year, 20% off the first year with the creator's code, 12 months of EARND for the creator, #ad / paid partnership always, no upfront pay).
 
-## Today's list: `2026-12-30.csv` (26 creators)
+## Today's list: `2026-12-30.csv` (20 creators, men only)
+**Men only (founder 30 Dec: "focus only in men not women").** 6 removed from the first 26; Monday's top-up to 50 is men only too.
+
 From one TikTok hashtag pull (#naturalbodybuilding, #hypertrophytraining, #progressiveoverload, #gymtokuk, #ukgym, #upperlowersplit, #naturallifter, #gymprogress; 166 posts, 133 accounts, 48 in the 5K–100K range, 26 kept). Skipped: apps, non-gym pages, non-English, EU-only (Sweden), "DM for collab" pages, repost/fan pages, one-spike accounts.
 - **Priority A (7):** they already post about progressive overload / upper-lower / tracking, so EARND is a natural fit. DM these first.
 - **B (12):** natural lifters / coaches posting their own training.
