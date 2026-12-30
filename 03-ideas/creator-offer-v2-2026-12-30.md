@@ -76,3 +76,7 @@ Follow-up after 3 days: "no worries if not. if you're curious i'll send 5 hooks 
 ### Original questions
 1. **View-bonus floor: yes or no?** It's the only piece that can cost cash without sales (capped at $600 per creator a month). Without it the offer is revenue-only (DM without the floor line).
 2. **Deadline for the floor: 31 Jan?** (Real urgency only if we keep it.)
+
+
+## DM v3 (founder 30 Dec, from @kyanbuilds: 'put the paid part FIRST', ~1 in 5 reply)
+Two steps: a short opener (PAID CREATOR DEAL · personal first line · founder, 20 creators, paid on views and sales, no contract · quick 10 min call?), then the full terms only after they reply. Never imply an upfront fee: the terms say 'no upfront fee'. Messages in `06-queue/creators/dms-2026-12-30.md`.
