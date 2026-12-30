@@ -1,3 +1,4 @@
+> **Offer v2 (30 Dec): `creator-offer-v2-2026-12-30.md`** replaces the stack and the DM below; the money, tracking and legal sections here still hold.
 > Superseded in parts by `hormozi-100m-plan-2026-12-28.md`: founder picked **20% off** (not 30%), list starts Tue 29 Dec.
 
 # EARND Founding Creator offer (Hormozi Grand Slam Offer, $0 upfront)

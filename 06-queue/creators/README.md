@@ -10,16 +10,9 @@ From one TikTok hashtag pull (#naturalbodybuilding, #hypertrophytraining, #progr
 - **Not vetted on comments yet**: Apify's $0.50 for today is spent. Before you DM, open their latest post and check the comments: questions like "what split / how do you track" = good; only 🔥 or other languages = skip. Also check they posted in the last 7 days (the hashtag pull includes older posts).
 - Monday 4 Jan: I top the list up to 50 and vet comments with the scraper.
 
-## The DM (send 10–20 a day, A first)
-> hey [name], [first line from the csv]
->
-> i'm the founder of EARND, an iPhone app that tells you exactly what to lift on every set and only adds weight when you've earned it.
->
-> i can't pay upfront, so here's the deal: make videos about it and you keep **50% of what every subscriber from your code pays in their first year**, paid monthly. your followers get 20% off with your code. you get the app for 12 months, and i write the hooks and send the clips. no contract, no minimum.
->
-> first 20 creators only. want me to send the pack?
+## The DM
+**Use the v2 offer and DM in `03-ideas/creator-offer-v2-2026-12-30.md` §5** (EARND Founding 20: 50% / 60%, view-bonus floor, done-for-you pack, no contract). Hold the first DMs until the founder decides on the view-bonus floor (§6).
 
-Follow-up after 3 days, one line: "no worries if not, happy to send the hooks either way."
 Log each DM in the csv (`dm_sent` date, `reply`).
 
 ## Set up once before the first "yes" (~20 min, App Store Connect)
