@@ -24,7 +24,7 @@ Replaces the stack in `creator-offer-2026-12-28.md` (the money table, tracking a
 | 2 | **60% after 25 paid** | Founding tier | Dream outcome |
 | 3 | **View-bonus floor** (from the inspo) | Per video: **50K views → at least $50 · 100K → $75 · 500K → $300 · 1M → $600.** They get whichever is bigger, the floor or their 50% from that video's month. Counts if the video passes 1,000 views and their TikTok Studio shows over half the views from the UK/US/CA/AU (EARND isn't sold in the EU yet) | Likelihood ↑, risk ↓ |
 | 4 | **Fast-start bonus** | First 10 paid subscribers within 30 days of their first video → **+$50** on top, paid out of the revenue those 10 brought (~$100 to us) | Time delay ↓ |
-| 5 | **Done-for-you pack** | 5 hooks in their style, the real Lock Screen / one-tap / EARNED clips, the 3 beats (number to beat → one tap → +2.5 kg EARNED), caption lines, and an edit of their first video if they send the raw clips | Effort ↓ |
+| 5 | **Their content, our backup** (founder 30 Dec) | They make it their way and film their own app screen. On request: a one-page brief (the 3 beats in any order and their words: number to beat → one tap → +2.5 kg EARNED; 5 hook ideas to pick from or ignore; the rules), our real app clips as backup, and an edit if they ask. Never a script | Effort ↓ without the ad feel |
 | 6 | **What's working right now** | Every Monday, one line on the format and cover winning on our accounts that week | Likelihood ↑ |
 | 7 | **12 months of EARND** | A one-time code for the creator | Likelihood ↑ (they speak from use) |
 | 8 | **A code their followers want** | `NAME20`: 20% off the first year | Likelihood ↑ |
@@ -61,7 +61,7 @@ Estimates, never promised in the DM: we only say how the deal works.
 > i can't pay a monthly fee yet, so here's the deal for my first 20 creators:
 > - 50% of what every subscriber from your code pays in their first year (60% after 25)
 > - any video you post by 28 feb that hits 50K views pays you at least $50, 100K at least $75, 500K $300, 1M $600, even if nobody buys
-> - i write the hooks and send the clips, you film it your way
+> - you make it your way. if you want, i'll send hook ideas and clips
 > - 12 months of the app, your followers get 20% off with your code
 > - no contract. stop whenever, you keep earning on everyone you brought
 >
@@ -69,7 +69,7 @@ Estimates, never promised in the DM: we only say how the deal works.
 
 Follow-up after 3 days: "no worries if not. if you're curious i'll send 5 hooks written for your page either way."
 
-## 6. Decisions (founder 30 Dec: "yes to the floor, move the deadline")
+## 6. Decisions (founder 30 Dec: code stays 20%; creators make their own content, our hooks/clips only if they want them; "yes to the floor, move the deadline")
 - **View-bonus floor: YES** (capped at $600 per creator a month).
 - **Deadline: 28 Feb 2027** (founder 30 Dec).
 
