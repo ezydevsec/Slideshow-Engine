@@ -1,5 +1,6 @@
 # IG @earnd_app · story reel "January crowd" · Thu 31 Dec 00:10 UK
 
+- **Zipped** (founder OK 30 Dec): `06-queue/zips-2026-12-31/Earndapp IG 31 Dec.zip`.
 - **Upload:** january-crowd.mp4 (1080×1920, 33 s: 30 s story + 3 s end card, voices + gym sound from the take). Cover: cover.jpg (1 s, "Two sets?").
 - **Made:** one Seedance 2.5 take, 720p, 9:16, 30 s, native audio = **210 credits** (founder OK 30 Dec: "yes go ahead with both reels"). **AI label ON.** No episode tag.
 - **Story:** New Year's Day, packed gym. Jay (orange tank, energy drink) mocks Sam's two sets ("Nine machines, no plan, new year, new me!"). Sam: "I just beat one number. Every set." Jay: "See you in February, mate." → MARCH, empty rainy gym, Jay's can on the floor → Sam still pressing, taps his phone → Jay, hood up: "...you're still here?" Sam: "It's one number, mate."
