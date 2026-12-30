@@ -193,3 +193,6 @@ UK → US Eastern / Pacific:
 - 02:00 → 9pm ET / 6pm PT (scheduled in X)
 - Replies: a block at about 14:00–15:00 UK (US morning) and a main block at 21:00–23:00 UK (US afternoon). Skip UK-morning replies except for reply-backs.
 - The best post of the day goes at 23:00 or 02:00, which matches the 1.15–1.19x late-UK window in Denche's data.
+
+## Reply targets (30 Dec 2026)
+Lean towards accounts with roughly 50–5k followers, near Ezy's size, where a reply gets seen and returned (@RyanRayMartin: 153 to 3.6k followers by talking to people his size). Keep a few 10k–150k targets for reach.
