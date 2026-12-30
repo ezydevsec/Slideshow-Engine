@@ -60,7 +60,7 @@ Every dollar a creator earns comes out of revenue they brought in. EARND pays no
 Follow-up after 3 days if no reply: one line, "no worries if not, the 50% spots are filling, happy to send the hooks either way."
 
 ## What the founder sets up once (~20 min)
-1. Offer codes: one custom 30%-off-first-year code per creator, plus one batch of one-time 12-month codes for the creators themselves.
+1. Offer codes: one custom 20%-off-first-year code per creator, plus one batch of one-time 12-month codes for the creators themselves.
 2. A campaign link per creator (`ct=creator_<handle>`).
 3. A PayPal/Wise account for payouts.
 
@@ -83,4 +83,4 @@ Follow-up after 3 days if no reply: one line, "no worries if not, the 50% spots 
 - Weekly 10-minute check-in with the top 5 creators (founder), sharing what's working on our accounts (format, cover, where people drop off).
 - Real creators who use EARND may say "I had this problem, this fixed it" in their own words, with paid-partnership / #ad on.
 
-**PAUSED 29 Dec (founder: "pause the creators for now").** No list, no DMs until he restarts it.
+~~PAUSED 29 Dec~~ **RESTARTS Mon 4 Jan 2027 (founder 30 Dec: "Yes").** List of 50 on 4 Jan (`06-queue/creators/2027-01-04.csv`), founder sends 10–20 DMs a day. Codes: **20% off the first year** (not 30%).
