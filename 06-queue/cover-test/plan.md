@@ -18,3 +18,6 @@ Founder 29 Dec: "run all three looks friday to sunday". Mock-ups: `sheet.jpg` (`
 - **Duplicate-content guard:** if a repeat body gets under half the account median, stop that account's test.
 - **Bodies:** built Thu 31 Dec with "number to beat" on the app slide. All 9 sets are shown to the founder before any zip.
 - Each spec logs `"cover_test": "<look> · day n"`.
+
+
+**Times changed 30 Dec (founder: US evenings):** first posts now 21:00 / 21:20 / 21:40, second posts 00:00 / 00:20 / 00:40 UK. Read "16:xx" as the first post and "20:xx" as the second.
