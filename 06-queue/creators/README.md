@@ -25,3 +25,10 @@ Log each DM in the csv (`dm_sent` date, `reply`).
 
 ## When someone says yes
 Tell me their handle: I write their pack (their 3 beats: number to beat → one tap → +2.5 kg EARNED, hooks in their style, real app clips) and their code goes in the csv.
+
+
+## The 20-second test before every DM (Jake Castillo, Cal AI, 30 Dec)
+1. **Baseline views:** scroll their last 10 videos. Most should do well, not one hit and the rest dead.
+2. **Comments:** real questions and arguments ("what split?", "how do you track?"), not just emojis.
+3. **Friend test:** they talk to camera and have a personality you'd follow. Faceless or text-only → skip.
+Any no, or still unsure after 20 s → skip. **Niches (`niche` column):** DM 3–5 per niche; a niche with no paid users across 3–5 creators is dropped. Humour last.
