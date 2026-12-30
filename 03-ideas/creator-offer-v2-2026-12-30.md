@@ -69,6 +69,10 @@ Estimates, never promised in the DM: we only say how the deal works.
 
 Follow-up after 3 days: "no worries if not. if you're curious i'll send 5 hooks written for your page either way."
 
-## 6. Decisions for the founder before the first DM goes out
+## 6. Decisions (founder 30 Dec: "yes to the floor, move the deadline")
+- **View-bonus floor: YES** (capped at $600 per creator a month).
+- **Deadline: moving from 31 Jan, new date to confirm.**
+
+### Original questions
 1. **View-bonus floor: yes or no?** It's the only piece that can cost cash without sales (capped at $600 per creator a month). Without it the offer is revenue-only (DM without the floor line).
 2. **Deadline for the floor: 31 Jan?** (Real urgency only if we keep it.)

@@ -11,3 +11,5 @@ ranking every biceps exercise. the barbell curl didn't make S. which one would y
 
 REPLY (only to people who ask for the app, first hour): Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 AI label: ON (generated mascot / Ryo drawings)
+
+**Approved by founder 30 Dec ("build the zips"); zipped in `06-queue/zips-2026-12-31/Ryo TT 31 Dec.zip`.**

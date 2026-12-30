@@ -11,3 +11,5 @@ stuck at every level for a different reason. same fix every time. #gymtips #prog
 
 REPLY (only to people who ask for the app, first hour): i built it. search EARND Hypertrophy on the App Store
 AI label: OFF (real photos + real app screen)
+
+**Approved by founder 30 Dec ("build the zips"); zipped in `06-queue/zips-2026-12-31/Ezyxbt TT 31 Dec.zip`.**

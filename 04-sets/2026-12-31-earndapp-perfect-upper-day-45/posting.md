@@ -11,3 +11,5 @@ the perfect upper day in 45 minutes: 6 exercises, 2 hard sets each. how long is 
 
 REPLY (only to people who ask for the app, first hour): EARND is on the App Store 🔎 Search EARND Hypertrophy
 AI label: ON (generated mascot / Ryo drawings)
+
+**Approved by founder 30 Dec ("build the zips"); zipped in `06-queue/zips-2026-12-31/Earndapp TT 31 Dec.zip`.**

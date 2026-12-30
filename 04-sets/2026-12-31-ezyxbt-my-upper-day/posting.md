@@ -11,3 +11,5 @@ my upper day. 6 exercises, 2 hard sets each, one number to beat on every set. ho
 
 REPLY (only to people who ask for the app, first hour): i built it. search EARND Hypertrophy on the App Store
 AI label: OFF (real photos + real app screen)
+
+**Approved by founder 30 Dec ("build the zips"); zipped in `06-queue/zips-2026-12-31/Ezyxbt TT 31 Dec.zip`.**
