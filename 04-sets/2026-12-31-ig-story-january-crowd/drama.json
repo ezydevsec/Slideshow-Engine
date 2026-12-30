@@ -1,0 +1,117 @@
+{
+ "out": "january-crowd.mp4",
+ "caption_y": 0.62,
+ "segments": [
+  {
+   "clip": "hf/c1_clean.mp4",
+   "dur": 16.3,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "app": "01-app/assets/demos/one-tap.mp4",
+   "start": 2.6,
+   "dur": 3.0
+  },
+  {
+   "clip": "hf/c1_clean.mp4",
+   "start": 19.3,
+   "dur": 10.7,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "image": "01-app/assets/stills-2026-12-29/01-workout.png",
+   "t0": 7.1,
+   "t1": 9.95,
+   "w": 0.7,
+   "h": 0.7,
+   "cx": 0.5
+  },
+  {
+   "text": "MARCH.",
+   "t0": 13.3,
+   "t1": 15.0,
+   "y": 300,
+   "size": 120
+  },
+  {
+   "image": "01-app/assets/demos/earned-card.png",
+   "t0": 21.6,
+   "t1": 25.1,
+   "w": 0.8,
+   "h": 0.9,
+   "cx": 0.5
+  }
+ ],
+ "captions": [
+  [
+   0.0,
+   0.75,
+   "Two sets?"
+  ],
+  [
+   1.2,
+   2.1,
+   "It's January, bro."
+  ],
+  [
+   2.45,
+   3.3,
+   "Go big!"
+  ],
+  [
+   3.8,
+   4.5,
+   "Nine machines,"
+  ],
+  [
+   4.7,
+   5.5,
+   "no plan,"
+  ],
+  [
+   5.55,
+   7.0,
+   "new year, new me!"
+  ],
+  [
+   7.25,
+   8.7,
+   "I just beat one number.",
+   0.075
+  ],
+  [
+   9.0,
+   9.95,
+   "Every set.",
+   0.075
+  ],
+  [
+   10.05,
+   11.0,
+   "One number?"
+  ],
+  [
+   11.4,
+   12.9,
+   "See you in February, mate."
+  ],
+  [
+   25.2,
+   26.9,
+   "...you're still here?"
+  ],
+  [
+   28.2,
+   30.0,
+   "It's one number, mate."
+  ]
+ ]
+}
