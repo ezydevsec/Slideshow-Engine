@@ -174,3 +174,12 @@ Track weekly: followers, verified followers, profile visits, and impressions on 
 - **Photo:** the same solo face photo on all three platforms. Options: ezy-10 (close mirror selfie, white tank, crop above the gym-branded pad) or b7-15 (side-on portrait, dark gym). Ezy sends the file, or a fresh solo face photo. Crop or resize only. No AI edits, nobody else in shot, no shirtless photos.
 - **Pin:** Ezy's best post.
 - **Employer stays private:** "two jobs" only, never the company name.
+
+## Timing and media (@Denche2005 data, 29 Dec 2026: 9,787 posts, Dec 6–20, follower-adjusted; creator-reported, correlation only)
+- **Across accounts, by UK time:** 9pm–midnight 1.15x, midnight–3am 1.19x, 3am–6am 1.12x. Daytime is 0.87–0.94x. **Within the same account** it's nearly flat (0.94–1.07x), so timing is a small lever.
+- **Format is the big lever:** video or GIF 1.92x, image 1.34x, text only 0.84x.
+- **Decisions:**
+  - From 31 Dec, posts go out at 13:00, 16:00, 19:00, 21:00 and 23:00 UK. Later posts catch the US evening, and Ezy can schedule them in X.
+  - Do an evening reply block at 21:00–23:00 UK, when US builders are active.
+  - At least 2 posts a day carry an image. I make simple text or number cards in 08-x/media that Ezy only uploads, or use a real screenshot (crop out names; never show the app name on X).
+  - Videos and GIFs only from Ezy's real material.
