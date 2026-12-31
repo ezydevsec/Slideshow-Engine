@@ -13,4 +13,4 @@
 ## Rung log
 | # | Date | Change | Views | Verdict |
 |---|---|---|---|---|
-| 1 | Thu 31 Dec 00:50 | (lateral raise, already built: recipe as is = baseline post) | | |
+| 1 | Thu 31 Dec 00:50 | (lateral raise, already built: recipe as is = baseline post) | 133 at 12 h | baseline (median 129) |

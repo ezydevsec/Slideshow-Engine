@@ -19,4 +19,4 @@ Tonight's "january crowd" keeps beats 1–6 but swaps the plates payoff for "the
 ## Rung log
 | # | Date | Change | Views | Verdict |
 |---|---|---|---|---|
-| 1 | Thu 31 Dec 00:10 | payoff = empty gym instead of stacked plates | | |
+| 1 | Thu 31 Dec 00:10 | payoff = empty gym instead of stacked plates | 1,163 at 12 h (prev 1,257 at 10 h) | pending, judge Fri at ~36 h vs 1,403 |
