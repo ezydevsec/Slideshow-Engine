@@ -17,4 +17,4 @@ The current 215–275 posts drifted to single facts ("sets per exercise: 2", "my
 ## Rung log
 | # | Date | Change | Reference | Views | Likes ÷ views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
-| 1 | Thu 31 Dec | topic back to the 3 Dec "lessons list" | own 1,542 | | | | |
+| 1 | Thu 31 Dec 21:20 | cover = black tweet card ("stuck at every level"; the lessons-list topic was already tried 27 Dec at 217) | Hormozi tweet cards | | | | pending (Fri pull) |
