@@ -1,0 +1,102 @@
+{
+ "out": "45-minutes.mp4",
+ "caption_y": 0.62,
+ "segments": [
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 29.2,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "text": "HE LAUGHED AT HIS 45 MINUTES.",
+   "t0": 0.0,
+   "t1": 2.1,
+   "y": 300,
+   "size": 76
+  },
+  {
+   "text": "12 WEEKS LATER",
+   "t0": 13.0,
+   "t1": 15.2,
+   "y": 300,
+   "size": 120
+  },
+  {
+   "image": "04-sets/2027-01-01-ig-drama-45-minutes/hf/earned-crop.png",
+   "t0": 21.9,
+   "t1": 25.3,
+   "w": 0.78,
+   "h": 0.6,
+   "cx": 0.5
+  }
+ ],
+ "captions": [
+  [
+   2.1,
+   3.4,
+   "Forty-five minutes?"
+  ],
+  [
+   3.4,
+   4.9,
+   "Bro, I'm here two hours."
+  ],
+  [
+   6.9,
+   8.1,
+   "Two hard sets."
+  ],
+  [
+   8.1,
+   9.7,
+   "Beat the number, go home."
+  ],
+  [
+   10.3,
+   11.3,
+   "He'll be stuck"
+  ],
+  [
+   11.3,
+   12.4,
+   "on that weight till summer."
+  ],
+  [
+   18.8,
+   20.4,
+   "Bro... how?"
+  ],
+  [
+   21.3,
+   22.8,
+   "Every set has a number to beat."
+  ],
+  [
+   22.8,
+   24.4,
+   "I beat it, I go home."
+  ],
+  [
+   25.6,
+   26.9,
+   "...Can you write me a program?"
+  ],
+  [
+   27.3,
+   28.2,
+   "Forty-five minutes?"
+  ],
+  [
+   28.2,
+   29.2,
+   "That's your warm-up."
+  ]
+ ]
+}
