@@ -514,3 +514,10 @@ Drafts:
 - Casual words where natural (tbh, lol, man, wild, crazy). One true personal detail when it fits.
 - Vary the openings. Don't start replies with "the".
 - The one-line angle is dropped from briefs.
+
+## Hormozi on hooks (via @stanleybystan, 1 Jan 2027)
+- Spend most of the time on the first line.
+- Hook = call-out ("if you build around a 9-5…", "solo devs…") + a promise of value for reading on.
+- The call-out should be specific but not narrow.
+- Split 70/20/10: 70% hooks already proven in Ezy's own posts, 20% hooks adapted from winners in other niches, 10% new.
+- Keep a hooks log: 08-x/hooks-log.md records each X post's first line and views. I fill it from Sunday scrapes, and every brief reuses the top ones.
