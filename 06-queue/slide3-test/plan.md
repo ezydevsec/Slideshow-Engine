@@ -15,7 +15,7 @@ Founder 28 Dec: "run the slide-3 test". This comes from the algorithm audit (`07
 | Thu 31 | 16:00 B · 20:00 A | 16:20 B · 20:20 A | 16:40 B · 20:40 A |
 | Fri 1 | 16:00 A | – | – |
 
-**Judged Sat 2 Jan** (day-1 numbers, then a 48 h check), per account, B vs A:
+**Judged Sun 3 Jan** (moved 1 Jan: nothing posted on NYE, the last test day is Fri 1 Jan) (day-1 numbers, then a 48 h check), per account, B vs A:
 1. TikTok Studio **slides viewed / % who swipe past slide 2** (founder sends screenshots: Studio → post → Analytics).
 2. Views.
 3. Saves ÷ views (target > 1%).

@@ -1,6 +1,6 @@
-# IG @earnd_app · Sam vs Brody "45 minutes." · Fri 1 Jan 00:10 UK
+# IG @earnd_app · Sam vs Brody "45 minutes." · Sat 2 Jan 00:10 UK
 
-- **Waiting on the founder's OK before any zip.**
+- **Zipped** (founder OK 1 Jan: "yes zip both reels"): `06-queue/zips-2027-01-02/`. Posts Fri night / Sat 2 Jan.
 - **Upload:** 45-minutes.mp4 (32.2 s: 29.2 s story + 3 s end card, voices + gym sound from the take). Cover: cover.jpg (1.2 s).
 - **Made:** one Seedance 2.5 take, 720p, 9:16, 30 s, native audio = **210 credits** (founder OK 31 Dec: "yes go ahead with both reels"). **AI label ON.** No episode tag.
 - **Recipe v1** ("Two sets." skeleton). One change: topic = session length. Plates payoff kept.
