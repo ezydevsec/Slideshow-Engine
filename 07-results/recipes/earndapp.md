@@ -18,6 +18,6 @@ Baseline for rungs (last 5 recipe posts): median **659**, saves ÷ views ~0.3%.
 ## Rung log
 | # | Date | Change (one element) | Reference | Views | Likes ÷ views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
-| 1 | Sat 2 Jan | cover visual B (cover test; a/b/c rotate per plan) | cover-test plan | | | | |
-| 2 | Sun 3 Jan | cover visual C | | | | | |
-| 3 | Mon 4 Jan | cover visual A | | | | | |
+| 1 | Sat 2 Jan | cover visual A · current (cover test) | cover-test plan | | | | |
+| 2 | Sun 3 Jan | cover visual B · huge caps | | | | | |
+| 3 | Mon 4 Jan | cover visual C · muscle map | | | | | |
