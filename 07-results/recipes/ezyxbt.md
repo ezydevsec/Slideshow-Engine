@@ -14,7 +14,23 @@ Baseline for rungs (last 5 posts): median **251**.
 
 The current 215–275 posts drifted to single facts ("sets per exercise: 2", "my split"). **Rung 1 = go back to the 3 Dec list topics** ("things i'd tell myself in year one", "mistakes that cost me a year"), same cover style as 3 Dec. If that alone gets back over 400, KEEP.
 
+## Angle rotation (founder 1 Jan: "yes run the angle rotation on ezyxbt", from Dan Koe's personal-brand piece, `02-research/swipe/2027-01-01-founder-paste-dan-koe-introvert-brand.md`)
+From **Tue 5 Jan** (after the cover test), each of his rungs changes **only the angle** on one big idea, **"every set has a number to beat"**, told as the founder who built EARND because he was tired of guessing (authority first: who he is and what he's building). Cover style, length and slide 3 stay as the recipe. One angle per post, 2 a day:
+
+| Order | Angle | Slide 1 (draft, his voice) |
+|---|---|---|
+| 1 | experience | 4 years of guessing my weights. so i built an app that won't let me. |
+| 2 | harsh truth | you're not stuck. you just don't know your number to beat. |
+| 3 | observation | every guy stuck on the same bench for a year has one thing in common |
+| 4 | problem | you walk into the gym with no number. that's why nothing moves. |
+| 5 | importance | the one number i check before every set |
+| 6 | how-to | how i pick the weight for every set (no guessing) |
+| 7 | list | signs you're training without a number to beat |
+
+Each angle is judged like any rung (≥ +15% views vs the last 5, or flat views with ≥ +30% likes/saves ÷ views). The best angle becomes his default; after 7, rotate the same angles onto big idea 2 ("two hard sets beat five easy ones"). Sets are shown to the founder before any zip.
+
 ## Rung log
 | # | Date | Change | Reference | Views | Likes ÷ views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
-| 1 | Thu 31 Dec 21:20 | cover = black tweet card ("stuck at every level"; the lessons-list topic was already tried 27 Dec at 217) | Hormozi tweet cards | | | | pending (Fri pull) |
+| 1 | Fri 1 Jan 21:20 (moved: nothing posted on NYE) | cover = black tweet card ("stuck at every level"; the lessons-list topic was already tried 27 Dec at 217) | Hormozi tweet cards | | | | pending (Sat pull) |
+| 2–8 | from Tue 5 Jan | angle rotation 1–7 on "number to beat" (table above) | Dan Koe angles | | | | |
