@@ -19,4 +19,5 @@ Tonight's "january crowd" keeps beats 1–6 but swaps the plates payoff for "the
 ## Rung log
 | # | Date | Change | Views | Verdict |
 |---|---|---|---|---|
-| 1 | Thu 31 Dec 00:10 | payoff = empty gym instead of stacked plates | 1,163 at 12 h (prev 1,257 at 10 h) | pending, judge Fri at ~36 h vs 1,403 |
+| 1 | Thu 31 Dec 00:10 | payoff = empty gym instead of stacked plates | 1,175 at 38 h vs 1,413 | **DROP** (−17%, likes ÷ views flat): plates payoff stays |
+| 2 | Sat 2 Jan 00:10 (built for 1 Jan, waiting on OK) | Sam & Brody "45 minutes.": recipe v1, new topic only (session length) | | |
