@@ -196,3 +196,7 @@ UK → US Eastern / Pacific:
 
 ## Reply targets (30 Dec 2026)
 Lean towards accounts with roughly 50–5k followers, near Ezy's size, where a reply gets seen and returned (@RyanRayMartin: 153 to 3.6k followers by talking to people his size). Keep a few 10k–150k targets for reach.
+
+## Posts per day (@Denche2005, 31 Dec 2026: 122 accounts each compared with themselves, 3,276 posts; creator-reported, correlation only)
+- Under 10k followers, views per post stay flat up to 6 a day (1.00–1.16x). At 7–14 a day they drop to 0.77x, though daily total views still rise (10.1x).
+- Decision: stay at 5–6 originals a day (the current 5 US-first slots, plus an optional 6th). The 8–10 ramp is dropped. Extra time goes on replies.
