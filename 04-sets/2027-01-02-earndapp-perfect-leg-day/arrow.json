@@ -11,7 +11,7 @@
  "hook_mix": "cover-test fixed hook",
  "hook_type": "whole-session promise",
  "cover_style": "mascot cover (look a)",
- "caption": "how to build the perfect leg day: 6 exercises, 2 hard sets each, calves first. which one are you skipping? 👇 #legday #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "caption": "leg day workout for muscle growth: 6 exercises, 2 hard sets each, calves first. send this to your gym partner. which one do you skip? 👇 #legday #legworkout #gymtips #hypertrophy #gymtok",
  "slides": [
   {
    "type": "cover",
@@ -75,7 +75,7 @@
      "mk/calf-press"
     ]
    ],
-   "note": "first. 3–5 s stretch at the bottom."
+   "note": "calves first. the 3-second stretch most people skip."
   },
   {
    "type": "pick",
@@ -93,7 +93,7 @@
      "mk/hack-squat"
     ]
    ],
-   "note": "deep and controlled."
+   "note": "deep and stable. easier to push hard than a barbell."
   },
   {
    "type": "pick",
@@ -106,7 +106,8 @@
      "leg extension",
      "mk/leg-extension"
     ]
-   ]
+   ],
+   "note": "quads only. nothing else gets tired first."
   },
   {
    "type": "pick",
@@ -123,7 +124,8 @@
      "lying leg curl",
      "mk/lying-leg-curl"
     ]
-   ]
+   ],
+   "note": "sitting beats lying. a 2021 study showed why."
   },
   {
    "type": "pick",
@@ -140,7 +142,8 @@
      "glute bridge",
      "mk/glute-bridge"
     ]
-   ]
+   ],
+   "note": "the glute move you can load the heaviest."
   },
   {
    "type": "pick",
@@ -154,9 +157,24 @@
      "mk/adductor"
     ]
    ],
+   "note": "the muscle nobody trains: your whole inner thigh."
+  },
+  {
+   "type": "structure",
+   "title": "save this for leg day",
+   "sub": "send it to your gym partner.",
+   "items": [
+    "calf press",
+    "pendulum squat",
+    "leg extension",
+    "seated leg curl",
+    "hip thrust",
+    "adductor machine"
+   ],
    "note": "both sets hit 8 clean → add weight."
   }
  ],
  "set_id": "2027-01-02-earndapp-perfect-leg-day",
- "status": "proposed Sat 2 Jan"
+ "status": "proposed Sat 2 Jan",
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
 }

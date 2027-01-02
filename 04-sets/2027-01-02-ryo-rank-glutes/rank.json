@@ -7,11 +7,11 @@
  "hook_mix": "proven",
  "hook_type": "call-out + promise on 'ranking every X' (Ryo's series, 700+ every time)",
  "cover_style": "ranking card cover",
- "caption": "squats not growing your glutes? ranking every glute exercise. #gluteworkout #glutes #gymtok #gymtips #tierlist",
+ "caption": "best glute exercises ranked: hip thrust, RDL, split squat and more. send this to the friend who only squats. agree with #1? 👇 #gluteworkout #glutes #gymtips #gymtok #tierlist",
  "slides": [
   {
    "type": "cover",
-   "kicker": "squats not growing your glutes?",
+   "kicker": "glutes not growing?",
    "title": "every glute exercise, ranked.",
    "sorry": "#1 isn't the squat.",
    "pose": "cover-arms-crossed"
@@ -83,7 +83,7 @@
    "tier": "S",
    "name": "hip thrust",
    "pose": "hip-thrust",
-   "line": "easy to load, hard at the top.",
+   "line": "easy to load, brutal at the top.",
    "n": "1 of 5"
   },
   {
@@ -91,7 +91,7 @@
    "tier": "A",
    "name": "romanian deadlift",
    "pose": "romanian-deadlift",
-   "line": "big stretch. glutes + hamstrings.",
+   "line": "big stretch at the bottom. glutes + hamstrings.",
    "n": "2 of 5"
   },
   {
@@ -99,7 +99,7 @@
    "tier": "A",
    "name": "split squat",
    "pose": "split-squat",
-   "line": "lean forward a little, go deep.",
+   "line": "lean forward a little and it turns into a glute move.",
    "n": "3 of 5"
   },
   {
@@ -107,7 +107,7 @@
    "tier": "B",
    "name": "45° back extension",
    "pose": "back-extension-45",
-   "line": "round the upper back, push with the hips.",
+   "line": "round your upper back and it's a glute move.",
    "n": "4 of 5"
   },
   {
@@ -115,10 +115,58 @@
    "tier": "C",
    "name": "cable kickback",
    "pose": "cable-kickback",
-   "line": "fine as a finisher. hard to load heavy.",
+   "line": "fine as a finisher. you'll never load it heavy.",
    "n": "5 of 5"
+  },
+  {
+   "type": "board",
+   "title": "save this for glute day.",
+   "sub": "send it to the friend who only squats.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "hip thrust",
+       "hip-thrust"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "romanian deadlift",
+       "romanian-deadlift"
+      ],
+      [
+       "split squat",
+       "split-squat"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "45° back extension",
+       "back-extension-45"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "cable kickback",
+       "cable-kickback"
+      ]
+     ]
+    ]
+   ]
   }
  ],
  "set_id": "2027-01-02-ryo-rank-glutes",
- "status": "proposed Sat 2 Jan"
+ "status": "proposed Sat 2 Jan",
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
 }

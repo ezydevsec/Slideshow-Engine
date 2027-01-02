@@ -10,7 +10,7 @@
  "hook_mix": "proven",
  "hook_type": "call-out + promise (best-hooks #12: perfect upper day 1,756)",
  "cover_style": "mascot cover (recipe v1)",
- "caption": "chest stuck? the perfect chest day: 4 exercises, 2 hard sets each. what's your first chest exercise? 👇 #chestday #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "caption": "chest workout for muscle growth: 4 exercises, 2 hard sets each. send this to someone stuck on bench. what's your first chest exercise? 👇 #chestday #chestworkout #gymtips #hypertrophy #gymtok",
  "slides": [
   {
    "type": "cover",
@@ -72,7 +72,7 @@
      "mk/chest-press"
     ]
    ],
-   "note": "press, don't bounce."
+   "note": "start here. it's the easiest press to beat every week."
   },
   {
    "type": "pick",
@@ -86,7 +86,7 @@
      "mk/pec-deck"
     ]
    ],
-   "note": "hug the tree, squeeze in."
+   "note": "feel the stretch at the back. that's the point."
   },
   {
    "type": "pick",
@@ -99,7 +99,8 @@
      "dumbbell bench press",
      "mk/db-bench-press"
     ]
-   ]
+   ],
+   "note": "free weights, but only after the machines."
   },
   {
    "type": "pick",
@@ -113,9 +114,22 @@
      "mk/cable-fly"
     ]
    ],
+   "note": "the finisher. squeeze like you're hugging a tree."
+  },
+  {
+   "type": "structure",
+   "title": "save this for chest day",
+   "sub": "send it to someone stuck on bench.",
+   "items": [
+    "machine chest press",
+    "pec deck",
+    "dumbbell bench press",
+    "cable fly"
+   ],
    "note": "both sets hit 8 clean → add weight."
   }
  ],
  "set_id": "2027-01-02-earndapp-perfect-chest-day",
- "status": "proposed Sat 2 Jan"
+ "status": "proposed Sat 2 Jan",
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
 }

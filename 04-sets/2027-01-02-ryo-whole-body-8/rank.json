@@ -9,7 +9,7 @@
  "hook_mix": "cover-test fixed hook",
  "hook_type": "whole-body promise",
  "cover_style": "huge caps + big Ryo (look b)",
- "caption": "your whole body in 8 exercises. twice a week, 2 hard sets each. what would you swap? 👇 #fullbody #gymtips #hypertrophy #gymtok #workoutplan",
+ "caption": "full body workout in 8 exercises: 2 hard sets each, twice a week. send this to your gym partner. what would you swap? 👇 #fullbodyworkout #gymtips #hypertrophy #gymtok #workoutplan",
  "slides": [
   {
    "type": "cover",
@@ -97,7 +97,7 @@
    "tier": "S",
    "name": "chest: chest press",
    "pose": "chest-press",
-   "line": "stable, easy to load.",
+   "line": "the press you can beat every single week.",
    "n": "1 of 8"
   },
   {
@@ -105,7 +105,7 @@
    "tier": "S",
    "name": "lats: pulldown",
    "pose": "pulldown",
-   "line": "pull elbows to your pockets.",
+   "line": "pull elbows to pockets. lats do the rest.",
    "n": "2 of 8"
   },
   {
@@ -113,7 +113,7 @@
    "tier": "S",
    "name": "upper back: one-arm row",
    "pose": "single-arm-row",
-   "line": "full stretch, then squeeze.",
+   "line": "one arm at a time = a bigger stretch.",
    "n": "3 of 8"
   },
   {
@@ -121,7 +121,7 @@
    "tier": "S",
    "name": "shoulders: shoulder press",
    "pose": "shoulder-press",
-   "line": "straight up, no arch.",
+   "line": "straight up. your side delts work too.",
    "n": "4 of 8"
   },
   {
@@ -129,7 +129,7 @@
    "tier": "S",
    "name": "quads: hack squat",
    "pose": "hack-squat",
-   "line": "deep and controlled.",
+   "line": "deeper than a barbell squat, without the fear.",
    "n": "5 of 8"
   },
   {
@@ -137,7 +137,7 @@
    "tier": "S",
    "name": "hamstrings: seated leg curl",
    "pose": "seated-leg-curl",
-   "line": "lean forward for the stretch.",
+   "line": "lean forward. the stretch is the whole point.",
    "n": "6 of 8"
   },
   {
@@ -145,7 +145,7 @@
    "tier": "S",
    "name": "glutes: hip thrust",
    "pose": "hip-thrust",
-   "line": "pause at the top.",
+   "line": "glutes work hardest at the top. pause there.",
    "n": "7 of 8"
   },
   {
@@ -153,10 +153,70 @@
    "tier": "S",
    "name": "calves: calf press",
    "pose": "calf-press",
-   "line": "3–5 s stretch at the bottom.",
+   "line": "the muscle everyone skips. 3–5 s at the bottom.",
    "n": "8 of 8"
+  },
+  {
+   "type": "board",
+   "title": "save this.",
+   "sub": "send it to your gym partner.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "chest press",
+       "chest-press"
+      ],
+      [
+       "pulldown",
+       "pulldown"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "one-arm row",
+       "single-arm-row"
+      ],
+      [
+       "shoulder press",
+       "shoulder-press"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "hack squat",
+       "hack-squat"
+      ],
+      [
+       "seated leg curl",
+       "seated-leg-curl"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "hip thrust",
+       "hip-thrust"
+      ],
+      [
+       "calf press",
+       "calf-press"
+      ]
+     ]
+    ]
+   ]
   }
  ],
  "set_id": "2027-01-02-ryo-whole-body-8",
- "status": "proposed Sat 2 Jan"
+ "status": "proposed Sat 2 Jan",
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
 }

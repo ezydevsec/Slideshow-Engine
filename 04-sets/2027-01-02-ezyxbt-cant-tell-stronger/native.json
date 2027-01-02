@@ -9,7 +9,7 @@
  "hook_mix": "new",
  "hook_type": "call-out + promise, founder confession",
  "cover_style": "native photo hook (recipe v1)",
- "caption": "a year of lifting and i couldn't tell if i was stronger. this is the one thing i changed. can you say what you benched 3 months ago? 👇 #gymtips #progressiveoverload #gymtok #gymmotivation",
+ "caption": "not getting stronger at the gym? 3 things to change: log every set, same 6 exercises, add weight only when both sets hit 8. send this to someone still guessing. can you say what you benched 3 months ago? 👇 #progressiveoverload #gymtips #gymtok #gymmotivation",
  "slides": [
   {
    "type": "cover",
@@ -20,10 +20,10 @@
      0.45
     ]
    },
-   "hook": "lifting a year and can't tell if you're stronger? this is what i changed.",
+   "hook": "lifting a year, not stronger? do this.",
    "sub": "",
    "hook_y": 0.12,
-   "hook_size": 64
+   "hook_size": 74
   },
   {
    "type": "list",
@@ -34,7 +34,7 @@
      0.45
     ]
    },
-   "title": "what i changed",
+   "title": "the 3 things i changed",
    "lines": [
     "wrote down every set: weight × reps",
     "picked the same 6 exercises every week",
@@ -77,7 +77,7 @@
      0.45
     ]
    },
-   "title": "what i stopped",
+   "title": "what i had to stop",
    "lines": [
     "new program every monday",
     "sets 'until it burns'",
@@ -93,11 +93,12 @@
      0.45
     ]
    },
-   "text": "now i can say exactly what i lifted last week.",
+   "text": "save this. send it to someone still guessing.",
    "sub": "",
    "text_y": 0.2
   }
  ],
  "set_id": "2027-01-02-ezyxbt-cant-tell-stronger",
- "status": "proposed Sat 2 Jan"
+ "status": "proposed Sat 2 Jan",
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
 }

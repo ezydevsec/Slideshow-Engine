@@ -11,7 +11,7 @@
  "hook_mix": "cover-test fixed hook",
  "hook_type": "owned phrase",
  "cover_style": "split photos + caps band (look c)",
- "caption": "every set has a number to beat. beat it by one rep and you're stronger than last week. what's your number on bench? 👇 #gymtips #progressiveoverload #gymtok #hypertrophy",
+ "caption": "progressive overload explained: every set has a number to beat. beat it by one rep and you're stronger. save this. what's your number on bench? 👇 #progressiveoverload #gymtips #gymtok #hypertrophy",
  "slides": [
   {
    "type": "cover",
@@ -36,7 +36,7 @@
      0.45
     ]
    },
-   "title": "how it works",
+   "title": "the rule that fixed it",
    "lines": [
     "last week: 100 kg × 8, 100 kg × 7",
     "this week: 100 kg × 8, 100 kg × 8",
@@ -79,7 +79,7 @@
      0.45
     ]
    },
-   "title": "why it works",
+   "title": "why one rep is enough",
    "lines": [
     "you can't guess your way stronger",
     "one more rep is a win you can see"
@@ -94,11 +94,12 @@
      0.45
     ]
    },
-   "text": "stop training for the pump. train to beat a number.",
+   "text": "save this. send it to your gym partner.",
    "sub": "",
    "text_y": 0.2
   }
  ],
  "set_id": "2027-01-02-ezyxbt-number-to-beat",
- "status": "proposed Sat 2 Jan"
+ "status": "proposed Sat 2 Jan",
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
 }

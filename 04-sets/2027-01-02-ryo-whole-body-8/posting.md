@@ -2,10 +2,11 @@
 
 Status: **proposed, waiting on the founder's OK** (no zip yet).
 - Cover test: **b · huge caps · day 1**
-- Slides: `final/preview/` (11). 0 credits. App on slide 3 with the App Store card, "number to beat" line.
+- Slides: `final/preview/` (12). 0 credits. App on slide 3 with the App Store card, "number to beat" line.
+- Playbook (2 Jan): cover ≤7 words, a mini-hook line on every slide, save/share ending, caption starts with the search words.
 
 CAPTION:
-your whole body in 8 exercises. twice a week, 2 hard sets each. what would you swap? 👇 #fullbody #gymtips #hypertrophy #gymtok #workoutplan
+full body workout in 8 exercises: 2 hard sets each, twice a week. send this to your gym partner. what would you swap? 👇 #fullbodyworkout #gymtips #hypertrophy #gymtok #workoutplan
 
 REPLY (only to people who ask for the app, first hour): Get the EARND app 🔎 Search EARND Hypertrophy on the App Store
 AI label: ON (generated mascot / Ryo drawings)
