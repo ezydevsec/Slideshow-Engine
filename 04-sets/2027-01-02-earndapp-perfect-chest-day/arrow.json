@@ -25,7 +25,7 @@
     ]
    ],
    "sub": "(4 exercises. 2 hard sets each. pick 1 per slide)",
-   "pose": "pointing"
+   "pose": "cover-chest-glow"
   },
   {
    "type": "structure",
@@ -131,5 +131,6 @@
  ],
  "set_id": "2027-01-02-earndapp-perfect-chest-day",
  "status": "proposed Sat 2 Jan",
- "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)"
+ "playbook": "distribution 101 (founder 2 Jan): cover ≤7 words, reward on slide 2, save/share ending, keyword-first caption; every slide a mini-hook, <12 words (slideshow guide, 2 Jan)",
+ "cover_test": "visual b · muscle glow"
 }

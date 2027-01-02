@@ -1,6 +1,6 @@
 # IG @earnd_app · Sam vs Brody "One left." · Sun 3 Jan 00:10 UK (remake 1 of 5 of "45 minutes.")
 
-- **Status: shown to the founder, waiting on his OK** (no zip yet).
+- **Status: approved 2 Jan, zipped** (Earndapp IG 3 Jan.zip).
 - **Upload:** one-left.mp4 (33.0 s: 30 s story + 3 s end card, voices + gym sound from the take). Cover: cover.jpg (1.0 s).
 - **Made:** Seedance 2.5 (model field checked), 720p, 9:16, 30 s, native audio = **210 credits** (founder OK 2 Jan). Take 1 was blocked by the provider's content filter and refunded (likely "you had two more in you"); take 2 reworded to "two more reps left". **AI label ON.** No episode tag.
 - **Recipe = "45 minutes."** One change: topic = stopping 1 rep short (~1 rep in reserve).

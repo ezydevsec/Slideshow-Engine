@@ -21,3 +21,11 @@ Founder 29 Dec: "run all three looks friday to sunday". Mock-ups: `sheet.jpg` (`
 
 
 **Times changed 30 Dec (founder: US evenings):** first posts now 21:00 / 21:20 / 21:40, second posts 00:00 / 00:20 / 00:40 UK. Read "16:xx" as the first post and "20:xx" as the second.
+
+## 2 Jan update: visual cover test (founder: "cover = the visual/pose"; "scrap the current covers, test the new ones")
+Based on `02-research/trends/2027-01-02-cover-visuals-scan.md`. The current covers (mascot pointing, Ryo arms crossed) are scrapped. Same hook text on every cover; only the picture changes.
+- **Sat 2 Jan:** @earndapp + Ryo, **b · muscle glow** (trained muscles lit in the account colour) on all 4 posts; @ezyxbt 21:20 **c · two photos**.
+- **Sun 3 Jan:** @earndapp + Ryo, **c · split figure** (half character, half anatomy); @ezyxbt **b · full-body photo**.
+- **Mon 4 Jan:** rerun the look that did better on Sat/Sun on a new topic, as a check.
+- **Verdict Tue 5 Jan:** day-1 views vs the account median, saves ÷ views, slides viewed (founder screenshots). The winner becomes the default cover.
+Images: `01-app/brand/poses/cover-*-cutout.png`, `01-app/brand/earnie-v3/cover-*.png` (Nano Banana 3, 7 stills, ~5.25 credits).

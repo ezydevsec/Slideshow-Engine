@@ -1,6 +1,6 @@
 # @ezyxbt · TikTok · Sat 2 Jan 00:20 UK · 2027-01-02-ezyxbt-cant-tell-stronger
 
-Status: **proposed, waiting on the founder's OK** (no zip yet).
+Status: **approved 2 Jan, zipped** (muscle-glow / visual cover test).
 - Hook mix: **new** (call-out + promise)
 - Slides: `final/preview/` (5). 0 credits. App on slide 3 with the App Store card, "number to beat" line.
 - Playbook (2 Jan): cover ≤7 words, a mini-hook line on every slide, save/share ending, caption starts with the search words.

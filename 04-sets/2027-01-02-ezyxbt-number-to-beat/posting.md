@@ -1,7 +1,7 @@
 # @ezyxbt · TikTok · Sat 2 Jan 21:20 UK · 2027-01-02-ezyxbt-number-to-beat
 
-Status: **proposed, waiting on the founder's OK** (no zip yet).
-- Cover test: **a · current (baseline), visual/pose test day 1**
+Status: **approved 2 Jan, zipped** (muscle-glow / visual cover test).
+- Cover test: **visual c · two photos (Sat), b · full-body photo Sun**
 - Slides: `final/preview/` (5). 0 credits. App on slide 3 with the App Store card, "number to beat" line.
 - Playbook (2 Jan): cover ≤7 words, a mini-hook line on every slide, save/share ending, caption starts with the search words.
 
