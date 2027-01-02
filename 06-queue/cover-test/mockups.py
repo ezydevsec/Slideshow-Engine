@@ -108,7 +108,7 @@ def photo(fn, w, h, fy=0.45):
 im = Image.new("RGB", (W2, H2), (0, 0, 0)); im.paste(photo("f09.jpg", W2, 1180, 0.35), (0, H2 - 1180))
 caps_block(im, [("EVERY SET,", False), ("I HAVE A", False), ("NUMBER TO BEAT.", False)], 150, W2 - 100, 200, (255, 255, 255), (255, 255, 255))
 im.save(os.path.join(OUT, "ezyxbt-b.jpg"), quality=92)
-im = Image.new("RGB", (W2, H2), (0, 0, 0)); im.paste(photo("f06.jpg", W2, 880), (0, 0)); im.paste(photo("f18.jpg", W2, 880, 0.5), (0, H2 - 880))
+im = Image.new("RGB", (W2, H2), (0, 0, 0)); im.paste(photo("f06.jpg", W2, 880), (0, 0)); im.paste(photo("f18-clean.jpg", W2, 880, 0.5), (0, H2 - 880))
 d = ImageDraw.Draw(im); d.rectangle([0, 860, W2, 1060], fill=(0, 0, 0))
 caps_block(im, [("EVERY SET HAS A NUMBER TO BEAT.", False)], 905, W2 - 80, 120, (255, 255, 255), (255, 255, 255))
 im.save(os.path.join(OUT, "ezyxbt-c.jpg"), quality=92)
