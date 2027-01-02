@@ -21,3 +21,7 @@
 - No engagement bait.
 - No buying followers or joining pods.
 - Every post true and original.
+
+## 30-day test (from @Denche2005, 2 Jan 2027)
+The current system started on 29 Dec 2026: levelsio voice, one daily insight, US-first times, 2 image posts a day, and replies to accounts Ezy's size. It gets judged on **28 Jan 2027**, not before, on verified followers gained and on replies received on original posts.
+Every Sunday: pull the best 5 posts from the hooks log and do more of that format in the week's briefs.
