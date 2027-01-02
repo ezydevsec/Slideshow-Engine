@@ -1,0 +1,162 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "post_at": "21:40",
+ "cover_test": "b · huge caps · day 1",
+ "cover_image": "06-queue/cover-test/ryo-b.jpg",
+ "hook_mix": "cover-test fixed hook",
+ "hook_type": "whole-body promise",
+ "cover_style": "huge caps + big Ryo (look b)",
+ "caption": "your whole body in 8 exercises. twice a week, 2 hard sets each. what would you swap? 👇 #fullbody #gymtips #hypertrophy #gymtok #workoutplan",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "your whole body",
+   "title": "in 8 exercises.",
+   "sorry": "screenshot this.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the 8",
+   "sub": "upper 4, lower 4.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "chest press",
+       "chest-press"
+      ],
+      [
+       "pulldown",
+       "pulldown"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "one-arm row",
+       "single-arm-row"
+      ],
+      [
+       "shoulder press",
+       "shoulder-press"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "hack squat",
+       "hack-squat"
+      ],
+      [
+       "seated leg curl",
+       "seated-leg-curl"
+      ]
+     ]
+    ],
+    [
+     "S",
+     [
+      [
+       "hip thrust",
+       "hip-thrust"
+      ],
+      [
+       "calf press",
+       "calf-press"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "your number to beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "chest: chest press",
+   "pose": "chest-press",
+   "line": "stable, easy to load.",
+   "n": "1 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "lats: pulldown",
+   "pose": "pulldown",
+   "line": "pull elbows to your pockets.",
+   "n": "2 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "upper back: one-arm row",
+   "pose": "single-arm-row",
+   "line": "full stretch, then squeeze.",
+   "n": "3 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "shoulders: shoulder press",
+   "pose": "shoulder-press",
+   "line": "straight up, no arch.",
+   "n": "4 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "quads: hack squat",
+   "pose": "hack-squat",
+   "line": "deep and controlled.",
+   "n": "5 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "hamstrings: seated leg curl",
+   "pose": "seated-leg-curl",
+   "line": "lean forward for the stretch.",
+   "n": "6 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "glutes: hip thrust",
+   "pose": "hip-thrust",
+   "line": "pause at the top.",
+   "n": "7 of 8"
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "calves: calf press",
+   "pose": "calf-press",
+   "line": "3–5 s stretch at the bottom.",
+   "n": "8 of 8"
+  }
+ ],
+ "set_id": "2027-01-02-ryo-whole-body-8",
+ "status": "proposed Sat 2 Jan"
+}

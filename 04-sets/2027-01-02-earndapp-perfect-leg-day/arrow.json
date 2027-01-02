@@ -1,0 +1,162 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "post_at": "21:00",
+ "cover_test": "a · current · day 1",
+ "hook_mix": "cover-test fixed hook",
+ "hook_type": "whole-session promise",
+ "cover_style": "mascot cover (look a)",
+ "caption": "how to build the perfect leg day: 6 exercises, 2 hard sets each, calves first. which one are you skipping? 👇 #legday #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "how to build the",
+     false
+    ],
+    [
+     "perfect leg day",
+     true
+    ]
+   ],
+   "sub": "(pick 1 exercise per slide → your full workout)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole session",
+   "sub": "6 exercises. 12 hard sets. ~45 minutes.",
+   "items": [
+    "calf press",
+    "pendulum squat",
+    "leg extension",
+    "seated leg curl",
+    "hip thrust",
+    "adductor machine"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your number to beat,",
+     false
+    ],
+    [
+     "already on the screen.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "calves",
+   "sets": "2 × 4–8",
+   "anatomy": "calves",
+   "options": [
+    [
+     "calf press",
+     "mk/calf-press"
+    ]
+   ],
+   "note": "first. 3–5 s stretch at the bottom."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "quads",
+   "sets": "2 × 4–8",
+   "anatomy": "quads",
+   "options": [
+    [
+     "pendulum squat",
+     "mk/pendulum-squat"
+    ],
+    [
+     "hack squat",
+     "mk/hack-squat"
+    ]
+   ],
+   "note": "deep and controlled."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "quads",
+   "sets": "2 × 4–8",
+   "anatomy": "quads",
+   "options": [
+    [
+     "leg extension",
+     "mk/leg-extension"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "hamstrings",
+   "sets": "2 × 4–8",
+   "anatomy": "hamstrings",
+   "options": [
+    [
+     "seated leg curl",
+     "mk/seated-leg-curl"
+    ],
+    [
+     "lying leg curl",
+     "mk/lying-leg-curl"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 5,
+   "muscle": "glutes",
+   "sets": "2 × 4–8",
+   "anatomy": "glutes",
+   "options": [
+    [
+     "hip thrust",
+     "mk/hip-thrust"
+    ],
+    [
+     "glute bridge",
+     "mk/glute-bridge"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 6,
+   "muscle": "adductors",
+   "sets": "2 × 4–8",
+   "anatomy": "adductors",
+   "options": [
+    [
+     "adductor machine",
+     "mk/adductor"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  }
+ ],
+ "set_id": "2027-01-02-earndapp-perfect-leg-day",
+ "status": "proposed Sat 2 Jan"
+}

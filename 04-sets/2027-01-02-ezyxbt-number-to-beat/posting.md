@@ -1,0 +1,11 @@
+# @ezyxbt · TikTok · Sat 2 Jan 21:20 UK · 2027-01-02-ezyxbt-number-to-beat
+
+Status: **proposed, waiting on the founder's OK** (no zip yet).
+- Cover test: **c · split photos · day 1**
+- Slides: `final/preview/` (5). 0 credits. App on slide 3 with the App Store card, "number to beat" line.
+
+CAPTION:
+every set has a number to beat. beat it by one rep and you're stronger than last week. what's your number on bench? 👇 #gymtips #progressiveoverload #gymtok #hypertrophy
+
+REPLY (only to people who ask for the app, first hour): i built it. search EARND Hypertrophy on the App Store
+AI label: OFF (real photos)

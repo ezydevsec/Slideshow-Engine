@@ -1,0 +1,103 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "post_at": "00:20",
+ "hook_mix": "new",
+ "hook_type": "call-out + promise, founder confession",
+ "cover_style": "native photo hook (recipe v1)",
+ "caption": "a year of lifting and i couldn't tell if i was stronger. this is the one thing i changed. can you say what you benched 3 months ago? 👇 #gymtips #progressiveoverload #gymtok #gymmotivation",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f04.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "lifting a year and can't tell if you're stronger? this is what i changed.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 64
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f18.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what i changed",
+   "lines": [
+    "wrote down every set: weight × reps",
+    "picked the same 6 exercises every week",
+    "only added weight when both sets hit 8"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "how i run it",
+   "text": "i open EARND and the number is already there.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f09.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "what i stopped",
+   "lines": [
+    "new program every monday",
+    "sets 'until it burns'",
+    "guessing the weight"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "f07.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "now i can say exactly what i lifted last week.",
+   "sub": "",
+   "text_y": 0.2
+  }
+ ],
+ "set_id": "2027-01-02-ezyxbt-cant-tell-stronger",
+ "status": "proposed Sat 2 Jan"
+}

@@ -1,0 +1,124 @@
+{
+ "account": "@ryo.lifts0",
+ "style": "rank-cards",
+ "reply": "Get the EARND app 🔎 Search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "post_at": "00:40",
+ "hook_mix": "proven",
+ "hook_type": "call-out + promise on 'ranking every X' (Ryo's series, 700+ every time)",
+ "cover_style": "ranking card cover",
+ "caption": "squats not growing your glutes? ranking every glute exercise. #gluteworkout #glutes #gymtok #gymtips #tierlist",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "squats not growing your glutes?",
+   "title": "every glute exercise, ranked.",
+   "sorry": "#1 isn't the squat.",
+   "pose": "cover-arms-crossed"
+  },
+  {
+   "type": "board",
+   "title": "the full ranking",
+   "sub": "ryo's list. screenshot it.",
+   "rows": [
+    [
+     "S",
+     [
+      [
+       "hip thrust",
+       "hip-thrust"
+      ]
+     ]
+    ],
+    [
+     "A",
+     [
+      [
+       "romanian deadlift",
+       "romanian-deadlift"
+      ],
+      [
+       "split squat",
+       "split-squat"
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       "45° back extension",
+       "back-extension-45"
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       "cable kickback",
+       "cable-kickback"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "title": [
+    "2 hard sets.",
+    "your number to beat."
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.62
+   ],
+   "store_card": true
+  },
+  {
+   "type": "card",
+   "tier": "S",
+   "name": "hip thrust",
+   "pose": "hip-thrust",
+   "line": "easy to load, hard at the top.",
+   "n": "1 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "romanian deadlift",
+   "pose": "romanian-deadlift",
+   "line": "big stretch. glutes + hamstrings.",
+   "n": "2 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "A",
+   "name": "split squat",
+   "pose": "split-squat",
+   "line": "lean forward a little, go deep.",
+   "n": "3 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "B",
+   "name": "45° back extension",
+   "pose": "back-extension-45",
+   "line": "round the upper back, push with the hips.",
+   "n": "4 of 5"
+  },
+  {
+   "type": "card",
+   "tier": "C",
+   "name": "cable kickback",
+   "pose": "cable-kickback",
+   "line": "fine as a finisher. hard to load heavy.",
+   "n": "5 of 5"
+  }
+ ],
+ "set_id": "2027-01-02-ryo-rank-glutes",
+ "status": "proposed Sat 2 Jan"
+}

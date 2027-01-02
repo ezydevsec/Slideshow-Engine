@@ -1,0 +1,121 @@
+{
+ "account": "@earndapp",
+ "account_type": "brand",
+ "canvas": "1080x1350",
+ "ai_images": true,
+ "ai_note": "graphite mascot in MoveKit poses: AI label ON",
+ "reply": "EARND is on the App Store 🔎 Search EARND Hypertrophy",
+ "slide_order": "payoff",
+ "post_at": "00:00",
+ "hook_mix": "proven",
+ "hook_type": "call-out + promise (best-hooks #12: perfect upper day 1,756)",
+ "cover_style": "mascot cover (recipe v1)",
+ "caption": "chest stuck? the perfect chest day: 4 exercises, 2 hard sets each. what's your first chest exercise? 👇 #chestday #gymtips #hypertrophy #gymtok #progressiveoverload",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    [
+     "chest stuck?",
+     false
+    ],
+    [
+     "the perfect chest day",
+     true
+    ]
+   ],
+   "sub": "(4 exercises. 2 hard sets each. pick 1 per slide)",
+   "pose": "pointing"
+  },
+  {
+   "type": "structure",
+   "title": "the whole session",
+   "sub": "4 exercises. 8 hard sets. ~30 minutes.",
+   "items": [
+    "machine chest press",
+    "pec deck",
+    "dumbbell bench press",
+    "cable fly"
+   ],
+   "note": "2 × 4–8 · 2–3 min rest · 1 rep left"
+  },
+  {
+   "type": "app",
+   "title": [
+    [
+     "your number to beat,",
+     false
+    ],
+    [
+     "already on the screen.",
+     true
+    ]
+   ],
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.75
+   ],
+   "store_card": true
+  },
+  {
+   "type": "pick",
+   "n": 1,
+   "muscle": "chest",
+   "sets": "2 × 4–8",
+   "anatomy": "chest",
+   "options": [
+    [
+     "machine chest press",
+     "mk/chest-press"
+    ]
+   ],
+   "note": "press, don't bounce."
+  },
+  {
+   "type": "pick",
+   "n": 2,
+   "muscle": "chest",
+   "sets": "2 × 4–8",
+   "anatomy": "chest",
+   "options": [
+    [
+     "pec deck",
+     "mk/pec-deck"
+    ]
+   ],
+   "note": "hug the tree, squeeze in."
+  },
+  {
+   "type": "pick",
+   "n": 3,
+   "muscle": "chest",
+   "sets": "2 × 4–8",
+   "anatomy": "chest",
+   "options": [
+    [
+     "dumbbell bench press",
+     "mk/db-bench-press"
+    ]
+   ]
+  },
+  {
+   "type": "pick",
+   "n": 4,
+   "muscle": "chest",
+   "sets": "2 × 4–8",
+   "anatomy": "chest",
+   "options": [
+    [
+     "cable fly",
+     "mk/cable-fly"
+    ]
+   ],
+   "note": "both sets hit 8 clean → add weight."
+  }
+ ],
+ "set_id": "2027-01-02-earndapp-perfect-chest-day",
+ "status": "proposed Sat 2 Jan"
+}

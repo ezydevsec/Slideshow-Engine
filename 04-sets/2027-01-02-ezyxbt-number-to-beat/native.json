@@ -1,0 +1,104 @@
+{
+ "account": "@ezyxbt",
+ "account_type": "founder",
+ "canvas": "1080x1920",
+ "ai_images": false,
+ "reply": "i built it. search EARND Hypertrophy on the App Store",
+ "slide_order": "payoff",
+ "post_at": "21:20",
+ "cover_test": "c · split photos · day 1",
+ "cover_image": "06-queue/cover-test/ezyxbt-c.jpg",
+ "hook_mix": "cover-test fixed hook",
+ "hook_type": "owned phrase",
+ "cover_style": "split photos + caps band (look c)",
+ "caption": "every set has a number to beat. beat it by one rep and you're stronger than last week. what's your number on bench? 👇 #gymtips #progressiveoverload #gymtok #hypertrophy",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": {
+    "file": "f06.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hook": "every set has a number to beat.",
+   "sub": "",
+   "hook_y": 0.12,
+   "hook_size": 70
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f05.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "how it works",
+   "lines": [
+    "last week: 100 kg × 8, 100 kg × 7",
+    "this week: 100 kg × 8, 100 kg × 8",
+    "both hit 8 → next week: +2.5 kg"
+   ]
+  },
+  {
+   "type": "tip",
+   "photo": {
+    "file": "f21.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "crop": [
+     0.12,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "label": "how i run it",
+   "text": "i open EARND and the number is already there.",
+   "shot": "01-app/assets/demos/one-tap-frame0.png",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "footer": "i built EARND for this.",
+   "store_card": true
+  },
+  {
+   "type": "list",
+   "photo": {
+    "file": "f12.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "title": "why it works",
+   "lines": [
+    "you can't guess your way stronger",
+    "one more rep is a win you can see"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": {
+    "file": "f07.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "text": "stop training for the pump. train to beat a number.",
+   "sub": "",
+   "text_y": 0.2
+  }
+ ],
+ "set_id": "2027-01-02-ezyxbt-number-to-beat",
+ "status": "proposed Sat 2 Jan"
+}
