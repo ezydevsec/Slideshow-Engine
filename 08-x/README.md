@@ -209,3 +209,10 @@ X added "a temporary label to your account which may impact its reach".
   - Keep originals to 3 a day, no links. Don't delete posts or make mass changes to the account.
   - No appeals or spam reports unless the "Learn more" page offers one.
 - **After the label lifts:** a ceiling of 15–20 replies a day, spaced 3–5 minutes apart, mostly in real conversations, with varied wording. Growth comes from depth, not volume.
+
+## Before every brief (Ezy, 2 Jan 2027)
+Read the latest user and assistant messages in Ezy's other two chats first:
+- **EARND Distribution** (session_01Ws8S991F2EukoMgPY9duxg): TikTok and IG tests, cover-test results, what's posting.
+- **EARND app** (session_01Ws8S9CP3HAAqKQXunamXj1): app updates, App Store work, what's shipped.
+
+Use only facts that actually happened there (shipped, tested, decided) as post material. Planned work is worded as planned. Never name the app on X.
