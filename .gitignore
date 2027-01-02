@@ -24,3 +24,6 @@ __pycache__/
 
 # MoveKit preview clips/frames: pose references only, third-party, not committed
 05-tutorials/v3/movekit-ref/*/
+
+# preview sheets can contain founder photos (ezyxbt): keep local
+06-queue/preview-*
