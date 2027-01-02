@@ -29,3 +29,11 @@ __pycache__/
 06-queue/preview-*
 06-queue/cover-test/ezyxbt-*
 06-queue/cover-test/sheet.jpg
+04-sets/*ezyxbt*/**/*.jpg
+04-sets/*ezyxbt*/**/*.jpeg
+04-sets/*ezyxbt*/**/*.png
+04-sets/*ezyxbt*/**/*.mp4
+04-sets/*ezyxbt*/*.jpg
+04-sets/*ezyxbt*/*.png
+04-sets/*ezyxbt*/*.mp4
+06-queue/export-*/
