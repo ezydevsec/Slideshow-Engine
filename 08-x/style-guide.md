@@ -548,3 +548,9 @@ Rules now applied to every post:
 - **Soliciting engagement** ("I'll follow everyone who replies") 3+ times means removal from creator rewards and possible suspension. Grok catches it.
 - **Follow-churning** (follow, then unfollow) is rate-limited and treated as spam. Never do it.
 - **Other sources found:** @natiakourdadze's guide "Nikita Bier on How to Grow on X"; @zarazhangrui's open-source playbook (24k to 100k); @ryangrowthh, who is named as the X growth account in several curated lists (not studied yet).
+
+## @ryangrowthh '50 hooks for 2027' (2 Jan 2027; 7.9k views, 190 bookmarks). His own note: humanise them or they read robotic
+Used:
+- #35 ("your 9-5 isn't the problem…"), rewritten around two jobs. Calendar day 6, 23:00.
+- #14 ("my biggest mistake in 2026 cost me…"). Calendar day 9, 23:00.
+Skip the "2027 playbook", "I'm begging you" and "99% of people" styles; they read as generic. One template at most per day, always rewritten in Ezy's words with a real detail.

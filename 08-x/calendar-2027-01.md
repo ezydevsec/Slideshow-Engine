@@ -183,9 +183,9 @@ Waiting was the best marketing decision I made this year
 **23:00: Lifters**
 
 ```
-3x12 for months and nothing changes?
+Honestly your 9-5 probably isn't why your app isn't growing
 
-That's basically why I built my app
+I have two jobs. My problem was spending my one free hour building features instead of getting anyone to see them
 ```
 
 ## Day 7: Sat 09 Jan
@@ -278,9 +278,11 @@ Which one are you?
 **23:00: Lesson (interview)**
 
 ```
-If I started again I'd start marketing before writing a line of code
+My biggest mistake of 2026: building first, marketing after
 
-I did it the other way round. Don't
+Getting people to use the app was way harder than building it
+
+If you're starting something this year, do it the other way round
 ```
 
 ## Day 10: Tue 12 Jan
