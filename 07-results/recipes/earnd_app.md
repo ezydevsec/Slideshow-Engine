@@ -20,4 +20,4 @@ Tonight's "january crowd" keeps beats 1–6 but swaps the plates payoff for "the
 | # | Date | Change | Views | Verdict |
 |---|---|---|---|---|
 | 1 | Thu 31 Dec 00:10 | payoff = empty gym instead of stacked plates | 1,175 at 38 h vs 1,413 | **DROP** (−17%, likes ÷ views flat): plates payoff stays |
-| 2 | Sat 2 Jan 00:10 | Sam & Brody "45 minutes.": recipe v1, new topic only (session length) | | |
+| 2 | Sat 2 Jan 00:10 | Sam & Brody "45 minutes.": recipe v1, new topic only (session length) | 13,465 at 15 h, 2.2% likes | **KEEP** (×9.5 vs 1,413): BREAKOUT, remake ×5 |

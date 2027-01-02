@@ -14,4 +14,4 @@
 | # | Date | Change | Views | Verdict |
 |---|---|---|---|---|
 | 1 | Thu 31 Dec 00:50 | (lateral raise, already built: recipe as is = baseline post) | 133 at 12 h | baseline (median 129) |
-| 2 | Sat 2 Jan 00:50 | opens on the result (week 52 last rep), then week 1 · dumbbell curls | | |
+| 2 | Sat 2 Jan 00:50 | opens on the result (week 52 last rep), then week 1 · dumbbell curls | 125, 0 likes | **DROP** (−6%, no engagement) |

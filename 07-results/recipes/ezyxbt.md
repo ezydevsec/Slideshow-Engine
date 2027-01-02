@@ -32,5 +32,5 @@ Each angle is judged like any rung (≥ +15% views vs the last 5, or flat views 
 ## Rung log
 | # | Date | Change | Reference | Views | Likes ÷ views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
-| 1 | Fri 1 Jan 21:20 (moved: nothing posted on NYE) | cover = black tweet card ("stuck at every level"; the lessons-list topic was already tried 27 Dec at 217) | Hormozi tweet cards | | | | pending (Sat pull) |
+| 1 | Fri 1 Jan 21:20 (moved: nothing posted on NYE) | cover = black tweet card ("stuck at every level"; the lessons-list topic was already tried 27 Dec at 217) | Hormozi tweet cards | 217 | 2.8% | 1 | **KEEP (weak)**: −14% views, likes ÷ views ×5 |
 | 2–8 | from Tue 5 Jan | angle rotation 1–7 on "number to beat" (table above) | Dan Koe angles | | | | |
