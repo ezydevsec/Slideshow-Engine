@@ -220,3 +220,5 @@ The old b-series files were lost in a container reset (the folder is git-ignored
 | p131.jpg | Dark tee, grey shorts, cable station (crop the sign at the top) | New outfit |
 | p140.jpg | Mirror selfie, navy compression tee, black joggers, plates left, 'DO NOT DROP WEIGHTS' sign; face pixelated by the founder (11 Dec) | none | B&W quote posts (format C). Moody, clean background | founder said 'use this photo' |
 - 2 Jan: f04-clean.jpg = f04 with 3 background gym members removed (founder asked; Nano Banana 3 fill pasted back only over the background patch, founder pixels original).
+
+**2 Jan 2027 (founder: "remove any other person visible… keep the updated photos for future posts"):** people removed from f03, f07, f17, f18, f20, f21, f22 (and f04 earlier). **Always use the `-clean` file when it exists** (`fNN-clean.jpg`, same size as the original). Only the background patches where people stood were replaced (Nano Banana 3 fill); the founder's own pixels are the original photo. f01, f02, f05, f06, f08–f16 and f19 had nobody else in them. Files stay local only (the repo is public).
