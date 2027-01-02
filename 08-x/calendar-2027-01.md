@@ -154,10 +154,12 @@ Every gym app shows your numbers from last week
 None of them call it what it is: the number to beat
 ```
 
-**23:00: Your-post (builders)**
+**23:00: Lesson (interview)**
 
 ```
-If your app's marketing needs you to go viral to work, it doesn't work yet
+I thought building a good app would be the hard part
+
+Getting people to use it was much harder
 ```
 
 ## Day 6: Fri 08 Jan
@@ -273,10 +275,12 @@ Signs you're guessing in the gym
 Which one are you?
 ```
 
-**23:00: One-liner**
+**23:00: Lesson (interview)**
 
 ```
-Building is the fun part. Getting anyone to see it is the job
+If I started again I'd start marketing before writing a line of code
+
+I did it the other way round. Don't
 ```
 
 ## Day 10: Tue 12 Jan
@@ -319,10 +323,14 @@ C: more sets
 D: new program every month
 ```
 
-**20:00: Your-post (builders)**
+**20:00: Honest (interview)**
 
 ```
-Your app doesn't need another feature. It needs one more person who knows it exists
+My worst slideshow was a generic motivational one
+
+Nice quote, nice photo, zero reason for anyone to care
+
+Motivation is free everywhere. Specific help isn't
 ```
 
 **23:00: Question**
@@ -367,10 +375,14 @@ Your program probably isn't the problem. Not tracking it is
 Still don't know if the phone is part of it. Testing is the only way to find out
 ```
 
-**20:00: Two jobs**
+**20:00: Lesson (interview)**
 
 ```
-Two jobs and an app means every feature has to earn its place
+The building cost I didn't see coming: AI coding subscriptions
+
+One feels cheap. A few running every month quietly isn't
+
+Add them up before you start
 ```
 
 **23:00: Lifters**
@@ -395,14 +407,14 @@ Marketing it with $0 and no face on camera
 Looking to meet people doing it the hard way too
 ```
 
-**20:00: Story [INTERVIEW slot; fallback below]**
+**20:00: Story (interview)**
 
 ```
-The first time I realised I'd been guessing my weights for 4 years, I'd just written down a number I'd already lifted months before
+Lifted roughly the same weights for years and had no idea if I was actually progressing
 
-[Ezy: replace with the real moment, or post the fallback]
+Nothing told me. I just kept turning up
 
-Fallback: 4 years of guessing my weights is why I built my app. I just wanted to know what to lift next
+That's the whole reason my app exists
 ```
 
 **23:00: Question (builders)**
@@ -456,10 +468,12 @@ Launch promos are the worst-performing videos I've made
 Nobody opens TikTok to watch an ad for an app
 ```
 
-**23:00: Lifters**
+**23:00: Lifters (interview)**
 
 ```
-You don't need a new program. You need last week's numbers
+Training harder doesn't mean growing faster
+
+More sets and more days feel productive. Recovery is where it actually happens
 ```
 
 ## Day 17: Tue 19 Jan
@@ -526,10 +540,12 @@ Changing my App Store promo text every week
 Teach first, app later. My slideshows only work when the app shows up after the value
 ```
 
-**23:00: Two jobs**
+**23:00: Lifters (interview)**
 
 ```
-Building around a full-time job teaches you fast what actually matters
+The question friends ask me most: how do you build muscle without spending two hours in the gym?
+
+My answer: fewer sets, pushed harder, tracked every time
 ```
 
 ## Day 20: Fri 22 Jan
@@ -573,10 +589,14 @@ I share every marketing test, including the ones that flop
 Looking to meet builders who market without a budget
 ```
 
-**20:00: Story [INTERVIEW slot]**
+**20:00: Story (interview)**
 
 ```
-[from interview: a moment from the gym or one of the two jobs that connects to the app]
+Working in a casino teaches you one thing fast
+
+People lose and blame the dealer, the table, the luck. Almost never the decision
+
+I think about that every time an app launch flops and the founder blames the algorithm
 ```
 
 **23:00: One-liner**
@@ -641,10 +661,14 @@ My clean minimalist reels got almost nothing. The loud cartoon one took off
 Clean looks professional. Bold gets watched
 ```
 
-**23:00: Lifters**
+**23:00: Lifters (interview)**
 
 ```
-Guessing feels like training. Numbers tell you if it is
+What I do differently now
+
+Fewer sets, closer to failure, more recovery
+
+Shorter sessions, and I can actually see when I've improved
 ```
 
 ## Day 25: Wed 27 Jan
@@ -661,10 +685,12 @@ Guessing feels like training. Numbers tell you if it is
 If you can't explain your app in one slide, you can't market it yet
 ```
 
-**23:00: Two jobs**
+**23:00: Your-post (interview)**
 
 ```
-Two jobs taught me more about building than any course. You stop polishing when you only get an hour
+You might have been lifting the same weights for a year and not know it
+
+I did it for years
 ```
 
 ## Day 26: Thu 28 Jan
@@ -717,10 +743,12 @@ What's the best free distribution channel you've found this year?
 [four lines with a real milestone as the first line, e.g. a follower count or first paying stranger]
 ```
 
-**20:00: Story [INTERVIEW slot]**
+**20:00: Story (interview)**
 
 ```
-[interview story]
+I built my own workout app because every one I tried felt more complicated than lifting
+
+I just wanted to know if I was progressing
 ```
 
 **23:00: One-liner**
