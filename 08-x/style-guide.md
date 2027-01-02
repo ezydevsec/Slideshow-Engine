@@ -521,3 +521,24 @@ Drafts:
 - The call-out should be specific but not narrow.
 - Split 70/20/10: 70% hooks already proven in Ezy's own posts, 20% hooks adapted from winners in other niches, 10% new.
 - Keep a hooks log: 08-x/hooks-log.md records each X post's first line and views. I fill it from Sunday scrapes, and every brief reuses the top ones.
+
+## @Denche2005 '7 laws' thread (2 Jan 2027) and @MaximLevoshin's Article (0 to 136k in 9 weeks; self-reported, sells a course)
+Rules now applied to every post:
+- **First line:** under 12 words, works on its own. Write 5 options and pick the 4th or 5th.
+- **Stranger test:** would someone who's never heard of Ezy get it and care? Mark each draft S or F; only S gets posted.
+- **Send test:** "someone will send this to ___ because ___." If the blanks can't be filled, rewrite.
+- **Life beats opinions:** Ezy's own moments (gym, two jobs, building the app) beat takes. Turn the chair round so the reader is the main character ("your…").
+- **Useful every time:** the reader learns something, feels less alone, or does something today.
+- **V2 rule:** when a post does 5x Ezy's usual, publish a better version the same day using what the comments said, and link it under the original.
+- **One idea, five posts:** change the person, the shape, the side, the size, or answer the best comment.
+- **Format:** when one shape wins, keep the shape and change the topic. If a format goes quiet, change the topic first, then the shape.
+- **Judge in batches of 30**, not single posts (Sunday review, best 5).
+- **Algorithm notes** (his reading of X's open code; unverified by us):
+  - Posts older than 48 hours leave For You.
+  - Small accounts get a boost window: an original post under 2 hours old with fewer than 200 views can be lifted. So stay online for the first 2 hours after posting.
+  - Each extra post from the same author in one person's feed scores less (63%, 44%, down to 25%), so space posts out.
+  - Links go in replies.
+- **Replies:** ask "why?" or "what are you building?" and wait. Reply to everyone in the first 2 hours. He was shadowbanned after 250 replies in a day and now stays under 80 with no bursts. Ezy's current limits (README) are stricter while the label is on.
+- **Quote climbing posts:** under 2 hours old and rising, with one sentence that works on its own and takes a side.
+- **"Let's connect":** Nikita Bier says soliciting engagement can make an account ineligible for payouts. Ezy may say "looking to meet…" once in the pinned intro, never as a repeated formula.
+- **Three topics:** building and marketing an app with no budget; lifting; life on two jobs (never name the employer).

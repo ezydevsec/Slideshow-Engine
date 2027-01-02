@@ -25,3 +25,6 @@
 ## 30-day test (from @Denche2005, 2 Jan 2027)
 The current system started on 29 Dec 2026: levelsio voice, one daily insight, US-first times, 2 image posts a day, and replies to accounts Ezy's size. It gets judged on **28 Jan 2027**, not before, on verified followers gained and on replies received on original posts.
 Every Sunday: pull the best 5 posts from the hooks log and do more of that format in the week's briefs.
+
+## Content Rewards admin (from @MaximLevoshin: he was accepted 2 days before his first big day)
+Check Creator Studio → Original Content Rewards now, and finish ID verification and the Stripe payout setup early so nothing is lost when the thresholds are met.
