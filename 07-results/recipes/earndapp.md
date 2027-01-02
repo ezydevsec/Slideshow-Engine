@@ -21,3 +21,5 @@ Baseline for rungs (last 5 recipe posts): median **659**, saves ÷ views ~0.3%.
 | 1 | Sat 2 Jan | cover visual A · current (cover test) | cover-test plan | | | | |
 | 2 | Sun 3 Jan | cover visual B · huge caps | | | | | |
 | 3 | Mon 4 Jan | cover visual C · muscle map | | | | | |
+
+**Queued rung, Tue 5 Jan (founder 2 Jan):** no full list on slide 2; picks one per slide, app on slide 4, full list only on the last slide. One change vs the recipe; judge at ~24 h vs the last 5 posts.

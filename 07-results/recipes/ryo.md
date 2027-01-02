@@ -17,3 +17,5 @@ Ryo is flat because every post is the same post. **Rung 1 = the most-argued rank
 ## Rung log
 | # | Date | Change | Reference | Views | Likes ÷ views | Saves | Verdict |
 |---|---|---|---|---|---|---|---|
+
+**Queued rung, Tue 5 Jan (founder 2 Jan):** no full list on slide 2; picks one per slide, app on slide 4, full list only on the last slide. One change vs the recipe; judge at ~24 h vs the last 5 posts.
