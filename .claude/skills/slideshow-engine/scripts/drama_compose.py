@@ -117,7 +117,7 @@ def render(set_dir):
             for o, im in ovs:
                 if not (o["t0"] <= t < o["t1"]): continue
                 if im is None: draw_center(d, o["text"], o.get("y", 260), o.get("size", 96), INK); continue
-                x, y = int(W * o.get("cx", 0.5) - im.width / 2), (H - im.height) // 2 - 60
+                x = int(W * o.get("cx", 0.5) - im.width / 2); y = int(H * o["cy"] - im.height / 2) if "cy" in o else (H - im.height) // 2 - 60
                 d.rounded_rectangle([x - 14, y - 14, x + im.width + 14, y + im.height + 14], 40, fill=BG, outline=(42, 45, 48), width=10)
                 img.paste(im, (x, y)); d = ImageDraw.Draw(img)
                 if o.get("tag"): draw_center(d, o["tag"], y + im.height + 34, 34, (138, 142, 146), stroke=4)

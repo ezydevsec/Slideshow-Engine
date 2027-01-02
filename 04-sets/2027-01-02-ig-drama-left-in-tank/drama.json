@@ -1,0 +1,100 @@
+{
+ "out": "one-left.mp4",
+ "caption_y": 0.62,
+ "segments": [
+  {
+   "clip": "hf/c1.mp4",
+   "dur": 30.0,
+   "audio": "clip",
+   "caption": true
+  },
+  {
+   "image": "hf/card.png",
+   "dur": 3.0
+  }
+ ],
+ "overlays": [
+  {
+   "text": "HE LAUGHED WHEN HE STOPPED AT 8.",
+   "t0": 0.0,
+   "t1": 2.0,
+   "y": 300,
+   "size": 72
+  },
+  {
+   "text": "12 WEEKS LATER",
+   "t0": 12.6,
+   "t1": 15.0,
+   "y": 300,
+   "size": 120
+  },
+  {
+   "image": "04-sets/2027-01-02-ig-drama-left-in-tank/hf/earned-crop.png",
+   "t0": 22.3,
+   "t1": 25.3,
+   "w": 0.94,
+   "h": 0.5,
+   "cx": 0.5,
+   "cy": 0.72
+  }
+ ],
+ "captions": [
+  [
+   2.06,
+   3.4,
+   "You stopped at eight?"
+  ],
+  [
+   3.8,
+   5.3,
+   "You had two more reps left, bro."
+  ],
+  [
+   6.76,
+   7.6,
+   "One rep left."
+  ],
+  [
+   7.98,
+   9.9,
+   "Both sets hit eight, the weight goes up."
+  ],
+  [
+   10.4,
+   11.9,
+   "He'll be on that weight forever."
+  ],
+  [
+   19.2,
+   20.1,
+   "Bro... how?"
+  ],
+  [
+   21.8,
+   23.3,
+   "Every set has a number to beat.",
+   0.44
+  ],
+  [
+   23.68,
+   25.1,
+   "I beat it, it goes up.",
+   0.44
+  ],
+  [
+   26.58,
+   27.9,
+   "...How many reps do I do?"
+  ],
+  [
+   28.26,
+   28.8,
+   "Eight."
+  ],
+  [
+   29.26,
+   30.0,
+   "Then you stop."
+  ]
+ ]
+}
