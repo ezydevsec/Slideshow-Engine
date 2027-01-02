@@ -542,3 +542,9 @@ Rules now applied to every post:
 - **Quote climbing posts:** under 2 hours old and rising, with one sentence that works on its own and takes a side.
 - **"Let's connect":** Nikita Bier says soliciting engagement can make an account ineligible for payouts. Ezy may say "looking to meet…" once in the pinned intro, never as a repeated formula.
 - **Three topics:** building and marketing an app with no budget; lifting; life on two jobs (never name the employer).
+
+## More from @nikitabier (search, 2 Jan 2027)
+- **Mutuals boost (Jul 2026):** posts get extra visibility with mutuals, meaning people you follow back. So follow back genuine builders who engage with Ezy; it strengthens the circle. Spam-follow accounts don't benefit.
+- **Soliciting engagement** ("I'll follow everyone who replies") 3+ times means removal from creator rewards and possible suspension. Grok catches it.
+- **Follow-churning** (follow, then unfollow) is rate-limited and treated as spam. Never do it.
+- **Other sources found:** @natiakourdadze's guide "Nikita Bier on How to Grow on X"; @zarazhangrui's open-source playbook (24k to 100k); @ryangrowthh, who is named as the X growth account in several curated lists (not studied yet).
