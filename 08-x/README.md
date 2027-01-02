@@ -200,3 +200,12 @@ Lean towards accounts with roughly 50–5k followers, near Ezy's size, where a r
 ## Posts per day (@Denche2005, 31 Dec 2026: 122 accounts each compared with themselves, 3,276 posts; creator-reported, correlation only)
 - Under 10k followers, views per post stay flat up to 6 a day (1.00–1.16x). At 7–14 a day they drop to 0.77x, though daily total views still rise (10.1x).
 - Decision: stay at 5–6 originals a day (the current 5 US-first slots, plus an optional 6th). The 8–10 ramp is dropped. Extra time goes on replies.
+
+## ⚠️ Temporary reach label (2 Jan 2027, 16:42). This overrides the volume rules above
+X added "a temporary label to your account which may impact its reach".
+- **Likely cause:** 10–15 replies to strangers within 3–5 minutes, several times a day, over a week. That pattern looks automated or spammy. The 50-a-day plan pushed it too far.
+- **While the label is on** (check Notifications → "Learn more" for the reason):
+  - No reply batches. Only reply to people who replied to Ezy, and at most 5 other replies a day, at least 10 minutes apart, each to a post Ezy has actually read.
+  - Keep originals to 3 a day, no links. Don't delete posts or make mass changes to the account.
+  - No appeals or spam reports unless the "Learn more" page offers one.
+- **After the label lifts:** a ceiling of 15–20 replies a day, spaced 3–5 minutes apart, mostly in real conversations, with varied wording. Growth comes from depth, not volume.
